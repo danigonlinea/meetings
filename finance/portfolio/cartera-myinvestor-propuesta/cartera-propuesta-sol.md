@@ -1,38 +1,54 @@
 ---
-title: "Cartera propuesta Sol — 80/20 con gestión activa value y defensa en euros"
+title: "Cartera definitiva Sol — 80/20 con Robeco y Cobas Large Cap"
 date: 2026-12-03
 type: portfolio-proposal
 category: finance
 tags: [cartera, myinvestor, 80-20, gestion-activa, value, costes, traspasos]
 status: propuesta
 ---
-# Cartera propuesta Sol para MyInvestor
+# Cartera definitiva Sol para MyInvestor
 
-**Elegiría un 20 % de value global activo, un 60 % de bolsa indexada y un 20 % de defensa.** A 15 años, el value debe cambiar qué empresas y sectores tienes en cartera. El índice mundial aporta la exposición general y permite dimensionar el riesgo del gestor activo. El tramo defensivo combina 10 % de monetario con 10 % de bonos de grado de inversión al comprar, cubiertos a euros. La [investigación de fondos y pruebas](../../reports/investigacion-fondos-myinvestor-sol-2026-12-03.md) recoge por qué elegí cada fondo y cuándo cambiaría la decisión.
+**Elegiría 6 % en Robeco BP Global Premium y 4 % en Cobas Large Cap**, junto al 70 % de bolsa indexada y el 20 % defensivo. Robeco es el principal gestor del bloque *value* por su cartera más repartida. Cobas incorpora una selección más concentrada en negocios y sectores como automóviles, farmacia e industria. Los dos comparten estilo *value*, así que repartir el bloque reduce la dependencia de un equipo sin eliminar el riesgo de estilo. El mínimo de 50.000 € confirmado para Dodge & Cox excede el peso que encaja en esta cartera. [Cribado y comparación de gestores](../../reports/cinco-fondos-frente-a-dodge-cox-myinvestor-2026-12-03.md)
 
-La base son **100.000 € invertibles** a 15 años, con 60.000 € manuales, 30.000 € en Rock y 10.000 € nuevos. Mantengo los **10.000 € de emergencia en Groupama Trésorerie IC** fuera de la asignación y de las órdenes. El reparto supone pasar de aproximadamente 32 % a 79 % de bolsa efectiva. [Foto de partida](../cartera-myinvestor/cartera-actual.md)
+**Base de 100.000 € invertibles a 15 años.** Son 60.000 € manuales, 30.000 € de Rock y 10.000 € nuevos. El colchón de 10.000 € en Groupama Trésorerie IC queda fuera. La bolsa efectiva estimada del diseño es **79,59 %**, frente al 31,56 % aproximado de la foto invertible. El paso a esta cartera supone asumir ese aumento de riesgo. [Foto de partida](../cartera-myinvestor/cartera-actual.md)
 
 ## Composición objetivo
 
 | Fondo y ficha de Finect | ISIN | Función | Peso | Importe | Gastos corrientes | €/año iniciales |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| [iShares Developed World S Acc EUR](https://www.finect.com/fondos-inversion/IE000ZYRH0Q7-Ishares_dev_wld_idx_ie_s_acc_eur) | IE000ZYRH0Q7 | Bolsa desarrollada | 25 % | 25.000 € | 0,06 % | 15 € |
-| [Dodge & Cox Worldwide Global Stock EUR Acc](https://www.finect.com/fondos-inversion/IE00B55JMJ98-Dodge__cox_worldwide_global_stk_eur_acc) | IE00B55JMJ98 | **Value global activo**, fundamentales y valoración | **20 %** | **20.000 €** | 0,63 % | 126 € |
-| [Fidelity MSCI Europe EUR P Acc](https://www.finect.com/fondos-inversion/IE00BYX5MD61-Fidelity_msci_europe_indx_eur_p_acc) | IE00BYX5MD61 | Europa, sobreponderación deliberada | 16 % | 16.000 € | 0,10 % | 16 € |
-| [Fidelity MSCI Emerging Markets EUR P Acc](https://www.finect.com/fondos-inversion/IE00BYX5M476-Fidelity_msci_emerg_mkts_indx_eur_p_acc) | IE00BYX5M476 | Emergentes diversificados | 12 % | 12.000 € | 0,20 % | 24 € |
-| [Vanguard Global Small-Cap Index EUR Acc institucional](https://www.finect.com/fondos-inversion/IE00B42W4L06-Vanguard_glb_smallcp_idx__acc) | IE00B42W4L06 | Pequeñas compañías desarrolladas | 7 % | 7.000 € | 0,30 % | 21 € |
-| [iShares Global Aggregate 1–5 Year Bond S EUR Hedged Acc](https://www.finect.com/fondos-inversion/IE0004ZP1ND3-Ishares_glb_agg_15yrbdidxie_s_a_eurh) | IE0004ZP1ND3 | Bonos globales cortos, divisa cubierta | 10 % | 10.000 € | 0,08 % | 8 € |
-| [AXA Trésor Court Terme C](https://www.finect.com/fondos-inversion/FR0000447823-Axa_tresor_court_terme_c) | FR0000447823 | Monetario en euros y puente previsto para Rock | 10 % | 10.000 € | 0,06 % | 6 € |
-| **Total invertible** | | | **100 %** | **100.000 €** | **0,216 %** | **216 €** |
-
-**El mínimo de Dodge & Cox condiciona la elección.** Su gestora y la ficha local publican **50.000 €**. Solo asignaría el 20 % si la boleta de MyInvestor admite expresamente el traspaso de **20.000 €** a ese ISIN. Si mantiene el mínimo, usaría **10 % en Robeco BP Global Premium Equities D EUR** y **35 % en iShares Developed World S**, con los demás pesos de la tabla. Esta variante suma **242 €/año de gastos corrientes** y conserva el value activo. La clase D de Robeco tiene mínimo publicado de 0 € en la ficha local y un máximo de entrada de folleto. Confirmar el **0 % efectivo** antes del traspaso. [Ficha local de Dodge & Cox](../../fondos-myinvestor/rv-global/IE00B55JMJ98.md) · [Dodge & Cox, mínimo](https://www.dodgeandcox.com/content/dam/dc/ww/en/pdf/fact-sheets/Dodge_Cox_Worldwide_Funds-Global_Stock_Fund_Fact_Sheet.pdf) · [Robeco en Finect](https://www.finect.com/fondos-inversion/LU0203975437-Robeco_bp_global_premium_eqs_d_eur) · [Ficha local de Robeco](../../fondos-myinvestor/rv-global/LU0203975437.md)
+| [iShares Developed World S Acc EUR](https://www.finect.com/fondos-inversion/IE000ZYRH0Q7-Ishares_dev_wld_idx_ie_s_acc_eur) | IE000ZYRH0Q7 | Bolsa desarrollada | 35 % | 35.000 € | 0,06 % | 21,00 € |
+| [Fidelity MSCI Europe EUR P Acc](https://www.finect.com/fondos-inversion/IE00BYX5MD61-Fidelity_msci_europe_indx_eur_p_acc) | IE00BYX5MD61 | Sobreponderación de Europa | 16 % | 16.000 € | 0,10 % | 16,00 € |
+| [Fidelity MSCI Emerging Markets EUR P Acc](https://www.finect.com/fondos-inversion/IE00BYX5M476-Fidelity_msci_emerg_mkts_indx_eur_p_acc) | IE00BYX5M476 | Emergentes diversificados | 12 % | 12.000 € | 0,20 % | 24,00 € |
+| [Vanguard Global Small-Cap Index EUR Acc institucional](https://www.finect.com/fondos-inversion/IE00B42W4L06-Vanguard_glb_smallcp_idx__acc) | IE00B42W4L06 | Pequeñas compañías desarrolladas | 7 % | 7.000 € | 0,30 % | 21,00 € |
+| [Robeco BP Global Premium Equities D EUR](https://www.finect.com/fondos-inversion/LU0203975437-Robeco_bp_global_premium_eqs_d_eur) | LU0203975437 | **Value global activo**, fundamentales y momentum | **6 %** | **6.000 €** | 1,46 % | 87,60 € |
+| [Cobas Large Cap P Acc EUR](https://www.finect.com/fondos-inversion/LU1598720172-Cobas_large_cap_p_acc_eur) | LU1598720172 | **Value activo** de mayor convicción y concentración | **4 %** | **4.000 €** | 1,41 % | 56,40 € |
+| [iShares Global Aggregate 1–5 Year Bond S EUR Hedged Acc](https://www.finect.com/fondos-inversion/IE0004ZP1ND3-Ishares_glb_agg_15yrbdidxie_s_a_eurh) | IE0004ZP1ND3 | Bonos globales cortos cubiertos a euros | 10 % | 10.000 € | 0,08 % | 8,00 € |
+| [AXA Trésor Court Terme C](https://www.finect.com/fondos-inversion/FR0000447823-Axa_tresor_court_terme_c) | FR0000447823 | Monetario en euros y puente previsto para Rock | 10 % | 10.000 € | 0,06 % | 6,00 € |
+| **Total invertible** | | | **100 %** | **100.000 €** | **0,240 %** | **240,00 €** |
 
 ## Exposición y costes del diseño
 
-- **Value con peso suficiente para importar.** Dodge & Cox elige empresas a partir de valoración, fortaleza financiera y ventajas competitivas. La gestora publicaba 94 compañías y un *active share* del 86,8 % en marzo de 2026. Invierte en mercados desarrollados y emergentes, y puede rezagarse varios años. En el KIID en euros, en 2022 hizo −0,4 % frente a −13,0 % de MSCI ACWI, y en 2024 +12,0 % frente a +25,3 %. Es un contrapeso al núcleo por comportamiento y cartera. La diferencia de gastos corrientes frente a World S es **0,57 puntos en el fondo**, o **114 €/año iniciales** en la posición de 20.000 €. [Gestora, composición y proceso](https://www.dodgeandcox.com/content/dam/dc/ww/en/pdf/fact-sheets/Dodge_Cox_Worldwide_Funds-Global_Stock_Fund_Fact_Sheet.pdf) · [KIID, historial en EUR](https://www.dodgeandcox.com/content/dam/dc/ww/en/pdf/kiid/GSFEURA_IE00B55JMJ98_EN.pdf#page=2)
-- **79,33 % de bolsa efectiva estimada** y cerca del **33,28 % del capital** expuesto a EE. UU. La estimación combina 72 % de EE. UU. en World, 54,7 % en Dodge & Cox y 62,02 % en Vanguard, de fechas distintas. Europa se sobrepondera sobre World. Japón queda en los fondos globales. La cuenta conserva divisa bursátil sin cubrir y una exposición adicional a emergentes dentro de Dodge & Cox. [Ficha de Dodge & Cox](../../fondos-myinvestor/rv-global/IE00B55JMJ98.md) · [Vanguard, asignación](https://www.vanguard.co.uk/professional/product/fund/equity/9159/global-small-cap-index-fund-acc)
-- **El defensivo tiene dos tareas.** AXA aporta liquidez para rebalancear. El iShares de bonos aporta duración de unos 2,7 años y diversifica entre emisores públicos y privados. Su clase hermana D cubierta cayó un 6,70 % en 2022. El tramo mantiene sensibilidad a tipos y diferenciales. [BlackRock, clase S](https://www.blackrock.com/gls-download/literature/fact-sheet/ishares-global-aggregate-1-5-year-bond-index-fund-ie-class-s-hedged-eur-factsheet-ie0004zp1nd3-se-en-individual.pdf) · [BlackRock, historial clase D](https://www.blackrock.com/ch/professionals/en/literature/fact-sheet/ishares-global-aggregate-1-5-year-bond-index-fund-ie-class-d-hedged-eur-factsheet-ie00bmz3nn11-ch-en-individual.pdf#page=2)
-- **El +2.000 % de comisiones se prueba como ×21.** A coste normal, 6 % bruto para bolsa y 3 % para defensa modelan **212.815 €** nominales a 15 años. Con los gastos corrientes multiplicados por 21, pasarían a **4,536 % anual** y el mismo escenario acabaría en **113.435 € nominales**. Con bolsa al 3 % y defensa al 1,5 % acaba en **75.617 €**. Al 2 % de inflación, los 113.435 € equivalen aproximadamente a 84.300 € de hoy. La reserva de coste hasta el punto de equilibrio nominal en el caso central es solo **0,0402 puntos de coste anual actual**. Lo que ocurra con costes de transacción, impuestos y gastos puntuales puede cambiar ese resultado. [Escenarios y comparación con A y Sol inicial](../../reports/investigacion-fondos-myinvestor-sol-2026-12-03.md#3-pruebas-de-cartera)
+- **Robeco y Cobas en tamaños distintos.** Robeco tenía 110 valores y 15,5 % en sus diez mayores a septiembre de 2026; sirve como parte principal del bloque activo. Cobas queda al 4 % por su concentración y su caída del 18,08 % en 2020. Su mayor rentabilidad en 2021–2025 no justifica elevar su peso por sí sola. Azvalor reunía 63,8 % en energía y materiales a junio de 2026. Horos sumaría una sobreponderación europea adicional. Brandes aportaría otro *value* global con mayor coste que Robeco. [Ficha de Robeco](https://www.robeco.com/files/doca/CGF_GLV_D-fact-202609-profuken.pdf) · [Cartera e historial de Cobas](https://www.cobasam.com/productos/cobas-lux-sicav/lux_large_cap_eur/) · [Comparativa y fuentes de los cinco](../../reports/cinco-fondos-frente-a-dodge-cox-myinvestor-2026-12-03.md)
+- **La diversificación geográfica contiene sobreponderaciones deliberadas.** Europa pesa dentro de World y en su fondo específico. Ambos gestores activos pueden repetir empresas entre sí y con el índice. La bolsa efectiva se estima con Europa al 99,3 %, emergentes al 99,03 %, Robeco al 98,34 %, Cobas al 98 % y World y Vanguard al 100 %. Por la diferencia entre fuentes sobre el peso estadounidense de Cobas, el agregado de EE. UU. es aproximadamente **32–33 %** del capital invertible. [Exposiciones de Robeco en el catálogo](../../fondos-myinvestor/rv-global/LU0203975437.md) · [Exposiciones de Cobas en el catálogo](../../fondos-myinvestor/rv-global/LU1598720172.md) · [Cartera publicada por Cobas](https://www.cobasam.com/productos/cobas-lux-sicav/lux_large_cap_eur/)
+- **El defensivo mantiene un 10 % de monetario y un 10 % en bonos.** El agregado global aporta duración de unos 2,7 años. La clase hermana D en EUR cubierto cayó 6,70 % en 2022. El monetario está disponible para rebalancear ante una caída y su rendimiento seguirá los tipos cortos. [BlackRock, clase S](https://www.blackrock.com/gls-download/literature/fact-sheet/ishares-global-aggregate-1-5-year-bond-index-fund-ie-class-s-hedged-eur-factsheet-ie0004zp1nd3-se-en-individual.pdf) · [Histórico clase D](https://www.blackrock.com/ch/professionals/en/literature/fact-sheet/ishares-global-aggregate-1-5-year-bond-index-fund-ie-class-d-hedged-eur-factsheet-ie00bmz3nn11-ch-en-individual.pdf#page=2)
+
+Con el resto de pesos fijos, **6 % Robeco + 4 % Horos** costaría **258 €/año** y **6 % Robeco + 4 % Brandes**, **254 €/año** usando el 1,76 % de la ficha oficial de septiembre. Cobas mantiene mayor margen en la prueba de gastos corrientes y agrega un proceso de selección distinto a Robeco. [Costes y perfiles de los candidatos](../../reports/cinco-fondos-frente-a-dodge-cox-myinvestor-2026-12-03.md#2-resultados-comparables)
+
+### Pruebas frente a la variante con un solo gestor
+
+| Prueba sobre 100.000 € | 10 % Robeco | 6 % Robeco + 4 % Cobas |
+| --- | ---: | ---: |
+| Gastos corrientes iniciales | 242 € | **240 €** |
+| 2022 reconstruido | −9,26 % | **−8,89 %** |
+| 2022–2025 acumulado reconstruido | +30,14 % | **+31,36 %** |
+| Estrés uniforme de recesión | −32,25 % | **−32,24 %** |
+| 15 años, escenario neutro y costes actuales | 212.276 € | **212.325 €** |
+| 15 años, escenario neutro y gastos corrientes ×21 | 104.692 € | **105.345 €** |
+| 15 años, escenario flojo y gastos corrientes ×21 | 69.591 € | **70.039 €** |
+
+Los retornos históricos se ponderan al inicio de cada año y se encadenan, con Vanguard Global Stock como referencia de World S y la clase D del agregado de bonos como referencia de la S. Para Cobas se usa la serie del cribado, con 2024 y 2025 según los valores liquidativos auditados. El estrés uniforme aplica −40 % a bolsa y −2 % al resto. Los escenarios usan 6 % bruto para bolsa y 3 % para defensa en el neutro, y 3 % y 1,5 % en el flojo, sin alfa ni aportaciones. El menor coste y la reducción de dependencia de un gestor pesan más en la decisión que la modesta mejora en esa reconstrucción. [Modelo de la variante previa](../../reports/investigacion-fondos-myinvestor-sol-2026-12-03.md#3-pruebas-de-cartera) · [Serie de Cobas y cuentas auditadas](../../reports/cinco-fondos-frente-a-dodge-cox-myinvestor-2026-12-03.md#2-resultados-comparables)
+
+El **+2.000 %** equivale a multiplicar por 21 los gastos corrientes, del 0,240 % al 5,040 % anual. Los 105.345 € son nominales y equivalen a unos **78.300 € de hoy** al 2 % de inflación. Si también se multiplican los costes de transacción ya publicados de Robeco y Cobas, estos añadirían otros 0,8568 pp anuales bajo el choque. El escenario central bajaría a aproximadamente **92.630 €** incluso antes de otras transacciones e impuestos. [Robeco, gastos de transacción](https://www.robeco.com/en-int/products/funds/isin-lu0203975437/robeco-bp-global-premium-equities-d-eur) · [Cobas, KID de la clase](https://funds-static.pictet.com/funds/cobas_lux_sicav/kiids/PRP_ES_es_LU1598720172_YES_2026-02-19.pdf#page=3)
 
 ## Traspasos desde la foto de MyInvestor
 
@@ -40,25 +56,26 @@ Usar traspasos elegibles, conservando fecha y valor fiscal de adquisición, y re
 
 | Paso | Origen | Destino | Importe | Operación |
 | ---: | --- | --- | ---: | --- |
-| 1 | Neuberger U · IE00BL1GVT98 | Dodge & Cox Global · IE00B55JMJ98 | 20.000 € | Parcial, condicionado al mínimo |
-| 2 | Neuberger U · IE00BL1GVT98 | World S · IE000ZYRH0Q7 | 2.000 € | Total del saldo restante |
-| 3 | DNCA Alpha Bonds A · LU1694789451 | Fidelity Europa · IE00BYX5MD61 | 13.000 € | Total |
-| 4 | Carmignac Portfolio Credit A · LU1623762843 | Fidelity Emergentes · IE00BYX5M476 | 12.000 € | Total |
-| 5 | Gamma Global A · ES0140794001 | World S · IE000ZYRH0Q7 | 8.000 € | Total |
-| 6 | MyInvestor Value C · ES0165243025 | Fidelity Europa · IE00BYX5MD61 | 2.000 € | Total |
-| 7 | Cobas International P · LU1598719752 | Fidelity Europa · IE00BYX5MD61 | 1.000 € | Total |
-| 8 | NB Next Gen Space Economy · IE00018YKVN0 | World S · IE000ZYRH0Q7 | 1.000 € | Total |
-| 9 | UBS MSCI China All Shares · LU1815002040 | World S · IE000ZYRH0Q7 | 1.000 € | Total |
-| 10 | Efectivo nuevo | World S · IE000ZYRH0Q7 | 10.000 € | Suscripción |
-| 11 | Rock, cartera completa | AXA Trésor C · FR0000447823 | 30.000 € | Cancelación con traspaso elegible |
-| 12 | AXA, saldo liquidado | Bonos iShares 1–5 EUR Hedged · IE0004ZP1ND3 | 10.000 € | Parcial |
-| 13 | AXA, saldo liquidado | Vanguard Small-Cap · IE00B42W4L06 | 7.000 € | Parcial |
-| 14 | AXA, saldo liquidado | World S · IE000ZYRH0Q7 | 3.000 € | Parcial, deja 10.000 € |
+| 1 | Neuberger U · IE00BL1GVT98 | Robeco BP Global Premium · LU0203975437 | 6.000 € | Parcial |
+| 2 | Neuberger U · IE00BL1GVT98 | Cobas Large Cap P · LU1598720172 | 4.000 € | Parcial |
+| 3 | Neuberger U · IE00BL1GVT98 | World S · IE000ZYRH0Q7 | 12.000 € | Total del saldo restante |
+| 4 | DNCA Alpha Bonds A · LU1694789451 | Fidelity Europa · IE00BYX5MD61 | 13.000 € | Total |
+| 5 | Carmignac Portfolio Credit A · LU1623762843 | Fidelity Emergentes · IE00BYX5M476 | 12.000 € | Total |
+| 6 | Gamma Global A · ES0140794001 | World S · IE000ZYRH0Q7 | 8.000 € | Total |
+| 7 | MyInvestor Value C · ES0165243025 | Fidelity Europa · IE00BYX5MD61 | 2.000 € | Total |
+| 8 | Cobas International P · LU1598719752 | Fidelity Europa · IE00BYX5MD61 | 1.000 € | Total |
+| 9 | NB Next Gen Space Economy · IE00018YKVN0 | World S · IE000ZYRH0Q7 | 1.000 € | Total |
+| 10 | UBS MSCI China All Shares · LU1815002040 | World S · IE000ZYRH0Q7 | 1.000 € | Total |
+| 11 | Efectivo nuevo | World S · IE000ZYRH0Q7 | 10.000 € | Suscripción |
+| 12 | Rock, cartera completa | AXA Trésor C · FR0000447823 | 30.000 € | Cancelación con traspaso elegible |
+| 13 | AXA, saldo liquidado | Bonos iShares 1–5 EUR Hedged · IE0004ZP1ND3 | 10.000 € | Parcial |
+| 14 | AXA, saldo liquidado | Vanguard Small-Cap · IE00B42W4L06 | 7.000 € | Parcial |
+| 15 | AXA, saldo liquidado | World S · IE000ZYRH0Q7 | 3.000 € | Parcial, deja 10.000 € |
 
-Para la variante Robeco, el paso 1 mueve **10.000 €** a Robeco y el paso 2 mueve **12.000 €** a World. Si MyInvestor solo permite otro puente, hacer las salidas desde el puente confirmado y traspasar el residual al monetario objetivo. El plan presupone que los mínimos de distribuidor permiten los tramos previstos. Si el agregado S está bloqueado, comprobar la clase D del mismo fondo (`IE00BMZ3NN11`, 0,17 %, +9 €/año) antes de usarla. Con un coste distinto, recalcular la prueba. [Buscador MyInvestor](https://myinvestor.es/inversion/fondos-inversion/buscador/) · [Clase D de bonos del catálogo](../../fondos-myinvestor/renta-fija/IE00BMZ3NN11.md)
+**Comprobaciones antes de cursar.** Para Cobas, usar el ISIN **LU1598720172**. La posición que ya figura en la foto es Cobas International, **LU1598719752**. El KID de Large Cap P de febrero de 2026 indica 0 % de salida y Finect muestra un máximo de 4 %. Confirmar condiciones aplicables según la boleta y el folleto vigentes. Si Large Cap no admite la orden o se aplica un coste de salida que no compensa, agrupar sus 4.000 € con el paso 1 en Robeco y volver a la variante de 10 % en Robeco, que cuesta 242 €/año. Confirmar también el coste de entrada de Robeco y AXA y los mínimos aplicados al World S, al agregado de bonos y a Vanguard Small-Cap. Si se usa la clase D de bonos del mismo fondo a 0,17 %, el coste sube 9 €/año. Si la cancelación de Rock exige otro puente, hacer los parciales tras liquidar y transferir el residual al monetario objetivo. [Buscador MyInvestor](https://myinvestor.es/inversion/fondos-inversion/buscador/) · [KID Cobas](https://funds-static.pictet.com/funds/cobas_lux_sicav/kiids/PRP_ES_es_LU1598720172_YES_2026-02-19.pdf#page=3) · [Cobas en Finect](https://www.finect.com/fondos-inversion/LU1598720172-Cobas_large_cap_p_acc_eur) · [Clase D de bonos](../../fondos-myinvestor/renta-fija/IE00BMZ3NN11.md)
 
 ## Reglas de mantenimiento
 
-1. **Revisar trimestralmente y corregir pesos con aportaciones.** Rebalancear hacia los objetivos si la bolsa nominal sale de 75–85 % o si el bloque value cae por debajo de 15 % o supera 25 % en la versión Dodge & Cox. En la variante Robeco, usar una banda de 8–12 %. Sustituir solo tras comprobar que el destino sigue cumpliendo su función y su coste.
-2. **Revisar al gestor con doble referencia.** Contrastar a Dodge & Cox con MSCI ACWI neto en EUR por coste de oportunidad y con un índice global value neto en EUR de universo equivalente por resultado del estilo. Para Robeco, usar MSCI World neto en EUR y su referencia value de desarrollados. Revisar a cinco años con atribución sectorial, geográfica, rotación y coste. Anticipar la revisión si se rompe el proceso, sube materialmente el coste, cambia el equipo de forma sustancial o se pierde el acceso.
-3. **Proteger el horizonte.** Cinco años antes de los primeros desembolsos previstos, dimensionar en euros los gastos próximos y trasladar lo necesario a instrumentos adecuados al plazo. Groupama sigue dedicado a emergencias. Una subida de costes activa una revisión por ISIN y de las alternativas traspasables del catálogo, antes de asumir el nuevo coste.
+1. **Revisar trimestralmente y corregir pesos con aportaciones.** Rebalancear hacia los objetivos si la bolsa nominal sale de 75–85 % o si el bloque *value* conjunto sale de 8–12 %. Si Cobas supera el 6 % del patrimonio, revisar la concentración antes de aportar más a ese fondo.
+2. **Evaluar a los gestores por su proceso y su resultado neto.** Revisar a cinco años contra MSCI World neto en euros por coste de oportunidad y una referencia *value* del mismo universo para separar el estilo de la selección. Revisar antes si cambia materialmente el equipo, mandato, coste o acceso.
+3. **Proteger el horizonte.** Cinco años antes de los primeros desembolsos previstos, dimensionar en euros los gastos próximos y trasladar lo necesario a instrumentos adecuados al plazo. Groupama sigue dedicado a emergencias. Una subida relevante de costes activa una revisión de sustitutos traspasables y de la exposición que aporta cada fondo.
