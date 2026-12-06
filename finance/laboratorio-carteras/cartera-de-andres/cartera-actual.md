@@ -1,21 +1,22 @@
 ---
-title: "Cartera de Andrés: la cartera personal del canal, al cierre de octubre de 2026"
-date: 2026-11-01
+title: "Cartera de Andrés: la cartera personal del canal, al cierre de noviembre de 2026"
+date: 2026-12-01
 type: portfolio-snapshot
 category: finance
 tags: [cartera, cartera-de-andres, la-pizarra-de-andres, myinvestor, cartera-meta, small-caps, value, resultado-mensual]
 status: living
-related: [finance/laboratorio-carteras/cartera-de-andres/README.md, finance/laboratorio-carteras/cartera-de-andres/anteriores/2026-10-02-resultados-septiembre.md]
+related: [finance/laboratorio-carteras/cartera-de-andres/README.md, finance/laboratorio-carteras/cartera-de-andres/anteriores/2026-11-01-resultados-octubre.md]
 source:
-  - finance/videos/la-pizarra-de-andres/2026-11-01-estoy-perdiendo-dinero-con-mis-inversiones-resultados-octubre/summary.md
+  - finance/videos/la-pizarra-de-andres/2026-12-01-indexados-baten-mi-cartera-resultados-noviembre/summary.md
 ---
 
-# Cartera de Andrés — foto vigente (cierre de octubre de 2026)
+# Cartera de Andrés — foto vigente (cierre de noviembre de 2026)
 
 > **Qué es.** La cartera personal que Andrés publica cada mes en *La Pizarra de Andrés*: una cuenta de
-> MyInvestor de unos **176.000 €** con fondos activos, dos carteras indexadas, cuatro acciones y
+> MyInvestor de **172.619 €** al cierre de noviembre con fondos activos, dos carteras indexadas, cuatro acciones y
 > liquidez. No es una cartera modelo ni una recomendación: el propio autor avisa de que hace cosas
 > «menos habituales» y de que no debe copiarse (07:50 del vídeo de octubre).
+> Aparte de esta cuenta, menciona una cartera personal de acciones en directos (~200.000 €, `2026-12-01` 02:50) y las carteras de clientes (§6); ninguna se mezcla ni se suma a esta ficha.
 >
 > **Qué no es.** No es una de las carteras del dueño (`finance/portfolio/cartera-myinvestor/`, `finance/portfolio/cartera-renta4/`). No se
 > consolida ni se compara con ellas: es material de análisis de un tercero.
@@ -26,23 +27,21 @@ source:
 
 ---
 
-## 1. Composición a 01/11/2026
+## 1. Composición a 01/12/2026
 
-Patrimonio declarado: **176.000 €** de referencia (02:14 del vídeo). El mismo vídeo da después
-178.284 € y 166.164 € para el mes; las tres cifras no cuadran entre sí y se conservan sin corregir
-(§5).
+Patrimonio declarado: **172.619 €** (`2026-12-01` 05:27), con **0 €** de aportaciones en noviembre (`05:31`) y pérdida mensual de **−3.545 €** (`05:38`, **−2,01 %**, `06:03`) desde «los 176 [mil €] del mes pasado» (`05:32`). Mantiene tres bloques: Cartera Meta, fondos de inversión y cuatro valores individuales (`04:06-04:24`).
 
 ### 1.1 Bloques con importe declarado
 
 | Bloque | Vehículo tal como lo nombra | Importe declarado | Peso derivado | Fuente |
 | --- | --- | ---: | ---: | --- |
-| Acciones | Nextil | 50.000 € (14/06/2026) | ≈28 % | `2026-06-14` «la posición vale 50.000 euros justos» |
-| Acciones | Amper, Izertis | `no publicado` por posición | — | `2026-11-01` 07:18-07:45 |
-| Acciones | OHL | `no publicado`; estaba «muy en verde» y «ahora está en -10 %» al grabar | — | `2026-11-01` 07:29 |
-| China | Fondo de RV china (identificado como Pictet China en junio) | 8.000 € | 5 % (dicho) / 4,5 % sobre 176.000 | `2026-11-01` 05:01-05:06 |
-| Indexado | Cartera Meta de MyInvestor | ≈7.790 € a dos años | ≈4,4 % | `2026-11-01` 03:30 |
-| Indexado | 80/20 MSCI World + emergentes | ≈7.760 € a dos años | ≈4,4 % | `2026-11-01` 03:34 |
-| Liquidez | Saldo en cuenta | 9.000-9.500 € | ≈5 % | `2026-09-01` 00:40 y `2026-10-02` 7:15 |
+| Acciones | Nextil | 50.000 € (14/06/2026) | ≈29 % (sobre 172.619 €) | `2026-06-14` «la posición vale 50.000 euros justos» |
+| Acciones | Amper, Izertis | `no publicado` por posición; Amper beneficiada tras las elecciones | — | `2026-11-01` 07:18-07:45; `2026-12-01` 08:06 |
+| Acciones | OHL | `no publicado`; beneficiada el día de grabación tras las elecciones | — | `2026-11-01` 07:29; `2026-12-01` 08:08 |
+| China | Fondo de RV china (identificado como Pictet China en junio) | 8.000 € (octubre); en noviembre «no levanta cabeza» | 4,6 % (derivado sobre 172.619 €) | `2026-11-01` 05:01; `2026-12-01` 07:39 |
+| Indexado | Cartera Meta de MyInvestor | «7.500 y pico» € (por encima de 7.493 €) | ≈4,4 % | `2026-12-01` 04:53-05:04 |
+| Indexado | 80/20 MSCI World + emergentes | «7.500 y pico» € (adelanta ligeramente a Cartera Meta) | ≈4,4 % | `2026-12-01` 04:43-05:04 |
+| Liquidez | Saldo en cuenta | 9.000-9.500 € (último dato sept.) | ≈5 % | `2026-09-01` 00:40 y `2026-10-02` 7:15 |
 
 **Peso de renta variable declarado (`inferida`).** La única frase del autor sobre su reparto es de pasada:
 «yo tengo la cartera equilibrada también en un 7 y pico que tiene un 60 % de renta variable o un 55 que
@@ -57,13 +56,13 @@ Las dos carteras indexadas suman **15.000 €** con 12.500 € aportados según 
 
 | Fondo | ISIN | Tipo | Qué dice el hablante | Última mención |
 | --- | --- | --- | --- | --- |
-| Myinvestor Value C, FI | ES0165243025 | RV europea value | «lo está haciendo francamente bien» | `2026-11-01` 04:53 |
-| Kaizen Global Income, FI | ES0156674006 | Mixto | «en el año llevamos más 7 y medio» | `2026-11-01` 06:21 |
-| Abaco Renta Fija Mixta Global, FI | ES0140072002 (clases I, R, C) | Mixto defensivo | «igual de bien que la categoría» | `2026-11-01` 06:34 |
-| MFS Meridian – Emerging Markets Equity | `no verificado` | RV emergente | «ya hemos hablado de ellos» | `2026-11-01` 05:34 |
+| Myinvestor Value C, FI | ES0165243025 | RV europea value | «lo sigue haciendo muy bien» | `2026-12-01` 07:52 |
+| Kaizen Global Income, FI | ES0156674006 | Mixto | «en el año llevamos más 7 y medio» (RF y mixtos «defendiéndose bastante bien» en nov.) | `2026-11-01` 06:21; `2026-12-01` 07:56 |
+| Abaco Renta Fija Mixta Global, FI | ES0140072002 (clases I, R, C) | Mixto defensivo | «igual de bien que la categoría» (RF y mixtos «defendiéndose bastante bien» en nov.) | `2026-11-01` 06:34; `2026-12-01` 07:56 |
+| MFS Meridian – Emerging Markets Equity | `no verificado` | RV emergente | En nov. «corrección brutal» en el fondo de emergentes, amortiguada por haber comprado abajo | `2026-11-01` 05:34; `2026-12-01` 07:41 |
 | Ibercaja Capital (nombre incompleto) | `no verificado` | Mixto agresivo | «la renta fija le está salvando la parte de acciones» | `2026-11-01` 05:42 |
-| Horos (clase sin verificar) | `no verificado` | RV value | «ya está en verde» | `2026-09-01` 05:40 |
-| Pictet China | `no verificado` | RV China | 8.000 €, 5 %; «hasta el día del juicio final» | `2026-11-01` 05:01 |
+| Horos (clase sin verificar) | `no verificado` | RV value | «sigue un poco todavía similar donde lo compramos» | `2026-12-01` 07:47 |
+| Pictet China | `no verificado` | RV China | 8.000 € (oct.); en nov. «no levanta cabeza» | `2026-11-01` 05:01; `2026-12-01` 07:39 |
 | Fondo de oro (sin identificar) | `no verificado` | Materias primas | Comprado «hace muy poco», ligeramente negativo | `2026-11-01` 04:49 |
 
 **El resto de la cartera —el 50-55 % que no es Nextil, indexado, China ni liquidez— está en estos
@@ -90,18 +89,15 @@ fondos, y su reparto interno no se publica en ningún vídeo del corpus.**
 | Agosto 2026 | 186.572 € | +0,75 % | +1,92 % | +64,06 % | 41,78 pts | `2026-09-01` |
 | Septiembre 2026 | 178.284 € | −4,44 % | +1 % | — | 33 pts | `2026-10-02` |
 | Octubre 2026 | `no conciliable` | −1,19 % | +0,93 % | +54,91 % (154,91 base 100) | 30 pts | `2026-11-01` |
+| Noviembre 2026 | 172.619 € | −2,01 % | −1,68 % | +51,79 % (151,79 base 100) | 29,15 pts | `2026-12-01` |
 
-- YTD declarado: 13,75 % en agosto, 8,70 % en septiembre, 7,40 % en octubre.
-- **Septiembre es la mayor caída de la serie** (−8.288 €), y el propio autor la atribuye a las cuatro
+- YTD declarado: 13,75 % en agosto, 8,70 % en septiembre, 7,40 % en octubre, **+5,25 % en noviembre** (de 144,23 al cierre del año anterior a 151,79, `2026-12-01` 08:45-08:59), frente a un **~15 %** del MSCI World (`09:03-09:08`).
+- **Máximo *drawdown* declarado desde máximos:** **13.900 €** (`2026-12-01` 05:42-05:53).
+- **Septiembre es la mayor caída mensual de la serie** (−8.288 €), y el propio autor la atribuye a las cuatro
   acciones, no a los fondos.
-- **Agosto es el primer mes por debajo del índice** desde que arrancó la serie; octubre es el primero
-  con dos meses consecutivos en negativo.
-- **Ventaja máxima histórica: 43 puntos**, en enero (`2026-11-01` 11:24-11:32). De 43 ha pasado a 30 y dice
-  «nada que me preocupe»: lo enmarca en la dificultad de batir al índice de forma recurrente, no en un
-  error de selección.
-- **Octubre es el último mes cerrado documentado.** Al 15/11/2026 no hay vídeo de resultados de
-  noviembre: la siguiente foto llegará con el cierre de noviembre (previsiblemente a principios de
-  diciembre), no antes.
+- **Tres meses consecutivos en negativo** (septiembre, octubre y noviembre, `2026-12-01` 07:26-07:33). En noviembre atribuye parte de la diferencia con el índice a la apreciación del dólar (+5 % o +6 %, `06:51-06:55`), al estar su cartera mayormente en euros.
+- **Ventaja máxima histórica: 43 puntos**, en enero (`2026-11-01` 11:24-11:32). De 43 ha pasado a 30 en octubre y **29,15 puntos** en noviembre (+51 % / 151,79 vs. +22,6 % del MSCI World, `2026-12-01` 07:11-07:22).
+- **Noviembre es el último mes cerrado documentado.** La siguiente foto llegará con el cierre de diciembre.
 
 ---
 
@@ -115,6 +111,7 @@ fondos, y su reparto interno no se publica en ningún vídeo del corpus.**
 | Julio 2026 | Aportación de **10.000 €** a la cuenta | Aprovechar el mercado |
 | Septiembre 2026 | Usa **9.000 € de liquidez** para comprar más de las empresas caídas | Comprar las caídas |
 | Octubre 2026 | **Compra un fondo de oro** (sin identificar) | Diversificar; «ligeramente negativo, no me importa» |
+| Noviembre 2026 | **Sin cambios ni aportaciones** (0 €) | Mantiene los tres bloques sin tocar la cartera (`2026-12-01` 05:31) |
 
 No hay ningún cambio documentado en los fondos indexados ni en la Cartera Meta: siguen con
 aportaciones periódicas de 250 € a cada una (`2026-07-02` 09:29).
@@ -140,7 +137,8 @@ aportaciones periódicas de 250 € a cada una (`2026-07-02` 09:29).
 
 ## 5. Inconsistencias conservadas
 
-- **Patrimonio de octubre:** 176.000 €, 178.284 € y 166.164 € en el mismo vídeo.
+- **Patrimonio de octubre:** 176.000 €, 178.284 € y 166.164 € en el mismo vídeo. Las cifras de noviembre son internamente consistentes (`172.619 + 3.545 = 176.164 €`, `−3.545 / 176.164 = −2,012 %`, `154,91 × (1 − 0,02012) = 151,79`), lo que aclara retroactivamente que «166.164 €» en octubre era un lapsus o error de transcripción por **176.164 €** (la fila archivada de octubre se conserva intacta).
+- **Noviembre (errores menores de ASR y redondeo):** el audio transcribe «2011%» en `05:35` por `2,01%` (confirmado en `06:03`), y el YTD aritmético (`151,79 / 144,23 − 1 = +5,24 %`) difiere en 0,01 pp del `+5,25 %` dicho en `08:45`.
 - **Caída de octubre:** dice «de 178.284 a 166.164» (12.120 €, −6,8 %), luego «un 1 % que equivale a
   2.100 €», luego −1,19 %. Ninguna coincide.
 - **Acciones en agosto:** «100.000 euros en acciones» no cuadra con Nextil en 50.000 € ni con cuatro

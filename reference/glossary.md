@@ -67,7 +67,9 @@ Fuera de esos casos: `no atribuible con certeza` si el turno es dudoso, `(inferi
 | Rubén González | Gestor de inversiones; declara 165 M€ gestionados y posición propia en Nextil y Amper. | "La Pizarra de Andrés" | 2026-10-04 | El nombre lo dice Andrés en la primera frase. Sus dos "mantener" van como `recomienda (lo comercializa)`. |
 | Jeremy Grantham | Inversor (GMO), voz del vídeo original que comenta Andrés. | — | 2026-06-30 | No es ponente del canal: es el autor del vídeo reaccionado. |
 | Gonzalo Candela | Creador del canal «Invertir es vivir»; ingeniero de telecomunicaciones. | MyInvestor (webinar) | 2026-11-17 | Presentado literalmente en la descripción del webinar y en el audio. Sin etiquetas de hablante: los turnos de este webinar son `inferidos`. |
-| Clarisa | Presentadora de MyInvestor en el ciclo «Aprende con las gestoras». | MyInvestor (webinar) | 2026-11-17 | El audio la llama «Clara Isa» al inicio y «Clarisa» después; apellido `no verificado`. |
+| Clarisa | Presentadora de MyInvestor en el ciclo «Aprende con las gestoras». | MyInvestor (webinar) | 2026-11-17, 2026-12-01 | El audio la llama «Clara Isa» / «Clarissa» / «Claris» y «Clarisa»; apellido `no verificado`. |
+| Ignacio Dolz | Director de soluciones de inversión y producto en Mutuactivos. | MyInvestor (webinar) | 2026-12-01 | Confirmado como «Ignacio Dolz» en la descripción; los subtítulos escriben «Ignacio Dolf». Sus fondos de Mutuactivos llevan `(lo comercializa)`. |
+| Francisco García Paramés | Gestor / presidente de Cobas Asset Management (referenciado, no invitado). | "La Pizarra de Andrés" | 2026-11-29 | Citado por Andrés a raíz de la posición del 10 % de Cobas en Wizz Air. |
 
 ## Gestoras y vehículos citados
 
@@ -130,6 +132,12 @@ Tabla de variaciones detectadas. Cada una debe aparecer en la sección "Adverten
 | Sinás / Ginás | Nicolás Sinás (apellido no verificado) |
 | San Jung / HWI | no verificado (firma de auditoría citada en 2026-06-21) |
 | My Investor | MyInvestor |
+| Whiter | Wizz Air |
+| Llamper | Amper |
+| Han Bank | Andbank |
+| Steel | Nextil |
+| Gama | Gamma Global |
+| Ignacio Dolf | Ignacio Dolz |
 
 ## Aclaraciones alcanzables (en investigación)
 
