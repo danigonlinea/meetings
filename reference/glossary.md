@@ -132,7 +132,7 @@ Tabla de variaciones detectadas. Cada una debe aparecer en la sección "Adverten
 | Sinás / Ginás | Nicolás Sinás (apellido no verificado) |
 | San Jung / HWI | no verificado (firma de auditoría citada en 2026-06-21) |
 | My Investor | MyInvestor |
-| Whiter | Wizz Air |
+| Whiter / Witzen | Wizz Air |
 | Llamper | Amper |
 | Han Bank | Andbank |
 | Steel | Nextil |
