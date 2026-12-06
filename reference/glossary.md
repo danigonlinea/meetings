@@ -70,6 +70,7 @@ Fuera de esos casos: `no atribuible con certeza` si el turno es dudoso, `(inferi
 | Clarisa | Presentadora de MyInvestor en el ciclo «Aprende con las gestoras». | MyInvestor (webinar) | 2026-11-17, 2026-12-01 | El audio la llama «Clara Isa» / «Clarissa» / «Claris» y «Clarisa»; apellido `no verificado`. |
 | Ignacio Dolz | Director de soluciones de inversión y producto en Mutuactivos. | MyInvestor (webinar) | 2026-12-01 | Confirmado como «Ignacio Dolz» en la descripción; los subtítulos escriben «Ignacio Dolf». Sus fondos de Mutuactivos llevan `(lo comercializa)`. |
 | Francisco García Paramés | Gestor / presidente de Cobas Asset Management (referenciado, no invitado). | "La Pizarra de Andrés" | 2026-11-29 | Citado por Andrés a raíz de la posición del 10 % de Cobas en Wizz Air. |
+| Emérito Quintana | Asesor / gestor de Numantia Patrimonio Global (Renta 4 Multigestión). | "La Pizarra de Andrés" | 2026-12-06 | Presentado literalmente por Andrés («Emérito» en 01:27; apellido en título y descripción). Los subtítulos escriben a veces «Mérito». Sin etiquetas de hablante: los turnos de esta entrevista van marcados como `inferida`. Su fondo y plan de pensiones llevan `(lo comercializa)`. |
 
 ## Gestoras y vehículos citados
 
@@ -79,6 +80,7 @@ Fuera de esos casos: `no atribuible con certeza` si el turno es dudoso, `(inferi
 | Akira Global Value | Fondo de renta variable | Aitor | 2026-11-04 | Fondo nuevo, vehículo del patrimonio personal del gestor. En el audio se dice "Akira" sin apellido de gestora. |
 | Sigma Internacional | Fondo de renta variable | Gabriel Castro | 2026-11-08 | Nombrado literalmente. |
 | Gamma Global | Fondo de renta fija / crédito | Gabriel Castro | 2026-11-08 | Nombrado literalmente; en el audio alterna "Gamma Global" y "Gamma Globales". |
+| Numantia Patrimonio Global | Fondo mixto / renta variable global (compartimento de Renta 4 Multigestión) | Emérito Quintana | 2026-12-06 | ISIN `ES0173311103` (CNMV n.º 1857, Renta 4 Gestora). En 2026-12-06 declara ~424 M€ entre fondo y plan de pensiones, +20,6 % YTD 2026 y 13,3 % anual compuesto desde el 2 de julio de 2017. |
 
 ## Canales
 
@@ -138,6 +140,13 @@ Tabla de variaciones detectadas. Cada una debe aparecer en la sección "Adverten
 | Steel | Nextil |
 | Gama | Gamma Global |
 | Ignacio Dolf | Ignacio Dolz |
+| Mérito | Emérito (Emérito Quintana) |
+| Sahicor Financial | Sagicor Financial |
+| Bull Corp | Pool Corp (Pool Corporation) |
+| Spaces | SpaceX |
+| la STS | ASTS (AST SpaceMobile) |
+| Cloud (modelo de IA) | Claude |
+| rates (inmobiliario líquido) | REITs |
 
 ## Aclaraciones alcanzables (en investigación)
 
