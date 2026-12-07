@@ -5,6 +5,7 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
+| `finance/portfolio/cartera-myinvestor-propuesta/cartera-agy-opus.md` | portfolio-proposal | finance | 2026-12-07 | Cartera AGY Opus — 80/20 en 8 fondos (100.000 € libres, 15 años): núcleo indexado desconcentrado de EE. UU., small caps indexadas, un satélite value contrarian y escudo corto con pólvora seca (0,244 % TER) | [cartera, propuesta, alternativa, myinvestor, 100k, 15-anos, 80-20, 8-fondos, indexado-regional, small-caps, value, azvalor, escudo-corto, polvora-seca, mercado-caro, opcion-a] |
 | `finance/videos/la-pizarra-de-andres/2026-12-06-indexacion-distorsionando-mercado-emerito-quintana/summary.md` | meeting-summary | finance | 2026-12-06 | La INDEXACIÓN está Distorsionando el Mercado (Emérito Quintana) | [gestion-activa, indexacion, numantia, tesla, spacex, ia, inmobiliario-eeuu, brookfield, aseguradoras, eficiencia-dinamica] |
 | `finance/portfolio/cartera-myinvestor-propuesta/cartera-sol-para-tener.md` | portfolio-research | finance | 2026-12-04 | Cartera Sol para tener — seguimiento de gestores activos y fondos value | [cartera, myinvestor, sol, gestion-activa, value, seguimiento] |
 | `finance/portfolio/cartera-myinvestor-propuesta/cartera-propuesta-sol.md` | portfolio-proposal | finance | 2026-12-04 | Cartera definitiva Sol — 80/20 con Robeco y Cobas Large Cap | [cartera, myinvestor, 80-20, gestion-activa, value, costes, traspasos] |
@@ -179,6 +180,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 173
+**Total de artefactos indexados:** 174
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.
