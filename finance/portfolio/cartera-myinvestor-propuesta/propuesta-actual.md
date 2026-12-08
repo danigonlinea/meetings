@@ -196,6 +196,24 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 - `DWS Floating Rate Notes LC`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €` con los importes de referencia. Ajustar la suscripción a DWS al saldo y al efectivo reales.
 - `Groupama Trésorerie IC`: `10.000 €` reservados para el colchón.
 
+
+### Seguimiento de la migración
+
+Registro del 08/12/2026, a partir de lo comunicado por el titular. El estado y el importe
+de cada orden se actualizarán con el justificante o la posición liquidada de MyInvestor.
+
+| Paso | Decisión o estado | Confirmación pendiente |
+| --- | --- | --- |
+| 1. Salida de Rock | Se eligió «Traspasar a un fondo» al cancelar Rock. La app ofreció BlackRock ICS Euro Ultra Short Bond Core Acc EUR (`IE00B1B82251`) como destino y mostró «la orden se ha realizado». | Fecha de liquidación, importe y participaciones disponibles en la cuenta de valores. |
+| 2. Elección del destino siguiente | Se valoró usar Groupama Trésorerie IC como puente. Una vez identificado BlackRock como primer destino, el titular decidió continuar por traspaso directo a iShares Developed World S (`IE000ZYRH0Q7`). Los `10.000 €` de Groupama son el colchón de emergencia. | Confirmar en la app que World admite el traspaso desde la cuenta de BlackRock. |
+| 3. Migración de la cartera manual | El titular quiere avanzar durante la espera. Los primeros traspasos previstos son Carmignac → Emergentes, Gamma → Japón cubierto y Neuberger → DWS. La tabla de órdenes recoge los parciales, los totales y sus dependencias. | Verificar saldos, cursar las órdenes que admita la app y registrar su ejecución. |
+| 4. Abono y ajuste de World | El traspaso BlackRock → World se cursará cuando las participaciones de BlackRock estén disponibles. La suscripción de ajuste se calcula con el abono real y el objetivo de `35.000 €`. | Registrar ambos importes y su cuenta de valores. |
+| 5. Cierre | Completar los traspasos pendientes de la cartera manual y contrastar las siete posiciones con sus objetivos. | Registrar saldos finales, diferencias frente al objetivo y fecha de cierre. |
+
+Para cada orden que se confirme, anotar **fecha, origen y destino con ISIN, tipo de orden,
+importe solicitado, importe liquidado y estado**. El justificante distingue la fecha de
+solicitud de la de liquidación. La única solicitud comunicada hasta este registro es la de Rock.
+
 ---
 
 ## 6. Operativa, descartes y gobierno a 15 años
