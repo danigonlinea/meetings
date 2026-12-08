@@ -26,7 +26,7 @@ existe de verdad (saldos, posiciones, ISIN) y la propuesta final está en
 
 | Fuera de esta carpeta | Rol |
 | --- | --- |
-| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La Opción A vigente (08/12/2026)**, con 7 fondos sobre los 100.000 € invertibles y 10.000 € de colchón en Groupama. Cobas Renta FI ocupa el 25 % y Goldman Sachs y Ardtur el 5 % cada uno. Incluye el plan de traspasos y el registro de órdenes cursadas. |
+| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La Opción A vigente (08/12/2026)**, con 6 fondos sobre los 100.000 € invertibles y 10.000 € de colchón en Groupama. Cobas Renta FI ocupa el 25 % y Goldman Sachs el 10 %. Incluye el plan de traspasos y el registro de órdenes cursadas. |
 | `../cartera-myinvestor-propuesta/README.md` | El mapa de esa propuesta y sus pendientes |
 
 **Una sola propuesta.** La carpeta llegó a tener cinco propuestas paralelas con cinco cifras distintas
