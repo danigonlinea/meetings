@@ -1,9 +1,9 @@
 ---
-title: "Opción A — Cartera AI 82/18 en 7 fondos (100.000 € libres + 10.000 € intocables en Groupama, 15 años): 65 % indexado regional, 20 % activa (SMID + value europeo) y 15 % escudo flotante (0,362 % TER)"
+title: "Opción A — MyInvestor en 7 fondos con Cobas Renta FI (100.000 € invertibles, 15 años, 0,371 % TER)"
 date: 2026-12-08
 type: portfolio-proposal
 category: finance
-tags: [cartera, propuesta, opcion-a, myinvestor, 100k, 110k, 40-anos, 15-anos, 82-18, 7-fondos, indexado-regional, small-caps, value, escudo-flotante, cero-exito, traspasos, cartera-ai-80-20-7-fondos]
+tags: [cartera, propuesta, opcion-a, myinvestor, 100k, 110k, 40-anos, 15-anos, 84-16, 7-fondos, indexado-regional, small-caps, value, cobas-renta, cero-exito, traspasos, cartera-ai-80-20-7-fondos]
 status: propuesta
 related:
   - finance/portfolio/README.md
@@ -15,16 +15,37 @@ related:
   - finance/laboratorio-carteras/cartera-ai-definitivas-estudiar/ranking-argon.md
 ---
 
-# Opción A — Cartera AI 82/18 en 7 fondos — 100.000 € libres (+ 10.000 € en Groupama) a 15 años (2026 → 2041)
+# Opción A — MyInvestor en 7 fondos con Cobas Renta FI
 
-> **Estado:** **propuesta final de la cartera de MyInvestor** (actualizada el **08/12/2026**, pendiente de
-> completar; la solicitud de salida de Rock está registrada). Evolución directa de la **Opción A** del
-> ranking forense de
-> `laboratorio-carteras/cartera-ai-definitiva-final/` (la #1 de seis) que vive en
-> `finance/portfolio/cartera-myinvestor-propuesta/`. La foto de lo que hay hoy —saldos, 18 fondos y
-> Rock— sigue en [`../cartera-myinvestor/cartera-actual.md`](../cartera-myinvestor/cartera-actual.md).
->
-> **Cambios del 08/12/2026:**
+**Estado a 08/12/2026.** El titular eligió **Cobas Renta FI** como posición del 15 % y
+comunicó que ha cursado el traspaso de Rock y las siete órdenes manuales hasta UBS MSCI
+China. La siguiente orden es el parcial de **10.000 € de DNCA Invest Alpha Bonds A
+(`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`)**, si la app la admite desde la
+cuenta manual. El [plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd) recoge
+los estados y sus dependencias.
+
+## Composición vigente
+
+| Fondo | ISIN | Importe objetivo | Peso |
+| --- | --- | ---: | ---: |
+| iShares Developed World Index (IE) S Acc EUR | `IE000ZYRH0Q7` | 35.000 € | 35 % |
+| Fidelity MSCI Europe Index Fund EUR P Acc | `IE00BYX5MD61` | 10.000 € | 10 % |
+| Fidelity MSCI Emerging Markets Index Fund P-ACC-EUR | `IE00BYX5M476` | 10.000 € | 10 % |
+| Fidelity MSCI Japan Index Fund P-ACC-EUR Hedged | `IE00BYX5NH74` | 10.000 € | 10 % |
+| Goldman Sachs Global Small CORE Equity Acc EUR | `LU1599216113` | 10.000 € | 10 % |
+| Ardtur European Focus Fund EUR A ACC | `IE000267N380` | 10.000 € | 10 % |
+| [Cobas Renta FI](../../fondos-myinvestor/mixtos/ES0119207001.md) | `ES0119207001` | 15.000 € | 15 % |
+| **Total invertible** | | **100.000 €** | **100 %** |
+
+Horizonte de 15 años (2026 → 2041), renta variable efectiva estimada del **84,06 %**
+y TER estimado del **0,371 % (370,50 €/año)**. Los **10.000 € en Groupama Trésorerie IC**
+(`FR0000989626`) están reservados como colchón de emergencia.
+
+Las secciones 1 a 4 conservan el análisis de la versión con DWS, incluidos sus escenarios,
+costes y proyecciones. El saldo de partida sigue documentado en la
+[foto de cartera del 30/10/2026](../cartera-myinvestor/cartera-actual.md).
+
+> **Cambios de la versión previa con DWS del 08/12/2026:**
 > 1. **Mínimo de `10.000 €` (`10 %`) por fondo:** `Fidelity MSCI Japan Hedged` sube de `8 %` a `10 %` y `Fidelity MSCI Emerging Markets` baja de `12 %` a `10 %`.
 > 2. **Un solo fondo en el escudo (`15 %`):** sale `iShares Euro Government Bond D` (`IE00BD0NC037`) y queda `DWS Floating Rate Notes LC` (`LU0034353002`, `15.000 €`) como único fondo líquido/escudo dentro de los `100k` invertibles (los `10.000 €` de `Groupama Trésorerie IC` siguen aparte e intocables).
 > 3. **Segundo motor activo complementario (`10 %`):** entra `Ardtur European Focus Fund EUR A ACC` (`IE000267N380`, *deep value* europeo descorrelacionado, `0 %` éxito, `28 %` interno en bonos y caja) financiado con `5.000 €` de `Fidelity MSCI Europe` (`15 % → 10 %`) y `5.000 €` de `DWS FRN` (`20 % → 15 %`).
@@ -132,27 +153,17 @@ disponibles, traspasar directamente a **iShares Developed World S** (`IE000ZYRH0
 `10.000 €` del colchón en **Groupama Trésorerie IC** (`FR0000989626`) quedan reservados para
 emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/products/229233/blackrock-ics-euro-ultra-short-bond-core-acc-fund)
 
-### Órdenes que se pueden adelantar
+### Próxima orden y dependencias de la cartera manual
 
-- **Empezar por Carmignac → Emergentes (`10.000 €` parcial)** y **Gamma → Japón cubierto
-  (posición total, unos `8.000 €`)**. Los orígenes están en la cartera manual y son distintos.
-  Completar Japón con el total de **MyInvestor Value C** (unos `2.000 €`) cuando la app admita
-  la siguiente entrada al mismo destino. Comprobar saldos disponibles y órdenes pendientes en
-  la cuenta manual antes de firmar.
-- **Mover Neuberger Short Duration → DWS** por traspaso total (unos `22.000 €`). Los totales de
-  **Cobas International, NB Next Gen Space Economy y UBS China** también pueden pasar a DWS a
-  medida que la app admita cada entrada. La suscripción de efectivo a DWS es independiente
-  de Rock si hay saldo libre. De los `10.000 €` de efectivo previsto, reservar primero lo
-  necesario para completar World. Si el abono real de Rock aún es incierto, se puede aplazar
-  la suscripción a DWS y empezar con los traspasos de fondos.
-- **Europa requiere comprobar la cuenta y el ISIN.** El traspaso parcial **DNCA → Fidelity
-  Europe (`10.000 €`)** sale de la cartera manual, pero el fondo de destino (`IE00BYX5MD61`)
-  también tiene un traspaso saliente desde Rock. Cursarlo si la app permite firmar en la cuenta
-  manual. Si aparece un bloqueo por la orden pendiente, esperar a que se resuelva esa orden.
-- **Los dos activos pueden empezar antes de que termine Rock** si los traspasos de entrada
-  ya han dejado saldo suficiente disponible en DWS para cada parcial de `10.000 €`. Usar
-  primero una orden desde DWS y comprobar su liquidación y el saldo restante antes de cursar
-  la segunda. El resto de DNCA y Carmignac se mueve a DWS tras liquidarse el parcial de cada origen.
+- **DNCA → Fidelity MSCI Europe.** Parcial de `10.000 €` desde la cuenta manual. Si la
+  app bloquea el destino por el traspaso saliente del mismo ISIN desde Rock, esperar
+  a que se resuelva esa orden.
+- **Restos de DNCA y Carmignac → Cobas Renta FI.** Cursar cada total restante tras
+  liquidarse el parcial de su propio fondo de origen.
+- **Cobas Renta FI → Goldman Sachs y Ardtur.** Cada parcial es de `10.000 €`.
+  Comprobar la liquidación del primero y el saldo disponible antes de cursar el segundo.
+- **Ajuste de efectivo.** Reservar primero el efectivo para completar World. Calcular
+  la suscripción a Cobas Renta FI con los saldos reales para llegar a `15.000 €`.
 
 ### Órdenes que dependen de Rock
 
@@ -167,24 +178,24 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
   de los traspasos totales en la tabla son estimaciones, según el valor liquidativo de ejecución.
   [Preguntas frecuentes sobre fondos de MyInvestor](https://myinvestor.es/inversion/fondos-inversion/buscador/)
 
-| Fase | Origen | ISIN origen | Destino | ISIN destino | Importe | Tipo |
+| Estado o condición | Origen | ISIN origen | Destino | ISIN destino | Importe | Tipo |
 | :-: | --- | --- | --- | --- | --: | --- |
 | **Cursada** | Cartera Rock (entera) | *9 fondos Rock* | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | ~30.000 € | Traspaso total, abono por comprobar |
-| **Mientras Rock se liquida** | `Carmignac Portfolio Credit A` | `LU1623762843` | `Fidelity MSCI EM P` | `IE00BYX5M476` | 10.000 € | Traspaso parcial |
-| **Mientras Rock se liquida** | `Gamma Global A` | `ES0140794001` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 8.000 € | Traspaso total |
-| **Mientras Rock se liquida** | `MyInvestor Value C` | `ES0165243025` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 2.000 € | Traspaso total |
-| **Mientras Rock se liquida** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `DWS Floating Rate Notes LC` | `LU0034353002` | 22.000 € | Traspaso total |
-| **Mientras Rock se liquida** | `Cobas International P` | `LU1598719752` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **Mientras Rock se liquida** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **Mientras Rock se liquida** | `UBS MSCI China All Shares` | `LU1815002040` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **Mientras Rock se liquida, si hay efectivo libre** | Liquidez nueva | *Cuenta* | `DWS Floating Rate Notes LC` | `LU0034353002` | Hasta 5.000 € previstos, tras reservar el ajuste de World | Suscripción |
-| **En cuanto la app admita el destino en la cuenta manual** | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
+| **Cursada según el titular** | `Carmignac Portfolio Credit A` | `LU1623762843` | `Fidelity MSCI EM P` | `IE00BYX5M476` | 10.000 € | Traspaso parcial |
+| **Cursada según el titular** | `Gamma Global A` | `ES0140794001` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | ~8.000 € | Traspaso total |
+| **Cursada según el titular** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `Cobas Renta FI` | `ES0119207001` | ~22.000 € | Traspaso total |
+| **Cursada según el titular** | `MyInvestor Value C` | `ES0165243025` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | ~2.000 € | Traspaso total |
+| **Cursada según el titular** | `Cobas International P` | `LU1598719752` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
+| **Cursada según el titular** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
+| **Cursada según el titular** | `UBS MSCI China All Shares` | `LU1815002040` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
+| **Siguiente**, si la app admite el destino en la cuenta manual | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
 | **Tras liquidar Rock** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total previsto |
 | **Tras conocer el abono en World** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | Diferencia hasta 35.000 €, estimada en 5.000 € | Suscripción |
-| **Con saldo disponible en DWS** | `DWS Floating Rate Notes LC` | `LU0034353002` | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € | Traspaso parcial |
-| **Con saldo disponible en DWS** | `DWS Floating Rate Notes LC` | `LU0034353002` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso parcial |
-| **Tras liquidar el parcial del mismo origen** | `DNCA Invest Alpha Bonds A` *(resto)* | `LU1694789451` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~3.000 € | Traspaso total |
-| **Tras liquidar el parcial del mismo origen** | `Carmignac Portfolio Credit A` *(resto)* | `LU1623762843` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~2.000 € | Traspaso total |
+| **Con saldo disponible en Cobas Renta FI** | `Cobas Renta FI` | `ES0119207001` | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € | Traspaso parcial |
+| **Tras liquidar el parcial a Goldman Sachs y comprobar el saldo** | `Cobas Renta FI` | `ES0119207001` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso parcial |
+| **Tras liquidar el parcial del mismo origen** | `DNCA Invest Alpha Bonds A` *(resto)* | `LU1694789451` | `Cobas Renta FI` | `ES0119207001` | ~3.000 € | Traspaso total |
+| **Tras liquidar el parcial del mismo origen** | `Carmignac Portfolio Credit A` *(resto)* | `LU1623762843` | `Cobas Renta FI` | `ES0119207001` | ~2.000 € | Traspaso total |
+| **Tras reservar el ajuste de World** | Liquidez nueva | *Cuenta* | `Cobas Renta FI` | `ES0119207001` | Diferencia hasta 15.000 €, estimada en 5.000 € | Suscripción |
 
 **Verificación de cierre:**
 - `iShares Developed World S`: `35.000 €` objetivo, con el saldo real de Rock más el ajuste de efectivo
@@ -193,7 +204,7 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 - `Fidelity MSCI Japan Hedged P`: `8.000 + 2.000 = 10.000 €`
 - `GS Global Small CORE Acc`: `10.000 €`
 - `Ardtur European Focus A`: `10.000 €`
-- `DWS Floating Rate Notes LC`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €` con los importes de referencia. Ajustar la suscripción a DWS al saldo y al efectivo reales.
+- `Cobas Renta FI`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €` con los importes de referencia. Ajustar la suscripción a Cobas Renta FI al saldo y al efectivo reales.
 - `Groupama Trésorerie IC`: `10.000 €` reservados para el colchón.
 
 
@@ -206,20 +217,21 @@ de cada orden se actualizarán con el justificante o la posición liquidada de M
 | --- | --- | --- |
 | 1. Salida de Rock | Se eligió «Traspasar a un fondo» al cancelar Rock. La app ofreció BlackRock ICS Euro Ultra Short Bond Core Acc EUR (`IE00B1B82251`) como destino y mostró «la orden se ha realizado». | Fecha de liquidación, importe y participaciones disponibles en la cuenta de valores. |
 | 2. Elección del destino siguiente | Se valoró usar Groupama Trésorerie IC como puente. Una vez identificado BlackRock como primer destino, el titular decidió continuar por traspaso directo a iShares Developed World S (`IE000ZYRH0Q7`). Los `10.000 €` de Groupama son el colchón de emergencia. | Confirmar en la app que World admite el traspaso desde la cuenta de BlackRock. |
-| 3. Migración de la cartera manual | El titular quiere avanzar durante la espera. Los primeros traspasos previstos son Carmignac → Emergentes, Gamma → Japón cubierto y Neuberger → DWS. La tabla de órdenes recoge los parciales, los totales y sus dependencias. | Verificar saldos, cursar las órdenes que admita la app y registrar su ejecución. |
+| 3. Migración de la cartera manual | El titular ha cursado, por el orden de la tabla comunicada, las siete órdenes desde Carmignac hasta UBS MSCI China. La tabla vigente indica Cobas Renta FI como destino previsto de Neuberger, Cobas International, NB Next Gen Space Economy y UBS MSCI China. | Justificantes, importes y liquidación. Siguiente orden: parcial de DNCA a Fidelity MSCI Europe por 10.000 €. |
 | 4. Abono y ajuste de World | El traspaso BlackRock → World se cursará cuando las participaciones de BlackRock estén disponibles. La suscripción de ajuste se calcula con el abono real y el objetivo de `35.000 €`. | Registrar ambos importes y su cuenta de valores. |
 | 5. Cierre | Completar los traspasos pendientes de la cartera manual y contrastar las siete posiciones con sus objetivos. | Registrar saldos finales, diferencias frente al objetivo y fecha de cierre. |
 
 Para cada orden que se confirme, anotar **fecha, origen y destino con ISIN, tipo de orden,
 importe solicitado, importe liquidado y estado**. El justificante distingue la fecha de
-solicitud de la de liquidación. La única solicitud comunicada hasta este registro es la de Rock.
+solicitud de la de liquidación. Los importes de la tabla son los previstos en el plan. Queda
+pendiente confirmar los importes liquidados y las fechas con la app o los justificantes.
 
 ---
 
 ## 6. Operativa, descartes y gobierno a 15 años
 
 ### 6.1. Comprobaciones previas obligatorias en MyInvestor
-1. **Suscripción bonificada al `0 %` en pantalla:** los folletos de `DWS Floating Rate Notes LC` (hasta `1 %`) y `GS Global Small CORE` (hasta `5,50 %`) declaran comisión máxima de entrada; confirmar `0,00 %` en la boleta previa antes de firmar.
+1. **Suscripción bonificada al `0 %` en pantalla:** el folleto de `GS Global Small CORE` declara hasta un `5,50 %` de comisión máxima de entrada. Confirmar `0,00 %` en la boleta previa antes de firmar.
 2. **Acceso y custodia en clase S:** `iShares Developed World S` (`IE000ZYRH0Q7`) declara mínimo institucional de `200 M€` en folleto (comercializado en MyInvestor con mínimo `0 €`); confirmar en pantalla que sigue abierto sin comisión de custodia.
 3. **Liquidez y acceso a `Ardtur European Focus A EUR` (`IE000267N380`):** la clase A EUR es pequeña (`2,7 M€` sobre un fondo de `1.423 M€`); confirmar contratación disponible en MyInvestor sin comisión de entrada ni mínimo restrictivo.
 4. **Aportación mensual (ejemplo `1.000 €/mes`):** repartir proporcionalmente (`350 / 100 / 100 / 100 / 100 / 100 / 150 €`) o dirigir la aportación entera al bloque más alejado de su peso objetivo para rebalancear sin traspasos.
@@ -233,11 +245,10 @@ solicitud de la de liquidación. La única solicitud comunicada hasta este regis
 | `Neuberger Short Duration U` | `IE00BL1GVT98` | `13 %` *high yield* + `18 %` titulizaciones, `2022 −5,68 %` y `2026 YTD +0,01 %`: demasiado riesgo de crédito para ser el único escudo. |
 | `DNCA Invest Alpha Bonds A / B` | `LU1694789451` / `LU1694789535` | TER `1,31 %` (A) / `1,51 %` (B) + **comisión de éxito del `20 %`**: encarece demasiado el tramo defensivo frente a `DWS FRN` (`0,25 %`). |
 | `iShares Euro Government Bond D` | `IE00BD0NC037` | Retirado el 08/12/2026 al simplificar el escudo a un único fondo líquido sin riesgo de duración (`2022 −17,94 %`). |
-| `Cobas Renta FI` | `ES0119207001` | No entra por defecto al priorizar un escudo SRRI 1 puro (`DWS FRN`, vol `0,23 %`), pero queda como **sustituto opcional 1 a 1 a decisión del titular** si busca algo más de riesgo/retorno en el escudo defensivo (5 ★, TER `0,31 %`, `0 %` éxito, `14,5 %` RV interna → RV total `84,06 %`, vol `2,83 %`, `+9 €/año`). |
 | `GSQuartix Bloomberg Commodity A` | `LU0397155978` | Volatilidad 3A `12,00 %` (`2023 −10,96 %`) y TER `1,15 %`: cobertura táctica de inflación, no escudo defensivo fiable. |
 | `Palm Harbour Global Value F` | `LU1935059029` | Patrimonio pequeño (`59,3 M€`), YTD `2026 +6,93 %`; descartado frente a `GS Small CORE` y `Ardtur`. |
 
 ### 6.3. Reglas de rebalanceo y revisión
-- **Bandas de rebalanceo:** ±5 pp en cualquier línea (o ±5 pp en el bloque RV/Escudo `82/18`), preferiblemente con nuevas aportaciones o mediante traspaso entre fondos (`0 €` IRPF).
-- **Gatillo anticrisis (uso de `DWS Floating Rate Notes`):** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. **Los `10.000 €` del colchón de emergencia quedan fuera de los rebalanceos.**
-- **Prueba de alfa de los dos fondos activos de RV (revisión 2031):** evaluar a 5 años `GS Global Small CORE` (`LU1599216113`) contra `Vanguard Global Small-Cap Index` (`IE00B42W4L06`, TER `0,30 %`) y `Ardtur European Focus` (`IE000267N380`) contra `Fidelity MSCI Europe` (`IE00BYX5MD61`, TER `0,10 %`). Si alguno no supera a su referencia neto de comisiones tras un ciclo completo, traspasarlo al indexado (`0 €` IRPF); traspasar ambos rebajaría el TER total al **`0,149 %` (`148,50 €/año`)**.
+- **Bandas de rebalanceo:** ±5 pp en cualquier línea (o ±5 pp sobre el peso objetivo de renta variable efectiva del `84,06 %`), preferiblemente con nuevas aportaciones o mediante traspaso entre fondos (`0 €` IRPF).
+- **Gatillo anticrisis de la versión previa con DWS:** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. Su aplicación a Cobas Renta FI queda pendiente de confirmar. **Los `10.000 €` del colchón de emergencia quedan fuera de los rebalanceos.**
+- **Prueba de alfa de los dos fondos activos de RV (revisión 2031):** evaluar a 5 años `GS Global Small CORE` (`LU1599216113`) contra `Vanguard Global Small-Cap Index` (`IE00B42W4L06`, TER `0,30 %`) y `Ardtur European Focus` (`IE000267N380`) contra `Fidelity MSCI Europe` (`IE00BYX5MD61`, TER `0,10 %`). Si alguno no supera a su referencia neto de comisiones tras un ciclo completo, traspasarlo al indexado (`0 €` IRPF); traspasar ambos rebajaría el TER total al **`0,158 %` (`157,50 €/año`)**.
