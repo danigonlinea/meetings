@@ -158,12 +158,16 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 - **DNCA → Fidelity MSCI Europe.** Parcial de `10.000 €` desde la cuenta manual. Si la
   app bloquea el destino por el traspaso saliente del mismo ISIN desde Rock, esperar
   a que se resuelva esa orden.
-- **Restos de DNCA y Carmignac → Cobas Renta FI.** Cursar cada total restante tras
-  liquidarse el parcial de su propio fondo de origen.
-- **Cobas Renta FI → Goldman Sachs y Ardtur.** Cada parcial es de `10.000 €`.
-  Comprobar la liquidación del primero y el saldo disponible antes de cursar el segundo.
-- **Ajuste de efectivo.** Reservar primero el efectivo para completar World. Calcular
-  la suscripción a Cobas Renta FI con los saldos reales para llegar a `15.000 €`.
+- **Cobas Renta FI es una posición final de `15.000 €`.** Las órdenes ya cursadas se
+  conservan según lo comunicado por el titular. Los destinos registrados son los del
+  plan cursado y quedan pendientes los justificantes y los saldos liquidados.
+- **Restos de DNCA y Carmignac.** Tras liquidarse cada parcial, comprobar el saldo
+  disponible. Los remanentes quedan disponibles para traspasos directos a destino final.
+- **Goldman Sachs y Ardtur.** El origen de los `10.000 €` de cada fondo queda pendiente
+  de cuadrar con los saldos y órdenes confirmados. Cobas Renta FI queda fuera de esta ruta.
+- **Efectivo.** Calcular primero el ajuste de World con el abono real de Rock. Asignar
+  el resto directamente a los fondos con saldo por completar una vez conciliadas las
+  órdenes cursadas.
 
 ### Órdenes que dependen de Rock
 
@@ -191,11 +195,10 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 | **Siguiente**, si la app admite el destino en la cuenta manual | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
 | **Tras liquidar Rock** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total previsto |
 | **Tras conocer el abono en World** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | Diferencia hasta 35.000 €, estimada en 5.000 € | Suscripción |
-| **Con saldo disponible en Cobas Renta FI** | `Cobas Renta FI` | `ES0119207001` | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € | Traspaso parcial |
-| **Tras liquidar el parcial a Goldman Sachs y comprobar el saldo** | `Cobas Renta FI` | `ES0119207001` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso parcial |
-| **Tras liquidar el parcial del mismo origen** | `DNCA Invest Alpha Bonds A` *(resto)* | `LU1694789451` | `Cobas Renta FI` | `ES0119207001` | ~3.000 € | Traspaso total |
-| **Tras liquidar el parcial del mismo origen** | `Carmignac Portfolio Credit A` *(resto)* | `LU1623762843` | `Cobas Renta FI` | `ES0119207001` | ~2.000 € | Traspaso total |
-| **Tras reservar el ajuste de World** | Liquidez nueva | *Cuenta* | `Cobas Renta FI` | `ES0119207001` | Diferencia hasta 15.000 €, estimada en 5.000 € | Suscripción |
+| **Pendiente de asignar origen** | Por confirmar | — | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € objetivo | Traspaso directo o suscripción |
+| **Pendiente de asignar origen** | Por confirmar | — | `Ardtur European Focus A` | `IE000267N380` | 10.000 € objetivo | Traspaso directo o suscripción |
+| **Tras liquidar su parcial** | Resto de `DNCA Invest Alpha Bonds A` | `LU1694789451` | Destino final por asignar | — | ~3.000 € | Traspaso directo |
+| **Tras liquidar su parcial** | Resto de `Carmignac Portfolio Credit A` | `LU1623762843` | Destino final por asignar | — | ~2.000 € | Traspaso directo |
 
 **Verificación de cierre:**
 - `iShares Developed World S`: `35.000 €` objetivo, con el saldo real de Rock más el ajuste de efectivo
@@ -204,7 +207,7 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 - `Fidelity MSCI Japan Hedged P`: `8.000 + 2.000 = 10.000 €`
 - `GS Global Small CORE Acc`: `10.000 €`
 - `Ardtur European Focus A`: `10.000 €`
-- `Cobas Renta FI`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €` con los importes de referencia. Ajustar la suscripción a Cobas Renta FI al saldo y al efectivo reales.
+- `Cobas Renta FI`: `15.000 €` objetivo. Conciliar las entradas ya cursadas con sus justificantes. Si las cuatro órdenes se abonan en Cobas por los importes de referencia, sumarían unos `25.000 €`. Cualquier exceso requiere una decisión aparte del titular.
 - `Groupama Trésorerie IC`: `10.000 €` reservados para el colchón.
 
 
@@ -250,5 +253,5 @@ pendiente confirmar los importes liquidados y las fechas con la app o los justif
 
 ### 6.3. Reglas de rebalanceo y revisión
 - **Bandas de rebalanceo:** ±5 pp en cualquier línea (o ±5 pp sobre el peso objetivo de renta variable efectiva del `84,06 %`), preferiblemente con nuevas aportaciones o mediante traspaso entre fondos (`0 €` IRPF).
-- **Gatillo anticrisis de la versión previa con DWS:** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. Su aplicación a Cobas Renta FI queda pendiente de confirmar. **Los `10.000 €` del colchón de emergencia quedan fuera de los rebalanceos.**
+- **Gatillo anticrisis de la versión previa con DWS:** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. La decisión del titular reserva Cobas Renta FI como posición final. **Los `10.000 €` del colchón de emergencia quedan fuera de los rebalanceos.**
 - **Prueba de alfa de los dos fondos activos de RV (revisión 2031):** evaluar a 5 años `GS Global Small CORE` (`LU1599216113`) contra `Vanguard Global Small-Cap Index` (`IE00B42W4L06`, TER `0,30 %`) y `Ardtur European Focus` (`IE000267N380`) contra `Fidelity MSCI Europe` (`IE00BYX5MD61`, TER `0,10 %`). Si alguno no supera a su referencia neto de comisiones tras un ciclo completo, traspasarlo al indexado (`0 €` IRPF); traspasar ambos rebajaría el TER total al **`0,158 %` (`157,50 €/año`)**.
