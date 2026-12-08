@@ -51,7 +51,7 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Pendientes
 
-- Traspaso parcial de `10.000 €` de DNCA Invest Alpha Bonds A (`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`).
+- En espera de liquidación de las órdenes cursadas. La última orden comunicada fue el parcial de `10.000 €` de DNCA Invest Alpha Bonds A (`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`).
 - Comprobar el abono y el saldo disponible en BlackRock para cursar el traspaso directo a World.
 - Validar en pantalla el acceso ómnibus a `iShares Developed World S` (mínimo de folleto `200 M€`).
 - Gastos mensuales reales para dimensionar el colchón y comisión de suscripción en pantalla.

@@ -19,10 +19,11 @@ related:
 
 **Estado a 08/12/2026.** El titular eligió **Cobas Renta FI** como posición de **25.000 €** y asignó los **10.000 €** del bloque activo a **Goldman Sachs Global Small CORE**
 para mantener un mínimo objetivo de **10.000 € por fondo**. Comunicó que ha cursado
-el traspaso de Rock y las siete órdenes manuales hasta UBS MSCI China. La siguiente orden es el parcial de **10.000 € de DNCA Invest Alpha Bonds A
-(`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`)**, si la app la admite desde la
-cuenta manual. El [plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd) recoge
-los estados y sus dependencias.
+el traspaso de Rock y ocho órdenes manuales. La última fue el parcial de **10.000 €**
+de **DNCA Invest Alpha Bonds A (`LU1694789451`) a Fidelity MSCI Europe
+(`IE00BYX5MD61`)**. El titular ha decidido esperar a que se liquiden las órdenes
+cursadas antes de continuar. El [plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd)
+recoge los estados y sus dependencias.
 
 ## Composición vigente
 
@@ -153,11 +154,12 @@ disponibles, traspasar directamente a **iShares Developed World S** (`IE000ZYRH0
 `10.000 €` del colchón en **Groupama Trésorerie IC** (`FR0000989626`) quedan reservados para
 emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/products/229233/blackrock-ics-euro-ultra-short-bond-core-acc-fund)
 
-### Próxima orden y dependencias de la cartera manual
+### Punto de reanudación de la cartera manual
 
-- **DNCA → Fidelity MSCI Europe.** Parcial de `10.000 €` desde la cuenta manual. Si la
-  app bloquea el destino por el traspaso saliente del mismo ISIN desde Rock, esperar
-  a que se resuelva esa orden.
+- **En espera de liquidación.** El titular comunicó que ya cursó el parcial de
+  `10.000 €` de DNCA a Fidelity MSCI Europe. Al retomar, comprobar en la app los
+  abonos de las órdenes cursadas, el saldo disponible en BlackRock y los remanentes
+  de Carmignac y DNCA antes de continuar con las órdenes pendientes.
 - **Cobas Renta FI es una posición final de `25.000 €`.** Las cuatro órdenes cursadas
   hacia ese fondo suman aproximadamente esa cifra. El titular decide conservar el
   saldo que se abone. Los justificantes y los saldos liquidados quedan por confirmar.
@@ -192,7 +194,7 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 | **Cursada según el titular** | `Cobas International P` | `LU1598719752` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
 | **Cursada según el titular** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
 | **Cursada según el titular** | `UBS MSCI China All Shares` | `LU1815002040` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
-| **Siguiente**, si la app admite el destino en la cuenta manual | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
+| **Cursada según el titular** | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
 | **Tras liquidar Rock** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total previsto |
 | **Tras conocer el abono en World** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | Diferencia hasta 35.000 €, estimada en 5.000 € | Suscripción |
 | **Tras liquidar su parcial** | Resto de `DNCA Invest Alpha Bonds A` | `LU1694789451` | `GS Global Small CORE Acc` | `LU1599216113` | ~3.000 € | Traspaso directo |
@@ -218,7 +220,7 @@ de cada orden se actualizarán con el justificante o la posición liquidada de M
 | --- | --- | --- |
 | 1. Salida de Rock | Se eligió «Traspasar a un fondo» al cancelar Rock. La app ofreció BlackRock ICS Euro Ultra Short Bond Core Acc EUR (`IE00B1B82251`) como destino y mostró «la orden se ha realizado». | Fecha de liquidación, importe y participaciones disponibles en la cuenta de valores. |
 | 2. Elección del destino siguiente | Se valoró usar Groupama Trésorerie IC como puente. Una vez identificado BlackRock como primer destino, el titular decidió continuar por traspaso directo a iShares Developed World S (`IE000ZYRH0Q7`). Los `10.000 €` de Groupama son el colchón de emergencia. | Confirmar en la app que World admite el traspaso desde la cuenta de BlackRock. |
-| 3. Migración de la cartera manual | El titular ha cursado, por el orden de la tabla comunicada, las siete órdenes desde Carmignac hasta UBS MSCI China. La tabla vigente indica Cobas Renta FI como destino previsto de Neuberger, Cobas International, NB Next Gen Space Economy y UBS MSCI China. | Justificantes, importes y liquidación. Siguiente orden: parcial de DNCA a Fidelity MSCI Europe por 10.000 €. |
+| 3. Migración de la cartera manual | Ocho órdenes cursadas según el titular, incluidas las siete desde Carmignac hasta UBS MSCI China y el parcial de DNCA a Fidelity MSCI Europe por 10.000 €. El titular espera a que se liquiden antes de seguir. | Confirmar los abonos, los saldos restantes en Carmignac y DNCA y el saldo disponible en BlackRock. |
 | 4. Abono y ajuste de World | El traspaso BlackRock → World se cursará cuando las participaciones de BlackRock estén disponibles. La suscripción de ajuste se calcula con el abono real y el objetivo de `35.000 €`. | Registrar ambos importes y su cuenta de valores. |
 | 5. Cierre | Completar los traspasos pendientes de la cartera manual y contrastar las siete posiciones con sus objetivos. | Registrar saldos finales, diferencias frente al objetivo y fecha de cierre. |
 
