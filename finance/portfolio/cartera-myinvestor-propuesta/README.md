@@ -33,13 +33,10 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Lo que la define
 
-- **7 fondos**, `70 %` de indexado regional desconcentrado (`38,7 %` en EE. UU., `9,31 %` en el Top 10
-  US), `10 %` de Small & Mid Caps activa y `20 %` de escudo corto.
-- **`81,03 %` de RV real**, **`0,273 %` de TER** (`8.432 €` de drag a 15 años), cero comisiones de éxito.
-- **`212.632 €`** en el test neutro (6 % de RV, 3 % el resto, sin alfa) y **`+61,54 %`** acumulado real
-  2022–2026, el mejor de las seis propuestas.
-- **13 órdenes** cuadradas al euro, por traspaso entre fondos armonizados (`0 €` de IRPF) desde
-  `../cartera-myinvestor/cartera-actual.md`.
+- **7 fondos** (mínimo `10.000 €` por línea): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `20 %` activa en dos motores complementarios (`10 %` `GS Global Small CORE` + `10 %` `Ardtur European Focus`) y `15 %` escudo único líquido (`DWS Floating Rate Notes LC`).
+- **`81,89 %` de RV real**, **`0,362 %` de TER (`361,50 €/año`)**, `100 %` acumulación y **`0 / 7` comisiones de éxito** (más barata que Cartera Rock al `0,410 %`).
+- **`210.735 €`** en el test neutro (`6 %` RV / `3 %` resto, sin alfa) a 15 años sobre `100.000 €` sin aportaciones.
+- **15 órdenes** (`13` traspasos + `2` suscripciones) cuadradas al euro, con `0 €` de IRPF desde `../cartera-myinvestor/cartera-actual.md` (Rock entra directo a `iShares Developed World S` sin puente; `Groupama` `10.000 €` intacto).
 
 ## De dónde viene y con qué se compara
 

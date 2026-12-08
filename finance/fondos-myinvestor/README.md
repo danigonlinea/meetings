@@ -26,8 +26,11 @@ Los que distribuyen cupones o dividendos quedan excluidos por regla del titular.
   cartera (texto orientativo, no recomendación), comisiones (TER, gestión, éxito,
   mínimos), rentabilidad (YTD, 1A/3A/5A y años naturales), volatilidad, SRRI, NAV,
   operativa y pegas detectadas en la ficha.
-- **Índice:** [`catalogo.md`](catalogo.md), generado y agrupado por clase, ordenado
+- **Índice general:** [`catalogo.md`](catalogo.md), generado y agrupado por clase, ordenado
   por TER. No editar a mano.
+- **Índice Top 5 Estrellas:** [`FIVE-STARS.md`](FIVE-STARS.md), clasificación complementaria de
+  los 111 fondos con calificación 5 ★ de MyInvestor (corte 08/12/2026), con enlace directo a
+  las 94 fichas ya indexadas en disco (sin duplicar su contenido) y marca de los 17 pendientes.
 - **Progreso:** `estado.json` guarda la frontera de búsqueda y los ISIN ya escritos;
   el trabajo se hace por lotes reanudables.
 

@@ -26,7 +26,7 @@ existe de verdad (saldos, posiciones, ISIN) y la propuesta final está en
 
 | Fuera de esta carpeta | Rol |
 | --- | --- |
-| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La propuesta final de esta cartera** (26/11/2026): la Opción A del ranking, 7 fondos, 70 % de indexado regional, 10 % de SMID activa y 20 % de escudo corto, `81,03 %` de RV real y `0,273 %` de TER, sobre los 100.000 € libres + los 10.000 € intocables en `Groupama`. Sin ejecutar |
+| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La propuesta final de esta cartera** (26/11/2026): la Opción A del ranking, 7 fondos, 70 % de indexado regional, 10 % de SMID activa y 20 % de escudo (DWS FRN + deuda pública euro), `79,58 %` de RV real y `0,250 %` de TER, sobre los 100.000 € libres + los 10.000 € intocables en `Groupama`. Sin ejecutar |
 | `../cartera-myinvestor-propuesta/README.md` | El mapa de esa propuesta y sus pendientes |
 
 **Una sola propuesta.** La carpeta llegó a tener cinco propuestas paralelas con cinco cifras distintas
