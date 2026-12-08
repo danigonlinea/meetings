@@ -17,7 +17,7 @@ related:
 
 > **Estado:** alternativa **sin auditar y sin ejecutar**, acordada en el debate definitivo de 3 rondas
 > (`A1 → D1 → A2 → D2 → A3 → D3`) del 08/12/2026. La propuesta final vigente sigue siendo la Opción A
-> ([`propuesta-actual.md`](propuesta-actual.md)). Los 10.000 € de emergencia en `Groupama Trésorerie IC`
+> ([`propuesta-actual.md`](../../portfolio/cartera-myinvestor-propuesta/propuesta-actual.md)). Los 10.000 € de emergencia en `Groupama Trésorerie IC`
 > (`FR0000989626`) quedan fuera y sin tocar. Este documento es un diseño técnico basado en las fichas de
 > `finance/fondos-myinvestor/` y no constituye asesoramiento financiero.
 

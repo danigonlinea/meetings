@@ -7,7 +7,7 @@ tags: [cartera, propuesta, alternativa, myinvestor, 100k, 15-anos, 80-20, indexa
 status: propuesta
 related:
   - finance/portfolio/cartera-myinvestor-propuesta/propuesta-actual.md
-  - finance/portfolio/cartera-myinvestor-propuesta/cartera-agy-opus.md
+  - finance/laboratorio-carteras/cartera-ai-opus-descartadas/cartera-agy-opus.md
   - finance/portfolio/cartera-myinvestor/cartera-actual.md
 ---
 
@@ -15,7 +15,7 @@ related:
 
 > **Estado:** alternativa **sin auditar y sin ejecutar**. La propuesta final vigente sigue siendo la
 > Opción A ([`propuesta-actual.md`](propuesta-actual.md)). Esta versión sustituye como alternativa a
-> [`cartera-agy-opus.md`](cartera-agy-opus.md). Los 10.000 € de Groupama quedan fuera. No es consejo
+> [`cartera-agy-opus.md`](../../laboratorio-carteras/cartera-ai-opus-descartadas/cartera-agy-opus.md). Los 10.000 € de Groupama quedan fuera. No es consejo
 > financiero: es la síntesis de un debate entre tres agentes con datos de `finance/fondos-myinvestor/`.
 
 ## Objetivo realista

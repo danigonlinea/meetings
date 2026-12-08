@@ -14,7 +14,7 @@ related:
 # Cartera AGY Opus — 100.000 € libres a 15 años (2026 → 2041)
 
 > **Estado:** alternativa **sin auditar y sin ejecutar** a la Opción A
-> ([`propuesta-actual.md`](propuesta-actual.md)), que sigue siendo la propuesta final vigente. Los
+> ([`propuesta-actual.md`](../../portfolio/cartera-myinvestor-propuesta/propuesta-actual.md)), que sigue siendo la propuesta final vigente. Los
 > 10.000 € de `Groupama` siguen fuera y no se tocan. Este documento no es consejo financiero: es un
 > diseño razonado con datos de las fichas de `finance/fondos-myinvestor/`.
 
