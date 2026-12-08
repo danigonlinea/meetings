@@ -26,14 +26,14 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 | Fichero | Rol | ¿Se edita? |
 | --- | --- | --- |
-| `propuesta-actual.md` | La cartera entera: mandato, 6 fondos con ISIN, bloques, geografía y sectores, coste, caída, esperanza, plan de traspasos, descartes con número y señales | Sí, cuando el titular decida algo |
+| `propuesta-actual.md` | La cartera entera: mandato, 7 fondos con ISIN, bloques, geografía y sectores, coste, caída, esperanza, plan de traspasos, descartes con número y señales | Sí, cuando el titular decida algo |
 | `README.md` | Este mapa | Sí, si cambia el rol de la carpeta |
 | `propuesta-neon-deepseek.md` | **Alternativa, no vigente:** la tesis de `cartera-ai-neon-2` reducida a **10 fondos** (48 / 37 / 15, `0,718 %` de TER, `84,25 %` de RV, `2022` en `−6,19 %`, `202.294 €` en el test neutro). Escrita por el agente `deepseek` y **sin la auditoría de cinco ejes** | No; es una alternativa congelada |
 | `propuesta-neon.md` | **Anexo:** la Opción A frente a `cartera-ai-neon-2` (la #3 del ranking, la mejor de las activas), con las métricas homogéneas, el punto de cruce en alfa y lo que ninguna de las dos resuelve | No; es un análisis fechado |
 
 ## Lo que la define
 
-- **6 fondos** (mínimo objetivo de `10.000 €` por fondo): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `10 %` en Goldman Sachs Global Small CORE y `25 %` Cobas Renta FI.
+- **7 fondos objetivo** (mínimo objetivo de `10.000 €` por fondo): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `10 %` en Goldman Sachs Global Small CORE, `10 %` en Ardtur y `15 %` en Cobas Renta FI.
 - **Monetario de paso, si hace falta:** Groupama Trésorerie IC (`FR0000989626`) para capital invertible registrado aparte de los `10.000 €` del colchón.
 - **Salida de Rock por traspaso.** La solicitud hacia BlackRock ya está cursada. Una vez liquidada, el saldo pasa directamente a `iShares Developed World S`. El [plan de ejecución](propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd) recoge las órdenes cursadas y pendientes de la cartera manual.
 
@@ -50,6 +50,8 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
   historial de git.
 
 ## Pendientes
+
+- Confirmar el importe de la nueva orden Neuberger → Cobas y el saldo disponible para cursar el traspaso de `10.000 €` a Ardtur (`IE000267N380`).
 
 - En espera de liquidación de las órdenes cursadas. La última orden comunicada fue el parcial de `10.000 €` de DNCA Invest Alpha Bonds A (`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`).
 - Comprobar el abono y el saldo disponible en BlackRock para cursar el traspaso directo a World.
