@@ -33,8 +33,8 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Lo que la define
 
-- **7 fondos** (mínimo `10.000 €` por línea): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `20 %` activa en dos motores complementarios (`10 %` `GS Global Small CORE` + `10 %` `Ardtur European Focus`) y `15 %` tramo mixto (`Cobas Renta FI`).
-- **`84,06 %` de RV efectiva estimada**, **`0,371 %` de TER estimado (`370,50 €/año`)**, `100 %` acumulación y **`0 / 7` comisiones de éxito** (más barata que Cartera Rock al `0,410 %`).
+- **7 fondos**: `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `10 %` activa (`5 %` Goldman Sachs Global Small CORE + `5 %` Ardtur European Focus) y `25 %` Cobas Renta FI.
+- **Monetario de paso, si hace falta:** Groupama Trésorerie IC (`FR0000989626`) para capital invertible registrado aparte de los `10.000 €` del colchón.
 - **Salida de Rock por traspaso.** La solicitud hacia BlackRock ya está cursada. Una vez liquidada, el saldo pasa directamente a `iShares Developed World S`. El [plan de ejecución](propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd) recoge las órdenes cursadas y pendientes de la cartera manual.
 
 ## De dónde viene y con qué se compara
