@@ -18,7 +18,8 @@ related:
 # Opción A — Cartera AI 82/18 en 7 fondos — 100.000 € libres (+ 10.000 € en Groupama) a 15 años (2026 → 2041)
 
 > **Estado:** **propuesta final de la cartera de MyInvestor** (actualizada el **08/12/2026**, pendiente de
-> ejecución por el titular). Evolución directa de la **Opción A** del ranking forense de
+> completar; la solicitud de salida de Rock está registrada). Evolución directa de la **Opción A** del
+> ranking forense de
 > `laboratorio-carteras/cartera-ai-definitiva-final/` (la #1 de seis) que vive en
 > `finance/portfolio/cartera-myinvestor-propuesta/`. La foto de lo que hay hoy —saldos, 18 fondos y
 > Rock— sigue en [`../cartera-myinvestor/cartera-actual.md`](../cartera-myinvestor/cartera-actual.md).
@@ -31,8 +32,8 @@ related:
 - **Fecha de actualización:** 08/12/2026 (diseño base: 26/11/2026)
 - **Perfil:** Inversor de **40 años** con horizonte de **15 años vista (2026 → 2041, hasta los 55 años)** que prioriza renta variable (`~82 %` real), bajo coste compuesto (`0,362 %` TER, más barata que Cartera Rock al `0,410 %`), desconcentración de EE. UU. y de las 10 megacaps tecnológicas, y sencillez operativa en **7 fondos** con un mínimo estricto de **`10.000 €` por línea**.
 - **Estructura patrimonial (`110.000 €` totales en MyInvestor):**
-  - **Capital invertible (`100.000,00 €`):** `60.000 €` en los 8 fondos manuales de [`cartera-actual.md`](../cartera-myinvestor/cartera-actual.md) + `30.000 €` de `Cartera Rock` desmontados vía traspaso a fondo puente (`0 €` de IRPF) + `10.000 €` de liquidez nueva.
-  - **Colchón de emergencia aparte e intocable:** `10.000,00 €` en `Groupama Trésorerie IC` (`FR0000989626`), fuera de la cartera invertible (`0` órdenes).
+  - **Capital invertible (`100.000,00 €`):** `60.000 €` en los 8 fondos manuales de [`cartera-actual.md`](../cartera-myinvestor/cartera-actual.md) + unos `30.000 €` de `Cartera Rock` por traspaso a World vía `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` + `10.000 €` de liquidez nueva.
+  - **Colchón de emergencia aparte e intocable:** `10.000,00 €` en `Groupama Trésorerie IC` (`FR0000989626`), fuera de la cartera invertible.
 - **Restricciones cumplidas al 100 %:**
   1. **Solo 7 fondos traspasables de acumulación en EUR** (`politica: acumulacion` / `distributing = 0`), todos verificados en [`finance/fondos-myinvestor/`](../../fondos-myinvestor/README.md).
   2. **`0 %` ETFs**, **`0 %` acciones individuales**, **`0 %` *soft close*** y **`0 / 7` comisiones de éxito**.
@@ -68,9 +69,9 @@ La arquitectura final adopta **65 % indexado regional + 20 % activa en dos motor
 | 5 | **Activa RV** | [Goldman Sachs Global Small CORE Equity Acc EUR](../../fondos-myinvestor/rv-global/LU1599216113.md) | `LU1599216113` | 10.000 € | 10,0 % | 1,39 % | 139,00 € | 98,01 % | −10,26 % | +18,30 % | +9,11 % | +16,71 % | [Finect](https://www.finect.com/fondos-inversion/LU1599216113-Gs_glb_sm_cp_core_eq_othccy_acc_eursnap) |
 | 6 | **Activa RV** | [Ardtur European Focus Fund - EUR A ACC](../../fondos-myinvestor/rv-europa/IE000267N380.md) | `IE000267N380` | 10.000 € | 10,0 % | 1,14 % | 114,00 € | 72,52 % | *n/d³* | **+23,20 %** | **+17,14 %** | **+23,92 %** | [Finect](https://www.finect.com/fondos-inversion/IE000267N380) |
 | — | *Subtotal 2* | *Motores activos complementarios (2 fondos, 0 % éxito)* | — | *20.000 €* | *20,0 %* | *1,265 %* | *253,00 €* | *17,05 %* | *—* | *+20,75 %* | *+13,12 %* | *+20,32 %* | — |
-| 7 | **Escudo** | [DWS Floating Rate Notes LC](../../fondos-myinvestor/renta-fija/LU0034353002.md) *(también puente de Rock)* | `LU0034353002` | 15.000 € | 15,0 % | 0,25 % | 37,50 € | 0,0 % | −0,90 % | +3,32 % | +2,54 % | +2,14 % | [Finect](https://www.finect.com/fondos-inversion/LU0034353002-Dws_floating_rate_notes_lc) |
+| 7 | **Escudo** | [DWS Floating Rate Notes LC](../../fondos-myinvestor/renta-fija/LU0034353002.md) | `LU0034353002` | 15.000 € | 15,0 % | 0,25 % | 37,50 € | 0,0 % | −0,90 % | +3,32 % | +2,54 % | +2,14 % | [Finect](https://www.finect.com/fondos-inversion/LU0034353002-Dws_floating_rate_notes_lc) |
 | **TOT.** | **Invertible** | **7 fondos · 5 gestoras · 0 % éxito** | — | **100.000 €** | **100,0 %** | **0,362 %** | **361,50 €** | **81,89 %** | **—** | **+16,13 %** | **+9,71 %** | **+13,77 %** | — |
-| *Fuera* | *Colchón* | *Groupama Trésorerie IC (intacto, 0 órdenes)* | `FR0000989626` | *10.000 €* | — | *0,07 %* | *7,00 €* | *0,0 %* | *~0,00 %* | *+2,98 %* | *—* | *—* | [Finect](https://www.finect.com/fondos-inversion/FR0000989626) |
+| *Fuera* | *Colchón* | *Groupama Trésorerie IC (colchón de emergencia)* | `FR0000989626` | *10.000 €* | — | *0,07 %* | *7,00 €* | *0,0 %* | *~0,00 %* | *+2,98 %* | *—* | *—* | [Finect](https://www.finect.com/fondos-inversion/FR0000989626) |
 | **CONS.** | **Total** | **100.000 € libres + 10.000 € colchón aparte** | — | **110.000 €** | — | **0,335 %** | **368,50 €** | **74,44 %** | **—** | **+14,93 %** | — | — | — |
 
 *¹ La clase S de `iShares Developed World` nació el 21/08/2025 y no publica 2022, 3A ni 5A propios; las cifras en cursiva usan como proxy del mismo índice MSCI World EUR el historial de `Vanguard Global Stock EUR Acc` (`IE00B03HD191`). ² `Fidelity MSCI Japan Hedged` publica `0,20 %` de TER en MyInvestor/Finect y `0,15 %` de ongoing charges en su factsheet oficial (con `0,15 %`, el TER total de la cartera baja a **`0,357 %` = `356,50 €/año`**). ³ `Ardtur European Focus A EUR` no publica año natural 2022 en Finect ni tiene cobertura en quefondos.*
@@ -123,37 +124,77 @@ Comparación directa bajo la **misma hipótesis neutra (`6 %` RV / `3 %` resto, 
 
 ---
 
-## 5. Plan de ejecución óptimo desde `cartera-actual.md` (13 traspasos + 2 suscripciones · `0 €` IRPF)
+## 5. Plan de ejecución desde `cartera-actual.md`
 
-Esta ruta evita que los `30.000 €` de `Cartera Rock` pasen por un fondo puente: entran **directos** mediante **«Traspasar a un fondo»** a `iShares Developed World S` (`IE000ZYRH0Q7`, `0 %` suscripción), donde se quedan definitivamente. En Fase 1 sale como máximo **1 traspaso por fondo origen** (evitando bloqueos operativos) y queda terminado el `65 %` indexado completo; en Fase 2 se cierran los dos motores activos y los picos restantes caen en `DWS FRN`. `Groupama Trésorerie IC` (`10.000 €`) no se toca.
+**Ruta de Rock.** La app muestra como cursado el traspaso de Rock al **BlackRock ICS Euro
+Ultra Short Bond Fund Core Acc EUR** (`IE00B1B82251`). Cuando aparezcan las participaciones
+disponibles, traspasar directamente a **iShares Developed World S** (`IE000ZYRH0Q7`). Los
+`10.000 €` del colchón en **Groupama Trésorerie IC** (`FR0000989626`) quedan reservados para
+emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/products/229233/blackrock-ics-euro-ultra-short-bond-core-acc-fund)
+
+### Órdenes que se pueden adelantar
+
+- **Empezar por Carmignac → Emergentes (`10.000 €` parcial)** y **Gamma → Japón cubierto
+  (posición total, unos `8.000 €`)**. Los orígenes están en la cartera manual y son distintos.
+  Completar Japón con el total de **MyInvestor Value C** (unos `2.000 €`) cuando la app admita
+  la siguiente entrada al mismo destino. Comprobar saldos disponibles y órdenes pendientes en
+  la cuenta manual antes de firmar.
+- **Mover Neuberger Short Duration → DWS** por traspaso total (unos `22.000 €`). Los totales de
+  **Cobas International, NB Next Gen Space Economy y UBS China** también pueden pasar a DWS a
+  medida que la app admita cada entrada. La suscripción de efectivo a DWS es independiente
+  de Rock si hay saldo libre. De los `10.000 €` de efectivo previsto, reservar primero lo
+  necesario para completar World. Si el abono real de Rock aún es incierto, se puede aplazar
+  la suscripción a DWS y empezar con los traspasos de fondos.
+- **Europa requiere comprobar la cuenta y el ISIN.** El traspaso parcial **DNCA → Fidelity
+  Europe (`10.000 €`)** sale de la cartera manual, pero el fondo de destino (`IE00BYX5MD61`)
+  también tiene un traspaso saliente desde Rock. Cursarlo si la app permite firmar en la cuenta
+  manual. Si aparece un bloqueo por la orden pendiente, esperar a que se resuelva esa orden.
+- **Los dos activos pueden empezar antes de que termine Rock** si los traspasos de entrada
+  ya han dejado saldo suficiente disponible en DWS para cada parcial de `10.000 €`. Usar
+  primero una orden desde DWS y comprobar su liquidación y el saldo restante antes de cursar
+  la segunda. El resto de DNCA y Carmignac se mueve a DWS tras liquidarse el parcial de cada origen.
+
+### Órdenes que dependen de Rock
+
+- **BlackRock → World.** Confirmar en la app que la posición está disponible y que la clase S
+  se puede contratar desde la cuenta de valores donde se abone Rock. Si la app no permite usar
+  esa cuenta o se quiere consolidar World con la cuenta manual, MyInvestor indica que se puede
+  consultar un cambio de referencia en el **910 005 961**.
+  [Operativa de carteras automatizadas de MyInvestor](https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/)
+- **Suscripción de ajuste a World.** Descontar de `35.000 €` el importe realmente abonado en
+  World. Si el resultado queda por encima de la liquidez libre, o si el importe abonado ya
+  supera el objetivo, recalcular con los saldos reales antes de cursar el ajuste. Los importes
+  de los traspasos totales en la tabla son estimaciones, según el valor liquidativo de ejecución.
+  [Preguntas frecuentes sobre fondos de MyInvestor](https://myinvestor.es/inversion/fondos-inversion/buscador/)
 
 | Fase | Origen | ISIN origen | Destino | ISIN destino | Importe | Tipo |
 | :-: | --- | --- | --- | --- | --: | --- |
-| **F1** | Cartera Rock (entera) | *9 fondos Rock* | `iShares Developed World S` | `IE000ZYRH0Q7` | 30.000 € | Traspaso total |
-| **F1** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | 5.000 € | Suscripción |
-| **F1** | Liquidez nueva | *Cuenta* | `DWS Floating Rate Notes LC` | `LU0034353002` | 5.000 € | Suscripción |
-| **F1** | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
-| **F1** | `Carmignac Portfolio Credit A` | `LU1623762843` | `Fidelity MSCI EM P` | `IE00BYX5M476` | 10.000 € | Traspaso parcial |
-| **F1** | `Gamma Global A` | `ES0140794001` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 8.000 € | Traspaso total |
-| **F1** | `MyInvestor Value C` | `ES0165243025` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 2.000 € | Traspaso total |
-| **F1** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `DWS Floating Rate Notes LC` | `LU0034353002` | 22.000 € | Traspaso total |
-| **F1** | `Cobas International P` | `LU1598719752` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **F1** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **F1** | `UBS MSCI China All Shares` | `LU1815002040` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
-| **F2** | `DWS Floating Rate Notes LC` *(tras liquidar F1)* | `LU0034353002` | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € | Traspaso parcial |
-| **F2** | `DWS Floating Rate Notes LC` | `LU0034353002` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso parcial |
-| **F2** | `DNCA Invest Alpha Bonds A` *(resto)* | `LU1694789451` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~3.000 € | Traspaso total |
-| **F2** | `Carmignac Portfolio Credit A` *(resto)* | `LU1623762843` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~2.000 € | Traspaso total |
+| **Cursada** | Cartera Rock (entera) | *9 fondos Rock* | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | ~30.000 € | Traspaso total, abono por comprobar |
+| **Mientras Rock se liquida** | `Carmignac Portfolio Credit A` | `LU1623762843` | `Fidelity MSCI EM P` | `IE00BYX5M476` | 10.000 € | Traspaso parcial |
+| **Mientras Rock se liquida** | `Gamma Global A` | `ES0140794001` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 8.000 € | Traspaso total |
+| **Mientras Rock se liquida** | `MyInvestor Value C` | `ES0165243025` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | 2.000 € | Traspaso total |
+| **Mientras Rock se liquida** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `DWS Floating Rate Notes LC` | `LU0034353002` | 22.000 € | Traspaso total |
+| **Mientras Rock se liquida** | `Cobas International P` | `LU1598719752` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
+| **Mientras Rock se liquida** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
+| **Mientras Rock se liquida** | `UBS MSCI China All Shares` | `LU1815002040` | `DWS Floating Rate Notes LC` | `LU0034353002` | 1.000 € | Traspaso total |
+| **Mientras Rock se liquida, si hay efectivo libre** | Liquidez nueva | *Cuenta* | `DWS Floating Rate Notes LC` | `LU0034353002` | Hasta 5.000 € previstos, tras reservar el ajuste de World | Suscripción |
+| **En cuanto la app admita el destino en la cuenta manual** | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
+| **Tras liquidar Rock** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total previsto |
+| **Tras conocer el abono en World** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | Diferencia hasta 35.000 €, estimada en 5.000 € | Suscripción |
+| **Con saldo disponible en DWS** | `DWS Floating Rate Notes LC` | `LU0034353002` | `GS Global Small CORE Acc` | `LU1599216113` | 10.000 € | Traspaso parcial |
+| **Con saldo disponible en DWS** | `DWS Floating Rate Notes LC` | `LU0034353002` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso parcial |
+| **Tras liquidar el parcial del mismo origen** | `DNCA Invest Alpha Bonds A` *(resto)* | `LU1694789451` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~3.000 € | Traspaso total |
+| **Tras liquidar el parcial del mismo origen** | `Carmignac Portfolio Credit A` *(resto)* | `LU1623762843` | `DWS Floating Rate Notes LC` | `LU0034353002` | ~2.000 € | Traspaso total |
 
 **Verificación de cierre:**
-- `iShares Developed World S`: `30.000 + 5.000 = 35.000 €`
+- `iShares Developed World S`: `35.000 €` objetivo, con el saldo real de Rock más el ajuste de efectivo
 - `Fidelity MSCI Europe P`: `10.000 €`
 - `Fidelity MSCI EM P`: `10.000 €`
 - `Fidelity MSCI Japan Hedged P`: `8.000 + 2.000 = 10.000 €`
 - `GS Global Small CORE Acc`: `10.000 €`
 - `Ardtur European Focus A`: `10.000 €`
-- `DWS Floating Rate Notes LC`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €`
-- `Groupama Trésorerie IC`: `10.000 €` intactos (`0` órdenes).
+- `DWS Floating Rate Notes LC`: `5.000 + 22.000 + 1.000 + 1.000 + 1.000 − 10.000 − 10.000 + 3.000 + 2.000 = 15.000 €` con los importes de referencia. Ajustar la suscripción a DWS al saldo y al efectivo reales.
+- `Groupama Trésorerie IC`: `10.000 €` reservados para el colchón.
 
 ---
 
@@ -180,5 +221,5 @@ Esta ruta evita que los `30.000 €` de `Cartera Rock` pasen por un fondo puente
 
 ### 6.3. Reglas de rebalanceo y revisión
 - **Bandas de rebalanceo:** ±5 pp en cualquier línea (o ±5 pp en el bloque RV/Escudo `82/18`), preferiblemente con nuevas aportaciones o mediante traspaso entre fondos (`0 €` IRPF).
-- **Gatillo anticrisis (uso de `DWS Floating Rate Notes`):** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. **`Groupama Trésorerie IC` (`10.000 €`) nunca se toca para comprar bolsa.**
+- **Gatillo anticrisis (uso de `DWS Floating Rate Notes`):** si el MSCI World cae `≥ −20 %` desde máximos, traspasar `5.000 €` de `DWS FRN` a `iShares Developed World S` y `GS Small CORE`; si alcanza `−35 %`, otros `5.000 €`. **Los `10.000 €` del colchón de emergencia quedan fuera de los rebalanceos.**
 - **Prueba de alfa de los dos fondos activos de RV (revisión 2031):** evaluar a 5 años `GS Global Small CORE` (`LU1599216113`) contra `Vanguard Global Small-Cap Index` (`IE00B42W4L06`, TER `0,30 %`) y `Ardtur European Focus` (`IE000267N380`) contra `Fidelity MSCI Europe` (`IE00BYX5MD61`, TER `0,10 %`). Si alguno no supera a su referencia neto de comisiones tras un ciclo completo, traspasarlo al indexado (`0 €` IRPF); traspasar ambos rebajaría el TER total al **`0,149 %` (`148,50 €/año`)**.

@@ -26,7 +26,7 @@ existe de verdad (saldos, posiciones, ISIN) y la propuesta final está en
 
 | Fuera de esta carpeta | Rol |
 | --- | --- |
-| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La propuesta final de esta cartera** (26/11/2026): la Opción A del ranking, 7 fondos, 70 % de indexado regional, 10 % de SMID activa y 20 % de escudo (DWS FRN + deuda pública euro), `79,58 %` de RV real y `0,250 %` de TER, sobre los 100.000 € libres + los 10.000 € intocables en `Groupama`. Sin ejecutar |
+| `../cartera-myinvestor-propuesta/propuesta-actual.md` | **La propuesta final de esta cartera** (26/11/2026): la Opción A del ranking, 7 fondos, 70 % de indexado regional, 10 % de SMID activa y 20 % de escudo (DWS FRN + deuda pública euro), `79,58 %` de RV real y `0,250 %` de TER, sobre los 100.000 € libres + los 10.000 € intocables en `Groupama`. Salida de Rock cursada |
 | `../cartera-myinvestor-propuesta/README.md` | El mapa de esa propuesta y sus pendientes |
 
 **Una sola propuesta.** La carpeta llegó a tener cinco propuestas paralelas con cinco cifras distintas
@@ -55,11 +55,11 @@ git. Un documento por rol evita las dos verdades.
   fuera de la cartera) + 90.000 € invertibles (60.000 € manuales + 30.000 € en Rock), con el inventario
   de los 18 fondos.
 - **Propuesta final:** la Opción A, en `../cartera-myinvestor-propuesta/propuesta-actual.md`.
-  ⚠️ **Sin ejecutar**: la decisión y la fecha son del titular, y no se lanza ninguna orden hasta
-  entonces.
-- **Lo que la propuesta cambia respecto a la foto:** Rock se desmonta por el puente monetario
-  (**0 € de impuestos**: es traspaso, nunca reembolso) y los 90.000 € invertibles más los 10.000 € que
-  hoy son colchón se reparten en siete fondos; el colchón se queda fuera de la cartera.
+  **Salida de Rock cursada.** El estado y las órdenes pendientes figuran en el plan de ejecución de la propuesta.
+- **Lo que la propuesta cambia respecto a la foto.** El saldo de Rock se mueve por traspaso
+  según el [plan de ejecución](../cartera-myinvestor-propuesta/propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd).
+  Los 90.000 € invertibles más 10.000 € de efectivo nuevo se reparten en siete fondos. El colchón
+  de emergencia queda reservado aparte.
 - **Pendiente antes de la primera orden:** los **gastos mensuales** (el colchón de 10.000 € nunca se
   dimensionó contra un dato real, hoy 833 €/mes asumidos) y la **comisión de suscripción en pantalla** de
   los siete destinos.

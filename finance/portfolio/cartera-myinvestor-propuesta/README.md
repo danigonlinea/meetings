@@ -26,7 +26,7 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 | Fichero | Rol | ¿Se edita? |
 | --- | --- | --- |
-| `propuesta-actual.md` | La cartera entera: mandato, 7 fondos con ISIN, bloques, geografía y sectores, coste, caída, esperanza, 13 órdenes, descartes con número y señales | Sí, cuando el titular decida algo |
+| `propuesta-actual.md` | La cartera entera: mandato, 7 fondos con ISIN, bloques, geografía y sectores, coste, caída, esperanza, plan de traspasos, descartes con número y señales | Sí, cuando el titular decida algo |
 | `README.md` | Este mapa | Sí, si cambia el rol de la carpeta |
 | `propuesta-neon-deepseek.md` | **Alternativa, no vigente:** la tesis de `cartera-ai-neon-2` reducida a **10 fondos** (48 / 37 / 15, `0,718 %` de TER, `84,25 %` de RV, `2022` en `−6,19 %`, `202.294 €` en el test neutro). Escrita por el agente `deepseek` y **sin la auditoría de cinco ejes** | No; es una alternativa congelada |
 | `propuesta-neon.md` | **Anexo:** la Opción A frente a `cartera-ai-neon-2` (la #3 del ranking, la mejor de las activas), con las métricas homogéneas, el punto de cruce en alfa y lo que ninguna de las dos resuelve | No; es un análisis fechado |
@@ -36,7 +36,7 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 - **7 fondos** (mínimo `10.000 €` por línea): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `20 %` activa en dos motores complementarios (`10 %` `GS Global Small CORE` + `10 %` `Ardtur European Focus`) y `15 %` escudo único líquido (`DWS Floating Rate Notes LC`).
 - **`81,89 %` de RV real**, **`0,362 %` de TER (`361,50 €/año`)**, `100 %` acumulación y **`0 / 7` comisiones de éxito** (más barata que Cartera Rock al `0,410 %`).
 - **`210.735 €`** en el test neutro (`6 %` RV / `3 %` resto, sin alfa) a 15 años sobre `100.000 €` sin aportaciones.
-- **15 órdenes** (`13` traspasos + `2` suscripciones) cuadradas al euro, con `0 €` de IRPF desde `../cartera-myinvestor/cartera-actual.md` (Rock entra directo a `iShares Developed World S` sin puente; `Groupama` `10.000 €` intacto).
+- **Salida de Rock por traspaso.** La solicitud hacia BlackRock ya está cursada. Una vez liquidada, el saldo pasa directamente a `iShares Developed World S`. El [plan de ejecución](propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd) recoge las órdenes de la cartera manual que pueden adelantarse mientras se liquida Rock.
 
 ## De dónde viene y con qué se compara
 
@@ -52,8 +52,8 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Pendientes
 
-- Decisión y fecha de ejecución del titular (hoy: sin ejecutar).
+- Comprobar el abono y el saldo disponible en BlackRock para cursar el traspaso directo a World.
 - Validar en pantalla el acceso ómnibus a `iShares Developed World S` (mínimo de folleto `200 M€`).
 - Gastos mensuales reales para dimensionar el colchón y comisión de suscripción en pantalla.
-- Si se ejecuta, abrir la foto real de posiciones con precio de compra: hasta entonces la foto sigue
-  siendo la del 30/10/2026.
+- Registrar los saldos y el precio de adquisición cuando se liquiden las órdenes. La última foto
+  verificada es la del 30/10/2026.

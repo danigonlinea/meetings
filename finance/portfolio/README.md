@@ -25,7 +25,7 @@ ejecutan y no entran en ninguna cifra de esta carpeta.
 | Carpeta | Qué es | Documentos |
 | --- | --- | --- |
 | `cartera-myinvestor/` | **La foto.** 100.000 € = 90.000 € invertibles (60.000 € manuales + 30.000 € de Rock) + 10.000 € de colchón, a 30/10/2026 | `cartera-actual.md` (inventario de los 18 fondos, con ISIN, TER, TIR y duración) + `README.md` de mapa |
-| `cartera-myinvestor-propuesta/` | **La propuesta final de esa cartera (actualizada 08/12/2026 sobre la Opción A).** Reparte los 100.000 € libres y deja intocables los 10.000 € de `Groupama` (`110.000 €` totales), 15 años (2026 → 2041): 7 fondos (mín. `10k`/línea), `65 %` indexado regional, `20 %` activa (`GS Small CORE` + `Ardtur`) y `15 %` escudo flotante (`DWS FRN`), **`81,89 %` RV real, `0,362 %` TER, 15 órdenes**. ⚠️ Sin ejecutar | `README.md` de mapa + `propuesta-actual.md` (la cartera entera) + `propuesta-multimotor-sin-solape.md` (alternativa de 8 fondos a estudio) + `propuesta-neon-deepseek.md` (alternativa de 10 fondos, sin auditar) |
+| `cartera-myinvestor-propuesta/` | **La propuesta final de esa cartera (actualizada 08/12/2026 sobre la Opción A).** Reparte los 100.000 € libres y deja intocables los 10.000 € de `Groupama` (`110.000 €` totales), 15 años (2026 → 2041): 7 fondos (mín. `10k`/línea), `65 %` indexado regional, `20 %` activa (`GS Small CORE` + `Ardtur`) y `15 %` escudo flotante (`DWS FRN`), **`81,89 %` RV real y `0,362 %` TER**. Salida de Rock cursada | `README.md` de mapa + `propuesta-actual.md` (la cartera entera) + `propuesta-multimotor-sin-solape.md` (alternativa de 8 fondos a estudio) + `propuesta-neon-deepseek.md` (alternativa de 10 fondos, sin auditar) |
 | `cartera-renta4/` | 34.769,20 € en cuatro fondos, cuenta de Renta 4 Banco. **La hoja operativa está en `cartera-renta4-propuesta-deepseek/` (85/15, elegida el 27/11/2026)**; las de esta carpeta son historial y alternativas no elegidas | `cartera-actual.md` (foto 02/11/2026) + `propuesta-2026-11-02.md` (historial) + `propuesta-actual.md` (21/11/2026, 50 % RV; superada) + `propuesta-80-20.md` (80/20 del 26/11; no elegida) + `propuesta-neon.md` (84/16 del 27/11; no elegida) |
 | `cartera-renta4-propuesta-deepseek/` | ✅ **Propuesta elegida y cerrada (27/11/2026) para la cuenta de Renta 4; sin órdenes lanzadas**: 85/15 en cinco fondos, núcleo MSCI World + emergentes + Robeco value + Kaizen 10 % + 8 % de pólvora seca; RV 85,35 %, **215,82 €/año (0,621 %)**, caída −11.978 € y 5,46 % neto | `README.md` de mapa + `propuesta-actual.md` (intro para no técnicos, tabla de fondos y de las 6 órdenes, resumen) + `auditoria-cero-solape.md` (frente a las versiones 81/19 y 84/16) + `verificacion-finect.md` (disponibilidad y comisiones en R4, ISIN a ISIN) |
 
@@ -62,15 +62,15 @@ las dos carteras, no entran en su look-through y no se rebalancean contra ellas.
 
 ## Estado a 26/11/2026
 
-- **MyInvestor (foto 30/10/2026; propuesta final sin ejecutar, ⚠️ pendiente de la decisión del titular):**
+- **MyInvestor (foto 30/10/2026 y solicitud de salida de Rock cursada).**
   `cartera-myinvestor/cartera-actual.md` para lo que existe y
   `cartera-myinvestor-propuesta/propuesta-actual.md` para la decisión. La foto: 100.000 € = 10.000 € de
   colchón en `Groupama` + 90.000 € invertibles (60.000 € manuales y 30.000 € en Rock), con el inventario
   de los 18 fondos. La propuesta: **7 fondos**, `79,58 %` de RV real, **`0,250 %` de TER** (`8.432 €` de
   drag en 15A), `212.632 €` en el test neutro y `+61,54 %` acumulado real 2022–2026, con 13 órdenes
   cuadradas al euro y traspasos libres de IRPF desde la foto; los 10.000 € de `Groupama` quedan
-  **intocables**. Rock se desmonta por el puente monetario (0 € de impuestos; reembolsar costaría
-  ≈2.590 €). Frente a las otras cinco propuestas del ranking: `#1` en coste, desconcentración y
+  **intocables**. La salida de Rock figura en el
+  [plan de ejecución vigente](cartera-myinvestor-propuesta/propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd). Frente a las otras cinco propuestas del ranking: `#1` en coste, desconcentración y
   acumulado —auditoría en
   [`../laboratorio-carteras/cartera-ai-definitiva-final/auditoria-ranking.md`](../laboratorio-carteras/cartera-ai-definitiva-final/auditoria-ranking.md).
   Pendientes: decidir y fechar la ejecución, gastos mensuales reales para dimensionar el colchón, la
