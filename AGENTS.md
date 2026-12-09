@@ -18,6 +18,7 @@ cartera viva, añade `finance/portfolio/README.md` como cuarto paso; si es un di
 | "¿Y las otras 25 propuestas / por qué se descartó esta?" | `finance/laboratorio-carteras/` | Su `README.md` → carpeta del diseño → `auditoria-ranking.md` si es del contenedor final |
 | Un fondo, ETF o acción que tiene o le han recomendado | `finance/portfolio/` | Su ficha en el `cartera-actual.md` de la carpeta que lo tenga, luego los `summary.md` que lo nombran |
 | Macro, tipos, inflación, renta fija, mercados | `finance/videos/la-pizarra-de-andres/` | `summary.md` más reciente del tema |
+| Aprender a evaluar fondos o identificar oportunidades de inversión | `finance/reports/guia-aprendizaje-inversor.md` | Lista para comparar fondos y casos prácticos enlazados a sus vídeos |
 | Gestoras, entrevistas, "qué dice MyInvestor" | `finance/videos/myinvestor-webinars/` | `catalogo.md` → carpeta del webinar → `summary.md` |
 | Visión consolidada o discrepancias entre vídeos | `finance/reports/` | `informe-canal-*`, `informe-semanal-*` y `sintesis-inversor-*` |
 | Agentes de IA, LLMs, Claude | `ai/dev-docs-explained/` | `summary.md` del vídeo |

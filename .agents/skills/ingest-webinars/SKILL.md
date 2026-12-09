@@ -102,33 +102,13 @@ Aplica la skill `.agents/skills/ingest-meeting/SKILL.md` a cada carpeta nueva.
 - La skill `ingest-meeting` define las secciones de `summary.md`. No repitas esa lista aquí.
 - En el frontmatter, `category: finance` y `source` con la URL del post de MyInvestor.
 
-Añade 2 secciones más a cada `summary.md`, después de `## Citas textuales` y antes de las advertencias sobre la transcripción.
-
-### `## Conclusiones para el inversor`
-
-- De 3 a 8 viñetas.
-- Cada viñeta es una conclusión que afecta a una cartera.
-- Cada viñeta nombra al hablante que la sostiene.
-
-### `## Tips para el inversor`
-
-| Tip | Por qué | Acción |
-| --- | --- | --- |
-| Un consejo del hablante. | La razón que da el hablante y el minuto. | Un paso concreto y comprobable. |
-
-Aplica estas reglas a las dos secciones.
-
-- No escribas nunca un tip como consejo propio del agente.
-- Marca cada inferencia con la palabra `inferida`.
-- No inventes nunca una cifra que la transcripción no contenga.
-
 ### Interés comercial: obligatorio en esta fuente
 
 MyInvestor comercializa los fondos de las gestoras que entrevista, y el invitado trabaja
 para la gestora del fondo que presenta. Aplica las dos reglas siguientes sin excepción.
 
 - Añade `(lo comercializa)` a cada vehículo que el invitado gestione o que MyInvestor distribuya.
-- Añade una viñeta al principio de `## Conclusiones para el inversor` con el interés comercial del hablante (gestora, plataforma o ambas).
+- Añade una viñeta al principio de `## Qué aprende un inversor` con el interés comercial del hablante (gestora, plataforma o ambas).
 
 ## Paso 5 bis: Audita el resumen antes de darlo por bueno
 

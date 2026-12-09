@@ -15,9 +15,18 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - **Canal:** La Pizarra de Andrés
 - **Transcripción:** `invest-la-pizarra-comprar-acciones-entender-esto.txt`
 - **Duración:** 11 min 04 s declarados (664 s); la transcripción cubre 665 s (356 segmentos, 12 chunks, 2.530 palabras)
-- **Temas:** inversión en acciones individuales frente a fondos, evaluación de decisiones por proceso y no por resultado, gestión de caídas tras noticias negativas, despido del CEO en Grifols, decreto 852 en China y su impacto en NagaCorp, margen de seguridad y criterio para mantener o salir en pérdidas
+- **Temas:** inversión en acciones individuales frente a fondos, evaluación de decisiones por proceso y no por resultado, gestión de caídas tras noticias negativas, despido del CEO en Grifols, posibles restricciones a las apuestas en el extranjero y su impacto en NagaCorp, margen de seguridad y criterio para mantener o salir en pérdidas
 
 > **Nota sobre la transcripción.** `transcript.json` trae `has_speaker_labels: false` y `speaker_count: 0`: hay una sola voz (Andrés) y ninguna etiqueta de hablante. Las marcas de tiempo se conservan en los `segments` del JSON. El vídeo no incluye capítulos (`chapters` ausente), así que la estructura sigue el orden de la exposición. La transcripción automática presenta errores de reconocimiento en nombres propios («Witzen» por Wizz Air, «Oros» por Horos) y algunas muletillas o cortes; todos se documentan en la última sección.
+
+## Qué aprende un inversor
+
+- **Una mala semana dice poco sobre la calidad de una decisión.** Andrés juzga una compra por lo que sabía y por cómo lo analizó en aquel momento. Ante una noticia, vuelve a preguntarse si la empresa sigue teniendo el mismo potencial y qué riesgo asume. Si la razón para mantenerla deja de convencerle, contempla salir incluso en pérdidas (00:54–01:25, 05:20–06:11, 08:57–10:34).
+- **Pregunta qué cambia en el negocio.** El consejo de Grifols despide al consejero delegado. Andrés mantiene su posición porque cree que los beneficios y el dinero que genera la empresa pueden seguir creciendo, aunque reconoce la incertidumbre del relevo. Consulta a gestores que también tienen la acción. Sus opiniones explican por qué mantiene la posición y dejan abierta la pregunta de si el plan y los resultados acabarán cumpliéndose *(pregunta inferida)* (02:40–06:11).
+- **El descuento depende de lo que siga valiendo el negocio.** Andrés cree que NagaCorp cotiza muy por debajo de lo que estima que vale. Ese descuento es su margen de seguridad. Prueba qué pasaría si el beneficio bajase un 30 %, un supuesto para examinar el riesgo, y mantiene su posición sin ampliarla. Se plantearía vender si las restricciones a los viajes de clientes se endurecieran. La explicación normativa procede de sus bots de IA y el vídeo deja pendiente verificar el texto oficial (06:15–08:27).
+- **El tamaño de la posición limita el impacto en la cartera.** Andrés dice que había puesto aproximadamente un 2–2,5 % en cada empresa. Al principio explica por qué cree que comprar acciones individuales compensa a pocas personas y pone como excepción a quien, con criterio, ahorra e invierte bastante más porque le interesa hacerlo (00:15–00:54, 01:51–02:28).
+
+[Guía de aprendizaje y ejercicios](../../../reports/guia-aprendizaje-inversor.md)
 
 ## Resumen ejecutivo
 
@@ -25,10 +34,10 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - Reitera que la mayoría de inversores no debería comprar acciones individuales porque probablemente no batirán a fondos indexados o de gestión activa de primer nivel, salvo que hacerlo les motive a ahorrar e invertir mucho más (por ejemplo, 1.000 € al mes en lugar de 500 €) (00:15-00:54).
 - Defiende que una decisión se evalúa por la calidad del análisis en el momento de tomarla y no por el resultado inmediato a corto plazo (00:58-01:25).
 - Distingue dos tipos de caídas: cuando una acción baja sin noticia (cita Wizz Air en −6 %, transcrita «Witzen») no hace nada; cuando hay hechos nuevos, toca reanalizar la tesis (02:18-02:32).
-- Tanto **Grifols** como **NagaCorp** —donde lleva posiciones pequeñas de 4.000-5.000 € cada una, un 2-2,5 % sobre una cartera de unos 200.000 €— han caído un 10-12 % en una semana por noticias negativas (01:56-02:38).
-- En **Grifols**, el consejo ha despedido por unanimidad al CEO y parte de la caída se vincula también al dividendo futuro; apoyándose en el comentario de Gabriel Castro (Sigma Internacional), la presencia de múltiples fondos españoles y unos múltiplos en InvestingPro de PER 12 y EV/EBITDA 10 (ADR a 7,30), Andrés concluye que el negocio no cambia de la noche a la mañana y mantiene la posición (02:40-06:11).
-- En **NagaCorp**, la caída (≈−21 % en el último mes; −10 % a −11 % desde su compra) responde a un «decreto 852» en China que prohíbe a residentes chinos apostar en el extranjero, permite declarar destinos de alto riesgo, suspender viajes y restringir pagos y webs (06:15-07:05).
-- Aunque reconoce tener más dudas en NagaCorp, Andrés decide mantenerse sin comprar más ni vender en pánico por su margen de seguridad extremo (1,75 HKD frente a modelos en 3 y analistas en 4; PER 3 y EV/EBITDA 1,7): incluso con una caída del 30 % en beneficios, seguiría muy barata (06:21-07:52, 08:06-08:27).
+- Tanto **Grifols** como **NagaCorp** —donde calcula que lleva 4.000-5.000 € en cada empresa, un 2-2,5 % de una cartera de unos 200.000 €— han caído un 10-12 % en una semana por noticias negativas (01:56-02:38).
+- En **Grifols**, el consejo ha despedido por unanimidad al consejero delegado y parte de la caída se vincula también al dividendo futuro; apoyándose en el comentario de Gabriel Castro (Sigma Internacional), la presencia de múltiples fondos españoles y las cifras de precio y beneficios que consulta en InvestingPro, Andrés concluye que el negocio no cambia de la noche a la mañana y mantiene la posición (02:40-06:11).
+- En **NagaCorp**, Andrés atribuye la caída (≈−21 % en el último mes y −10 % a −11 % desde su compra) a restricciones que sus bots de IA atribuyen a un «decreto 852». La entrevista no aporta el texto oficial (06:15-07:05).
+- Aunque reconoce tener más dudas en NagaCorp, Andrés decide mantenerse sin comprar más ni vender en pánico por el gran descuento que ve frente a lo que estima que vale el negocio (1,75 dólares de Hong Kong en bolsa frente a 3 en los modelos y 4 según los analistas que cita): incluso con una caída del 30 % en beneficios, seguiría muy barata (06:21-07:52, 08:06-08:27).
 - Configura un aviso en su IA por si China declara formalmente Camboya como destino peligroso, escenario en el que sí se plantearía vender (07:53-08:05).
 - Concluye que invertir en acciones implica asumir imprevistos, reevaluar en frío con la información nueva (gestores, noticias, IA) y, si la tesis se rompe, salir en pérdidas para rotar a otra oportunidad mejor; por ahora se queda en ambas (08:57-10:34).
 
@@ -55,11 +64,11 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - Revisa los múltiplos en InvestingPro (promocionando su código `pizarra`, `(lo comercializa)`): muestra la cotización de la acción americana (`GRFS`) en 7,30 (corrige desde 7,70), por debajo del consenso de analistas y del promedio de modelos financieros, con beneficios crecientes, PER de 12 y EV/EBITDA de 10 (04:37-05:06).
 - Concluye que el cambio de CEO no convierte automáticamente en mala a la empresa y decide mantener su posición del 2 %; añade que quien pierda la convicción debería asumir la pérdida y rotar a otra acción con mejor relación riesgo-beneficio (05:15-06:11).
 
-### NagaCorp: decreto 852 en China y margen de seguridad
+### NagaCorp: posible restricción de viajes y margen de seguridad
 
 - Presenta NagaCorp como «la empresa más barata que he visto yo nunca»: en Hong Kong cotiza a 1,75 (HKD) frente a modelos en 3 y analistas en 4, con PER de 3, EV/EBITDA de 1,7, caja y retornos estables (06:15-06:35).
 - Señala que la acción ha caído alrededor de un 21 % en el último mes y él acumula un −10 % a −11 % (o −12 % al principio del vídeo) desde su compra (02:13-02:16, 06:38-06:44).
-- Relata que le costó localizar la causa hasta que sus bots / ChatGPT identificaron un «decreto 852» chino que prohíbe a residentes chinos apostar en el extranjero, permite declarar destinos de alto riesgo, suspender viajes hacia ellos y endurece el control sobre pagos y webs, golpeando a los casinos y en especial al de Camboya (06:45-07:05).
+- Relata que le costó localizar la causa hasta que sus bots / ChatGPT identificaron un «decreto 852» chino que prohíbe a residentes chinos apostar en el extranjero, permite declarar destinos de alto riesgo, suspender viajes hacia ellos y endurece el control sobre pagos y webs, según la explicación de sus bots. Andrés lo interpreta como un golpe a los casinos, en especial al de Camboya (06:45-07:05).
 - Simula con la IA un escenario adverso en el que los beneficios caen un 30 % el próximo año (obteniendo el 70 % del retorno esperado): incluso ajustando al alza el PER forward y el EV/EBITDA forward, la valoración seguiría siendo muy barata gracias al margen de seguridad de entrada (07:10-07:52, 08:06-08:27).
 - Fija un disparador de revisión: ha dejado una alerta en la IA por si las autoridades declaran Camboya como destino peligroso y dificultan aún más el acceso de jugadores chinos, en cuyo caso sí valoraría salir (07:53-08:05).
 - Añade una opinión personal basada en haber visitado Camboya varias veces: cree que buena parte de los jugadores chinos que acuden allí no operan con dinero del todo legal, por lo que las nuevas barreras no cambiarían radicalmente el flujo del casino (08:28-08:55).
@@ -80,8 +89,8 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 | PER 12 / EV/EBITDA 10 | Múltiplos de Grifols mostrados en InvestingPro (05:02-05:04) |
 | 1,75 / modelos en 3 / analistas en 4 | Cotización de NagaCorp en Hong Kong (HKD) y referencias de valoración mostradas en InvestingPro (06:24-06:28) |
 | PER 3 / EV/EBITDA 1,7 | Múltiplos de NagaCorp en Hong Kong citados por Andrés (06:29-06:32) |
-| −21 % en el último mes | Caída mensual de NagaCorp antes de revisar la noticia del decreto chino (06:41-06:42) |
-| Decreto 852 | Norma china citada por sus bots/IA que prohíbe a residentes chinos apostar en el extranjero y permite declarar destinos de alto riesgo (06:50-07:03) |
+| −21 % en el último mes | Caída mensual de NagaCorp que muestra Andrés (06:41-06:42) |
+| «Decreto 852» | Referencia que le atribuyen sus bots de IA a una medida sobre apuestas en el extranjero y destinos de alto riesgo. Texto oficial pendiente de comprobar (06:50-07:03) |
 | −30 % de beneficios (70 % del retorno esperado) | Escenario de estrés planteado por Andrés a la IA para probar si NagaCorp seguiría barata el año próximo (07:35-07:39) |
 
 ## Ideas y tesis
@@ -90,14 +99,14 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - **Andrés:** La calidad de una decisión de inversión se juzga por el análisis previo con la información disponible, nunca por el resultado a corto plazo (01:02-01:15).
 - **Andrés:** Las caídas sin noticias no requieren acción, pero las caídas con hechos nuevos obligan a reevaluar la tesis con la información actualizada y decidir si mantener o asumir pérdidas y rotar a otra empresa (02:18-02:32, 05:25-06:05, 09:00-09:27).
 - **Andrés:** En Grifols, el despido unánime del CEO introduce incertidumbre temporal pero no invalida el negocio ni sus múltiplos (PER 12, EV/EBITDA 10), respaldados por el análisis de Gabriel Castro y la presencia de numerosos fondos españoles en el accionariado (03:19-05:22).
-- **Andrés:** En NagaCorp, el margen de seguridad de entrada (PER 3, EV/EBITDA 1,7, caja) permite absorber incluso una caída hipotética del 30 % en beneficios, aunque el decreto 852 chino exige vigilar si Camboya llega a ser declarada destino de alto riesgo (06:21-08:27).
+- **Andrés:** En NagaCorp, estima que el descuento al que compró podría absorber una caída hipotética del 30 % en beneficios. Vigilaría si las autoridades designan Camboya como destino de alto riesgo (06:21-08:27).
 - **Andrés:** Cuando una tesis deja de ser suficientemente buena, lo racional es asumir la pérdida sin apego y buscar recuperación en otra compañía con mejor relación riesgo-beneficio o *momentum* (05:50-06:04, 09:15-09:27).
 
 ## Preguntas abiertas y temas pendientes
 
 - No se verifica en el vídeo qué fondo concreto es «Alfil» (citado con un 9 % en Grifols) ni si «Gesco» corresponde a Gescooperativo o a Gesconsult (04:09-04:21).
 - No se detalla quién sustituye al consejero delegado despedido en Grifols ni la cuantía o calendario exacto del dividendo mencionado como parte de la caída (02:49-03:12).
-- Queda abierto el alcance real del «decreto 852» chino sobre el negocio de NagaCorp y si las autoridades chinas llegarán a incluir a Camboya en la lista de destinos de alto riesgo, condición que Andrés fija como posible disparador de venta (06:50-07:05, 07:53-08:05).
+- Queda pendiente comprobar el texto y su alcance para NagaCorp, y si las autoridades chinas llegarán a designar Camboya como destino de alto riesgo, condición que Andrés fija como posible disparador de venta (06:50-07:05, 07:53-08:05).
 - No se comenta la evolución individual del resto de acciones compradas en el vídeo anterior (Amper, OHLA, Nextil ni la última compra fuera de cámara), más allá de señalar que otras lo están haciendo bien hasta la última semana (09:28-09:34, 10:50-10:56).
 
 ## Citas textuales
@@ -107,7 +116,7 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - "Si algo se te cae y no hay explicaciones, por ejemplo, Witzen está menos seis, pues no hay problema, ya subirá, ¿no? Eh pero cuando hay explicaciones pues toca reconsiderar ahora con la nueva información si te quedas o te vas, ¿no?" — criterio para distinguir ruido de cambio fundamental (02:20-02:32).
 - "Aunque el nombramiento de un nuevo consejero delegado introduce cierta incertidumbre, no cambia mi visión de negocio. Hemos llegado a un punto de inflexión, el EBITDA y el flujo de caja libre deberían crecer significativamente en los próximos años impulsado por los sólidos fundamentos." — cita de Gabriel Castro leída en pantalla por Andrés sobre Grifols (03:34-03:43).
 - "Nagacorp es la empresa más barata que he visto yo nunca, ¿vale? Cotiza a 1,75 con modelos en tres, analistas en cuatro. Eh, esto es una barbaridad: un PER de tres, un EV EBITDA de 1,7." — valoración de NagaCorp en Hong Kong (06:21-06:32).
-- "De momento no voy a comprar más, tampoco me voy a salir, eh; pero no voy a entrar en pánico de vender con menos 10" — decisión de Andrés sobre NagaCorp tras el decreto chino (07:22-07:27).
+- "De momento no voy a comprar más, tampoco me voy a salir, eh; pero no voy a entrar en pánico de vender con menos 10" — decisión de Andrés sobre NagaCorp tras la noticia sobre posibles restricciones (07:22-07:27).
 - "No sé qué va a hacer el futuro, pero las decisiones las tomo hoy. Las decisiones: cojo la nueva información, cojo la información del nuevo consejero, cojo la información de del nuevo decreto, lo lo analizo, le pregunto algo a la IA, así creo que que tengo algo que preguntar, me leo lo que pueda decir, en este caso, gestores de primer nivel, etcétera, etcétera, y vuelvo a tomar la mejor decisión que esté en mi mano." — resumen del método de reevaluación ante malas noticias (08:57-09:15).
 
 ## Fondos y acciones mencionados
@@ -129,7 +138,7 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 | Empresa | Ticker | Cifra que da el hablante | Contexto de la mención | Postura | Minuto |
 | --- | --- | --- | --- | --- | --- |
 | Grifols | `GRF.MC` / `GRFS` | Posición de 4.000-5.000 € (2-2,5 % de cartera ≈200.000 €); caída −10 % a −12 % en una semana; ADR americana a 7,30 (corrige desde 7,70); PER 12; EV/EBITDA 10; «Alfil» lleva 9 % | Despido unánime del CEO y caída vinculada también al dividendo futuro; mantiene posición apoyado en tesis de Gabriel Castro, múltiplos y presencia de fondos españoles | en cartera | 01:58 |
-| NagaCorp | `3918.HK` | Posición de 4.000-5.000 € (2-2,5 %); caída −10 % a −12 % en una semana (−21 % en el mes); cotiza a 1,75 HKD, modelos en 3, analistas en 4; PER 3; EV/EBITDA 1,7; estrés de −30 % en beneficios | Casino en Camboya golpeado por el «decreto 852» chino contra apuestas en el extranjero; no compra más ni vende por margen de seguridad, con alerta si declaran Camboya destino peligroso | en cartera | 01:58 |
+| NagaCorp | `3918.HK` | Posición de 4.000-5.000 € (2-2,5 %); caída −10 % a −12 % en una semana (−21 % en el mes); cotiza a 1,75 HKD, modelos en 3, analistas en 4; PER 3; EV/EBITDA 1,7; estrés de −30 % en beneficios | Andrés vincula la caída a posibles restricciones a las apuestas en el extranjero. Mantiene por el descuento que estima y vigila si Camboya recibe una designación de alto riesgo | en cartera | 01:58 |
 | Wizz Air | `WIZZ.L` | Caída de −6 % | Citada de paso (transcrita «Witzen») como ejemplo de caída sin noticia fundamental que no requiere revisión | en cartera | 02:24 |
 
 Fuentes consultadas para verificación de tickers:
@@ -146,7 +155,7 @@ Fuentes consultadas para verificación de tickers:
 - **Abante** — gestora citada por tener fondos con Grifols en cartera (04:19).
 - **Gesconsult** — gestora citada en el listado de fondos españoles con Grifols (04:21).
 - **Horos** (transcrito «Oros») — gestora citada al final del vídeo por llevar también NagaCorp en cartera junto a Gabriel Castro (10:09).
-- **ChatGPT** — herramienta de IA (junto a «mis bots») usada por Andrés para localizar el decreto 852 chino, simular caídas de beneficios del 30 % y configurar alertas sobre Camboya (06:46, 07:12, 07:53).
+- **ChatGPT** — herramienta de IA (junto a «mis bots») usada por Andrés para identificar una posible explicación normativa pendiente de comprobar, simular caídas de beneficios del 30 % y configurar alertas sobre Camboya (06:46, 07:12, 07:53).
 
 ### Lo que el vídeo descarta y por qué
 

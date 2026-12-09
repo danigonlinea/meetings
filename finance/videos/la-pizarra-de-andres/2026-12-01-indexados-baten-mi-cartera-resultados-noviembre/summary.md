@@ -19,17 +19,26 @@ source: "https://www.youtube.com/watch?v=KZ3dtoKf2Zc"
 
 > **Nota sobre la transcripción.** `transcript.json` declara `has_speaker_labels: false` y `speaker_count: 0`: hay una sola voz y la atribución a Andrés es directa, no inferida. Las marcas de tiempo se conservan en los `segments` (en segundos desde el inicio, convertidas aquí a `mm:ss`). El vídeo no incluye capítulos (`chapters` ausente), por lo que el esquema sigue el orden de la grabación. La transcripción automática presenta varios errores de reconocimiento en nombres propios, siglas e importes; se documentan en la última sección.
 
+## Qué aprende un inversor
+
+- **Ganar dinero y batir a la referencia son cosas distintas.** Andrés explica que puedes ganar dinero y quedar por detrás del mercado, o perder dinero y caer menos. Usa el MSCI World, una cesta de acciones de mercados desarrollados, como referencia aunque su cartera tiene otros activos. Esa comparación describe la diferencia de resultados. Para valorar el trabajo del gestor también importa qué riesgo tomó (00:00–00:55, 09:00–09:27).
+- **Compara varios periodos y mira el papel de la moneda.** Según sus cifras, en noviembre la cartera cayó un 2,01 % y el índice un 1,68 %. En lo que iba de año el índice iba por delante, mientras que desde el comienzo de la prueba iba por delante la cartera. Andrés atribuye parte del resultado reciente a la fortaleza del dólar. Para un inversor en euros, el cambio de moneda puede amortiguar o agravar lo que ocurre con las acciones. Andrés dice que el año anterior observó el efecto contrario (05:14–07:33, 08:42–09:27, 10:50–11:16).
+- **Distingue el objetivo de cada cartera antes de copiar una posición.** La cartera que enseña en el canal se formó para mostrar productos y estrategias. Andrés la distingue de la que usa con clientes y de su cartera personal de acciones, que acepta más riesgo. Pide que cada uno valore su plazo, cuánto dinero tiene y qué sabe evaluar. Considera útil una base indexada para mucha gente y reserva las acciones individuales para quien pueda y quiera asumir mayor riesgo (00:55–04:11, 09:45–10:38).
+- **Una pequeña ventaja puede cambiar de signo al mes siguiente.** En su hoja de cálculo compara la Cartera Meta con una combinación de MSCI World y acciones de países emergentes. Ambas se han ido adelantando y han obtenido resultados parecidos. Un resultado muy próximo invita a preguntar qué cambia en costes, composición y trabajo necesario para mantener cada opción *(pregunta inferida)* (04:18–05:06).
+
+[Guía de aprendizaje y ejercicios](../../../reports/guia-aprendizaje-inversor.md)
+
 ## Resumen ejecutivo
 
 - Andrés revisa los resultados de noviembre de la cartera del canal en MyInvestor, que cierra en **172.619 €** sin aportaciones nuevas y cae un **2,01 %** (**-3.545 €**) respecto a los ~176.000 € del mes anterior (05:27–05:44).
-- Con noviembre, la cartera encadena **tres meses seguidos negativos**, algo que Andrés califica de «totalmente normal en la gestión», con un máximo *drawdown* desde su mejor momento de **13.900 €** (05:42–05:53, 07:24–07:33).
+- Con noviembre, la cartera encadena **tres meses seguidos negativos**, algo que Andrés califica de «totalmente normal en la gestión», con una caída de **13.900 €** desde su punto más alto (05:42–05:53, 07:24–07:33).
 - El **MSCI World** cayó un **1,68 %** en el mes; Andrés señala que la apreciación del dólar de un **5 % o 6 %** amortiguó la caída de los indexados en euros, mientras que su cartera, invertida principalmente en euros, no se benefició de ese efecto divisa (06:17–07:09).
-- En lo que va de año (YTD), su cartera sube un **5,25 %** (pasando de **144,23** a cierre de año a **151,79** en base 100), por detrás del **15 %** que atribuye al índice en el mismo periodo (08:42–09:06).
-- Desde el inicio de la prueba, mantiene un **+51 %** (151,79 sobre 100) frente al **+22,6 %** del MSCI World, lo que supone una ventaja acumulada de **29,15 puntos porcentuales** (07:07–07:22).
+- En lo que va de año, su cartera sube un **5,25 %** (pasando de **144,23** a cierre de año a **151,79** en base 100), por detrás del **15 %** que atribuye al índice en el mismo periodo (08:42–09:06).
+- Desde el inicio de la prueba, mantiene un **+51 %** (151,79 sobre 100) frente al **+22,6 %** del MSCI World, y cita una ventaja de **29,15 %**, que no coincide exactamente con la diferencia entre las cifras redondeadas (07:07–07:22).
 - En la comparativa indexada del Excel, **MSCI World + emergentes** vuelve a situarse ligeramente por delante de la **Cartera Meta** de MyInvestor, pero ambas («7.500 y pico» €) superan los **7.493 €** del escenario del **9 % anualizado** (04:30–05:06).
 - Antes de mostrar los datos, separa tres carteras distintas: la del canal (divulgativa y «un popurrí de cosas»), las carteras de altos patrimonios que diseña profesionalmente y una cartera personal de unos **200.000 €** en acciones que no enseña en YouTube (01:00–03:45).
 - Atribuye el mal mes principalmente a las **cuatro acciones** en cartera, aunque destaca que **Amper** (defensa) y **OHL** (construcción) rebotaron el día de la grabación tras las elecciones y suavizaron el resultado (04:18, 05:57, 08:01–08:22).
-- Sobre los fondos, comenta que China «no levanta cabeza», emergentes sufrió una «corrección brutal» (amortiguada por su precio de entrada), **Horos** sigue cerca del precio de compra, **MyInvestor Value** «lo sigue haciendo muy bien» y la renta fija y mixtos se defienden bien (07:39–08:03).
+- Sobre los fondos, comenta que China «no levanta cabeza», emergentes sufrió una «corrección brutal» (amortiguada por su precio de entrada), **Horos** sigue cerca del precio de compra, **MyInvestor Value** «lo sigue haciendo muy bien» y los fondos de deuda y los mixtos se defienden bien (07:39–08:03).
 - Reitera que nadie debería copiarle totalmente: recomienda una base indexada para casi todo el mundo, fondos adicionales solo para quien sepa lo que hace y acciones individuales solo para perfiles con alto apetito de riesgo (09:45–10:38).
 
 ## Temas tratados
@@ -63,7 +72,7 @@ source: "https://www.youtube.com/watch?v=KZ3dtoKf2Zc"
 - Registra una caída mensual del **-2,01 %**, equivalente a **-3.545 €**, y un máximo *drawdown* desde máximos de **13.900 €** (05:35–05:53).
 - El **MSCI World** cae un **1,68 %** en noviembre; Andrés explica que la apreciación del dólar del **5 % o 6 %** redujo la caída de los indexados en euros (06:17–07:09).
 - Al estar invertido principalmente en activos en euros, su cartera no se benefició de la subida del dólar, aunque añade que «no es una excusa» (06:38–07:05).
-- En base 100 desde inicio, su cartera está en **151,79** (**+51 %**) frente al **+22,6 %** del MSCI World, manteniendo una ventaja de **29,15 puntos porcentuales** (07:07–07:22, 08:48).
+- En base 100 desde inicio, su cartera está en **151,79** (**+51 %**) frente al **+22,6 %** del MSCI World, con una ventaja del **29,15 %** según la cifra que cita Andrés (07:07–07:22, 08:48).
 - Confirma que encadena **tres meses seguidos en negativo** (septiembre, octubre y noviembre) y que su ventaja sobre el índice se ha reducido (07:20–07:33).
 - En el año (YTD), la cartera suma un **+5,25 %** (de **144,23** al cierre del año anterior a **151,79**), frente a un **15 %** del índice; recuerda que el año pasado ocurrió lo contrario y que entonces la debilidad del dólar penalizó a los indexados (08:42–09:15, 10:55–11:16).
 
@@ -95,7 +104,7 @@ source: "https://www.youtube.com/watch?v=KZ3dtoKf2Zc"
 | 5 % o 6 % | Apreciación del dólar que, según Andrés, amortiguó la caída de los indexados en euros (06:51–06:55) |
 | +51 % (151,79 en base 100) | Rentabilidad acumulada de la cartera del canal desde inicio (07:11, 08:48) |
 | +22,6 % | Rentabilidad acumulada del MSCI World desde el inicio de la prueba (07:14–07:18) |
-| +29,15 % | Ventaja acumulada de la cartera del canal sobre el MSCI World desde inicio (07:18–07:22) |
+| +29,15 % | Ventaja acumulada citada por Andrés. La diferencia entre los rendimientos redondeados que menciona no da exactamente esa cifra (07:18–07:22) |
 | 3 meses seguidos | Racha actual de meses negativos de la cartera del canal (07:26–07:33) |
 | +5,25 % | Rentabilidad YTD de la cartera del canal, de 144,23 al cierre del año anterior a 151,79 (08:45–08:59) |
 | 15 % frente a 5 % | Comparativa aproximada de rentabilidad YTD entre el índice (15 %) y su cartera (5 %) (09:03–09:08) |

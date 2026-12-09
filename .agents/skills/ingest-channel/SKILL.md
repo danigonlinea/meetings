@@ -96,35 +96,9 @@ Aplica estas reglas.
 
 ## Paso 5: Escribe el resumen de cada vídeo
 
-Aplica la skill `ingest-meeting` en `.agents/skills/ingest-meeting/SKILL.md` para cada carpeta.
-
-- La skill `ingest-meeting` define la lista de secciones de `summary.md` y el nombre del archivo. No repitas esa lista aquí.
-
-Añade 2 secciones a cada `summary.md`. Pon las dos secciones después de `## Citas textuales` y antes de la sección de advertencias sobre la transcripción.
-
-### `## Conclusiones para el inversor`
-
-- Una lista de viñetas de 3 a 8 elementos.
-- Cada elemento es una conclusión del vídeo que afecta a una cartera.
-- Cada elemento nombra al hablante cuando la transcripción da etiquetas de hablante.
-
-### `## Tips para el inversor`
-
-Una tabla Markdown con estas columnas.
-
-| Tip | Por qué | Acción |
-| --- | --- | --- |
-| Un consejo del hablante. | La razón que da el hablante. | Un paso concreto y comprobable. |
-
-Aplica estas reglas a la sección `## Tips para el inversor`.
-
-- Escribe el minuto del vídeo en la celda `Por qué` cuando hay una hora de `segments` disponible.
-- Atribuye cada tip a su hablante.
-- No escribas nunca un tip como consejo propio del agente.
-- Marca cada inferencia con la palabra `inferida`.
-- No inventes nunca una cifra que la transcripción no contiene.
-
-La sección `## Fondos y acciones mencionados` del resumen sigue el formato enriquecido de `ingest-meeting` (`Paso 3 bis`): qué se nombra, con qué cifra y con qué postura. No la reduzcas a una lista de nombres, porque el informe del canal se construye sobre esas tablas.
+Aplica `ingest-meeting` a cada carpeta. Esa skill define el resumen, la sección
+`## Qué aprende un inversor` y la actualización de la guía de aprendizaje. En una tanda,
+incorpora los casos nuevos a la guía después de verificar los resúmenes.
 
 ## Paso 5 bis: Audita los resúmenes antes del informe
 
@@ -132,7 +106,7 @@ Contrasta cada `summary.md` con su transcripción antes de escribir el informe. 
 
 Busca en este orden.
 
-1. **Conclusiones invertidas.** Es el error más caro: comprobar cada viñeta de `## Conclusiones para el inversor` contra la frase del hablante.
+1. **Conclusiones invertidas.** Es el error más caro: comprobar cada lección de `## Qué aprende un inversor` contra la frase del hablante.
 2. **Cifras inventadas dentro de un tip.** Ningún número puede estar en un tip si no está en la transcripción.
 3. **Unidades y magnitudes.** Comparar puntos básicos con porcentajes, `trillion` con billón, segundos con minutos.
 4. **Hedges eliminados.** «Me lo invento», «si no me equivoco» y «no sé» forman parte del dato.
@@ -177,9 +151,7 @@ propio va en otro documento y no se duplica aquí.
 - `synthesis` (`sintesis-inversor-<YYYY-MM-DD>.md`, misma carpeta `reports/`): juicio propio sobre
   un periodo — foto en una página, qué no dar por bueno, plan de acción y señales a vigilar. Se
   escribe cuando el usuario lo pide o cuando hay dos o más tandas que comparar, no en cada ingesta.
-- Conclusiones para el inversor y tips priorizados **no** van en el informe: son juicio y viven en
-  la síntesis. En su lugar, el informe cierra la sección de metadatos con una línea que apunta a la
-  síntesis cuando exista, y añade `related:` en el frontmatter.
+- El informe recoge los hechos de la tanda. Si existe una síntesis, enlázala desde los metadatos y añade `related:` en el frontmatter.
 
 Aplica estas reglas al escribir el informe.
 
@@ -202,7 +174,7 @@ Da al usuario una lista numerada de 8 a 12 puntos clave en el chat.
 
 ## Guardarraíles
 
-- Escribe solo dentro de las carpetas de reunión nuevas y del archivo de informe nuevo.
+- Limita los cambios a las reuniones nuevas, su informe y los casos nuevos de la guía de aprendizaje.
 - No toques ninguna otra carpeta de reunión.
 - No escribas nunca `transcript.json`.
 - No inventes nunca una fecha, un hablante, una cifra ni una fuente.

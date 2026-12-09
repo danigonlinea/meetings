@@ -1,9 +1,13 @@
 ---
 name: ingest-meeting
-description: Usar cuando el usuario pegue una transcripción de reunión en el chat, cuando el usuario pase una URL de YouTube, o cuando una carpeta de reunión tenga un transcript.json sin summary.md. La skill escribe el resumen detallado, documenta los errores de reconocimiento de la transcripción y compara la reunión nueva con las anteriores.
+description: Resume vídeos de YouTube y reuniones a partir de sus transcripciones y revisa resúmenes existentes. En finanzas, explica en lenguaje sencillo qué puede aprender un inversor y usa la guía del repositorio cuando el usuario pida practicar con los vídeos resumidos.
 ---
 
 # Ingesta de una reunión
+
+Si el usuario quiere practicar con vídeos ya resumidos, ve directamente al
+[modo de práctica](#modo-de-práctica). Usa los pasos de ingesta cuando haya que escribir
+o revisar un resumen.
 
 ## Metadatos
 
@@ -101,7 +105,14 @@ Lee el archivo con `python3 -c` o con la herramienta `read`.
 
 No escribas en el resumen ningún número que no aparezca en `transcript.json` o en el texto de la transcripción.
 
-**Criterio de finalización:** el agente puede nombrar la fecha, el canal, la duración, el número de hablantes y el número de capítulos sin abrir ningún otro archivo.
+Antes de redactar, recorre la transcripción de principio a fin, por capítulos o grupos de
+`chunks`. Para cada tramo, anota temas, argumentos, ejemplos que enseñan algo, cifras que
+sustentan una tesis, riesgos, condiciones que cambiarían la conclusión y dudas que queden
+abiertas. Usa los capítulos y la descripción para orientarte. La transcripción sustenta el resumen,
+incluidas las aclaraciones del cierre. Omite saludos, repeticiones y promociones de rutina.
+
+**Criterio de finalización:** cada tramo aporta sus puntos relevantes al borrador de trabajo
+o se ha revisado y contiene solo material prescindible.
 
 ## Paso 3 bis: Busca fondos y acciones mencionados
 
@@ -207,13 +218,14 @@ Escribe `summary.md` con estas secciones, en este orden.
    - La nota dice que no hay etiquetas de hablante cuando hay una sola voz.
    - La nota dice que las marcas de tiempo se conservan.
    - La nota dice que hay errores de reconocimiento.
-3. `## Resumen ejecutivo`, con 8 o 12 viñetas. Cada viñeta contiene una sola idea.
-4. `## Temas tratados`, con un encabezado `###` por tema. Cada tema contiene 3 o 10 viñetas.
-5. `## Cifras y datos citados`, una tabla Markdown de dos columnas. La primera columna se llama `Dato`. La segunda columna se llama `Contexto`.
-6. `## Ideas y tesis`, una viñeta por tesis. Pon al hablante en negrita al principio de cada viñeta.
-7. `## Preguntas abiertas y temas pendientes`, una viñeta por pregunta sin resolver.
-8. `## Citas textuales`, cada cita entre comillas dobles. Pon una raya larga detrás de la cita. Escribe el contexto después de la raya larga.
-9. `## Fondos y acciones mencionados` (opcional, solo si el transcript menciona fondos o acciones). Usa el formato enriquecido de `Paso 3 bis`: qué se nombra, con qué cifras y con qué postura. Una tabla de nombres no basta.
+3. Solo en finanzas, `## Qué aprende un inversor`, según las instrucciones de abajo.
+4. `## Resumen ejecutivo`, con una idea por viñeta. Prioriza las conclusiones y su contexto.
+5. `## Temas tratados`, con un encabezado `###` por tema. Ajusta la extensión a lo que aporte el vídeo.
+6. `## Cifras y datos citados`, una tabla Markdown de dos columnas. La primera columna se llama `Dato`. La segunda columna se llama `Contexto`.
+7. `## Ideas y tesis`, una viñeta por tesis. Pon al hablante en negrita al principio de cada viñeta.
+8. `## Preguntas abiertas y temas pendientes`, una viñeta por pregunta sin resolver.
+9. `## Citas textuales`, cada cita entre comillas dobles. Pon una raya larga detrás de la cita. Escribe el contexto después de la raya larga.
+10. `## Fondos y acciones mencionados` (opcional, solo si el transcript menciona fondos o acciones). Usa el formato enriquecido del Paso 3 bis.
 
 Aplica estas reglas al escribir el resumen.
 
@@ -223,9 +235,30 @@ Aplica estas reglas al escribir el resumen.
 - Marca cada inferencia sobre el hablante con la palabra `inferida`.
 - No inventes nunca una cifra que el transcript no contiene.
 - Saca cada número del resumen del transcript.
-- El agente usa `source.description` del vídeo para los temas. Esa descripción suele traer la agenda y la lista de valores.
 
 **Criterio de finalización:** comprueba que cada sección de la lista anterior existe en el archivo.
+
+### Qué aprende un inversor
+
+Escribe esta sección para alguien que está aprendiendo a invertir. Ordena las lecciones
+por lo que ayudan a entender, comparar o vigilar. Da a cada una un título breve y explica
+qué sostiene el hablante, por qué importa, qué ejemplo lo ilustra y cuándo podría fallar.
+Incluye el minuto o tramo junto a la idea y señala cualquier interés comercial pertinente.
+Si el vídeo abre una pregunta útil para otro caso, formúlala y marca `inferida` cuando
+la deduzcas tú. Atribuye los consejos al ponente y aplica las reglas de atribución de abajo.
+Cuando el ponente cite a una IA o una fuente indirecta para afirmar algo decisivo, explica
+de dónde sale el dato y qué falta comprobar.
+
+Usa palabras corrientes y explica los términos imprescindibles la primera vez, también
+en el resumen ejecutivo. Por ejemplo, «margen de seguridad» es el descuento entre el precio
+y lo que el inversor estima que vale el negocio. Si cambia esa estimación, cambia el margen.
+Conserva las cifras que ayuden a entender el ejemplo y deja el detalle consultable en su tabla.
+Presenta los resultados pasados como resultados del periodo citado y las previsiones como
+opiniones sujetas a sus supuestos. Indica qué podría cambiar una tesis cuando el ponente lo explica.
+
+En `## Temas tratados` desarrolla los razonamientos, excepciones y ejemplos relevantes
+que no caben en la primera lectura. Si el usuario pide mejorar un resumen ya publicado,
+vuelve a su transcripción y conserva la información útil, las citas y los matices que sigan respaldados.
 
 ## Paso 4: Documenta los errores de reconocimiento
 
@@ -246,6 +279,8 @@ Aplica estas reglas a esta sección.
 Al final de la ejecución, da al usuario una lista numerada de 8 o 12 puntos clave.
 
 - Escribe la lista en el chat.
+- En finanzas, destaca qué cambia en la forma de evaluar una inversión y enlaza la guía
+  si hay un caso que permita practicar esa enseñanza.
 - No escribas la lista en un archivo.
 - Dile al usuario qué archivos creaste.
 - Dile al usuario si el texto pegado y el archivo guardado tienen alguna diferencia.
@@ -254,12 +289,41 @@ Al final de la ejecución, da al usuario una lista numerada de 8 o 12 puntos cla
 
 Lee el archivo `summary.md` después de escribirlo. El agente que escribe puede meter palabras corruptas dentro de una palabra.
 
+- Contrasta los tramos del borrador de trabajo con el resumen terminado. Recupera los argumentos,
+  ejemplos, cifras decisivas, excepciones o dudas relevantes que hayan quedado fuera.
+- Vuelve al minuto de cada lección para comprobar su sentido, la atribución y las condiciones.
+  Cuando un tramo de los subtítulos deje una duda importante, indícala en el resumen.
 - Busca palabras que mezclen español e inglés dentro de la misma palabra. Usa `grep -n -E '[a-zñáéíóú]+(recently|developer|Opinions|Escape|imagin es|irmado)[a-zñáéíóú]*' summary.md`.
 - Busca números pegados a palabras, por ejemplo `Esadeveloperuntería`.
 - Busca una puntuación sin espacio, por ejemplo `garantizado.Japón`.
 - Corrige cada caso. Cambia solo la palabra rota.
 
-**Criterio de finalización:** el comando devuelve 0 líneas, y el agente informa del resultado.
+**Criterio de finalización:** el lector puede explicar las ideas principales con sus propias
+palabras y encontrar su respaldo en el vídeo. Cada tramo relevante queda cubierto y la
+comprobación de palabras corruptas devuelve 0 líneas.
+
+## Paso 7. Actualiza la guía de aprendizaje en finanzas
+
+Después de verificar el resumen, consulta
+[la guía de aprendizaje](../../../finance/reports/guia-aprendizaje-inversor.md).
+Añade un caso al final de «Casos de los vídeos» cuando la fuente aporte una lección
+reutilizable, un ejemplo distinto que ayude a practicar o una condición que matice un
+criterio anterior. Si la enseñanza ya está cubierta y el vídeo solo la repite, basta
+con incluirla en su resumen.
+
+Cada caso indica qué puede aprender el lector, incluye un ejercicio con respuesta
+razonada y enlaza al resumen y al minuto de la fuente. Enlaza la lección anterior
+si el caso la amplía. Marca las deducciones como `inferida` y distingue la opinión
+del ponente de los criterios publicados por el regulador. Mantén las compras, ventas
+y decisiones sobre carteras fuera de la guía.
+
+### Modo de práctica
+
+Abre la guía y el resumen relacionado. Plantea un caso cada vez y espera la respuesta
+del usuario antes de dar la solución. Al corregir, explica en palabras corrientes
+qué razonamiento aplicó bien, qué dato le faltó comprobar y por qué cambia la conclusión.
+Enlaza la fuente y el minuto. Si quiere continuar, usa otro ejemplo que le obligue
+a aplicar el mismo criterio. Esta práctica usa los archivos existentes en solo lectura.
 
 ## Nombres y atribuciones
 
@@ -304,7 +368,9 @@ Lee los otros archivos `summary.md` antes de escribir el resumen nuevo.
 
 - El enlace con las reuniones anteriores ayuda al agente.
 - El agente puede marcar dónde discrepan dos hablantes.
-- Escribe solo dentro de la carpeta nueva.
+- En una ingesta, escribe dentro de la carpeta nueva. Si el usuario pide mejorar un resumen
+  existente, limita la revisión al `summary.md` solicitado y conserva sus transcripciones.
+- En finanzas, puedes añadir casos nuevos a la guía de aprendizaje según el Paso 7.
 - No toques ninguna otra carpeta de reunión.
 - El agente nunca borra `transcript.json`. Ese archivo es la fuente de la verdad para el resumen.
 - El agente nunca corrige el JSON. Si el JSON tiene un error, el agente lo dice al usuario y deja el archivo intacto.
