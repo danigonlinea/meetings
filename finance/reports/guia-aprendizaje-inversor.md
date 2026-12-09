@@ -1,17 +1,18 @@
 ---
-title: "Guía de aprendizaje del inversor: cómo evaluar fondos y oportunidades"
+title: "Guía de aprendizaje del inversor: cómo evaluar fondos y valorar empresas"
 date: 2026-12-09
 type: reference
 category: finance
-tags: [aprendizaje, fondos, riesgo, costes, oportunidades]
+tags: [aprendizaje, fondos, acciones, valoración, oportunidades]
 status: final
 ---
 
-# Cómo evaluar un fondo y reconocer una oportunidad
+# Cómo evaluar un fondo y valorar una empresa
 
-Empieza por la lista de comprobación, aplícala a dos fondos parecidos y prueba a resolver
-los casos antes de abrir las respuestas. Después de cada vídeo, intenta explicar qué
-aprendiste de memoria y apunta qué dato te haría cambiar de opinión.
+Si quieres invertir directamente en empresas, empieza por [la revisión mensual y el caso de Grifols](#cómo-buscar-empresas-cada-mes).
+Si quieres comparar fondos, usa la lista de comprobación de abajo. Resuelve los casos
+antes de abrir las respuestas. Intenta explicar qué aprendiste de memoria y apunta qué
+dato te haría cambiar de opinión.
 
 ## Antes de comparar fondos
 
@@ -50,6 +51,60 @@ aplicación inferida de los casos de abajo.
 2. **¿Qué podría estar viendo el mercado?** Escribe la mejor explicación de por qué el precio ha caído o por qué el resultado reciente podría ser difícil de mantener.
 3. **¿Qué pasa si el escenario favorable no llega?** Describe un escenario normal y otro desfavorable. Distingue los datos comprobados de los supuestos y di dónde comprobarías lo que falta.
 4. **¿Qué te haría cambiar de opinión?** Elige un hecho que puedas observar. Una cifra de rentabilidad o un precio bajo ayudan a iniciar el análisis. La decisión depende de las razones que siguen en pie y de las alternativas.
+
+## Cómo buscar empresas cada mes
+
+Cada revisión mensual sirve para encontrar ideas que merecen estudio. La valoración de
+una empresa que quieres mantener varios años depende del dinero que pueda generar por
+acción y de lo que pagas por ella. Una noticia próxima puede atraer la atención del
+mercado. La fecha en que el precio reaccionará sigue siendo incierta. [Introducción a la valoración, Aswath Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm)
+
+| Paso | Qué escribir en la ficha |
+| --- | --- |
+| Encontrar ideas | Empieza por sectores cuyo negocio puedas explicar. Revisa los últimos resultados y comunicados. Busca mejoras verificables que el precio quizá todavía no refleje, como caja que crece de forma repetible, deuda que baja o clientes que vuelven. Guarda el símbolo, la clase de acción, la bolsa, el precio y su fecha. |
+| Entender qué sostendría el negocio | Explica quién paga, por qué vuelve y qué puede impedir que se vaya a un competidor. Lee las cuentas, los riesgos y los comentarios de la dirección. Mira varios ejercicios, incluido alguno difícil. Comprueba cuánto efectivo queda tras las inversiones, cómo se financia la empresa y si emite acciones que reducen la parte de cada accionista. |
+| Estimar cuánto vale por acción | Usa escenarios desfavorable, central y favorable. Para un negocio maduro con beneficios relativamente estables, un primer cálculo es multiplicar el beneficio anual sostenible por acción por lo que pagarías por cada euro de ese beneficio. Justifica esa cifra con el historial, los competidores, el crecimiento y la deuda. Un año excepcional puede hacer que una acción parezca barata. En empresas cíclicas, revisa un ciclo completo. Si las ganancias dicen poco sobre el efectivo futuro, estudia ese efectivo antes de usar el resultado. |
+| Contrastar el precio y lo que se espera | Compara el precio con el rango y calcula cuánto margen queda si te equivocas. Un objetivo de analistas es una estimación. Averigua qué beneficio, caja o reducción de deuda necesita y qué parte de esa mejora parece ya incluida en la cotización. |
+| Marcar el próximo dato | Anota qué hecho podría dar más confianza al mercado, cuándo podría conocerse y qué dato rompería tu tesis. Evalúa también si el negocio seguiría interesándote durante años si la reacción de la acción se retrasara. Vuelve a revisar la ficha cuando haya resultados o un comunicado que cambie algo importante. |
+
+[SEC, cómo leer las cuentas anuales y trimestrales de una cotizada estadounidense](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read)
+
+En cada revisión vuelve primero a tus ideas anteriores. Anota qué cambió en el negocio,
+qué cambió solo en el precio y qué pronóstico tuyo se cumplió o falló. Conserva la cifra
+que esperabas antes de ver el dato. Así puedes comprobar si vas mejorando el análisis.
+
+| Fecha, empresa y cierre | Valor por acción en tres escenarios | Próximo dato y fecha | Qué debilitaría la tesis | Qué cambió desde la última revisión |
+| --- | --- | --- | --- | --- |
+| | Desfavorable · Central · Favorable | | | |
+
+### Caso de diciembre de 2026. Grifols, clase A
+
+- **Precio y expectativas.** La acción de clase A (GRF, BME) cerró el 8 de diciembre a **9,594 €**. El 9 de diciembre, la ficha de Cinco Días mostraba un objetivo medio de **14,50 €** y una estimación de **1,09 € de beneficio por acción para 2027** (redondeada). El objetivo recoge expectativas de analistas. La prueba consiste en ver si esas expectativas encajan con el negocio y el precio, aunque la acción tarde en reaccionar. [Cierre en BME publicado por MarketScreener](https://es.marketscreener.com/cotizacion/accion/GRIFOLS-S-A-25530828/) · [Histórico del 8 de diciembre](https://stockanalysis.com/quote/bme/GRF/history/) · [Consenso publicado por Cinco Días](https://cincodias.elpais.com/mercados/empresas/grifols/)
+- **Qué apoya la idea.** Por los primeros nueve meses de 2026, Grifols declaró **298 millones de euros** de caja libre antes de adquisiciones y dividendos, 110 millones más que un año antes. Su ratio de deuda neta respecto al resultado operativo que utiliza la compañía pasó de **4,20 a 3,98 veces**. Son avances para investigar si se mantienen al cerrar el ejercicio. [Resultados publicados por Grifols](https://www.grifols.com/en/view-news/-/news/grifols-aumenta-sus-ingresos-un-8-4-hasta-los-2040-millones-de-euros-y-eleva-su-beneficio-neto-un-28-hasta-los-162-millones-en-el-3t-2026)
+- **Qué vigilar.** El comunicado del 1 de diciembre indica que el contrato del consejero delegado acaba el **31 de marzo de 2027** y que no se renovará. La empresa reiteró sus previsiones de 2026. El nombramiento del sucesor y los próximos resultados pueden aclarar la continuidad del plan. La tesis perdería respaldo si el beneficio crece pero genera poco efectivo o si se frena la reducción de deuda *(criterio inferido)*. [Comunicado de Grifols a la CNMV](https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=43895)
+
+**Ponte a prueba.** Si el beneficio anual acaba cerca de la estimación de **1,09 € por
+acción**, ¿cuánto vale en tu ejercicio si pagas **10 veces** ese beneficio? ¿Y si
+prefieres pagar **8 veces** por el riesgo que ves? Los dos múltiplos son supuestos de
+práctica. Justifica cuál te parece razonable o indica qué dato necesitas para elegir.
+
+<details>
+<summary>Ver respuesta</summary>
+
+A 10 veces sale **10,90 €**. A 8 veces sale **8,72 €**. El cierre de **9,594 €**
+queda entre ambas cifras, incluso con el mismo beneficio estimado. Para justificar el
+objetivo de 14,50 € con ese beneficio habría que pagar unas **13,3 veces**, o esperar
+un beneficio mayor si se conserva un múltiplo más bajo. Antes de concluir que hay
+descuento, queda por justificar cuánto podría ganar de forma sostenible y por qué
+merece el precio que le asignas a cada euro de beneficio. Si la caja y la deuda
+empeoran, revisa ambas premisas.
+
+Para practicar el **margen de seguridad**, aplica el descuento que le pedirías a tu
+valor central. Si en este ejercicio quisieras un 20 % de margen sobre 10,90 €,
+el precio máximo sería **8,72 €**. Ese 20 % es un supuesto del ejercicio. Si cambias
+tu cálculo del valor, también cambia el precio máximo.
+
+</details>
 
 ## Casos de los vídeos
 

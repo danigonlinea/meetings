@@ -15,14 +15,14 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - **Canal:** La Pizarra de Andrés
 - **Transcripción:** `invest-la-pizarra-comprar-acciones-entender-esto.txt`
 - **Duración:** 11 min 04 s declarados (664 s); la transcripción cubre 665 s (356 segmentos, 12 chunks, 2.530 palabras)
-- **Temas:** inversión en acciones individuales frente a fondos, evaluación de decisiones por proceso y no por resultado, gestión de caídas tras noticias negativas, despido del CEO en Grifols, posibles restricciones a las apuestas en el extranjero y su impacto en NagaCorp, margen de seguridad y criterio para mantener o salir en pérdidas
+- **Temas:** inversión en acciones individuales frente a fondos, evaluación de decisiones por proceso y no por resultado, gestión de caídas tras noticias negativas, relevo del consejero delegado en Grifols, posibles restricciones a las apuestas en el extranjero y su impacto en NagaCorp, margen de seguridad y criterio para mantener o salir en pérdidas
 
 > **Nota sobre la transcripción.** `transcript.json` trae `has_speaker_labels: false` y `speaker_count: 0`: hay una sola voz (Andrés) y ninguna etiqueta de hablante. Las marcas de tiempo se conservan en los `segments` del JSON. El vídeo no incluye capítulos (`chapters` ausente), así que la estructura sigue el orden de la exposición. La transcripción automática presenta errores de reconocimiento en nombres propios («Witzen» por Wizz Air, «Oros» por Horos) y algunas muletillas o cortes; todos se documentan en la última sección.
 
 ## Qué aprende un inversor
 
 - **Una mala semana dice poco sobre la calidad de una decisión.** Andrés juzga una compra por lo que sabía y por cómo lo analizó en aquel momento. Ante una noticia, vuelve a preguntarse si la empresa sigue teniendo el mismo potencial y qué riesgo asume. Si la razón para mantenerla deja de convencerle, contempla salir incluso en pérdidas (00:54–01:25, 05:20–06:11, 08:57–10:34).
-- **Pregunta qué cambia en el negocio.** El consejo de Grifols despide al consejero delegado. Andrés mantiene su posición porque cree que los beneficios y el dinero que genera la empresa pueden seguir creciendo, aunque reconoce la incertidumbre del relevo. Consulta a gestores que también tienen la acción. Sus opiniones explican por qué mantiene la posición y dejan abierta la pregunta de si el plan y los resultados acabarán cumpliéndose *(pregunta inferida)* (02:40–06:11).
+- **Pregunta qué cambia en el negocio.** Andrés describe como un despido la salida anunciada del consejero delegado de Grifols. El comunicado oficial aclara que se acordó no renovar el contrato al vencer. Andrés mantiene su posición porque cree que los beneficios y el dinero que genera la empresa pueden seguir creciendo, aunque reconoce la incertidumbre del relevo. Consulta a gestores que también tienen la acción. Sus opiniones explican por qué mantiene la posición y dejan abierta la pregunta de si el plan y los resultados acabarán cumpliéndose *(pregunta inferida)* (02:40–06:11).
 - **El descuento depende de lo que siga valiendo el negocio.** Andrés cree que NagaCorp cotiza muy por debajo de lo que estima que vale. Ese descuento es su margen de seguridad. Prueba qué pasaría si el beneficio bajase un 30 %, un supuesto para examinar el riesgo, y mantiene su posición sin ampliarla. Se plantearía vender si las restricciones a los viajes de clientes se endurecieran. La explicación normativa procede de sus bots de IA y el vídeo deja pendiente verificar el texto oficial (06:15–08:27).
 - **El tamaño de la posición limita el impacto en la cartera.** Andrés dice que había puesto aproximadamente un 2–2,5 % en cada empresa. Al principio explica por qué cree que comprar acciones individuales compensa a pocas personas y pone como excepción a quien, con criterio, ahorra e invierte bastante más porque le interesa hacerlo (00:15–00:54, 01:51–02:28).
 
@@ -35,7 +35,7 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - Defiende que una decisión se evalúa por la calidad del análisis en el momento de tomarla y no por el resultado inmediato a corto plazo (00:58-01:25).
 - Distingue dos tipos de caídas: cuando una acción baja sin noticia (cita Wizz Air en −6 %, transcrita «Witzen») no hace nada; cuando hay hechos nuevos, toca reanalizar la tesis (02:18-02:32).
 - Tanto **Grifols** como **NagaCorp** —donde calcula que lleva 4.000-5.000 € en cada empresa, un 2-2,5 % de una cartera de unos 200.000 €— han caído un 10-12 % en una semana por noticias negativas (01:56-02:38).
-- En **Grifols**, el consejo ha despedido por unanimidad al consejero delegado y parte de la caída se vincula también al dividendo futuro; apoyándose en el comentario de Gabriel Castro (Sigma Internacional), la presencia de múltiples fondos españoles y las cifras de precio y beneficios que consulta en InvestingPro, Andrés concluye que el negocio no cambia de la noche a la mañana y mantiene la posición (02:40-06:11).
+- En **Grifols**, Andrés vincula la caída al relevo anunciado del consejero delegado y, en parte, al dividendo futuro; apoyándose en el comentario de Gabriel Castro (Sigma Internacional), la presencia de múltiples fondos españoles y las cifras de precio y beneficios que consulta en InvestingPro, Andrés concluye que el negocio no cambia de la noche a la mañana y mantiene la posición (02:40-06:11).
 - En **NagaCorp**, Andrés atribuye la caída (≈−21 % en el último mes y −10 % a −11 % desde su compra) a restricciones que sus bots de IA atribuyen a un «decreto 852». La entrevista no aporta el texto oficial (06:15-07:05).
 - Aunque reconoce tener más dudas en NagaCorp, Andrés decide mantenerse sin comprar más ni vender en pánico por el gran descuento que ve frente a lo que estima que vale el negocio (1,75 dólares de Hong Kong en bolsa frente a 3 en los modelos y 4 según los analistas que cita): incluso con una caída del 30 % en beneficios, seguiría muy barata (06:21-07:52, 08:06-08:27).
 - Configura un aviso en su IA por si China declara formalmente Camboya como destino peligroso, escenario en el que sí se plantearía vender (07:53-08:05).
@@ -56,9 +56,9 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - Establece una regla operativa clara: si una acción cae sin explicación fundamental (pone como ejemplo Wizz Air en −6 %), no le preocupa; si la caída del 10-12 % en una semana viene acompañada de noticias materiales, obliga a reevaluar si quedarse o salir (02:13-02:38).
 - Aclara que no ha querido centrarse en las empresas del vídeo anterior que están subiendo bien porque el aprendizaje relevante está en gestionar el escenario adverso con la cabeza fría (09:28-09:44, 10:50-10:56).
 
-### Grifols: despido unánime del CEO y respaldo institucional
+### Grifols: relevo del consejero delegado y posiciones de otros gestores
 
-- Explica que el consejo de Grifols ha despedido por unanimidad al consejero delegado y que el mercado ha castigado la incertidumbre resultante, sumada a una parte de caída atribuida al dividendo que pagarán en el futuro, acumulando un −10 % a −12 % (02:49-03:17).
+- Andrés interpreta como un despido el acuerdo unánime del consejo para relevar al consejero delegado y que el mercado ha castigado la incertidumbre resultante, sumada a una parte de caída atribuida al dividendo que pagarán en el futuro, acumulando un −10 % a −12 % (02:49-03:17).
 - Lee la valoración de Gabriel Castro (Sigma Internacional): aunque el cambio de CEO introduce incertidumbre a corto plazo, no cambia su tesis de negocio porque la compañía habría llegado a un punto de inflexión con fuerte crecimiento esperado de EBITDA y flujo de caja libre por sólidos fundamentos (03:19-03:44).
 - Consulta en «Financial Hub» los fondos españoles que llevan Grifols en cartera para respaldar la calidad de la decisión inicial: menciona «Alfil» (con un 9 %), Sigma (Gabriel Castro), Metavalor, «Gesco», varios fondos de Bestinver, Okavango, fondos de Abante y Gesconsult (03:48-04:23).
 - Revisa los múltiplos en InvestingPro (promocionando su código `pizarra`, `(lo comercializa)`): muestra la cotización de la acción americana (`GRFS`) en 7,30 (corrige desde 7,70), por debajo del consenso de analistas y del promedio de modelos financieros, con beneficios crecientes, PER de 12 y EV/EBITDA de 10 (04:37-05:06).
@@ -98,14 +98,14 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - **Andrés:** Para la mayoría de personas es mejor invertir en fondos indexados o de gestión activa de primer nivel que en acciones individuales; el *stock picking* solo compensa si además te impulsa a ahorrar e invertir mucho más dinero cada mes (00:15-00:54).
 - **Andrés:** La calidad de una decisión de inversión se juzga por el análisis previo con la información disponible, nunca por el resultado a corto plazo (01:02-01:15).
 - **Andrés:** Las caídas sin noticias no requieren acción, pero las caídas con hechos nuevos obligan a reevaluar la tesis con la información actualizada y decidir si mantener o asumir pérdidas y rotar a otra empresa (02:18-02:32, 05:25-06:05, 09:00-09:27).
-- **Andrés:** En Grifols, el despido unánime del CEO introduce incertidumbre temporal pero no invalida el negocio ni sus múltiplos (PER 12, EV/EBITDA 10), respaldados por el análisis de Gabriel Castro y la presencia de numerosos fondos españoles en el accionariado (03:19-05:22).
+- **Andrés:** En Grifols, el relevo anunciado del consejero delegado introduce incertidumbre pero no invalida el negocio ni sus múltiplos (PER 12, EV/EBITDA 10), respaldados por el análisis de Gabriel Castro y la presencia de numerosos fondos españoles en el accionariado (03:19-05:22).
 - **Andrés:** En NagaCorp, estima que el descuento al que compró podría absorber una caída hipotética del 30 % en beneficios. Vigilaría si las autoridades designan Camboya como destino de alto riesgo (06:21-08:27).
 - **Andrés:** Cuando una tesis deja de ser suficientemente buena, lo racional es asumir la pérdida sin apego y buscar recuperación en otra compañía con mejor relación riesgo-beneficio o *momentum* (05:50-06:04, 09:15-09:27).
 
 ## Preguntas abiertas y temas pendientes
 
 - No se verifica en el vídeo qué fondo concreto es «Alfil» (citado con un 9 % en Grifols) ni si «Gesco» corresponde a Gescooperativo o a Gesconsult (04:09-04:21).
-- No se detalla quién sustituye al consejero delegado despedido en Grifols ni la cuantía o calendario exacto del dividendo mencionado como parte de la caída (02:49-03:12).
+- No se detalla quién sustituye al consejero delegado de Grifols ni la cuantía o calendario exacto del dividendo mencionado como parte de la caída (02:49-03:12).
 - Queda pendiente comprobar el texto y su alcance para NagaCorp, y si las autoridades chinas llegarán a designar Camboya como destino de alto riesgo, condición que Andrés fija como posible disparador de venta (06:50-07:05, 07:53-08:05).
 - No se comenta la evolución individual del resto de acciones compradas en el vídeo anterior (Amper, OHLA, Nextil ni la última compra fuera de cámara), más allá de señalar que otras lo están haciendo bien hasta la última semana (09:28-09:34, 10:50-10:56).
 
@@ -164,6 +164,10 @@ Fuentes consultadas para verificación de tickers:
 - **Ampliar posición en NagaCorp en este momento** — descartado de momento («de momento no voy a comprar más») pese a su valoración, a la espera de ver cómo evoluciona el riesgo regulatorio chino (07:22).
 
 ## Advertencias sobre la transcripción
+
+### Contraste con el comunicado de Grifols
+
+- Andrés habla de un despido (02:49–03:17). El comunicado de Grifols indica que el consejo y José Ignacio Abia acordaron no renovar su contrato, que vence el 31 de marzo de 2027, y que seguirá en el cargo hasta entonces. La sociedad reiteró sus previsiones de 2026. [Comunicado de Grifols a la CNMV](https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=43895)
 
 ### Nombres propios
 
