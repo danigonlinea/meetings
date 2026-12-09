@@ -174,7 +174,7 @@ Da al usuario una lista numerada de 8 a 12 puntos clave en el chat.
 
 ## Guardarraíles
 
-- Limita los cambios a las reuniones nuevas, su informe y los casos nuevos de la guía de aprendizaje.
+- Limita los cambios a las reuniones nuevas, su informe, el seguimiento de vídeos y los casos nuevos de la guía de aprendizaje.
 - No toques ninguna otra carpeta de reunión.
 - No escribas nunca `transcript.json`.
 - No inventes nunca una fecha, un hablante, una cifra ni una fuente.

@@ -19,6 +19,7 @@ cartera viva, añade `finance/portfolio/README.md` como cuarto paso; si es un di
 | Un fondo, ETF o acción que tiene o le han recomendado | `finance/portfolio/` | Su ficha en el `cartera-actual.md` de la carpeta que lo tenga, luego los `summary.md` que lo nombran |
 | Macro, tipos, inflación, renta fija, mercados | `finance/videos/la-pizarra-de-andres/` | `summary.md` más reciente del tema |
 | Aprender a evaluar fondos o identificar oportunidades de inversión | `finance/reports/guia-aprendizaje-inversor.md` | Lista para comparar fondos y casos prácticos enlazados a sus vídeos |
+| Analizar una cotizada y decidir si la comprarías al precio actual | `.agents/skills/analiza-empresa/SKILL.md` | Guía de aprendizaje → cuentas y precio fechado → veredicto razonado |
 | Gestoras, entrevistas, "qué dice MyInvestor" | `finance/videos/myinvestor-webinars/` | `catalogo.md` → carpeta del webinar → `summary.md` |
 | Visión consolidada o discrepancias entre vídeos | `finance/reports/` | `informe-canal-*`, `informe-semanal-*` y `sintesis-inversor-*` |
 | Agentes de IA, LLMs, Claude | `ai/dev-docs-explained/` | `summary.md` del vídeo |
@@ -65,6 +66,7 @@ Nombres de carpeta, frontmatter YAML y comandos: `README.md`.
   en dos fuentes) y devuelve la tabla con nivel A/B dentro de `propuesta-acciones.md`.
 - `cartera-andres` — actualiza, consulta y analiza la cartera personal de Andrés
   (`finance/laboratorio-carteras/cartera-de-andres/`) al ingerir un vídeo de resultados mensuales.
+- `analiza-empresa` — aplica la guía del inversor a una cotizada y documenta un veredicto al precio comprobado.
 
 Las skills de ingesta guardan las reuniones en `finance/videos/<fuente>/YYYY-MM-DD-<slug>/`
 o `ai/<fuente>/YYYY-MM-DD-<slug>/` y usan `ingest-meeting` para resumirlas.

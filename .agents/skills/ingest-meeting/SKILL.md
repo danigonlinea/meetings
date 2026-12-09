@@ -306,6 +306,10 @@ comprobación de palabras corruptas devuelve 0 líneas.
 
 Después de verificar el resumen, consulta
 [la guía de aprendizaje](../../../finance/reports/guia-aprendizaje-inversor.md).
+Añade una fila por resumen nuevo al
+[seguimiento de vídeos](../../../finance/reports/seguimiento-videos-analisis-empresas.md)
+con su aporte a la guía o el motivo por el que queda como contexto. Usa la ruta
+del resumen para evitar duplicados.
 Añade un caso al final de «Casos de los vídeos» cuando la fuente aporte una lección
 reutilizable, un ejemplo distinto que ayude a practicar o una condición que matice un
 criterio anterior. Si la enseñanza ya está cubierta y el vídeo solo la repite, basta
@@ -370,7 +374,7 @@ Lee los otros archivos `summary.md` antes de escribir el resumen nuevo.
 - El agente puede marcar dónde discrepan dos hablantes.
 - En una ingesta, escribe dentro de la carpeta nueva. Si el usuario pide mejorar un resumen
   existente, limita la revisión al `summary.md` solicitado y conserva sus transcripciones.
-- En finanzas, puedes añadir casos nuevos a la guía de aprendizaje según el Paso 7.
+- En finanzas, actualiza el seguimiento de vídeos y añade casos nuevos a la guía según el Paso 7.
 - No toques ninguna otra carpeta de reunión.
 - El agente nunca borra `transcript.json`. Ese archivo es la fuente de la verdad para el resumen.
 - El agente nunca corrige el JSON. Si el JSON tiene un error, el agente lo dice al usuario y deja el archivo intacto.

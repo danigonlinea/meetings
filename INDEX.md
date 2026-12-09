@@ -5,7 +5,9 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
+| `finance/reports/seguimiento-videos-analisis-empresas.md` | reference | finance | 2026-12-09 | Seguimiento de vídeos para la guía de análisis de empresas | [aprendizaje, acciones, fuentes, seguimiento] |
 | `finance/reports/guia-aprendizaje-inversor.md` | reference | finance | 2026-12-09 | Guía de aprendizaje del inversor: cómo evaluar fondos y valorar empresas | [aprendizaje, fondos, acciones, valoración, oportunidades] |
+| `finance/reports/analisis-empresa-brookfield-bn-2026-12-09.md` | reference | finance | 2026-12-09 | Brookfield Corporation Ltd. (BN): análisis de empresa y veredicto de compra | [brookfield, acciones, valoración, aprendizaje, caso-practico] |
 | `finance/portfolio/cartera-myinvestor-propuesta/propuesta-regional-value-75-25.md` | portfolio-proposal | finance | 2026-12-08 | MyInvestor — propuesta 75/25 con índices regionales y value europeo | [cartera, myinvestor, propuesta, 75-25, value, indexados, renta-fija, solape] |
 | `finance/portfolio/cartera-myinvestor-propuesta/propuesta-multimotor-sin-solape.md` | portfolio-proposal | finance | 2026-12-08 | MyInvestor — propuesta 76/24 multi-motor sin solape (indexados, value, activa, mixto, cat bonds y RF flotante) | [cartera, myinvestor, propuesta, 76-24, sin-solape, indexados, value, gestion-activa, mixtos, cat-bonds, renta-fija] |
 | `finance/portfolio/cartera-myinvestor-propuesta/propuesta-five-stars.md` | portfolio-proposal | finance | 2026-12-08 | Cartera Top 5 Estrellas — 80/20 en 6 fondos 5 ★ de MyInvestor (100.000 € libres + 10.000 € en Groupama, 15 años): 55 % indexado, 25 % activa y 20 % escudo (0,587 % TER) | [cartera, propuesta, cinco-estrellas, myinvestor, 100k, 110k, 15-anos, 80-20, 6-fondos, indexado, value, asia, renta-fija, comparativa, cero-exito] |
@@ -185,6 +187,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 179
+**Total de artefactos indexados:** 181
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.

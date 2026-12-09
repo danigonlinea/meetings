@@ -65,6 +65,10 @@ Aplica `ingest-meeting` para el frontmatter y las convenciones, con estas difere
 
 ## Paso 4: Cierra
 
+Añade una fila por resumen nuevo al
+[seguimiento de vídeos](../../../finance/reports/seguimiento-videos-analisis-empresas.md).
+Si la charla es técnica, registra que queda como contexto y conserva el resumen en su categoría.
+
 ```bash
 python3 tools/aie_talks.py catalogo      # la charla pasa a "ingerida"
 python3 tools/build_index.py
