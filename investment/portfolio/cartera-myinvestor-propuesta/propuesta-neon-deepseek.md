@@ -6,8 +6,6 @@ category: finance
 tags: [cartera, propuesta, variante, myinvestor, 100k, 110k, 40-anos, 15-anos, 10-fondos, indexado-pieza, value, small-caps, infraestructura, japon-cubierto, materias-primas, cartera-ai-neon-2]
 status: propuesta
 related:
-  - investment/portfolio/cartera-myinvestor-propuesta/propuesta-actual.md
-  - investment/portfolio/cartera-myinvestor-propuesta/propuesta-neon.md
   - investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-neon-2/100k.md
   - investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-neon-2/README.md
   - investment/portfolio/cartera-myinvestor-propuesta/propuesta-actual.md

@@ -34,9 +34,9 @@ cambian de banda, el 22/11/2026 se añade `cartera-ai-neon/` (**32,73 % de index
 
 ## Lo que se queda fuera y por qué
 
-- **`investment/portfolio/cartera-myinvestor/`** tiene dos documentos en el rango (`propuesta-pieza.md`, 38,3 % y
-  `propuesta-actual.md`, 34,0 %), pero **no se mueve**: es la carpeta de la cartera viva de MyInvestor y sus
-  documentos son los que se ejecutan. Para estudiarlas, se leen en su sitio.
+- En la criba original quedaron fuera dos propuestas de MyInvestor de la época. Una era
+  [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md) (38,3 % de indexado). Para consultar la foto y la decisión vigentes,
+  abre el [mapa de la cuenta](../../portfolio/cartera-myinvestor/README.md).
 - **Las otras nueve carteras de las dos familias de cinco** — C1, C2, C3 y C5 de
   `cartera-ai-fondos-2000-lista-deepseek` y las cinco de `cartera-ai-fondos-2000-lista-glm` — se retiraron el
   22/11/2026: sus porcentajes de indexado son 0 %, 17 %, 53 %, 55 %, 55 %, 60 % y 100 %, así que ninguna entraba

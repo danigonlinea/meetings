@@ -34,7 +34,6 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from myinvestor_mcp import MCP, datos  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "investment" / "fondos-myinvestor"
@@ -432,6 +431,8 @@ def guardar_estado(e: dict) -> None:
 
 
 def iniciar() -> int:
+    from myinvestor_mcp import MCP, datos
+
     if ESTADO.exists():
         print("estado.json ya existe; usa `lote` para continuar o bórralo para reiniciar.")
         return 1
@@ -513,6 +514,8 @@ def escribir_ficha(f: dict) -> str:
 
 
 def lote(llamadas: int, max_fondos: int) -> int:
+    from myinvestor_mcp import MCP, datos
+
     e = cargar_estado()
     if e.get("completo"):
         print(f"COMPLETO: {len(e['hechos'])}/{e['objetivo']} fichas. Nada que hacer.")
@@ -619,12 +622,13 @@ def leer_fm(path: Path) -> dict:
 def regenerar_catalogo(e: dict | None = None) -> int:
     if e is None:
         e = cargar_estado()
+    isins_mcp = set(e["hechos"])
     filas = []
     for path in DB.rglob("*.md"):
         if path.name in {"catalogo.md", "README.md"}:
             continue
         fm = leer_fm(path)
-        if fm.get("isin"):
+        if fm.get("isin") in isins_mcp:
             fm["ruta"] = path.relative_to(DB).as_posix()
             filas.append(fm)
     por_clase = {c: [] for c in CLASES}
@@ -640,7 +644,7 @@ def regenerar_catalogo(e: dict | None = None) -> int:
     lineas = [
         "---",
         'title: "Catálogo de fondos MyInvestor (acumulación)"',
-        f"date: {HOY}",
+        f"date: {e.get('actualizado', HOY)[:10]}",
         "type: reference",
         "category: finance",
         "tags: [fondos, myinvestor, catalogo, acumulacion]",
@@ -654,7 +658,7 @@ def regenerar_catalogo(e: dict | None = None) -> int:
         "Una ficha por fondo en `<clase>/<ISIN>.md`, con composición, comisiones, rentabilidad y papel en cartera.",
         "",
         f"**Fichas:** {len(filas)} de {e['objetivo']} · **Estado:** "
-        + ("completo" if e.get("completo") else "en construcción por lotes")
+        + ("completo" if e.get("completo") else "parcial")
         + f" · actualizado {e.get('actualizado', '—')}",
         "",
         "| Clase | Fichas |",
@@ -686,6 +690,8 @@ def regenerar_catalogo(e: dict | None = None) -> int:
 
 def fichas_manuales(isins: list[str]) -> int:
     """Escribe (o reescribe) fichas por ISIN exacto, vía get_funds. Auditoría."""
+    from myinvestor_mcp import MCP, datos
+
     e = cargar_estado()
     hechos = set(e["hechos"])
     mcp = MCP()

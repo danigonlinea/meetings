@@ -114,7 +114,7 @@ Con los mercados en máximos de concentración —46 % del S&P 500 en tecnologí
 | quiere ejecutarlo desde su cuenta sin tocar Gamma | `argon` | 189.071 € y un 2022 de −4,54 %; 14 traspasos y sus 8.000 € de `Gamma Global A` intactos |
 | no puede mirar una caída del 20 % | `c4-defensiva`, sabiendo su precio | −15,07 %, pero 165.464 €: **32.600 € menos** que carbon |
 
-**Ninguna de las once está ejecutada** y ninguna sustituye a `investment/portfolio/cartera-myinvestor/propuesta-pieza.md`, que sigue pendiente de la revisión del titular y es la que se ejecuta si no decide otra cosa.
+Las once eran diseños a estudio. La comparación usó [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md) como referencia de su fecha. Para la propuesta actual de MyInvestor, consulta la [Opción A vigente](../../portfolio/cartera-myinvestor-propuesta/propuesta-actual.md).
 
 ## 7. Corrección de una cifra que se lee mal entre documentos
 

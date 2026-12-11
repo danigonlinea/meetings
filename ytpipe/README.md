@@ -112,7 +112,7 @@ La sección `speakers` usa estos campos:
 | `label` | string | La etiqueta del hablante en los subtítulos. Una cadena vacía si no hay etiqueta. |
 | `word_count` | int | El número de palabras del hablante. |
 
-En la práctica YouTube no da etiquetas de hablante en los vídeos de este repositorio: `has_speaker_labels` vale `false` y la sección `speakers` no existe. `name` vale siempre `null`: el script nunca inventa nombres. Los nombres de los ponentes solo entran en el resumen, según la regla de atribución de `finance/reference/glossary.md`.
+En la práctica YouTube no da etiquetas de hablante en los vídeos de este repositorio. `has_speaker_labels` vale `false`, la sección `speakers` queda ausente y `name` vale `null`. Los nombres de los ponentes solo entran en el resumen. Aplica la regla de atribución del glosario de su categoría. [Finanzas](../finance/reference/glossary.md) · [IA](../ai/reference/glossary.md)
 
 La sección `chunks` usa estos campos:
 

@@ -5,19 +5,19 @@ type: portfolio-proposal
 category: finance
 tags: [cartera, cartera-ai-final-conservadora, mapa, final, conservadora, 55-45, myinvestor, credito-corto, rentabilidad-esperada]
 status: propuesta
-related: [investment/portfolio/README.md, investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-final-conservadora/100k.md, investment/portfolio/cartera-myinvestor/propuesta-pieza.md, investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-rock-desmontado/100k.md]
+related: [investment/portfolio/README.md, investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-final-conservadora/100k.md, investment/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-rock-desmontado/100k.md]
 ---
 
 # Cartera-ai final conservadora — mapa
 
-**Qué es.** La cartera del **19/11/2026**: la de `investment/portfolio/cartera-myinvestor/propuesta-pieza.md` (18/11) con el bloque
+**Qué es.** La cartera del **19/11/2026**: la de [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md) (18/11) con el bloque
 de crédito corto **consolidado en Neuberger**, M&G fuera y la clase institucional usada para el dinero nuevo.
 **12 fondos**, **54,6 % de RV**, **509,70 €/año (0,566 %)** y **≈4,8 % de rentabilidad esperada anual**, con
 rango 2,3-6,8 % y los supuestos escritos.
 
 **Qué la distingue de sus hermanas:**
 
-- De `investment/portfolio/cartera-myinvestor/propuesta-pieza.md` (su matriz): **una línea menos**, 22 pb menos de coste en el
+- De [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md) (su matriz): **una línea menos**, 22 pb menos de coste en el
   bloque de crédito, **cero líneas con mínimo de 1.000 €** y una cadencia trimestral menos. Sube la duración
   de 1,54 a 1,61: es el precio, y está escrito.
 - De `cartera-ai-definitivas-estudiar/cartera-ai-rock-desmontado/` (nivel A, 69,4 % indexado): **+0,53 pp/año** de coste a cambio de la

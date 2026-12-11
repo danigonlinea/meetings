@@ -23,14 +23,12 @@ su cupo de indexado se libera para comprar el núcleo al precio real de un índi
 - De las `cartera-ai-no-indexados*/`: nada de sesgo value obligado ni de trece líneas activas; el activo se
   limita a tres papeles donde un índice no llega.
 
-**Qué no es.** No es la cartera vigente del titular (esa es `investment/portfolio/cartera-myinvestor/propuesta-pieza.md`) y no se
-ejecuta sobre el mismo dinero a la vez que ella.
+**Decisión del 18/11/2026.** El titular prefirió el nivel C, documentado en [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md)
+(38,3 % de indexado, 13 fondos y 529,90 €/año). El diseño de este directorio es el nivel A.
+Los tres niveles y su alfa de empate aparecen en §14 de [100k.md](100k.md).
 
-**Estado: decidida el 18/11/2026 y no adoptada.** El titular eligió el **nivel C** —el indexado como pieza— y
-la cartera que se ejecuta es `investment/portfolio/cartera-myinvestor/propuesta-pieza.md` (38,3 % de indexado, 13 fondos,
-529,90 €/año). Este documento queda como **nivel A**, la alternativa barata: los tres niveles —69,4 %
-(236,10 €/año), ~55 % (≈420 €) y ~38 % (≈495 €)— siguen tabulados con su alfa de empate en §14 de `100k.md`,
-y el precio de la decisión son **293,80 €/año**.
+La [Opción A vigente de MyInvestor](../../../portfolio/cartera-myinvestor-propuesta/propuesta-actual.md)
+se eligió después. Los cálculos de esta comparación corresponden a la decisión del 18 de noviembre.
 
 **No es asesoramiento financiero.** La decisión es del titular.
 

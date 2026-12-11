@@ -11,7 +11,8 @@ Comprueba:
   3. Todo `.md` con frontmatter tiene las seis claves obligatorias.
   4. `INDEX.md` está al día (se regenera en memoria y se compara).
   5. Los catálogos de webinars y charlas cuadran con las carpetas ingeridas.
-  6. Con `--git`: sin cambios sin commitear y sin commits sin subir.
+  6. Cada resumen financiero tiene una sola fila en el seguimiento de vídeos.
+  7. Con `--git`: sin cambios sin commitear y sin commits sin subir.
 
 Sale con código 1 si hay algún error. Los avisos no rompen la comprobación.
 """
@@ -21,6 +22,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -130,6 +132,33 @@ def check_aie_catalog() -> None:
         )
 
 
+def check_video_tracking() -> None:
+    root = ROOT.resolve()
+    tracker = root / "finance/conocimiento/seguimiento-videos.md"
+    if not tracker.is_file():
+        errors.append(f"{tracker.relative_to(root)}: falta el seguimiento de vídeos")
+        return
+
+    counts: Counter[Path] = Counter()
+    for row in tracker.read_text(encoding="utf-8").splitlines():
+        if not re.match(r"^\|\s*\d{4}-\d{2}-\d{2}\s*\|", row):
+            continue
+        link = re.match(r"^\|[^|]*\|\s*\[.*?\]\((\.\./videos/[^()\s]+/summary\.md)\)\s*\|", row)
+        if link is None:
+            errors.append(f"{tracker.relative_to(root)}: fila sin enlace local al resumen: {row}")
+            continue
+        counts[(tracker.parent / link[1]).resolve()] += 1
+
+    summaries = {path for path in (root / "finance/videos").glob("*/*/summary.md") if path.is_file()}
+    for path in sorted(summaries - counts.keys()):
+        errors.append(f"{path.relative_to(root)}: falta su fila en el seguimiento de vídeos")
+    for path, count in sorted(counts.items()):
+        if path not in summaries:
+            errors.append(f"seguimiento de vídeos: enlace sin resumen financiero: {path}")
+        elif count > 1:
+            errors.append(f"{path.relative_to(root)}: {count} filas en el seguimiento de vídeos")
+
+
 def git(*args: str) -> str:
     result = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
     if result.returncode:
@@ -161,6 +190,7 @@ def main(argv: list[str]) -> int:
     check_index()
     check_catalog()
     check_aie_catalog()
+    check_video_tracking()
     if "--git" in argv:
         check_git()
 

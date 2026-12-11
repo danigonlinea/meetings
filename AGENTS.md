@@ -110,7 +110,7 @@ credenciales, dispositivo o juicio del dueño.
 
 | Trabajo | Dónde | Motivo |
 | --- | --- | --- |
-| Ingesta de vídeos, webinars, resúmenes, informes de canal, `INDEX.md` | **Cloud** | No pregunta nada, no usa credenciales, es append-only |
+| Ingesta, resúmenes, base de conocimiento, informes de canal e `INDEX.md` | **Cloud** | Conserva las transcripciones originales. Actualiza los derivados según `ingest-meeting` |
 | Código de `brisadeconil`, `tinytasste`, `food-recipes-database` | **Cloud** (rama + PR) | El merge a `main` se queda en local |
 | Firma Android, Play Console, keystore, emulador, Firebase SA | **Local** | Credenciales y hardware |
 | Revisión de cartera y órdenes | **Local** | MCP de datos + decisión del dueño |
@@ -137,8 +137,7 @@ Identidades de las fuentes:
 
 Las charlas de AI Engineer viven en `ai/ai-engineer/catalogo.md` y son **backlog**: `nuevos.py`
 informa del total pendiente y de las tres más recientes, pero la pasada semanal no las ingiere
-salvo encargo del dueño; el goteo semanal sigue siendo de finanzas. Las 131 charlas no se descargan
-de golpe.
+salvo encargo del dueño. Para una ingesta de IA, usa el catálogo y descarga solo las charlas del encargo.
 
 El informe semanal usa como única referencia de cartera
 `investment/portfolio/cartera-myinvestor/cartera-actual.md`, en solo lectura. La revisión de cartera,

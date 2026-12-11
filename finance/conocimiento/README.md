@@ -8,7 +8,8 @@ instrumento concreto.
 | --- | --- |
 | Investigar cualquier inversión | [Método general](guia-aprendizaje-inversor.md) |
 | Elegir fondos y comparar indexados que siguen el mismo mercado | [Fondos de inversión e indexación](fondos.md) |
-| Entender la negociación, el precio y la liquidez de un ETF | [ETF](etf.md) |
+| Entender qué determina la liquidez de un fondo cotizado | [ETF](etf.md) |
+| Comprobar el precio y elegir el tipo de orden para una acción o un ETF | [Negociación en bolsa](negociacion-en-bolsa.md) |
 | Analizar bonos y fondos de deuda | [Renta fija y crédito](renta-fija.md) |
 | Elegir exposiciones, revisar solapamientos y mantener el plan | [Carteras y diversificación](carteras.md) |
 | Evaluar un gestor, su referencia y sus resultados | [Gestores y resultados](gestores.md) |
@@ -22,7 +23,8 @@ instrumento concreto.
    con minuto cuando exista, y conserva la atribución y las condiciones.
 2. Elige el ámbito por la comprobación que cambia. La valoración frente al riesgo
    sirve para cualquier inversión. La calidad de réplica sirve para vehículos que
-   siguen un índice. La horquilla de compraventa pertenece a la negociación de un ETF.
+   siguen un índice. La horquilla importa al negociar en bolsa. La liquidez de
+   los activos subyacentes ayuda a evaluar un ETF.
    Cada criterio tiene una página de referencia. Los demás temas enlazan a ella.
 3. Formula el criterio como una comprobación que puedas aplicar. Una definición,
    una operación aritmética o un dato de un documento se pueden verificar. Una

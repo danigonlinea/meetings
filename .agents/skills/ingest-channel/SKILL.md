@@ -113,6 +113,7 @@ Busca en este orden.
 6. **Aritmética de los propios hablantes.** Si su cuenta no cuadra, decirlo en la revisión, no reproducirla como dato.
 
 Corrige el `summary.md` y deja la trazabilidad con `type: revision` en la carpeta de informes del canal. La carpeta de la reunión guarda `transcript.json`, el `.txt` y `summary.md`.
+Para una tanda de finanzas, termina el Paso 7 de `ingest-meeting` con los resúmenes verificados.
 
 ## Paso 6: Escribe el informe del canal
 

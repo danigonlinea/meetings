@@ -31,7 +31,7 @@ source: "https://www.youtube.com/watch?v=Xjzly1_L2uI"
 - La mesa compara negociación, coste completo y tratamiento fiscal de los traspasos, con ejemplos referidos a España.
 - El debate sobre concentración pide mirar países, sectores y mayores empresas dentro de cada índice.
 - Se explican las formas de réplica, la diferencia respecto al índice y la elección entre reinvertir los ingresos y repartirlos.
-- Vanguard presenta principios de cartera y ejemplos de índices globales. Xtrackers ilustra renta fija global y soluciones con distintos pesos en acciones.
+- Vanguard presenta principios de cartera. Xtrackers ilustra índices globales, renta fija y soluciones con distintos pesos en acciones (atribuciones inferidas de los turnos).
 - Fidelity cierra con su gama indexada y ejemplos de gestión activa que ofrece. Sus perspectivas sobre Japón, emergentes y tecnología pertenecen a la gestora.
 
 ## Temas tratados
@@ -51,8 +51,8 @@ source: "https://www.youtube.com/watch?v=Xjzly1_L2uI"
 
 ### Presentaciones de las gestoras
 
-- Vanguard ilustra objetivos, diversificación, costes y disciplina con resultados históricos y un ejemplo hipotético de comisiones. Contrasta índices mundiales con y sin emergentes (1:21:12–1:34:18).
-- Xtrackers presenta renta fija global y soluciones preparadas con distintos pesos. Su ejemplo contrasta el beneficio de seguir una asignación con la tentación de cambiarla tras una caída (1:34:18–1:37:56).
+- Vanguard ilustra objetivos, diversificación, costes y disciplina con resultados históricos y un ejemplo hipotético de comisiones (1:21:12–1:28:17).
+- El turno atribuido a Xtrackers contrasta índices mundiales con y sin emergentes y presenta renta fija global y carteras con distintos pesos. Su ejemplo contrapone seguir una asignación a cambiarla tras una caída (1:28:29–1:37:56).
 - Fidelity presenta sus indexados por zonas y compara concentraciones internas. También muestra líneas de gestión activa en dividendos, industriales y renta fija de corta duración (1:37:55–1:45:34).
 
 ## Cifras y datos citados
@@ -90,6 +90,8 @@ source: "https://www.youtube.com/watch?v=Xjzly1_L2uI"
 - Nombra índices de MSCI, FTSE, S&P y STOXX como referencias de exposición. Nvidia aparece como ejemplo de concentración en grandes tecnológicas, sin valoración ni recomendación.
 
 ## Advertencias sobre la transcripción
+
+- A las 1:34:22, los subtítulos muestran «Indexa Capital». Los tramos sobre la gama (1:34:50–1:37:56) describen las cuatro asignaciones de Diversified Portfolio de Xtrackers. El turno posterior a Vanguard y la lista del evento respaldan la atribución inferida. [Programa de MyInvestor](https://myinvestor.es/eventos/agora/24-noviembre/) · [Gama de Xtrackers](https://etf.dws.com/es-es/entender-etf/estrategias-destacadas/etfs-diversified-portfolio-de-xtrackers/)
 
 - La descripción confirma la fecha de la sesión. La fecha del archivo corresponde a la publicación en YouTube.
 - En la mesa aparecen recuentos distintos de valores para el MSCI World. Se conserva el argumento sobre composición y se evita usar esos recuentos como especificación comprobada del índice.

@@ -13,7 +13,7 @@ status: living
 Fondos del catálogo MCP de MyInvestor que **no reparten dividendos** (clase de acumulación).
 Una ficha por fondo en `<clase>/<ISIN>.md`, con composición, comisiones, rentabilidad y papel en cartera.
 
-**Fichas:** 205 de 2197 · **Estado:** en construcción por lotes · actualizado 2026-11-19T20:16:01+00:00
+**Fichas:** 205 de 2197 · **Estado:** parcial · actualizado 2026-11-19T20:16:01+00:00
 
 | Clase | Fichas |
 | --- | --- |

@@ -72,13 +72,13 @@ expuesto a esa idea y qué otras posiciones dependen de que ocurra lo mismo.
 
 ### Dos fondos distintos pueden aumentar la misma exposición
 
-En MyInvestor Ágora, Pedro Santuy mezcla a partes iguales MSCI World y S&P 500.
+En MyInvestor Ágora, la mesa ilustra una mezcla a partes iguales de ETF sobre MSCI World y S&P 500.
 Usa un peso inicial de EE. UU. del 70 % en el primero y obtiene aproximadamente
 un 85 % en el conjunto. En el vídeo de Andrés, una misma minera aparece en cuatro
 fondos de perfiles distintos. Cada fondo aporta al total según su peso en la cartera.
 [MyInvestor, 1:09:03](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4143s) · [Resumen de MyInvestor](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [Resumen de Andrés](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md)
 
-**Ponte a prueba.** Con los supuestos de Pedro, ¿por qué aumenta la exposición a
+**Ponte a prueba.** Con los supuestos del ejemplo, ¿por qué aumenta la exposición a
 EE. UU. al añadir el segundo fondo?
 
 <details>

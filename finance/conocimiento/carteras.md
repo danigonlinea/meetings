@@ -23,7 +23,7 @@ Estas comprobaciones se aplican al conjunto de la cartera, con independencia del
 - **¿Qué justifica llevar dos fondos parecidos?** Identifica qué aporta cada uno y si esa diferencia compensa el coste y el trabajo de seguir ambos.
 - **¿Cómo esperas que se comporte cada clase de activo?** Acciones, bonos, oro y fondos alternativos cumplen funciones distintas según la estrategia. Las mineras de oro son empresas y pueden oscilar mucho.
 
-[Andrés, composición y solapamientos, 09:57–20:55](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, exposición de la cartera, 1:07:52–1:12:38](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4072s) · [MyInvestor, índices globales y clases de activos, 1:28:40–1:37:56](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=5320s)
+[Resumen de Andrés](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md) · [Resumen de MyInvestor Ágora](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [Andrés, composición y solapamientos, 09:57–20:55](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, exposición de la cartera, 1:07:52–1:12:38](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4072s) · [MyInvestor, índices globales y clases de activos, 1:28:40–1:37:56](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=5320s)
 
 ## Seguimiento
 
@@ -31,7 +31,7 @@ Estas comprobaciones se aplican al conjunto de la cartera, con independencia del
 - **¿Qué tendrías que acertar para salir y volver a entrar?** Considera tanto la caída como la recuperación. Las aportaciones periódicas permiten seguir un plan sin intentar acertar cada entrada.
 - **¿Qué esperas que proteja la cartera y cuándo podría fallar?** Describe la caída concreta en la que esperas que ayude la posición. Los bonos pueden sufrir si suben los tipos, incluso durante un mal periodo para la bolsa.
 
-[MyInvestor, volatilidad y aportaciones, 36:32–45:35](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=2192s) · [Andrés, bonos y mineras, 09:57–11:34](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, renta fija y selección de empresas, 1:02:37–1:07:52](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3757s)
+[Resumen de Andrés](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md) · [Resumen de MyInvestor Ágora](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [MyInvestor, volatilidad y aportaciones, 36:32–45:35](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=2192s) · [Andrés, bonos y mineras, 09:57–11:34](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, renta fija y selección de empresas, 1:02:37–1:07:52](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3757s)
 
 ## Ejercicio de aplicación
 

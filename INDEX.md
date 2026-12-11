@@ -6,11 +6,13 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
 | `investment/reports/informe-canal-la-pizarra-de-andres-2026-12-11.md` | channel-report | finance | 2026-12-11 | La Pizarra de Andrés · informe del 11 de diciembre de 2026 | [la-pizarra-de-andres, diversificacion, fondos, banca-privada] |
+| `investment/reports/auditoria-reorganizacion-2026-12-11.md` | revision | finance | 2026-12-11 | Revisión adversarial de la reorganización del repositorio | [auditoría, trazabilidad, ingesta, documentación] |
 | `finance/videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md` | meeting-summary | finance | 2026-12-11 | MyInvestor Ágora Barcelona \| Fondos Indexados y ETFs \| 24 de noviembre | [myinvestor, indexacion, etf, costes, diversificacion, renta-fija] |
 | `finance/conocimiento/renta-fija.md` | reference | finance | 2026-12-11 | Renta fija y crédito | [renta-fija, bonos, credito, duracion] |
+| `finance/conocimiento/negociacion-en-bolsa.md` | reference | finance | 2026-12-11 | Negociación en bolsa | [acciones, etf, horquilla, liquidez, órdenes] |
 | `finance/conocimiento/gestores.md` | reference | finance | 2026-12-11 | Gestores y resultados | [gestores, resultados, referencia, costes] |
 | `finance/conocimiento/fondos.md` | reference | finance | 2026-12-11 | Fondos de inversión | [fondos, indexacion, comisiones, liquidez] |
-| `finance/conocimiento/etf.md` | reference | finance | 2026-12-11 | ETF y negociación en bolsa | [etf, horquilla, liquidez, operativa] |
+| `finance/conocimiento/etf.md` | reference | finance | 2026-12-11 | Fondos cotizados (ETF) | [etf, horquilla, liquidez, operativa] |
 | `finance/conocimiento/casos.md` | reference | finance | 2026-12-11 | Ejercicios a partir de los vídeos | [aprendizaje, ejercicios, fuentes] |
 | `finance/conocimiento/carteras.md` | reference | finance | 2026-12-11 | Carteras y diversificación | [carteras, diversificacion, riesgo, disciplina] |
 | `finance/conocimiento/acciones.md` | reference | finance | 2026-12-11 | Acciones y valoración de empresas | [acciones, valoracion, caja, oportunidades] |
@@ -21,8 +23,8 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `investment/reports/analisis-empresa-grifols-grf-2026-12-09.md` | reference | finance | 2026-12-09 | Grifols, clase A. Ejercicio de diciembre de 2026 | [grifols, acciones, valoracion, caso-practico] |
 | `investment/reports/analisis-empresa-brookfield-bn-2026-12-09.md` | reference | finance | 2026-12-09 | Brookfield Corporation Ltd. (BN): análisis de empresa y veredicto de compra | [brookfield, acciones, valoración, aprendizaje, caso-practico] |
 | `finance/videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md` | meeting-summary | finance | 2026-12-09 | Así Gestiono el dinero de Grandes Patrimonios (Sin filtros) | [carteras, banca-privada, andbank, diversificacion, fondos-alternativos, solapamiento] |
-| `finance/conocimiento/seguimiento-videos.md` | reference | finance | 2026-12-09 | Seguimiento de vídeos para la guía de análisis de empresas | [aprendizaje, acciones, fuentes, seguimiento] |
-| `finance/conocimiento/guia-aprendizaje-inversor.md` | reference | finance | 2026-12-09 | Guía de aprendizaje del inversor: cómo evaluar fondos y valorar empresas | [aprendizaje, fondos, acciones, valoración, oportunidades] |
+| `finance/conocimiento/seguimiento-videos.md` | reference | finance | 2026-12-09 | Seguimiento de vídeos de la base de conocimiento del inversor | [aprendizaje, inversión, fuentes, seguimiento] |
+| `finance/conocimiento/guia-aprendizaje-inversor.md` | reference | finance | 2026-12-09 | Método general para analizar una inversión | [aprendizaje, fondos, acciones, valoración, oportunidades] |
 | `investment/portfolio/cartera-myinvestor-propuesta/propuesta-regional-value-75-25.md` | portfolio-proposal | finance | 2026-12-08 | MyInvestor — propuesta 75/25 con índices regionales y value europeo | [cartera, myinvestor, propuesta, 75-25, value, indexados, renta-fija, solape] |
 | `investment/portfolio/cartera-myinvestor-propuesta/propuesta-multimotor-sin-solape.md` | portfolio-proposal | finance | 2026-12-08 | MyInvestor — propuesta 76/24 multi-motor sin solape (indexados, value, activa, mixto, cat bonds y RF flotante) | [cartera, myinvestor, propuesta, 76-24, sin-solape, indexados, value, gestion-activa, mixtos, cat-bonds, renta-fija] |
 | `investment/portfolio/cartera-myinvestor-propuesta/propuesta-five-stars.md` | portfolio-proposal | finance | 2026-12-08 | Cartera Top 5 Estrellas — 80/20 en 6 fondos 5 ★ de MyInvestor (100.000 € libres + 10.000 € en Groupama, 15 años): 55 % indexado, 25 % activa y 20 % escudo (0,587 % TER) | [cartera, propuesta, cinco-estrellas, myinvestor, 100k, 110k, 15-anos, 80-20, 6-fondos, indexado, value, asia, renta-fija, comparativa, cero-exito] |
@@ -201,6 +203,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 195
+**Total de artefactos indexados:** 197
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.

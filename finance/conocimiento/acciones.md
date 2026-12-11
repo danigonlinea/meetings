@@ -26,7 +26,7 @@ comerciales y las opiniones de los gestores conservan su atribución.
 | **Qué hace la dirección con la caja** | Compara lo que la dirección prometió con lo que ejecutó. Revisa si las adquisiciones aportan caja por acción, si las recompras se hacen a un precio razonable y si las operaciones entre empresas del grupo perjudican al accionista minoritario. |
 | **Cuánto pagas frente a lo que estimas que vale** | Valora un escenario desfavorable, uno central y uno favorable. Usa una medida apropiada para el negocio y explica los supuestos. En un grupo que posee varias empresas, puedes sumar el valor de sus partes y restar lo que se debe, evitando contar dos veces una participación. En un negocio cíclico, revisa cuánto gana a lo largo de un ciclo antes de confiar en un múltiplo bajo. |
 | **Qué podría estar viendo el mercado** | Escribe el mejor argumento en contra. Si el precio parece bajo, comprueba si refleja una pérdida duradera de clientes, deuda cara o beneficios en su punto más alto. Si el mercado paga mucho, calcula cuánta mejora hace falta para justificar ese precio. Compara con una alternativa que entienda y pueda mantener el inversor. |
-| **Qué confirmaría o rompería la tesis** | Fija un dato observable y una fecha de revisión. Una subida puede reflejar una mejora real o que otros están dispuestos a pagar más. Una caída justifica revisar los hechos. Define cuánto podrías perder si la tesis se rompe y cuánto efectivo necesitarías para poder esperar. Antes de ejecutar, comprueba horquilla y liquidez. Una orden limitada pone un tope al precio de compra y puede quedar sin ejecutar. |
+| **Qué confirmaría o rompería la tesis** | Fija un dato observable y una fecha de revisión. Una subida puede reflejar una mejora real o que otros están dispuestos a pagar más. Una caída justifica revisar los hechos. Define cuánto podrías perder si la tesis se rompe y cuánto efectivo necesitarías para poder esperar. |
 
 Las tres cuentas básicas y la prioridad de cobro se ilustran en
 [Ackman, finanzas en una hora](../videos/others/2012-11-27-ackman-finance-basics/summary.md#contabilidad-balance-resultados-y-caja).
@@ -44,8 +44,7 @@ descontado el precio. Un cribado, una caída o una posición divulgada por un ge
 sirven para abrir la investigación. Contrasta cada pista con cuentas y comunicados.
 Los [casos de Amper y Nextil](../videos/la-pizarra-de-andres/2026-10-04-amper-y-nextil-estan-a-punto-de-despegar-ruben-gonzalez/summary.md)
 ilustran cómo separar promesas, ventas comparables, generación de caja y refinanciación.
-El [vídeo de ejecución](../videos/la-pizarra-de-andres/2026-07-08-el-error-que-cometen-muchos-inversores-al-ejecutar-una-orden/summary.md)
-explica por qué el precio visible puede diferir del precio al que se puede comprar.
+Si decides cursar una compra, aplica las comprobaciones de [negociación en bolsa](negociacion-en-bolsa.md).
 
 **Cómo cerrar la ficha.** Deja por escrito si comprarías al precio fechado. La compra
 requiere una tesis comprensible, evidencia suficiente de que el negocio puede sostenerla
@@ -55,9 +54,9 @@ equivocas. Si el precio o la evidencia aún no alcanzan, indica qué esperarías
 detectas un riesgo que invalida la idea, explica por qué la descartas. El
 [caso de Brookfield](../../investment/reports/analisis-empresa-brookfield-bn-2026-12-09.md) aplica este cierre.
 
-- **¿Cómo se convierte una tendencia en dinero para la empresa?** En el debate sobre IA, Fidelity pregunta qué negocios podrán convertir la inversión en beneficios y caja. Al analizar una empresa, añade qué parte de esa mejora parece ya incluida en el precio.
+- **¿Cómo se convierte una tendencia en dinero para la empresa?** En el debate sobre IA, el representante de Fidelity (atribución inferida) pregunta qué negocios podrán convertir la inversión en beneficios y caja. Al analizar una empresa, añade qué parte de esa mejora parece ya incluida en el precio.
 
-[MyInvestor, análisis de beneficios en IA, 1:05:16](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3916s)
+[Resumen de MyInvestor Ágora](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [Debate sobre IA, 1:04:44–1:05:40](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3884s)
 
 ## Cómo buscar empresas cada mes
 

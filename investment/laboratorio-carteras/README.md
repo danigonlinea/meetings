@@ -194,7 +194,7 @@ tallas. Concesiones escritas: cero small caps, cero inmobiliario, cero ligado a 
 ESG. Datos del buscador público de la plataforma (2.587 productos), porque el MCP cortó por límite de uso.
 
 `cartera-ai-definitivas-estudiar/cartera-ai-final-conservadora/` es la decimoctava: no nace de cero, sino de
-`investment/portfolio/cartera-myinvestor/propuesta-pieza.md` con **un solo cambio** verificado contra el catálogo el 19/11 —el bloque
+[Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md) con **un solo cambio** verificado contra el catálogo el 19/11 —el bloque
 de crédito corto se consolida en Neuberger (clase I al 0,25 % para el dinero nuevo) y sale M&G (0,47 %, mínimo
 1.000 €)—. Doce fondos en trece posiciones, 54,61 % de RV, 509,70 €/año (0,566 %), duración 1,61 y **≈4,8 % de
 rentabilidad esperada anual** (2,8 % real) con rango 2,3-6,8 % y sus supuestos escritos. **No es una cartera
@@ -309,11 +309,10 @@ precio del mercado con 17,67 % de tecnología en la RV, que es exactamente lo qu
 
 - **cartera-ai-rock-desmontado:** una talla, 90.000 € invertibles y 1.000 €/mes, 55,31 % de RV real,
   **236,10 €/año (0,236 %)** y **69,4 % de indexado** (nivel A). **Desbloqueada y no adoptada el 18/11/2026**:
-  el titular eligió el nivel C —«el indexado como pieza»— y vive en `investment/portfolio/cartera-myinvestor/propuesta-pieza.md`
-  (38,3 % de indexado, 529,90 €/año). Este documento queda como **la alternativa barata** con su número: son
-  293,80 €/año menos y +0,53 pp/año de alfa de empate a favor del activo. Parece muerta y está viva: es contra
-  la que se mide la cartera vigente en la revisión de octubre de 2029. Pendiente: confirmar que el desmontaje
-  de Rock se registra como traspaso al monetario puente.
+  el titular eligió el nivel C —«el indexado como pieza»—, documentado en [Pieza, versión histórica](https://github.com/danigonlinea/meetings/blob/4f8e2bd91b6e998df5c341820e6830d187f9e476/finance/portfolio/cartera-myinvestor/propuesta-pieza.md)
+  (38,3 % de indexado, 529,90 €/año). El nivel A costaba 293,80 €/año menos como alternativa
+  en esa comparación. Consulta la [propuesta vigente de MyInvestor](../portfolio/cartera-myinvestor-propuesta/propuesta-actual.md)
+  para los criterios actuales de revisión.
 
 - **cartera-ai-100-index-3:** dos tallas cerradas el 16/11/2026, sin ejecutar. 100k (5 indexados regionales + 2
   de RF, 79,57 % de RV real, 0,2086 %) y 200k (los mismos siete fondos y pesos, 0,2086 %). Ninguno de los siete

@@ -133,7 +133,7 @@ def main() -> int:
                 print(f"  {c:15s} {hechas_clase.get(c, 0):4d} / {total_clase[c]}")
         fuera = len(hechas) - sum(hechas_clase.values())
         if fuera:
-            print(f"  (fichas MCP fuera del listado: {fuera})")
+            print(f"  (fichas fuera del listado: {fuera})")
         return 0
 
     pendientes.sort(key=prioridad)

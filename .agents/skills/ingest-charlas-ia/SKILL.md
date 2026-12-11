@@ -77,7 +77,7 @@ git add -A && git commit -m "Ingerir <charla>" && git push
 
 ## Guardarraíles
 
-- No descargar el catálogo entero: 131 charlas son backlog, no una tanda.
+- Descarga únicamente las charlas del encargo. El catálogo registra el backlog.
 - No tocar carpetas de otras fuentes.
 - Nada de cifras ni citas que no estén en la transcripción.
 - Si el catálogo no cuadra con las carpetas, `verify.py` falla: se regenera el catálogo, no se

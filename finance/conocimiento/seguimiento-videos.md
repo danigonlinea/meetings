@@ -1,13 +1,13 @@
 ---
-title: "Seguimiento de vídeos para la guía de análisis de empresas"
+title: "Seguimiento de vídeos de la base de conocimiento del inversor"
 date: 2026-12-09
 type: reference
 category: finance
-tags: [aprendizaje, acciones, fuentes, seguimiento]
-status: final
+tags: [aprendizaje, inversión, fuentes, seguimiento]
+status: living
 ---
 
-# Seguimiento de vídeos para la guía de análisis de empresas
+# Seguimiento de vídeos de la base de conocimiento del inversor
 
 Registro de los vídeos y reuniones de finanzas, incluidos los resúmenes de transcripciones pegadas. La primera revisión del catálogo se hizo el 9 de diciembre de 2026. El registro recoge el aporte de cada pieza o el motivo por el que queda como contexto. Para las lecciones centrales se contrastaron pasajes con los subtítulos disponibles. La revisión de cada fila se refiere al resumen. Las afirmaciones sobre empresas se verifican por separado al aplicarlas a un caso.
 
@@ -42,7 +42,7 @@ La [base de conocimiento](README.md) recoge los criterios. En cada ingesta de fi
 | 2026-06-30 | [Vende TODO antes de que sea Demasiado Tarde (Reacción a Jeremy Grantham)](../videos/la-pizarra-de-andres/2026-06-30-vende-todo-antes-de-que-sea-demasiado-tarde-reaccion/summary.md) | Atribuir las previsiones de burbuja y plantear otros escenarios. |
 | 2026-07-02 | [El Mercado Empieza a Ralentizarse ¿PELIGRO? (Resultados de Junio)](../videos/la-pizarra-de-andres/2026-07-02-el-mercado-empieza-a-ralentizarse-peligro-resultados-de-junio/summary.md) | Revisión periódica de cartera. Contexto de seguimiento. |
 | 2026-07-05 | [Mercados en ALERTA por la Subida de Tipos de interés 🚨](../videos/la-pizarra-de-andres/2026-07-05-mercados-en-alerta-por-la-subida-de-tipos-de-interes/summary.md) | Las noticias de tipos se interpretan frente a lo que esperaba el mercado. |
-| 2026-07-08 | [El ERROR que Cometen Muchos Inversores al Ejecutar una Orden 👀](../videos/la-pizarra-de-andres/2026-07-08-el-error-que-cometen-muchos-inversores-al-ejecutar-una-orden/summary.md) | Precio ejecutable, profundidad, horquilla y órdenes limitadas. |
+| 2026-07-08 | [El ERROR que Cometen Muchos Inversores al Ejecutar una Orden 👀](../videos/la-pizarra-de-andres/2026-07-08-el-error-que-cometen-muchos-inversores-al-ejecutar-una-orden/summary.md) | Precio ejecutable, profundidad, horquilla y órdenes limitadas. [Negociación en bolsa](negociacion-en-bolsa.md) |
 | 2026-07-09 | [La Renta Fija puede ser la Mejor Opción para NO Preocuparse (Charla Carmignac)](../videos/la-pizarra-de-andres/2026-07-09-la-renta-fija-puede-ser-la-mejor-opcion-para-no/summary.md) | Tipos y renta fija. Contexto de financiación. |
 | 2026-07-12 | [📈 ¿Estoy batiendo a los índices bursátiles? ¿Y vosotros?](../videos/la-pizarra-de-andres/2026-07-12-estoy-batiendo-a-los-indices-bursatiles-y-vosotros/summary.md) | Comparar periodos, alternativas y riesgos equivalentes. |
 | 2026-07-14 | [Así fueron las Terceras Jornadas de Inversión de La Pizarra de Andrés](../videos/la-pizarra-de-andres/2026-07-14-asi-fueron-las-terceras-jornadas-de-inversion-de-la-pizarra/summary.md) | Recapitulación del evento. Las charlas individuales recogen los ejemplos. |
@@ -109,10 +109,10 @@ La [base de conocimiento](README.md) recoge los criterios. En cada ingesta de fi
 | 2026-11-22 | [🚨 PÁNICO en los Mercados: ¿Comprar, Vender o Esperar?](../videos/la-pizarra-de-andres/2026-11-22-panico-mercados-comprar-vender-o-esperar/summary.md) | Construir escenarios y comprobar afirmaciones regulatorias en el emisor o regulador. |
 | 2026-11-24 | [Analizo una CARTERA MILLONARIA de un Seguidor: ¡UN DESASTRE!](../videos/la-pizarra-de-andres/2026-11-24-analizo-cartera-millonaria-de-un-seguidor/summary.md) | Detectar solapamiento de riesgos en la cartera. |
 | 2026-11-26 | [¿Qué podemos Esperar de los Mercados a partir de AHORA?](../videos/la-pizarra-de-andres/2026-11-26-que-esperar-de-los-mercados/summary.md) | Revisar qué beneficios sostendrían los múltiplos de Nvidia y Sandisk. |
-| 2026-11-29 | [Invierto 100.000 € Delante de Vosotros: SIN FILTROS](../videos/la-pizarra-de-andres/2026-11-29-invierto-100000-delante-de-vosotros/summary.md) | Orden limitada, horquilla y tamaño aplicados a pequeñas empresas. |
+| 2026-11-29 | [Invierto 100.000 € Delante de Vosotros: SIN FILTROS](../videos/la-pizarra-de-andres/2026-11-29-invierto-100000-delante-de-vosotros/summary.md) | Orden limitada, horquilla y tamaño aplicados a pequeñas empresas. [Negociación en bolsa](negociacion-en-bolsa.md) |
 | 2026-12-01 | [Los INDEXADOS baten a mi cartera ¿Qué voy a Hacer? (Resultados de Noviembre)](../videos/la-pizarra-de-andres/2026-12-01-indexados-baten-mi-cartera-resultados-noviembre/summary.md) | Comparar periodo, moneda y riesgo. Distinguir la cartera divulgativa. |
-| 2026-12-01 | [Renta fija: cómo rentabilizar tu dinero sin asumir grandes riesgos](../videos/myinvestor-webinars/2026-12-01-renta-fija-rentabilizar-sin-grandes-riesgos/summary.md) | Tipos, duración y solvencia. Contexto para el coste de financiación. |
+| 2026-12-01 | [Renta fija: cómo rentabilizar tu dinero sin asumir grandes riesgos](../videos/myinvestor-webinars/2026-12-01-renta-fija-rentabilizar-sin-grandes-riesgos/summary.md) | Tipos, duración y solvencia. [Renta fija y crédito](renta-fija.md) |
 | 2026-12-03 | [Si vas a COMPRAR ACCIONES, antes debes Entender ESTO](../videos/la-pizarra-de-andres/2026-12-03-comprar-acciones-entender-esto/summary.md) | Revisar la tesis cuando cambia un hecho y comprobar el dato original. |
 | 2026-12-06 | [La INDEXACIÓN está Distorsionando el Mercado (Emérito Quintana)](../videos/la-pizarra-de-andres/2026-12-06-indexacion-distorsionando-mercado-emerito-quintana/summary.md) | Entender el negocio, normalizar cifras, probar la pérdida y comparar alternativas. |
-| 2026-12-09 | [Así Gestiono el dinero de Grandes Patrimonios (Sin filtros)](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md) | Distinguir resultados simulados y reales, y sumar las exposiciones que se repiten en varios fondos. |
-| 2026-12-11 | [MyInvestor Ágora Barcelona · Fondos Indexados y ETF](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) | Comparar el índice, el vehículo, la concentración interna y el coste completo. |
+| 2026-12-09 | [Así Gestiono el dinero de Grandes Patrimonios (Sin filtros)](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md) | Distinguir resultados simulados y reales, y sumar exposiciones repetidas. [Gestores](gestores.md) · [Carteras](carteras.md) |
+| 2026-12-11 | [MyInvestor Ágora Barcelona · Fondos Indexados y ETF](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) | Comparar el índice, el vehículo, la concentración interna y el coste completo. [Fondos](fondos.md) · [ETF](etf.md) · [Carteras](carteras.md) |

@@ -52,8 +52,8 @@ Si un término no aparece en la transcripción de una reunión, no lo incluyes c
 | Vivienda | Vivienda (domicilio principal). | 2026-10-07 | El "problema de nuestra generación", según Javier. |
 | Construcción | Construcción. | 2026-10-07 | Sector con la tecnología más antigua y la productividad más estancada. |
 | Inmigración | Inmigración. | 2026-10-07 | Factor que agrava el desajuste oferta-demanda, no la única causa. |
-| Bonos | Títulos de deuda (públicos o privados) que pagan un cupón fijo; no necesitan valoración de mercado. | 2026-10-07 | Prefiere Javier a renta variable por los próximos 5 años. |
-| Renta variable | Efectivo de riesgo (acciones) y/o rentas. | 2026-10-07 | Prefiere Javier a bonos, pero reconoce que pocas carteras pueden soportar todo. |
+| Bonos | Títulos de deuda pública o privada. Según la emisión pueden pagar intereses fijos, variables o carecer de pagos periódicos. Su precio puede cambiar si se negocian antes del vencimiento. [CNMV](https://www.cnmv.es/DocPortal/Publicaciones/Guias/G08_Renta_fija.pdf#page=6) | 2026-10-07 | Prefiere Javier a renta variable por los próximos 5 años. |
+| Renta variable | Inversiones de rendimiento incierto, representadas principalmente por las acciones. Una acción da una participación en el capital de una empresa. [CNMV](https://www.cnmv.es/portal/inversor/Renta-Variable) | 2026-10-07 | Prefiere Javier a bonos, pero reconoce que pocas carteras pueden soportar todo. |
 | Múltiplo | Ratio de valuación (PER, etc.) que compara precio y beneficio. | 2026-10-07 | Javier "nunca lo usa en el día a día"; considera que aporta poca información. |
 | Beneficios residuales | Método de valuación de Berkshire Hathaway (Warren Buffett). Se valorean las empresas por los beneficios que genera al capital por encima del coste de capital, descontados. | 2026-10-07 | Aprendido de Stephen Penman (Columbia). Input principal: el ROE normalizado. |
 | ROE (Return on Equity) | Rentabilidad sobre el patrimonio. Indicador de rentabilidad de la empresa. | 2026-10-07 | Javier usa el "ROE normalizado" como input principal del modelo. |
@@ -103,7 +103,7 @@ Si un término no aparece en la transcripción de una reunión, no lo incluyes c
 | Nifty Fifty | Índice de 50 grandes empresas de EE.UU. de la década de 1970. Comparativo de burbuja. | 2026-10-09 | "Nifty Fifty" es "cincuenta" (no "cincuenta y cinco"). |
 | Nasdaq | Índice de empresas de tecnología. | 2026-10-09 | Un mal trimestre de Nvidia "danne" el Nasdaq. |
 | Dow Jones | Índice de las 30 mayores empresas de EE.UU. | 2026-10-09 | Se cita como referencia de otro índice. |
-| Renta variable | Efectivo de riesgo (acciones) / rentas. | 2026-10-09 | "Renta variable indexada" o "renta variable americana". |
+| Renta variable | Véase la definición anterior de renta variable. | 2026-10-09 | "Renta variable indexada" o "renta variable americana". |
 | Bono | Título de deuda. | 2026-10-09 | "Tipos de los bonos", "deuda". |
 | Dividendos | Dividends. | 2026-10-09 | No es el criterio central; se cita el "mal trimestre de Nvidia". |
 | Crecimiento | Crecimiento. | 2026-10-09 | "Crecimiento de beneficios", "crecimiento de CAPEX". |

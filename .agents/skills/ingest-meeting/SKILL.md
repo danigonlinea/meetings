@@ -309,7 +309,8 @@ Después de verificar el resumen, abre el
 Añade una fila por resumen nuevo al
 [seguimiento de vídeos](../../../finance/conocimiento/seguimiento-videos.md)
 con su aporte a la guía o el motivo por el que queda como contexto. Usa la ruta
-del resumen para evitar duplicados.
+del resumen para evitar duplicados. Si corriges un resumen existente y cambia su
+aporte, actualiza su fila y cualquier criterio o ejercicio que dependa del dato corregido.
 Actualiza la página temática si el pasaje verificado añade un criterio reutilizable
 o matiza sus límites. Si ilustra una regla existente con un ejemplo distinto, incorpora
 el ejercicio a [Casos](../../../finance/conocimiento/casos.md). Para una repetición,
@@ -372,9 +373,8 @@ Lee los otros archivos `summary.md` antes de escribir el resumen nuevo.
 
 - El enlace con las reuniones anteriores ayuda al agente.
 - El agente puede marcar dónde discrepan dos hablantes.
-- En una ingesta, escribe dentro de la carpeta nueva. Si el usuario pide mejorar un resumen
-  existente, limita la revisión al `summary.md` solicitado y conserva sus transcripciones.
-- En finanzas, actualiza el seguimiento de vídeos y añade casos nuevos a la guía según el Paso 7.
+- Guarda el resumen en la carpeta de la pieza solicitada y conserva las transcripciones.
+- En finanzas, aplica el Paso 7 tanto al ingerir como al corregir un resumen.
 - No toques ninguna otra carpeta de reunión.
 - El agente nunca borra `transcript.json`. Ese archivo es la fuente de la verdad para el resumen.
 - El agente nunca corrige el JSON. Si el JSON tiene un error, el agente lo dice al usuario y deja el archivo intacto.

@@ -27,9 +27,7 @@ investment/                     inversión aplicada
     cartera-renta4/             Renta 4 Banco: 34.769 €
   laboratorio-carteras/         los diseños a estudio: no se ejecutan ni se consolidan
     README.md                   mapa de las 25 propuestas y 1 cartera de un tercero
-  fondos-myinvestor/            BD de fondos de MyInvestor (2.007 fichas en 12 carpetas de clase:
-                                205 del volcado MCP detenido + snapshot completo de 1.980 fondos de
-                                listado-app; ver su README.md)
+  fondos-myinvestor/            Fichas por clase y listado histórico de la app (ver su README.md)
   reports/                      informes de canal, síntesis y auditorías (el `type` los distingue)
 ai/                             IA
   dev-docs-explained/           Dev Docs Explained (agentes, Claude, LLMs)

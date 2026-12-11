@@ -122,6 +122,7 @@ Contrasta cada `summary.md` con su transcripción. Busca, en este orden:
 
 Corrige el `summary.md`. Si la auditoría da material propio, escribe el archivo en
 `investment/reports/` con `type: revision`, nunca dentro de la carpeta del webinar.
+Termina el Paso 7 de `ingest-meeting` con los resúmenes verificados.
 
 ## Paso 6: Actualiza el catálogo
 

@@ -73,6 +73,7 @@ uv run --project ytpipe ytpipe fetch "https://www.youtube.com/watch?v=<id>" \
 
 Aplica `ingest-meeting` a cada carpeta nueva. Ya incluye `## Fondos y acciones mencionados` con
 ISIN, clase, comisión, cifra del hablante, postura y minuto.
+Completa su Paso 7 para los resúmenes financieros antes de pasar a las fichas.
 
 ## Paso 5: Completa las fichas con datos públicos
 
