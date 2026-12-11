@@ -5,6 +5,11 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
+| `finance/videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md` | meeting-summary | finance | 2026-12-11 | MyInvestor Ágora Barcelona \| Fondos Indexados y ETFs \| 24 de noviembre | [myinvestor, indexacion, etf, costes, diversificacion, renta-fija] |
+| `finance/reports/informe-canal-la-pizarra-de-andres-2026-12-11.md` | channel-report | finance | 2026-12-11 | La Pizarra de Andrés · informe del 11 de diciembre de 2026 | [la-pizarra-de-andres, diversificacion, fondos, banca-privada] |
+| `ai/ai-engineer/catalogo.md` | reference | ai | 2026-12-11 | Catálogo de charlas de AI Engineer: NYC 2026 y Code Summit 2026 | [ai-engineer, youtube, charlas, catalogo, agentes, ia] |
+| `ai/ai-engineer/2026-12-11-kiro-crew-equipo-una-persona/summary.md` | meeting-summary | ai | 2026-12-11 | Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro | [ai-engineer, code-summit, kiro, agentes-de-codigo, pruebas, revision] |
+| `finance/videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md` | meeting-summary | finance | 2026-12-09 | Así Gestiono el dinero de Grandes Patrimonios (Sin filtros) | [carteras, banca-privada, andbank, diversificacion, fondos-alternativos, solapamiento] |
 | `finance/reports/seguimiento-videos-analisis-empresas.md` | reference | finance | 2026-12-09 | Seguimiento de vídeos para la guía de análisis de empresas | [aprendizaje, acciones, fuentes, seguimiento] |
 | `finance/reports/guia-aprendizaje-inversor.md` | reference | finance | 2026-12-09 | Guía de aprendizaje del inversor: cómo evaluar fondos y valorar empresas | [aprendizaje, fondos, acciones, valoración, oportunidades] |
 | `finance/reports/analisis-empresa-brookfield-bn-2026-12-09.md` | reference | finance | 2026-12-09 | Brookfield Corporation Ltd. (BN): análisis de empresa y veredicto de compra | [brookfield, acciones, valoración, aprendizaje, caso-practico] |
@@ -86,7 +91,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/reports/informe-semanal-2026-11-15.md` | synthesis | finance | 2026-11-15 | Informe semanal — 2026-11-15 | [informe-semanal, candidatos, cartera, acciones-individuales, la-pizarra-de-andres] |
 | `finance/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-andres/200k.md` | portfolio-proposal | finance | 2026-11-15 | Cartera-ai-andres: 200.000 € en catorce fondos, 60 % de renta variable por look-through | [cartera, cartera-ai-andres, 200k, fondos, indexados, value, mixtos, renta-fija, monetario, inmobiliario, acumulacion, myinvestor] |
 | `finance/laboratorio-carteras/cartera-ai-definitivas-estudiar/cartera-ai-andres/100k.md` | portfolio-proposal | finance | 2026-11-15 | Cartera-ai-andres 100k: 100.000 € en once fondos, 60 % de RV por look-through | [cartera, cartera-ai-andres, 100k, fondos, indexados, value, mixtos, renta-fija, monetario, acumulacion, myinvestor] |
-| `ai/ai-engineer/catalogo.md` | reference | ai | 2026-11-14 | Catálogo de charlas de AI Engineer: NYC 2026 y Code Summit 2026 | [ai-engineer, youtube, charlas, catalogo, agentes, ia] |
 | `reference/glossary.md` | reference | cross | 2026-11-13 | Glosario | [glosario, terminologia] |
 | `finance/videos/la-pizarra-de-andres/2026-11-13-ha-llegado-el-momento-de-invertir-en-nvidia/summary.md` | meeting-summary | finance | 2026-11-13 | ¿Ha llegado el momento de invertir en Nvidia? La caída del 35% y unos múltiplos de PER 18 | [nvidia, valoracion, per, caida-de-mercado, semiconductores, ia, analistas, investing-pro, especulacion, rotacion-sectorial] |
 | `finance/videos/la-pizarra-de-andres/2026-11-11-las-caidas-del-mercado-no-te-importaran-si-entiendes-esto/summary.md` | meeting-summary | finance | 2026-11-11 | Las caídas del mercado no te importarán si entiendes esto | [caidas-de-mercado, volatilidad, diversificacion, indexacion, gestion-activa, beta, concentracion-del-indice, comisiones, emergentes] |
@@ -187,6 +191,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 181
+**Total de artefactos indexados:** 185
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.

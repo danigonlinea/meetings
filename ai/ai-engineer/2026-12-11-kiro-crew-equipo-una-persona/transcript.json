@@ -1,0 +1,4570 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+    "video_id": "dhlpFrzDyoU",
+    "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+    "description": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping useful software.\n\nSpeaker info:\n- https://www.linkedin.com/in/doug-clauson\n- https://kiro.dev/crew/\n\nTimestamps:\n0:00 - Why faster agents need a different process\n3:09 - Kiro and Kiro Crew\n4:43 - Building Kiro Crew with the team\n6:55 - From one session to memory and pipelines\n9:37 - Ultra Mode and orchestration\n11:19 - Build confidence by testing everything\n12:13 - Review gates and the review record\n15:01 - Teach agents to subtract\n15:46 - Release gates and continuous security\n17:49 - Try the Kiro Crew workshop",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-12-11",
+    "duration_seconds": 1118,
+    "language_code": "en",
+    "language_name": "English",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-11T15:25:03+00:00"
+  },
+  "stats": {
+    "segment_count": 612,
+    "chunk_count": 19,
+    "speaker_count": 0,
+    "word_count": 4117,
+    "character_count": 21379,
+    "time_span_seconds": 1103
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1186,
+      "time_start_iso": "00:00:12",
+      "time_end_iso": "00:01:18",
+      "speakers": [],
+      "text": "I'm going to start with a question here today. How many people feel like they're getting everything that they could possibly get from their agents today? And that the promise of AI for your team has been delivered and you're satisfied with where you are. Show of hands. This is about what I usually see. Like there's very few people. And for us at Amazon, it's actually the very same. Like when we first started this process, what happened is is we were seeing between 10 and 20% gains as I show on the chart over here, you know, 1.1 x to 1.2 x. And what we noticed was what was happening is as teams were bolting AI onto a process that they already had. So they're taking their normal process that they were doing, they're trying to attach some AI here, attach some AI there, and expecting that they're going to get this massive result out of it. In addition, what we saw was teams were only shrinking the code generation phase. And as you all know, you guys are all experts in this, the code generation phase has gotten better and better and better as time has gone on. But there's a lot more to software development than just code generation. We did a study in June. I I've published"
+    },
+    {
+      "index": 1,
+      "text_start": 1187,
+      "text_end": 2360,
+      "time_start_iso": "00:01:16",
+      "time_end_iso": "00:02:21",
+      "speakers": [],
+      "text": "a blog post on or we published a blog post on it as well. And in the study, we looked at teams who changed how they worked in our Amazon Stores division. And we we looked at what kind of returns were they getting on their AI investment. Many of these teams were going slower before they were able to go faster. But the median team was seeing a 4.5 x return in in terms of productivity improvement. And specifically, what this was was normalized development velocity against that own team's historical baseline. And we had some teams in the study who exceeded 10 x, right? So we're talking significantly more productive. And what they did was just they changed the way they were working. But I see this still so often and I just by your show of hands, the same thing, right? Where people don't feel like that promise of AI has been delivered yet. My name is Doug Clausen. I'm a product manager on the Kiro team. And I've been on this AI dev tools journey really since the beginning. And I still see, like I said, teams who aren't quite getting what they expect. Now, as a PM on Kiro, I get asked literally the same two questions all the time. Like this is a story of my life"
+    },
+    {
+      "index": 2,
+      "text_start": 2361,
+      "text_end": 3550,
+      "time_start_iso": "00:02:19",
+      "time_end_iso": "00:03:18",
+      "speakers": [],
+      "text": "and meetings. What are you shipping next? They want to know like what are the new features, what new use cases might be enabled by those new features. And you know, I can walk through that and that's great. The other question and oftentimes the more interesting one because everybody builds software slightly differently is are we doing this right? Like people feel like they've hit some sort of local maximum and they're scared that somebody else has figured out how to use the AI better than they have and they're just going to get surpassed. We're actually going to spend today on the second question here, not the first question. And I'm going to walk you through how one of our teams, our Kiro Crew team is shipping now thousands of PRs per week, the big lessons we learned on the way and sort of the process we went through to get to the where we are today. And then at the end of this, I'm going to leave you with a workshop that if you want to try to build your own software factory in Kiro Crew, you can go and do that as well. Excuse me. [clears throat] Now first off, just some bit of context on Kiro. So Kiro is an agentic development system that lets you plan, build, and ship"
+    },
+    {
+      "index": 3,
+      "text_start": 3551,
+      "text_end": 4722,
+      "time_start_iso": "00:03:16",
+      "time_end_iso": "00:04:18",
+      "speakers": [],
+      "text": "software with AI agents. It works wherever you work. So up here, I'm showing you we have an IDE client, a CLI, a web, and a mobile client, and then I just talked just briefly, we have Kiro Crew as well. Um we support a variety of models. So we have both the Anthropic models and the OpenAI models in in Kiro as well as some open weight models. I'll talk a little bit later how we use that and how that's been beneficial to us. And just like the rest of AWS, we really push the barrier on cost performance. So when we start saving money and we make the models cheaper to run and the agents cheaper to run, we end up passing those savings onto you. So we're really happy with where Kiro has gotten on that Pareto front of sort of cost performance and cost effectiveness. Excuse me. Now [clears throat] like I said, we're going to spend this day talking about Kiro Crew and Kiro Crew was built to run many Kiro agents at the same time. It's all open source. It actually started internally as an internal Amazon product where some engineers grabbed our CLI and they're like, hey, we want to extend this. It was during the the whole open claw craze if anybody is has their Mac"
+    },
+    {
+      "index": 4,
+      "text_start": 4723,
+      "text_end": 5901,
+      "time_start_iso": "00:04:17",
+      "time_end_iso": "00:05:21",
+      "speakers": [],
+      "text": "minis at home and they've been running those. It happened during that craze where people wanted to figure out how they could get these agents to be more like personal assistants. And so this mesh claw product internally was developed, got around 40,000 new internal Amazon developers on it in the first two months. And so us at the Kiro team were like, hey, we should since it was built on Kiro, we should take that and extend it and release it. And so we've done that now. And Kiro Crew has released its open source. And if I talk about what what have we seen with the Kiro Crew team and on our team in terms of building and developing this, we we shipped on August 4th externally. And again, it's open source so you can go look at all the source and look at all the PRs that came through. We go by one philosophy that if we don't use it and love it, then we don't ship it. Since we launched, we've merged about 16,500 PRs with a very small team. Uh just last week, there was over 3,000 in a single week alone. Take contributions from external entities to both internal to Amazon and external to Amazon, people who just want to contribute and take a good idea with open source."
+    },
+    {
+      "index": 5,
+      "text_start": 5902,
+      "text_end": 7082,
+      "time_start_iso": "00:05:19",
+      "time_end_iso": "00:06:22",
+      "speakers": [],
+      "text": "And if you look at the chart here, we sort of leveled out at around you know, if you look at just our shipping speed, we sort of leveled out at around uh high hundreds, 600 to 800 sort of the first few months we after we shipped. And then you'll see in like 928, right? All of a sudden we break a thousand again and then we're sort of hovering around I'll average it out in my head and say 1.2 k-ish, right? And then you can see we made another step function improvement. And while I'm showing you PRs on this chart, what we really care about among the team is not necessarily the PRs, but we care about how many sessions can an individual developer operate at the same time. And I want to be clear that like this is not a one size fits all thing. So as I walk through this, just keep that in mind that that what works for us may not work for you. And so you should challenge, you know, what are you doing that you could take, or you could learn from this. Uh, last thing on this one, about one in 10 of these is features. So I always get asked like, man, 3,300 features, that's a lot of features in a week. Well, no, it's not all features, right? This is what shipping with speed"
+    },
+    {
+      "index": 6,
+      "text_start": 7083,
+      "text_end": 8249,
+      "time_start_iso": "00:06:19",
+      "time_end_iso": "00:07:21",
+      "speakers": [],
+      "text": "looks like. Um, a lot of So I get asked, okay, if So about one in 10 of these is a feature, so about 10%. And so if 10% are a feature, what are the other 90%? Well, they're For us, it's tests. Test is a big part of what we do. It's uh, I'll say paper cut fixes for things we've already shipped that we're just sort of learning about how it it's getting used and we're massaging it a little bit. Uh, it's bug fixes as well, and that's really what shipping at a high speed with velocity looks like, right? It It's not all new features, but if you just think about 10% of our features, there's still hundreds of features, new features being shipped over this timeline. [clears throat] If I think about um, sort of how do we evolve with our development cycle, we started If If I go back to when our CLI product initially launched, it was one session, one person. So I'm sure many of us experienced this when these new agents came out and I was typing and it would then work and then it would stop working and then I would type again, right? And we'd just go back and forth. And then from that So that was one session, right? So we trying to optimize sessions per person."
+    },
+    {
+      "index": 7,
+      "text_start": 8250,
+      "text_end": 9436,
+      "time_start_iso": "00:07:20",
+      "time_end_iso": "00:08:19",
+      "speakers": [],
+      "text": "Then we moved to parallel sessions where instead of just running one session, I'm looking at you know, maybe I'm running two or three, but I'm running them in the same manner, right? And the problem with both of these is that if you make yourself the feedback loop, you are now the bottleneck, right? These agents got faster long before you're going to be able to keep up. And so these first two sessions I'm just going to kill in one chart here where it's, you know, we got to two or three sessions per person, but we sort of topped out. Now stage three introduced memory and schedules, and with a memory a new session now all now all of a sudden knows your conventions, right? So implicit memories. And then schedules make it so you don't have to kick all of the work off on your own. Things can happen on a schedule. The thing we learned here was that schedules only help if your machine is on. So in the previous phases, most of our engineers were running locally, right? As I'm sure many of you still today. But moving to remote ends up making it so you'd no longer have to worry about is it going to run because I have an always-on machine. Something we're very good at at AWS. So"
+    },
+    {
+      "index": 8,
+      "text_start": 9437,
+      "text_end": 10609,
+      "time_start_iso": "00:08:16",
+      "time_end_iso": "00:09:19",
+      "speakers": [],
+      "text": "obviously we are running remote. Um but what happened then is this allowed us to sort of I'll say build up to between 10 and 20 sessions, right? And then we sort of plateaued again. We were unable to sort of break that barrier with just memory and schedules. Because much of what we were doing uh was still being the glue between the sessions, right? And then if we our next phase was a pipeline, but not a CI/CD pipeline like you might be thinking, but instead more like an assembly line. Um I actually have uh my previous life I worked in aerospace. So a lot of assembly lines. And the hard thing with assembly lines is non-standard work, right? So if everything is exactly the same as it flows through the system, an assembly line works great. As soon as you get non-standard work, all of a sudden it becomes difficult. And I'm sure all of you know this, but software doesn't follow the exact same path every time. And so what we found our own teams doing then was this I sorry, this got us to maybe like 30 20 30 40 sessions-ish. But what happened was is our team was then trying to unblock the assembly line or the pipeline, right? So as things came up, if we thought"
+    },
+    {
+      "index": 9,
+      "text_start": 10610,
+      "text_end": 11791,
+      "time_start_iso": "00:09:18",
+      "time_end_iso": "00:10:17",
+      "speakers": [],
+      "text": "something was a small issue and then it turned into a big issue, sometimes the assembly line would be stuck. Somebody would have to come in and unblock that thing. Maybe you restart it, maybe you replan it. Um and so this this is only going to carry us so far because again, we are in the midst of the agent. We're blocking the agent more than the agent wants to work. And so what did we do for that? Well, we launched a thing called Ultra Mode. Um Ultra Mode is still just to be clear, if you go try it and you look for it, it's still in a developer uh preview. So it's behind a feature flag. But because it's open source, the code is all there if you want to go try it, you can you can try it out. Uh as I said up front, if we don't love it, we don't ship it. So we're still sort of finishing putting the finishing touches on this one. But I wanted to talk about it anyway because it takes you from being what we did was if you look at this uh middle part here um where we are the person driving the effort, these are the things that we might have been doing. So watching for problems was one of the biggest ones and then trying to fix the assembly line when the problem came up."
+    },
+    {
+      "index": 10,
+      "text_start": 11792,
+      "text_end": 12954,
+      "time_start_iso": "00:10:15",
+      "time_end_iso": "00:11:17",
+      "speakers": [],
+      "text": "Maybe you're judging a result or you're deciding what to do next. Ultramode does is it does that job for you, right? So, you put an agent on top of your agents that then is responsible for doing that, defining the goal based on whatever you're trying to accomplish, starting things, watching for problems, unsticking things. And this this is getting us today to 50 plus sessions. And so if you think about where we started with a single session and a single person, now if a single developer is doing 50 plus sessions, that's how you get that sort of the volume and the PR chart I showed you earlier. And we can already see the next wall that's coming. Um the orchestrator is working with other orchestrators and then the governance around what you want that to be and the guard rails become even more important, right? So again, that's how we got the volume. Those were the five phases we went through. Ultramode has been a game changer for us as was the assembly line. And and I invite you to try those ideas if you think they might work for you. The next thing I wanted to talk about though was how do we what did we learn from this? Like what are the biggest"
+    },
+    {
+      "index": 11,
+      "text_start": 12955,
+      "text_end": 14119,
+      "time_start_iso": "00:11:16",
+      "time_end_iso": "00:12:21",
+      "speakers": [],
+      "text": "things that prevented us from shipping quickly? The first one is test everything. And now this is no this is not a new lesson, right? Everybody in software knows this. We should be doing this. But I still see people too often um discount the value this is providing. And this is going to build in with the next one that I have behind this around reviews. Like if you think about where do you get confidence to ship something? I think many people still feel like, hey, I get confidence because I looked at all of the code and I know exactly what that code does. Again, if you do that, like maybe that's a good thing, but where we have gotten our confidence and Amazon's always been very test driven um is from the tests because you might not be able to look at something every time, but you can certainly test something every time in the exact same way and test the result, right? And come out with the result. And so for us again, quality really becomes a testing problem and we're spending a significant portion of our time, around 20% just on testing today. The other big thing we learned, and this is a bigger one and and also a contentious topic is is reviews."
+    },
+    {
+      "index": 12,
+      "text_start": 14120,
+      "text_end": 15304,
+      "time_start_iso": "00:12:19",
+      "time_end_iso": "00:13:20",
+      "speakers": [],
+      "text": "So, quick show of hands. How many people have done a review with an agent thinking that there's going to be like one or two comments and then you come back and you're like, oh my god, like this is terrible code, right? There's comments everywhere. We had the same problem. So, we originally wrote a a review agent that would review everything and our goal was to fix every single comment. Well, as you guys I heard the laughter, so as you expect, you you submit changes or you submit a PR, you get the feedback on that PR, you come back to you submit it again after you fixed it. You come back and now it's three new things that weren't even tested weren't even told about before and it's four things on the things you already fixed. You submit it again and and this cycle just continues to repeat. So, what we've done with reviews is now we categorize the review reviews or triage them into blocking and non-blocking issues. So, for example, something that breaks the build. Um if there's something obviously that breaks the build, that's a blocking thing and we need to go fix that before we merge this PR. Changing a variable name, not a big deal. We'll take care of that later, so"
+    },
+    {
+      "index": 13,
+      "text_start": 15305,
+      "text_end": 16477,
+      "time_start_iso": "00:13:17",
+      "time_end_iso": "00:14:16",
+      "speakers": [],
+      "text": "we let those things slide through. The other thing that we've done with reviews is we [clears throat] want to have fast fast feedback for an agent and as you can see by the process here that I'll walk you through in a second, this is not that fast. Uh and so we have a fast gate that really double checks things really quickly to make sure that the things are in the right folders before we move on to our reviews. We have six reviewers actually that run. Two code reviewers, both in different models with different model families. Um intended and the intent there is to really find to not make sure you don't have a model gap, right? So that the model wasn't trained on something that we don't catch. This is where we use the um Anthropic and OpenAI models or an open weight model to be those uh levers. We run a design review that asks, does this thing have the right shape? Meaning is what I'm building like if I'm adding another cache in this PR, can the cache I already have take care of this issue or not? We have a first principles review that says, is this change addressing the real problem? Um we have a UX review as well that if you're making a let's say you're"
+    },
+    {
+      "index": 14,
+      "text_start": 16478,
+      "text_end": 17670,
+      "time_start_iso": "00:14:14",
+      "time_end_iso": "00:15:17",
+      "speakers": [],
+      "text": "creating a new air message, we have an agent decide whether or not that air message the human will know what to do with that air message based on what you've we've published. And then we're consistently tightening our security posture. Now each one of these reviewers gets one vote. It's either yes or no. It's red or it's green. If everything's green, it goes on to merge. If not, we go to a prepare PR skill that's in the repo so you can check this skill out if you want. And that prepare PR skill then tries to resolve the issues as we go. The third lesson and sorry, on the reviews one more thing. Like I said, we stopped reviewing code a long time ago. We have moved on and what we're responsible for is not the code itself. See if this actually goes back. It does. What we are responsible for is the review record. Did it follow the process as we expected? And did we get the results we wanted? If not, we fix the review process. Two other things. So um one, the over engineering problem. So we have a specific role to teach our agents to subtract, not just add. And so we try to remove code from the process as we go to prevent that over engineering. We use that same philosophy on our"
+    },
+    {
+      "index": 15,
+      "text_start": 17671,
+      "text_end": 18863,
+      "time_start_iso": "00:15:15",
+      "time_end_iso": "00:16:17",
+      "speakers": [],
+      "text": "roadmap as well where saying yes is becoming very cheap or has become very cheap, right? It's very easy for us now with code to say like yes, I'll do that and I'll do all of these things whereas we used to have to be very particular about what we were going to build. The problem with saying yes all the time is that you might lose your product shape and we're already seeing this in in Kiro Kribit that it's moving so fast and so quickly that you don't want your users to get caught in the noise. And so again, use the same principle on the roadmap is what we do. And then last thing on lessons is you're not done once you merge a PR, right? There's still other phases. And so for us merging is not the last check that we do. Instead, we run a release gate where the agent will download the repo. It installs it, runs it, and then checks the core flows to make sure that the overall system is still in good shape before we would do a release. And then we do security all the time as well. So we have uh every hour every day and always on, every hour against our security guidance, every day against an AppSec review, and then always on pen test agent. So again, merging is not the end of the"
+    },
+    {
+      "index": 16,
+      "text_start": 18864,
+      "text_end": 20041,
+      "time_start_iso": "00:16:15",
+      "time_end_iso": "00:17:16",
+      "speakers": [],
+      "text": "process. You have to crunch everything down. So I'm going to come back to where I started. Um, are you getting everything from your agent? And many of us don't feel like we are yet. And what I'm going to offer here today, or I've tried to offer is the agent was fast enough to work on this a long time ago, and it's only getting better and better and better. And so what what we have been doing is challenging how we work and figuring out like where are we preventing the agent from working as quickly as possible. And I've given you numerous examples today. Again, I'll just c- call a couple of them here. So, it started with our attention span, right? When I was the feedback loop, I could no longer ship because I was the feedback loop. When I wasn't there, the agent stopped working. The laptop lid closing, all of a sudden you lose your connection, moving to remote can solve that, right? The fixed pipeline with a fixed shape that can't respond when things go slightly off path. Again, how do you fix that? You We fixed it with an orchestrator, Ultramode. The endless reviews that I think I've gone into probably more depth than you were interested in, but uh the endless"
+    },
+    {
+      "index": 17,
+      "text_start": 20042,
+      "text_end": 21229,
+      "time_start_iso": "00:17:14",
+      "time_end_iso": "00:18:15",
+      "speakers": [],
+      "text": "review cycle and then the loop that only adds, right? The loop that only adds things to it and doesn't try to subtract. And so I'll leave you with I also want to be clear that like this is going to be a continual uh adjustment, right? This is not like this may be what works for us today. I promise you another month we're going to find something else that works on it. We're going to continue to evolve significantly. But like I said in the beginning, the pace that we're finally able to deliver at, I feel like for us is that finally we're we're meeting that promise of AI and and but I still see this disparity among other teams. And so like I said, I'm going to leave you with this. If you're interested uh in trying Kiro Crew and building your own software factory, uh scan this QR code. It's a workshop. Um, we have a pretty generous free trial on Kiro, so you can go sign up for a free trial, go install Kiro Crew, um and you'll be off and running. Uh, and if you don't If you want to try Like I said, if you want to try Kiro Crew, you can do that. The same free trial works across all of the products. So, the IDE, the CLI, the web client, the mobile client, uh try them all with"
+    },
+    {
+      "index": 18,
+      "text_start": 21230,
+      "text_end": 21379,
+      "time_start_iso": "00:18:13",
+      "time_end_iso": "00:18:23",
+      "speakers": [],
+      "text": "that free trial. And with that, I'm excited to see what you all build. I appreciate the time. Thank you. Enjoy the rest of the conference. [applause]"
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 12.6,
+      "end": 16.399,
+      "text": "I'm going to start with a question here"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 14.199,
+      "end": 17.7,
+      "text": "today. How many people feel like they're"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 16.399,
+      "end": 20.299,
+      "text": "getting everything that they could"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 17.7,
+      "end": 22.2,
+      "text": "possibly get from their agents today?"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 20.299,
+      "end": 24.2,
+      "text": "And that the promise of AI for your team"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 22.2,
+      "end": 27.5,
+      "text": "has been delivered and you're satisfied"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 24.2,
+      "end": 28.899,
+      "text": "with where you are. Show of hands."
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 27.5,
+      "end": 32.2,
+      "text": "This is about what I usually see. Like"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 28.899,
+      "end": 32.2,
+      "text": "there's very few people."
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 32.9,
+      "end": 36.299,
+      "text": "And for us at Amazon, it's actually the"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 34.799,
+      "end": 37.799,
+      "text": "very same. Like when we first started"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 36.299,
+      "end": 41.0,
+      "text": "this process, what happened is is we"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 37.799,
+      "end": 42.299,
+      "text": "were seeing between 10 and 20% gains as"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 41.0,
+      "end": 45.599000000000004,
+      "text": "I show on the chart over here, you know,"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 42.299,
+      "end": 47.099,
+      "text": "1.1 x to 1.2 x. And what we noticed was"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 45.599,
+      "end": 49.299,
+      "text": "what was happening is as teams were"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 47.099,
+      "end": 51.099,
+      "text": "bolting AI onto a process that they"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 49.299,
+      "end": 52.7,
+      "text": "already had. So they're taking their"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 51.099,
+      "end": 54.199999999999996,
+      "text": "normal process that they were doing,"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 52.7,
+      "end": 55.79900000000001,
+      "text": "they're trying to attach some AI here,"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 54.2,
+      "end": 57.2,
+      "text": "attach some AI there, and expecting that"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 55.799,
+      "end": 58.799,
+      "text": "they're going to get this massive result"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 57.2,
+      "end": 60.5,
+      "text": "out of it."
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 58.799,
+      "end": 62.2,
+      "text": "In addition, what we saw was teams were"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 60.5,
+      "end": 64.099,
+      "text": "only shrinking the code generation"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 62.2,
+      "end": 65.8,
+      "text": "phase. And as you all know, you guys are"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 64.099,
+      "end": 67.3,
+      "text": "all experts in this, the code generation"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 65.8,
+      "end": 69.5,
+      "text": "phase has gotten better and better and"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 67.3,
+      "end": 70.89999999999999,
+      "text": "better as time has gone on. But there's"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 69.5,
+      "end": 73.599,
+      "text": "a lot more to software development than"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 70.9,
+      "end": 76.19900000000001,
+      "text": "just code generation."
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 73.599,
+      "end": 78.099,
+      "text": "We did a study in June. I I've published"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 76.199,
+      "end": 79.599,
+      "text": "a blog post on or we published a blog"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 78.099,
+      "end": 81.4,
+      "text": "post on it as well."
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 79.599,
+      "end": 83.199,
+      "text": "And in the study, we looked at teams who"
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 81.4,
+      "end": 85.19900000000001,
+      "text": "changed how they worked in our Amazon"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 83.199,
+      "end": 86.599,
+      "text": "Stores division. And we we looked at"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 85.199,
+      "end": 88.3,
+      "text": "what kind of returns were they getting"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 86.599,
+      "end": 90.099,
+      "text": "on their AI investment. Many of these"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 88.3,
+      "end": 92.39999999999999,
+      "text": "teams were going slower before they were"
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 90.099,
+      "end": 95.099,
+      "text": "able to go faster. But the median team"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 92.4,
+      "end": 96.80000000000001,
+      "text": "was seeing a 4.5 x return"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 95.099,
+      "end": 98.4,
+      "text": "in in terms of productivity improvement."
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 96.8,
+      "end": 100.699,
+      "text": "And specifically, what this was was"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 98.4,
+      "end": 103.4,
+      "text": "normalized development velocity against"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 100.699,
+      "end": 105.199,
+      "text": "that own team's historical baseline."
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 103.4,
+      "end": 107.19900000000001,
+      "text": "And we had some teams in the study who"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 105.199,
+      "end": 109.199,
+      "text": "exceeded 10 x, right? So we're talking"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 107.199,
+      "end": 110.89999999999999,
+      "text": "significantly more productive."
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 109.199,
+      "end": 112.599,
+      "text": "And what they did was just they changed"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 110.9,
+      "end": 114.599,
+      "text": "the way they were working."
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 112.599,
+      "end": 116.3,
+      "text": "But I see this still so often and I just"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 114.599,
+      "end": 118.0,
+      "text": "by your show of hands, the same thing,"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 116.3,
+      "end": 121.99199999999999,
+      "text": "right? Where people don't feel like that"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 118.0,
+      "end": 123.392,
+      "text": "promise of AI has been delivered yet."
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 121.992,
+      "end": 125.39200000000001,
+      "text": "My name is Doug Clausen. I'm a product"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 123.392,
+      "end": 127.092,
+      "text": "manager on the Kiro team. And I've been"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 125.392,
+      "end": 128.892,
+      "text": "on this AI dev tools journey really"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 127.092,
+      "end": 130.591,
+      "text": "since the beginning."
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 128.892,
+      "end": 133.892,
+      "text": "And I still see, like I said, teams who"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 130.591,
+      "end": 135.792,
+      "text": "aren't quite getting what they expect."
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 133.892,
+      "end": 137.692,
+      "text": "Now, as a PM on Kiro, I get asked"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 135.792,
+      "end": 139.492,
+      "text": "literally the same two questions all the"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 137.692,
+      "end": 141.292,
+      "text": "time. Like this is a story of my life"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 139.492,
+      "end": 142.392,
+      "text": "and meetings. What are you shipping"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 141.292,
+      "end": 143.592,
+      "text": "next?"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 142.392,
+      "end": 145.892,
+      "text": "They want to know like what are the new"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 143.592,
+      "end": 147.692,
+      "text": "features, what new use cases might be"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 145.892,
+      "end": 148.692,
+      "text": "enabled by those new features. And you"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 147.692,
+      "end": 149.892,
+      "text": "know, I can walk through that and that's"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 148.692,
+      "end": 151.392,
+      "text": "great."
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 149.892,
+      "end": 152.892,
+      "text": "The other question and oftentimes the"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 151.392,
+      "end": 154.992,
+      "text": "more interesting one because everybody"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 152.892,
+      "end": 156.892,
+      "text": "builds software slightly differently is"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 154.992,
+      "end": 158.492,
+      "text": "are we doing this right? Like people"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 156.892,
+      "end": 160.09199999999998,
+      "text": "feel like they've hit some sort of local"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 158.492,
+      "end": 162.19199999999998,
+      "text": "maximum and they're scared that somebody"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 160.092,
+      "end": 163.292,
+      "text": "else has figured out how to use the AI"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 162.192,
+      "end": 165.292,
+      "text": "better than they have and they're just"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 163.292,
+      "end": 166.292,
+      "text": "going to get surpassed."
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 165.292,
+      "end": 168.092,
+      "text": "We're actually going to spend today on"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 166.292,
+      "end": 169.792,
+      "text": "the second question here, not the first"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 168.092,
+      "end": 170.792,
+      "text": "question."
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 169.792,
+      "end": 172.992,
+      "text": "And I'm going to walk you through how"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 170.792,
+      "end": 175.792,
+      "text": "one of our teams, our Kiro Crew team is"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 172.992,
+      "end": 177.392,
+      "text": "shipping now thousands of PRs per week,"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 175.792,
+      "end": 178.792,
+      "text": "the big lessons we learned on the way"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 177.392,
+      "end": 180.992,
+      "text": "and sort of the process we went through"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 178.792,
+      "end": 181.892,
+      "text": "to get to the where we are today."
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 180.992,
+      "end": 183.292,
+      "text": "And then at the end of this, I'm going"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 181.892,
+      "end": 184.59199999999998,
+      "text": "to leave you with a workshop that if you"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 183.292,
+      "end": 186.092,
+      "text": "want to try to build your own software"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 184.592,
+      "end": 188.692,
+      "text": "factory in Kiro Crew, you can go and do"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 186.092,
+      "end": 188.692,
+      "text": "that as well."
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 189.692,
+      "end": 192.392,
+      "text": "Excuse me. [clears throat] Now first"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 190.492,
+      "end": 194.69199999999998,
+      "text": "off, just some bit of context on Kiro."
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 192.392,
+      "end": 196.492,
+      "text": "So Kiro is an agentic development system"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 194.692,
+      "end": 198.692,
+      "text": "that lets you plan, build, and ship"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 196.492,
+      "end": 200.392,
+      "text": "software with AI agents."
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 198.692,
+      "end": 201.592,
+      "text": "It works wherever you work. So"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 200.392,
+      "end": 203.792,
+      "text": "up here, I'm showing you we have an IDE"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 201.592,
+      "end": 205.39200000000002,
+      "text": "client, a CLI, a web, and a mobile"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 203.792,
+      "end": 207.592,
+      "text": "client, and then I just talked just"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 205.392,
+      "end": 210.492,
+      "text": "briefly, we have Kiro Crew as well."
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 207.592,
+      "end": 212.39200000000002,
+      "text": "Um we support a variety of models. So we"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 210.492,
+      "end": 214.792,
+      "text": "have both the Anthropic models and the"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 212.392,
+      "end": 216.392,
+      "text": "OpenAI models in in Kiro as well as some"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 214.792,
+      "end": 217.892,
+      "text": "open weight models. I'll talk a little"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 216.392,
+      "end": 220.492,
+      "text": "bit later how we use that and how that's"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 217.892,
+      "end": 222.292,
+      "text": "been beneficial to us."
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 220.492,
+      "end": 224.292,
+      "text": "And just like the rest of AWS, we really"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 222.292,
+      "end": 226.292,
+      "text": "push the barrier on cost performance. So"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 224.292,
+      "end": 227.992,
+      "text": "when we start saving money and we make"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 226.292,
+      "end": 229.592,
+      "text": "the models cheaper to run"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 227.992,
+      "end": 230.992,
+      "text": "and the agents cheaper to run, we end up"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 229.592,
+      "end": 232.792,
+      "text": "passing those savings onto you. So we're"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 230.992,
+      "end": 234.292,
+      "text": "really happy with where Kiro has gotten"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 232.792,
+      "end": 237.392,
+      "text": "on that Pareto front of sort of cost"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 234.292,
+      "end": 237.992,
+      "text": "performance and cost effectiveness."
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 237.392,
+      "end": 238.892,
+      "text": "Excuse me. Now [clears throat] like I"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 237.992,
+      "end": 240.992,
+      "text": "said, we're going to spend this day"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 238.892,
+      "end": 243.094,
+      "text": "talking about Kiro Crew and Kiro Crew"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 240.992,
+      "end": 244.494,
+      "text": "was built to run many Kiro agents at the"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 243.094,
+      "end": 245.894,
+      "text": "same time."
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 244.494,
+      "end": 248.494,
+      "text": "It's all open source. It actually"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 245.894,
+      "end": 249.894,
+      "text": "started internally as an internal Amazon"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 248.494,
+      "end": 251.794,
+      "text": "product where"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 249.894,
+      "end": 252.994,
+      "text": "some engineers grabbed our CLI and"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 251.794,
+      "end": 254.794,
+      "text": "they're like, hey, we want to extend"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 252.994,
+      "end": 257.194,
+      "text": "this. It was during the the whole open"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 254.794,
+      "end": 258.394,
+      "text": "claw craze if anybody is has their Mac"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 257.194,
+      "end": 259.894,
+      "text": "minis at home and they've been running"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 258.394,
+      "end": 261.594,
+      "text": "those. It happened during that craze"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 259.894,
+      "end": 262.794,
+      "text": "where people wanted to figure out how"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 261.594,
+      "end": 264.294,
+      "text": "they could get these agents to be more"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 262.794,
+      "end": 265.894,
+      "text": "like personal assistants. And so this"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 264.294,
+      "end": 268.894,
+      "text": "mesh claw product internally was"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 265.894,
+      "end": 270.894,
+      "text": "developed, got around 40,000 new"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 268.894,
+      "end": 272.394,
+      "text": "internal Amazon developers on it in the"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 270.894,
+      "end": 273.494,
+      "text": "first two months."
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 272.394,
+      "end": 274.894,
+      "text": "And so us at the Kiro team were like,"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 273.494,
+      "end": 276.394,
+      "text": "hey, we should since it was built on"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 274.894,
+      "end": 277.694,
+      "text": "Kiro, we should take that and extend it"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 276.394,
+      "end": 278.794,
+      "text": "and release it. And so we've done that"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 277.694,
+      "end": 280.694,
+      "text": "now."
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 278.794,
+      "end": 282.894,
+      "text": "And Kiro Crew has released its open"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 280.694,
+      "end": 284.494,
+      "text": "source."
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 282.894,
+      "end": 286.194,
+      "text": "And if I talk about what what have we"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 284.494,
+      "end": 287.894,
+      "text": "seen with the Kiro Crew team and on our"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 286.194,
+      "end": 289.494,
+      "text": "team in terms of building and developing"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 287.894,
+      "end": 292.094,
+      "text": "this,"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 289.494,
+      "end": 293.29400000000004,
+      "text": "we we shipped on August 4th externally."
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 292.094,
+      "end": 294.49399999999997,
+      "text": "And again, it's open source so you can"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 293.294,
+      "end": 296.49399999999997,
+      "text": "go look at all the source and look at"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 294.494,
+      "end": 298.394,
+      "text": "all the PRs that came through."
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 296.494,
+      "end": 300.09400000000005,
+      "text": "We go by one philosophy that if we don't"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 298.394,
+      "end": 301.294,
+      "text": "use it and love it, then we don't ship"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 300.094,
+      "end": 303.094,
+      "text": "it."
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 301.294,
+      "end": 306.794,
+      "text": "Since we launched, we've merged about"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 303.094,
+      "end": 308.694,
+      "text": "16,500 PRs with a very small team."
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 306.794,
+      "end": 310.294,
+      "text": "Uh just last week, there was over 3,000"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 308.694,
+      "end": 312.994,
+      "text": "in a single week alone. Take"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 310.294,
+      "end": 314.69399999999996,
+      "text": "contributions from external entities to"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 312.994,
+      "end": 315.79400000000004,
+      "text": "both internal to Amazon and external to"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 314.694,
+      "end": 317.394,
+      "text": "Amazon, people who just want to"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 315.794,
+      "end": 319.69399999999996,
+      "text": "contribute and take a good idea with"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 317.394,
+      "end": 321.294,
+      "text": "open source."
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 319.694,
+      "end": 323.594,
+      "text": "And if you look at the chart here, we"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 321.294,
+      "end": 324.894,
+      "text": "sort of leveled out at around you know,"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 323.594,
+      "end": 326.894,
+      "text": "if you look at just our shipping speed,"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 324.894,
+      "end": 327.594,
+      "text": "we sort of leveled out at around"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 326.894,
+      "end": 330.194,
+      "text": "uh"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 327.594,
+      "end": 332.49399999999997,
+      "text": "high hundreds, 600 to 800 sort of the"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 330.194,
+      "end": 334.494,
+      "text": "first few months we after we shipped."
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 332.494,
+      "end": 335.694,
+      "text": "And then you'll see in like 928, right?"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 334.494,
+      "end": 337.194,
+      "text": "All of a sudden we break a thousand"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 335.694,
+      "end": 338.79400000000004,
+      "text": "again and then we're sort of hovering"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 337.194,
+      "end": 339.79400000000004,
+      "text": "around I'll average it out in my head"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 338.794,
+      "end": 341.99399999999997,
+      "text": "and say"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 339.794,
+      "end": 342.894,
+      "text": "1.2 k-ish, right?"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 341.994,
+      "end": 344.694,
+      "text": "And then you can see we made another"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 342.894,
+      "end": 347.094,
+      "text": "step function improvement. And while I'm"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 344.694,
+      "end": 348.694,
+      "text": "showing you PRs on this chart, what we"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 347.094,
+      "end": 350.894,
+      "text": "really care about among the team is not"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 348.694,
+      "end": 352.79400000000004,
+      "text": "necessarily the PRs, but we care about"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 350.894,
+      "end": 356.494,
+      "text": "how many sessions can an individual"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 352.794,
+      "end": 357.794,
+      "text": "developer operate at the same time."
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 356.494,
+      "end": 359.694,
+      "text": "And I want to be clear that like this is"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 357.794,
+      "end": 361.094,
+      "text": "not a one size fits all thing. So as I"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 359.694,
+      "end": 362.29400000000004,
+      "text": "walk through this,"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 361.094,
+      "end": 363.594,
+      "text": "just keep that in mind that that what"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 362.294,
+      "end": 365.09499999999997,
+      "text": "works for us may not work for you. And"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 363.594,
+      "end": 366.495,
+      "text": "so you should challenge, you know, what"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 365.095,
+      "end": 368.795,
+      "text": "are you doing that you could take, or"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 366.495,
+      "end": 371.095,
+      "text": "you could learn from this."
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 368.795,
+      "end": 372.995,
+      "text": "Uh, last thing on this one, about one in"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 371.095,
+      "end": 375.39500000000004,
+      "text": "10 of these is features."
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 372.995,
+      "end": 376.895,
+      "text": "So I always get asked like, man, 3,300"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 375.395,
+      "end": 378.09499999999997,
+      "text": "features, that's a lot of features in a"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 376.895,
+      "end": 379.695,
+      "text": "week. Well, no, it's not all features,"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 378.095,
+      "end": 382.19500000000005,
+      "text": "right? This is what shipping with speed"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 379.695,
+      "end": 384.09499999999997,
+      "text": "looks like. Um, a lot of So I get asked,"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 382.195,
+      "end": 386.295,
+      "text": "okay, if So about one in 10 of these is"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 384.095,
+      "end": 388.095,
+      "text": "a feature, so about 10%."
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 386.295,
+      "end": 390.795,
+      "text": "And so if 10% are a feature, what are"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 388.095,
+      "end": 392.69500000000005,
+      "text": "the other 90%? Well, they're For us,"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 390.795,
+      "end": 393.89500000000004,
+      "text": "it's tests. Test is a big part of what"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 392.695,
+      "end": 394.895,
+      "text": "we do."
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 393.895,
+      "end": 396.79499999999996,
+      "text": "It's"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 394.895,
+      "end": 398.09499999999997,
+      "text": "uh, I'll say paper cut fixes for things"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 396.795,
+      "end": 399.495,
+      "text": "we've already shipped that we're just"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 398.095,
+      "end": 401.095,
+      "text": "sort of learning about how it it's"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 399.495,
+      "end": 402.095,
+      "text": "getting used and we're massaging it a"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 401.095,
+      "end": 403.795,
+      "text": "little bit."
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 402.095,
+      "end": 405.19500000000005,
+      "text": "Uh, it's bug fixes as well, and that's"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 403.795,
+      "end": 407.095,
+      "text": "really what shipping at a high speed"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 405.195,
+      "end": 408.795,
+      "text": "with velocity looks like, right? It"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 407.095,
+      "end": 410.295,
+      "text": "It's not all new features, but if you"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 408.795,
+      "end": 411.695,
+      "text": "just think about 10% of our features,"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 410.295,
+      "end": 412.695,
+      "text": "there's still hundreds of features, new"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 411.695,
+      "end": 415.195,
+      "text": "features being shipped over this"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 412.695,
+      "end": 415.195,
+      "text": "timeline."
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 415.929,
+      "end": 419.09499999999997,
+      "text": "[clears throat] If I think about um,"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 417.595,
+      "end": 421.495,
+      "text": "sort of how do we evolve with our"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 419.095,
+      "end": 423.295,
+      "text": "development cycle, we started If If I go"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 421.495,
+      "end": 424.995,
+      "text": "back to when our CLI product initially"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 423.295,
+      "end": 426.795,
+      "text": "launched, it was one session, one"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 424.995,
+      "end": 428.595,
+      "text": "person. So I'm sure many of us"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 426.795,
+      "end": 430.89500000000004,
+      "text": "experienced this when these new agents"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 428.595,
+      "end": 432.69500000000005,
+      "text": "came out and I was typing and it would"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 430.895,
+      "end": 433.79499999999996,
+      "text": "then work and then it would stop working"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 432.695,
+      "end": 435.895,
+      "text": "and then I would type again, right? And"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 433.795,
+      "end": 437.295,
+      "text": "we'd just go back and forth."
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 435.895,
+      "end": 438.695,
+      "text": "And then from that So that was one"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 437.295,
+      "end": 440.195,
+      "text": "session, right? So we trying to optimize"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 438.695,
+      "end": 441.795,
+      "text": "sessions per person."
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 440.195,
+      "end": 443.395,
+      "text": "Then we moved to parallel sessions where"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 441.795,
+      "end": 444.495,
+      "text": "instead of just running one session, I'm"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 443.395,
+      "end": 445.395,
+      "text": "looking at"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 444.495,
+      "end": 446.595,
+      "text": "you know, maybe I'm running two or"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 445.395,
+      "end": 448.09499999999997,
+      "text": "three, but I'm running them in the same"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 446.595,
+      "end": 449.495,
+      "text": "manner, right?"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 448.095,
+      "end": 451.795,
+      "text": "And the problem with both of these is"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 449.495,
+      "end": 453.795,
+      "text": "that if you make yourself the feedback"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 451.795,
+      "end": 455.595,
+      "text": "loop, you are now the bottleneck, right?"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 453.795,
+      "end": 457.39500000000004,
+      "text": "These agents got faster long before"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 455.595,
+      "end": 458.795,
+      "text": "you're going to be able to keep up."
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 457.395,
+      "end": 460.09499999999997,
+      "text": "And so these first two sessions I'm just"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 458.795,
+      "end": 461.695,
+      "text": "going to kill in one chart here where"
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 460.095,
+      "end": 462.89500000000004,
+      "text": "it's, you know, we got to two or three"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 461.695,
+      "end": 465.09499999999997,
+      "text": "sessions per person, but we sort of"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 462.895,
+      "end": 466.695,
+      "text": "topped out."
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 465.095,
+      "end": 468.795,
+      "text": "Now stage three introduced memory and"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 466.695,
+      "end": 470.695,
+      "text": "schedules, and with a memory a new"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 468.795,
+      "end": 472.095,
+      "text": "session now all now all of a sudden"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 470.695,
+      "end": 473.895,
+      "text": "knows your conventions, right? So"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 472.095,
+      "end": 475.095,
+      "text": "implicit memories."
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 473.895,
+      "end": 476.59499999999997,
+      "text": "And then schedules make it so you don't"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 475.095,
+      "end": 479.495,
+      "text": "have to kick all of the work off on your"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 476.595,
+      "end": 480.89500000000004,
+      "text": "own. Things can happen on a schedule."
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 479.495,
+      "end": 482.895,
+      "text": "The thing we learned here was that"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 480.895,
+      "end": 484.79499999999996,
+      "text": "schedules only help if your machine is"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 482.895,
+      "end": 486.09499999999997,
+      "text": "on. So in the previous phases, most of"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 484.795,
+      "end": 487.397,
+      "text": "our engineers were running locally,"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 486.095,
+      "end": 488.697,
+      "text": "right? As I'm sure many of you still"
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 487.397,
+      "end": 490.397,
+      "text": "today."
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 488.697,
+      "end": 491.997,
+      "text": "But moving to remote ends up making it"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 490.397,
+      "end": 493.397,
+      "text": "so you'd no longer have to worry about"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 491.997,
+      "end": 494.697,
+      "text": "is it going to run because I have an"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 493.397,
+      "end": 496.697,
+      "text": "always-on machine."
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 494.697,
+      "end": 499.597,
+      "text": "Something we're very good at at AWS. So"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 496.697,
+      "end": 501.297,
+      "text": "obviously we are running remote. Um"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 499.597,
+      "end": 502.79699999999997,
+      "text": "but what happened then is this allowed"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 501.297,
+      "end": 504.59700000000004,
+      "text": "us to sort of I'll say build up to"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 502.797,
+      "end": 506.497,
+      "text": "between 10 and 20 sessions, right? And"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 504.597,
+      "end": 508.097,
+      "text": "then we sort of plateaued again. We were"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 506.497,
+      "end": 510.59700000000004,
+      "text": "unable to sort of break that barrier"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 508.097,
+      "end": 512.697,
+      "text": "with just memory and schedules."
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 510.597,
+      "end": 514.297,
+      "text": "Because much of what we were doing uh"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 512.697,
+      "end": 516.997,
+      "text": "was still being the glue between the"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 514.297,
+      "end": 518.597,
+      "text": "sessions, right?"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 516.997,
+      "end": 520.896,
+      "text": "And then if we our next phase was a"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 518.597,
+      "end": 522.097,
+      "text": "pipeline, but not a CI/CD pipeline like"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 520.896,
+      "end": 523.697,
+      "text": "you might be thinking, but instead more"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 522.097,
+      "end": 526.297,
+      "text": "like an assembly line."
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 523.697,
+      "end": 527.497,
+      "text": "Um I actually have uh my previous life I"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 526.297,
+      "end": 528.697,
+      "text": "worked in aerospace. So a lot of"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 527.497,
+      "end": 530.697,
+      "text": "assembly lines. And the hard thing with"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 528.697,
+      "end": 532.497,
+      "text": "assembly lines is non-standard work,"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 530.697,
+      "end": 533.897,
+      "text": "right? So if everything is exactly the"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 532.497,
+      "end": 535.497,
+      "text": "same as it flows through the system, an"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 533.897,
+      "end": 536.897,
+      "text": "assembly line works great."
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 535.497,
+      "end": 538.3969999999999,
+      "text": "As soon as you get non-standard work,"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 536.897,
+      "end": 540.297,
+      "text": "all of a sudden it becomes difficult."
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 538.397,
+      "end": 542.197,
+      "text": "And I'm sure all of you know this, but"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 540.297,
+      "end": 543.9970000000001,
+      "text": "software doesn't follow the exact same"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 542.197,
+      "end": 545.897,
+      "text": "path every time."
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 543.997,
+      "end": 547.597,
+      "text": "And so what we found our own teams doing"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 545.897,
+      "end": 551.797,
+      "text": "then was this I sorry, this got us to"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 547.597,
+      "end": 553.3969999999999,
+      "text": "maybe like 30 20 30 40 sessions-ish."
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 551.797,
+      "end": 555.297,
+      "text": "But what happened was is our team was"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 553.397,
+      "end": 556.797,
+      "text": "then trying to unblock the assembly line"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 555.297,
+      "end": 558.397,
+      "text": "or the pipeline, right?"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 556.797,
+      "end": 559.797,
+      "text": "So as things came up, if we thought"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 558.397,
+      "end": 561.397,
+      "text": "something was a small issue and then it"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 559.797,
+      "end": 563.197,
+      "text": "turned into a big issue, sometimes the"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 561.397,
+      "end": 564.397,
+      "text": "assembly line would be stuck. Somebody"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 563.197,
+      "end": 565.897,
+      "text": "would have to come in and unblock that"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 564.397,
+      "end": 567.0970000000001,
+      "text": "thing. Maybe you restart it, maybe you"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 565.897,
+      "end": 568.797,
+      "text": "replan it."
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 567.097,
+      "end": 570.8969999999999,
+      "text": "Um and so this this is only going to"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 568.797,
+      "end": 572.797,
+      "text": "carry us so far because again, we are in"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 570.897,
+      "end": 574.297,
+      "text": "the midst of the agent. We're blocking"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 572.797,
+      "end": 576.597,
+      "text": "the agent more than the agent wants to"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 574.297,
+      "end": 576.597,
+      "text": "work."
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 577.497,
+      "end": 581.697,
+      "text": "And so what did we do for that? Well, we"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 579.197,
+      "end": 584.197,
+      "text": "launched a thing called Ultra Mode. Um"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 581.697,
+      "end": 585.497,
+      "text": "Ultra Mode is still just to be clear, if"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 584.197,
+      "end": 587.497,
+      "text": "you go try it and you look for it, it's"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 585.497,
+      "end": 588.8969999999999,
+      "text": "still in a developer uh preview. So it's"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 587.497,
+      "end": 590.2969999999999,
+      "text": "behind a feature flag. But because it's"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 588.897,
+      "end": 591.797,
+      "text": "open source, the code is all there if"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 590.297,
+      "end": 592.9970000000001,
+      "text": "you want to go try it, you can you can"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 591.797,
+      "end": 594.4970000000001,
+      "text": "try it out."
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 592.997,
+      "end": 595.997,
+      "text": "Uh as I said up front, if we don't love"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 594.497,
+      "end": 597.597,
+      "text": "it, we don't ship it. So we're still"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 595.997,
+      "end": 599.197,
+      "text": "sort of finishing putting the finishing"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 597.597,
+      "end": 600.8969999999999,
+      "text": "touches on this one."
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 599.197,
+      "end": 602.497,
+      "text": "But I wanted to talk about it anyway"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 600.897,
+      "end": 604.297,
+      "text": "because it takes you from being what we"
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 602.497,
+      "end": 606.997,
+      "text": "did was if you look at this uh middle"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 604.297,
+      "end": 609.197,
+      "text": "part here um where we are the person"
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 606.997,
+      "end": 610.298,
+      "text": "driving the effort, these are the things"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 609.197,
+      "end": 611.798,
+      "text": "that we might have been doing. So"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 610.298,
+      "end": 613.298,
+      "text": "watching for problems was one of the"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 611.798,
+      "end": 615.898,
+      "text": "biggest ones and then trying to fix the"
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 613.298,
+      "end": 617.598,
+      "text": "assembly line when the problem came up."
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 615.898,
+      "end": 619.898,
+      "text": "Maybe you're judging a result or you're"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 617.598,
+      "end": 621.598,
+      "text": "deciding what to do next."
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 619.898,
+      "end": 623.398,
+      "text": "Ultramode does is it does that job for"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 621.598,
+      "end": 625.698,
+      "text": "you, right? So, you put an agent on top"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 623.398,
+      "end": 627.498,
+      "text": "of your agents that then is responsible"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 625.698,
+      "end": 629.098,
+      "text": "for doing that, defining the goal based"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 627.498,
+      "end": 631.1980000000001,
+      "text": "on whatever you're trying to accomplish,"
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 629.098,
+      "end": 632.8979999999999,
+      "text": "starting things, watching for problems,"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 631.198,
+      "end": 634.9979999999999,
+      "text": "unsticking things."
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 632.898,
+      "end": 637.0980000000001,
+      "text": "And this this is getting us today to 50"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 634.998,
+      "end": 639.398,
+      "text": "plus sessions. And so if you think about"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 637.098,
+      "end": 641.198,
+      "text": "where we started with a single session"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 639.398,
+      "end": 643.498,
+      "text": "and a single person, now if a single"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 641.198,
+      "end": 645.198,
+      "text": "developer is doing 50 plus sessions,"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 643.498,
+      "end": 646.998,
+      "text": "that's how you get that sort of"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 645.198,
+      "end": 648.298,
+      "text": "the volume and the PR chart I showed you"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 646.998,
+      "end": 649.6980000000001,
+      "text": "earlier."
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 648.298,
+      "end": 651.098,
+      "text": "And we can already see the next wall"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 649.698,
+      "end": 651.9979999999999,
+      "text": "that's coming."
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 651.098,
+      "end": 653.198,
+      "text": "Um"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 651.998,
+      "end": 654.898,
+      "text": "the orchestrator is working with other"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 653.198,
+      "end": 656.4979999999999,
+      "text": "orchestrators and then the governance"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 654.898,
+      "end": 657.898,
+      "text": "around what you want that to be and the"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 656.498,
+      "end": 660.0980000000001,
+      "text": "guard rails become even more important,"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 657.898,
+      "end": 660.0980000000001,
+      "text": "right?"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 660.398,
+      "end": 663.198,
+      "text": "So again, that's how we got the volume."
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 661.798,
+      "end": 665.098,
+      "text": "Those were the five phases we went"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 663.198,
+      "end": 667.398,
+      "text": "through. Ultramode has been a game"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 665.098,
+      "end": 669.698,
+      "text": "changer for us as was the assembly line."
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 667.398,
+      "end": 671.998,
+      "text": "And and I invite you to try those ideas"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 669.698,
+      "end": 673.098,
+      "text": "if you think they might work for you."
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 671.998,
+      "end": 674.998,
+      "text": "The next thing I wanted to talk about"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 673.098,
+      "end": 676.4979999999999,
+      "text": "though was how do we what did we learn"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 674.998,
+      "end": 677.998,
+      "text": "from this? Like what are the biggest"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 676.498,
+      "end": 679.898,
+      "text": "things that prevented us from shipping"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 677.998,
+      "end": 681.998,
+      "text": "quickly?"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 679.898,
+      "end": 683.898,
+      "text": "The first one is test everything. And"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 681.998,
+      "end": 685.5980000000001,
+      "text": "now this is no this is not a new lesson,"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 683.898,
+      "end": 687.0980000000001,
+      "text": "right? Everybody in software knows this."
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 685.598,
+      "end": 689.598,
+      "text": "We should be doing this."
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 687.098,
+      "end": 692.3979999999999,
+      "text": "But I still see people too often"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 689.598,
+      "end": 693.598,
+      "text": "um discount the value this is providing."
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 692.398,
+      "end": 695.0980000000001,
+      "text": "And this is going to build in with the"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 693.598,
+      "end": 696.698,
+      "text": "next one that I have behind this around"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 695.098,
+      "end": 699.098,
+      "text": "reviews. Like if you think about where"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 696.698,
+      "end": 700.698,
+      "text": "do you get confidence to ship something?"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 699.098,
+      "end": 702.098,
+      "text": "I think many people still feel like,"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 700.698,
+      "end": 703.598,
+      "text": "hey, I get confidence because I looked"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 702.098,
+      "end": 705.4979999999999,
+      "text": "at all of the code and I know exactly"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 703.598,
+      "end": 707.4979999999999,
+      "text": "what that code does."
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 705.498,
+      "end": 709.398,
+      "text": "Again, if you do that, like maybe that's"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 707.498,
+      "end": 710.998,
+      "text": "a good thing, but where we have gotten"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 709.398,
+      "end": 712.498,
+      "text": "our confidence and Amazon's always been"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 710.998,
+      "end": 714.498,
+      "text": "very test driven"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 712.498,
+      "end": 715.798,
+      "text": "um is from the tests because you might"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 714.498,
+      "end": 717.398,
+      "text": "not be able to look at something every"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 715.798,
+      "end": 719.498,
+      "text": "time, but you can certainly test"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 717.398,
+      "end": 721.498,
+      "text": "something every time in the exact same"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 719.498,
+      "end": 723.998,
+      "text": "way and test the result, right? And come"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 721.498,
+      "end": 723.998,
+      "text": "out with the result."
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 724.298,
+      "end": 727.598,
+      "text": "And so for us again, quality really"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 725.998,
+      "end": 729.0980000000001,
+      "text": "becomes a testing problem and we're"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 727.598,
+      "end": 733.198,
+      "text": "spending a significant portion of our"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 729.098,
+      "end": 733.198,
+      "text": "time, around 20% just on testing today."
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 733.298,
+      "end": 736.099,
+      "text": "The other big thing we learned, and this"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 734.499,
+      "end": 739.099,
+      "text": "is a bigger one and and also a"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 736.099,
+      "end": 741.099,
+      "text": "contentious topic is is reviews."
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 739.099,
+      "end": 743.2990000000001,
+      "text": "So, quick show of hands. How many people"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 741.099,
+      "end": 744.399,
+      "text": "have done a review with an agent"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 743.299,
+      "end": 746.199,
+      "text": "thinking that there's going to be like"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 744.399,
+      "end": 748.699,
+      "text": "one or two comments and then you come"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 746.199,
+      "end": 750.5989999999999,
+      "text": "back and you're like, oh my god,"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 748.699,
+      "end": 752.699,
+      "text": "like this is terrible code,"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 750.599,
+      "end": 754.399,
+      "text": "right? There's comments everywhere. We"
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 752.699,
+      "end": 756.0989999999999,
+      "text": "had the same problem. So, we originally"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 754.399,
+      "end": 757.799,
+      "text": "wrote a a review agent that would review"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 756.099,
+      "end": 759.1990000000001,
+      "text": "everything and our goal was to fix every"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 757.799,
+      "end": 760.899,
+      "text": "single comment."
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 759.199,
+      "end": 763.699,
+      "text": "Well, as you guys I heard the laughter,"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 760.899,
+      "end": 765.599,
+      "text": "so as you expect, you you submit changes"
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 763.699,
+      "end": 767.699,
+      "text": "or you submit a PR, you get the feedback"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 765.599,
+      "end": 769.1990000000001,
+      "text": "on that PR, you come back to you submit"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 767.699,
+      "end": 770.4989999999999,
+      "text": "it again"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 769.199,
+      "end": 771.799,
+      "text": "after you fixed it. You come back and"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 770.499,
+      "end": 772.899,
+      "text": "now it's three new things that weren't"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 771.799,
+      "end": 774.399,
+      "text": "even tested weren't even told about"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 772.899,
+      "end": 776.199,
+      "text": "before and it's four things on the"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 774.399,
+      "end": 777.899,
+      "text": "things you already fixed. You submit it"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 776.199,
+      "end": 779.0989999999999,
+      "text": "again and and this cycle just continues"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 777.899,
+      "end": 780.499,
+      "text": "to repeat."
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 779.099,
+      "end": 782.599,
+      "text": "So, what we've done with reviews is now"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 780.499,
+      "end": 784.299,
+      "text": "we categorize the review reviews or"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 782.599,
+      "end": 787.099,
+      "text": "triage them into blocking and"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 784.299,
+      "end": 789.199,
+      "text": "non-blocking issues. So, for example,"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 787.099,
+      "end": 790.2990000000001,
+      "text": "something that breaks the build. Um if"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 789.199,
+      "end": 791.5989999999999,
+      "text": "there's something obviously that breaks"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 790.299,
+      "end": 792.999,
+      "text": "the build, that's a blocking thing and"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 791.599,
+      "end": 794.099,
+      "text": "we need to go fix that before we merge"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 792.999,
+      "end": 795.999,
+      "text": "this PR."
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 794.099,
+      "end": 797.6990000000001,
+      "text": "Changing a variable name, not a big"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 795.999,
+      "end": 800.1990000000001,
+      "text": "deal. We'll take care of that later, so"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 797.699,
+      "end": 801.0989999999999,
+      "text": "we let those things slide through."
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 800.199,
+      "end": 802.199,
+      "text": "The other thing that we've done with"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 801.099,
+      "end": 803.2990000000001,
+      "text": "reviews"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 802.199,
+      "end": 805.199,
+      "text": "is we [clears throat] want to have fast"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 803.299,
+      "end": 806.299,
+      "text": "fast feedback for an agent and as you"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 805.199,
+      "end": 807.399,
+      "text": "can see by the process here that I'll"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 806.299,
+      "end": 808.699,
+      "text": "walk you through in a second, this is"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 807.399,
+      "end": 809.999,
+      "text": "not that fast."
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 808.699,
+      "end": 811.399,
+      "text": "Uh and so we have a fast gate that"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 809.999,
+      "end": 812.899,
+      "text": "really double checks things really"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 811.399,
+      "end": 814.199,
+      "text": "quickly to make sure that the things are"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 812.899,
+      "end": 815.999,
+      "text": "in the right folders before we move on"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 814.199,
+      "end": 817.899,
+      "text": "to our reviews."
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 815.999,
+      "end": 819.799,
+      "text": "We have six reviewers actually that run."
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 817.899,
+      "end": 822.099,
+      "text": "Two code reviewers, both in different"
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 819.799,
+      "end": 823.5989999999999,
+      "text": "models with different model families."
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 822.099,
+      "end": 825.099,
+      "text": "Um intended and the intent there is to"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 823.599,
+      "end": 826.2990000000001,
+      "text": "really find to not make sure you don't"
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 825.099,
+      "end": 827.499,
+      "text": "have a model gap, right? So that the"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 826.299,
+      "end": 829.999,
+      "text": "model wasn't trained on something that"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 827.499,
+      "end": 831.599,
+      "text": "we don't catch. This is where we use the"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 829.999,
+      "end": 834.999,
+      "text": "um Anthropic and OpenAI models or an"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 831.599,
+      "end": 836.599,
+      "text": "open weight model to be those uh levers."
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 834.999,
+      "end": 837.899,
+      "text": "We run a design review"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 836.599,
+      "end": 839.999,
+      "text": "that asks, does this thing have the"
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 837.899,
+      "end": 841.699,
+      "text": "right shape? Meaning is what I'm"
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 839.999,
+      "end": 843.799,
+      "text": "building like if I'm adding another"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 841.699,
+      "end": 845.399,
+      "text": "cache in this PR, can the cache I"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 843.799,
+      "end": 846.399,
+      "text": "already have take care of this issue or"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 845.399,
+      "end": 847.999,
+      "text": "not?"
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 846.399,
+      "end": 850.399,
+      "text": "We have a first principles review that"
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 847.999,
+      "end": 853.499,
+      "text": "says, is this change addressing the real"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 850.399,
+      "end": 854.699,
+      "text": "problem? Um we have a UX review as well"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 853.499,
+      "end": 856.301,
+      "text": "that if you're making a let's say you're"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 854.699,
+      "end": 857.8009999999999,
+      "text": "creating a new air message, we have an"
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 856.301,
+      "end": 859.801,
+      "text": "agent decide whether or not that air"
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 857.801,
+      "end": 861.101,
+      "text": "message the human will know what to do"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 859.801,
+      "end": 862.601,
+      "text": "with that air message based on what"
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 861.101,
+      "end": 863.801,
+      "text": "you've we've published."
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 862.601,
+      "end": 865.801,
+      "text": "And then we're consistently tightening"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 863.801,
+      "end": 867.101,
+      "text": "our security posture."
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 865.801,
+      "end": 868.9010000000001,
+      "text": "Now each one of these reviewers gets one"
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 867.101,
+      "end": 870.501,
+      "text": "vote. It's either yes or no. It's red or"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 868.901,
+      "end": 872.401,
+      "text": "it's green. If everything's green, it"
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 870.501,
+      "end": 874.201,
+      "text": "goes on to merge. If not, we go to a"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 872.401,
+      "end": 875.2009999999999,
+      "text": "prepare PR skill that's in the repo so"
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 874.201,
+      "end": 876.001,
+      "text": "you can check this skill out if you"
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 875.201,
+      "end": 877.701,
+      "text": "want."
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 876.001,
+      "end": 880.901,
+      "text": "And that prepare PR skill then tries to"
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 877.701,
+      "end": 880.9010000000001,
+      "text": "resolve the issues as we go."
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 881.701,
+      "end": 885.001,
+      "text": "The third lesson and sorry, on the"
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 883.401,
+      "end": 886.901,
+      "text": "reviews one more thing. Like I said, we"
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 885.001,
+      "end": 888.401,
+      "text": "stopped reviewing code a long time ago."
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 886.901,
+      "end": 890.7009999999999,
+      "text": "We have moved on and what we're"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 888.401,
+      "end": 892.3009999999999,
+      "text": "responsible for is not the code itself."
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 890.701,
+      "end": 893.501,
+      "text": "See if this actually goes back. It does."
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 892.301,
+      "end": 895.5010000000001,
+      "text": "What we are responsible for is the"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 893.501,
+      "end": 897.201,
+      "text": "review record. Did it follow the process"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 895.501,
+      "end": 898.901,
+      "text": "as we expected? And did we get the"
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 897.201,
+      "end": 901.601,
+      "text": "results we wanted? If not, we fix the"
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 898.901,
+      "end": 901.601,
+      "text": "review process."
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 901.701,
+      "end": 906.601,
+      "text": "Two other things. So um one, the over"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 904.601,
+      "end": 908.701,
+      "text": "engineering problem. So we have a"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 906.601,
+      "end": 910.701,
+      "text": "specific role to teach our agents to"
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 908.701,
+      "end": 912.601,
+      "text": "subtract, not just add. And so we try to"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 910.701,
+      "end": 914.4010000000001,
+      "text": "remove code from the process as we go to"
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 912.601,
+      "end": 915.601,
+      "text": "prevent that over engineering."
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 914.401,
+      "end": 917.8009999999999,
+      "text": "We use that same philosophy on our"
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 915.601,
+      "end": 919.901,
+      "text": "roadmap as well where saying yes is"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 917.801,
+      "end": 921.5010000000001,
+      "text": "becoming very cheap or has become very"
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 919.901,
+      "end": 923.101,
+      "text": "cheap, right? It's very easy for us now"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 921.501,
+      "end": 924.901,
+      "text": "with code to say like yes, I'll do that"
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 923.101,
+      "end": 926.201,
+      "text": "and I'll do all of these things whereas"
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 924.901,
+      "end": 928.501,
+      "text": "we used to have to be very particular"
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 926.201,
+      "end": 930.201,
+      "text": "about what we were going to build."
+    },
+    {
+      "index": 513,
+      "speaker": null,
+      "start": 928.501,
+      "end": 931.701,
+      "text": "The problem with saying yes all the time"
+    },
+    {
+      "index": 514,
+      "speaker": null,
+      "start": 930.201,
+      "end": 933.501,
+      "text": "is that you might lose your product"
+    },
+    {
+      "index": 515,
+      "speaker": null,
+      "start": 931.701,
+      "end": 935.601,
+      "text": "shape and we're already seeing this in"
+    },
+    {
+      "index": 516,
+      "speaker": null,
+      "start": 933.501,
+      "end": 937.401,
+      "text": "in Kiro Kribit that it's moving so fast"
+    },
+    {
+      "index": 517,
+      "speaker": null,
+      "start": 935.601,
+      "end": 939.501,
+      "text": "and so quickly that you don't want your"
+    },
+    {
+      "index": 518,
+      "speaker": null,
+      "start": 937.401,
+      "end": 941.2009999999999,
+      "text": "users to get caught in the noise. And so"
+    },
+    {
+      "index": 519,
+      "speaker": null,
+      "start": 939.501,
+      "end": 943.701,
+      "text": "again, use the same principle on the"
+    },
+    {
+      "index": 520,
+      "speaker": null,
+      "start": 941.201,
+      "end": 945.9010000000001,
+      "text": "roadmap is what we do."
+    },
+    {
+      "index": 521,
+      "speaker": null,
+      "start": 943.701,
+      "end": 947.601,
+      "text": "And then last thing on lessons is"
+    },
+    {
+      "index": 522,
+      "speaker": null,
+      "start": 945.901,
+      "end": 949.101,
+      "text": "you're not done once you merge a PR,"
+    },
+    {
+      "index": 523,
+      "speaker": null,
+      "start": 947.601,
+      "end": 951.001,
+      "text": "right? There's still other phases. And"
+    },
+    {
+      "index": 524,
+      "speaker": null,
+      "start": 949.101,
+      "end": 952.101,
+      "text": "so for us merging is not the last check"
+    },
+    {
+      "index": 525,
+      "speaker": null,
+      "start": 951.001,
+      "end": 953.701,
+      "text": "that we do."
+    },
+    {
+      "index": 526,
+      "speaker": null,
+      "start": 952.101,
+      "end": 955.801,
+      "text": "Instead, we run a release gate where the"
+    },
+    {
+      "index": 527,
+      "speaker": null,
+      "start": 953.701,
+      "end": 957.9010000000001,
+      "text": "agent will download the repo."
+    },
+    {
+      "index": 528,
+      "speaker": null,
+      "start": 955.801,
+      "end": 959.301,
+      "text": "It installs it, runs it, and then checks"
+    },
+    {
+      "index": 529,
+      "speaker": null,
+      "start": 957.901,
+      "end": 961.3009999999999,
+      "text": "the core flows to make sure that the"
+    },
+    {
+      "index": 530,
+      "speaker": null,
+      "start": 959.301,
+      "end": 963.0010000000001,
+      "text": "overall system is still in good shape"
+    },
+    {
+      "index": 531,
+      "speaker": null,
+      "start": 961.301,
+      "end": 964.5010000000001,
+      "text": "before we would do a release."
+    },
+    {
+      "index": 532,
+      "speaker": null,
+      "start": 963.001,
+      "end": 966.701,
+      "text": "And then we do security all the time as"
+    },
+    {
+      "index": 533,
+      "speaker": null,
+      "start": 964.501,
+      "end": 968.401,
+      "text": "well. So we have uh every hour every day"
+    },
+    {
+      "index": 534,
+      "speaker": null,
+      "start": 966.701,
+      "end": 970.801,
+      "text": "and always on, every hour against our"
+    },
+    {
+      "index": 535,
+      "speaker": null,
+      "start": 968.401,
+      "end": 972.8009999999999,
+      "text": "security guidance, every day against an"
+    },
+    {
+      "index": 536,
+      "speaker": null,
+      "start": 970.801,
+      "end": 974.301,
+      "text": "AppSec review, and then always on pen"
+    },
+    {
+      "index": 537,
+      "speaker": null,
+      "start": 972.801,
+      "end": 975.801,
+      "text": "test agent."
+    },
+    {
+      "index": 538,
+      "speaker": null,
+      "start": 974.301,
+      "end": 977.5010000000001,
+      "text": "So again, merging is not the end of the"
+    },
+    {
+      "index": 539,
+      "speaker": null,
+      "start": 975.801,
+      "end": 979.601,
+      "text": "process. You have to crunch everything"
+    },
+    {
+      "index": 540,
+      "speaker": null,
+      "start": 977.501,
+      "end": 980.4019999999999,
+      "text": "down."
+    },
+    {
+      "index": 541,
+      "speaker": null,
+      "start": 979.601,
+      "end": 982.502,
+      "text": "So I'm going to come back to where I"
+    },
+    {
+      "index": 542,
+      "speaker": null,
+      "start": 980.402,
+      "end": 983.902,
+      "text": "started. Um, are you getting everything"
+    },
+    {
+      "index": 543,
+      "speaker": null,
+      "start": 982.502,
+      "end": 985.3019999999999,
+      "text": "from your agent?"
+    },
+    {
+      "index": 544,
+      "speaker": null,
+      "start": 983.902,
+      "end": 986.202,
+      "text": "And many of us don't feel like we are"
+    },
+    {
+      "index": 545,
+      "speaker": null,
+      "start": 985.302,
+      "end": 987.602,
+      "text": "yet."
+    },
+    {
+      "index": 546,
+      "speaker": null,
+      "start": 986.202,
+      "end": 990.102,
+      "text": "And what I'm going to offer here today,"
+    },
+    {
+      "index": 547,
+      "speaker": null,
+      "start": 987.602,
+      "end": 992.702,
+      "text": "or I've tried to offer is the agent was"
+    },
+    {
+      "index": 548,
+      "speaker": null,
+      "start": 990.102,
+      "end": 994.102,
+      "text": "fast enough to work on this a long time"
+    },
+    {
+      "index": 549,
+      "speaker": null,
+      "start": 992.702,
+      "end": 995.302,
+      "text": "ago, and it's only getting better and"
+    },
+    {
+      "index": 550,
+      "speaker": null,
+      "start": 994.102,
+      "end": 996.9019999999999,
+      "text": "better and better."
+    },
+    {
+      "index": 551,
+      "speaker": null,
+      "start": 995.302,
+      "end": 999.202,
+      "text": "And so what what we have been doing is"
+    },
+    {
+      "index": 552,
+      "speaker": null,
+      "start": 996.902,
+      "end": 1000.902,
+      "text": "challenging how we work and figuring out"
+    },
+    {
+      "index": 553,
+      "speaker": null,
+      "start": 999.202,
+      "end": 1003.102,
+      "text": "like where are we preventing the agent"
+    },
+    {
+      "index": 554,
+      "speaker": null,
+      "start": 1000.902,
+      "end": 1004.402,
+      "text": "from working as quickly as possible."
+    },
+    {
+      "index": 555,
+      "speaker": null,
+      "start": 1003.102,
+      "end": 1006.4019999999999,
+      "text": "And I've given you numerous examples"
+    },
+    {
+      "index": 556,
+      "speaker": null,
+      "start": 1004.402,
+      "end": 1008.1020000000001,
+      "text": "today. Again, I'll just c- call a couple"
+    },
+    {
+      "index": 557,
+      "speaker": null,
+      "start": 1006.402,
+      "end": 1009.6020000000001,
+      "text": "of them here. So, it started with our"
+    },
+    {
+      "index": 558,
+      "speaker": null,
+      "start": 1008.102,
+      "end": 1011.702,
+      "text": "attention span, right? When I was the"
+    },
+    {
+      "index": 559,
+      "speaker": null,
+      "start": 1009.602,
+      "end": 1013.202,
+      "text": "feedback loop, I could no longer ship"
+    },
+    {
+      "index": 560,
+      "speaker": null,
+      "start": 1011.702,
+      "end": 1015.402,
+      "text": "because I was the feedback loop. When I"
+    },
+    {
+      "index": 561,
+      "speaker": null,
+      "start": 1013.202,
+      "end": 1017.202,
+      "text": "wasn't there, the agent stopped working."
+    },
+    {
+      "index": 562,
+      "speaker": null,
+      "start": 1015.402,
+      "end": 1018.6020000000001,
+      "text": "The laptop lid closing, all of a sudden"
+    },
+    {
+      "index": 563,
+      "speaker": null,
+      "start": 1017.202,
+      "end": 1020.402,
+      "text": "you lose your connection, moving to"
+    },
+    {
+      "index": 564,
+      "speaker": null,
+      "start": 1018.602,
+      "end": 1022.4019999999999,
+      "text": "remote can solve that, right?"
+    },
+    {
+      "index": 565,
+      "speaker": null,
+      "start": 1020.402,
+      "end": 1023.902,
+      "text": "The fixed pipeline with a fixed shape"
+    },
+    {
+      "index": 566,
+      "speaker": null,
+      "start": 1022.402,
+      "end": 1026.102,
+      "text": "that can't respond when things go"
+    },
+    {
+      "index": 567,
+      "speaker": null,
+      "start": 1023.902,
+      "end": 1027.602,
+      "text": "slightly off path. Again, how do you fix"
+    },
+    {
+      "index": 568,
+      "speaker": null,
+      "start": 1026.102,
+      "end": 1029.902,
+      "text": "that? You We fixed it with an"
+    },
+    {
+      "index": 569,
+      "speaker": null,
+      "start": 1027.602,
+      "end": 1031.3020000000001,
+      "text": "orchestrator, Ultramode."
+    },
+    {
+      "index": 570,
+      "speaker": null,
+      "start": 1029.902,
+      "end": 1032.902,
+      "text": "The endless reviews that I think I've"
+    },
+    {
+      "index": 571,
+      "speaker": null,
+      "start": 1031.302,
+      "end": 1034.6019999999999,
+      "text": "gone into probably more depth than you"
+    },
+    {
+      "index": 572,
+      "speaker": null,
+      "start": 1032.902,
+      "end": 1036.402,
+      "text": "were interested in, but uh the endless"
+    },
+    {
+      "index": 573,
+      "speaker": null,
+      "start": 1034.602,
+      "end": 1038.001,
+      "text": "review cycle and then the loop that only"
+    },
+    {
+      "index": 574,
+      "speaker": null,
+      "start": 1036.402,
+      "end": 1039.102,
+      "text": "adds, right? The loop that only adds"
+    },
+    {
+      "index": 575,
+      "speaker": null,
+      "start": 1038.001,
+      "end": 1041.702,
+      "text": "things to it and doesn't try to"
+    },
+    {
+      "index": 576,
+      "speaker": null,
+      "start": 1039.102,
+      "end": 1041.702,
+      "text": "subtract."
+    },
+    {
+      "index": 577,
+      "speaker": null,
+      "start": 1042.202,
+      "end": 1045.602,
+      "text": "And so I'll leave you with I also want"
+    },
+    {
+      "index": 578,
+      "speaker": null,
+      "start": 1044.102,
+      "end": 1048.602,
+      "text": "to be clear that like this is going to"
+    },
+    {
+      "index": 579,
+      "speaker": null,
+      "start": 1045.602,
+      "end": 1050.102,
+      "text": "be a continual uh adjustment, right?"
+    },
+    {
+      "index": 580,
+      "speaker": null,
+      "start": 1048.602,
+      "end": 1051.5020000000002,
+      "text": "This is not like this may be what works"
+    },
+    {
+      "index": 581,
+      "speaker": null,
+      "start": 1050.102,
+      "end": 1052.602,
+      "text": "for us today. I promise you another"
+    },
+    {
+      "index": 582,
+      "speaker": null,
+      "start": 1051.502,
+      "end": 1053.502,
+      "text": "month we're going to find something else"
+    },
+    {
+      "index": 583,
+      "speaker": null,
+      "start": 1052.602,
+      "end": 1055.602,
+      "text": "that works on it. We're going to"
+    },
+    {
+      "index": 584,
+      "speaker": null,
+      "start": 1053.502,
+      "end": 1057.502,
+      "text": "continue to evolve significantly. But"
+    },
+    {
+      "index": 585,
+      "speaker": null,
+      "start": 1055.602,
+      "end": 1059.402,
+      "text": "like I said in the beginning, the pace"
+    },
+    {
+      "index": 586,
+      "speaker": null,
+      "start": 1057.502,
+      "end": 1061.202,
+      "text": "that we're finally able to deliver at, I"
+    },
+    {
+      "index": 587,
+      "speaker": null,
+      "start": 1059.402,
+      "end": 1063.602,
+      "text": "feel like for us is that finally we're"
+    },
+    {
+      "index": 588,
+      "speaker": null,
+      "start": 1061.202,
+      "end": 1065.102,
+      "text": "we're meeting that promise of AI and and"
+    },
+    {
+      "index": 589,
+      "speaker": null,
+      "start": 1063.602,
+      "end": 1067.702,
+      "text": "but I still see this disparity among"
+    },
+    {
+      "index": 590,
+      "speaker": null,
+      "start": 1065.102,
+      "end": 1069.102,
+      "text": "other teams."
+    },
+    {
+      "index": 591,
+      "speaker": null,
+      "start": 1067.702,
+      "end": 1070.702,
+      "text": "And so like I said, I'm going to leave"
+    },
+    {
+      "index": 592,
+      "speaker": null,
+      "start": 1069.102,
+      "end": 1072.402,
+      "text": "you with this. If you're interested uh"
+    },
+    {
+      "index": 593,
+      "speaker": null,
+      "start": 1070.702,
+      "end": 1074.502,
+      "text": "in trying Kiro Crew and building your"
+    },
+    {
+      "index": 594,
+      "speaker": null,
+      "start": 1072.402,
+      "end": 1076.602,
+      "text": "own software factory, uh scan this QR"
+    },
+    {
+      "index": 595,
+      "speaker": null,
+      "start": 1074.502,
+      "end": 1078.702,
+      "text": "code. It's a workshop. Um, we have a"
+    },
+    {
+      "index": 596,
+      "speaker": null,
+      "start": 1076.602,
+      "end": 1080.602,
+      "text": "pretty generous free trial on Kiro, so"
+    },
+    {
+      "index": 597,
+      "speaker": null,
+      "start": 1078.702,
+      "end": 1082.502,
+      "text": "you can go sign up for a free trial, go"
+    },
+    {
+      "index": 598,
+      "speaker": null,
+      "start": 1080.602,
+      "end": 1085.0020000000002,
+      "text": "install Kiro Crew,"
+    },
+    {
+      "index": 599,
+      "speaker": null,
+      "start": 1082.502,
+      "end": 1086.402,
+      "text": "um and you'll be off and running."
+    },
+    {
+      "index": 600,
+      "speaker": null,
+      "start": 1085.002,
+      "end": 1087.302,
+      "text": "Uh, and if you don't If you want to try"
+    },
+    {
+      "index": 601,
+      "speaker": null,
+      "start": 1086.402,
+      "end": 1088.502,
+      "text": "Like I said, if you want to try Kiro"
+    },
+    {
+      "index": 602,
+      "speaker": null,
+      "start": 1087.302,
+      "end": 1090.202,
+      "text": "Crew, you can do that. The same free"
+    },
+    {
+      "index": 603,
+      "speaker": null,
+      "start": 1088.502,
+      "end": 1092.202,
+      "text": "trial works across all of the products."
+    },
+    {
+      "index": 604,
+      "speaker": null,
+      "start": 1090.202,
+      "end": 1093.902,
+      "text": "So, the IDE, the CLI, the web client,"
+    },
+    {
+      "index": 605,
+      "speaker": null,
+      "start": 1092.202,
+      "end": 1095.302,
+      "text": "the mobile client, uh try them all with"
+    },
+    {
+      "index": 606,
+      "speaker": null,
+      "start": 1093.902,
+      "end": 1096.502,
+      "text": "that free trial."
+    },
+    {
+      "index": 607,
+      "speaker": null,
+      "start": 1095.302,
+      "end": 1098.1019999999999,
+      "text": "And with that,"
+    },
+    {
+      "index": 608,
+      "speaker": null,
+      "start": 1096.502,
+      "end": 1099.3029999999999,
+      "text": "I'm excited to see what you all build. I"
+    },
+    {
+      "index": 609,
+      "speaker": null,
+      "start": 1098.102,
+      "end": 1101.067,
+      "text": "appreciate the time. Thank you. Enjoy"
+    },
+    {
+      "index": 610,
+      "speaker": null,
+      "start": 1099.303,
+      "end": 1103.0870000000002,
+      "text": "the rest of the conference."
+    },
+    {
+      "index": 611,
+      "speaker": null,
+      "start": 1101.067,
+      "end": 1103.087,
+      "text": "[applause]"
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 189.0,
+      "end_iso": "00:03:09",
+      "title": "Why faster agents need a different process"
+    },
+    {
+      "index": 1,
+      "start": 189.0,
+      "start_iso": "00:03:09",
+      "end": 283.0,
+      "end_iso": "00:04:43",
+      "title": "Kiro and Kiro Crew"
+    },
+    {
+      "index": 2,
+      "start": 283.0,
+      "start_iso": "00:04:43",
+      "end": 415.0,
+      "end_iso": "00:06:55",
+      "title": "Building Kiro Crew with the team"
+    },
+    {
+      "index": 3,
+      "start": 415.0,
+      "start_iso": "00:06:55",
+      "end": 577.0,
+      "end_iso": "00:09:37",
+      "title": "From one session to memory and pipelines"
+    },
+    {
+      "index": 4,
+      "start": 577.0,
+      "start_iso": "00:09:37",
+      "end": 679.0,
+      "end_iso": "00:11:19",
+      "title": "Ultra Mode and orchestration"
+    },
+    {
+      "index": 5,
+      "start": 679.0,
+      "start_iso": "00:11:19",
+      "end": 733.0,
+      "end_iso": "00:12:13",
+      "title": "Build confidence by testing everything"
+    },
+    {
+      "index": 6,
+      "start": 733.0,
+      "start_iso": "00:12:13",
+      "end": 901.0,
+      "end_iso": "00:15:01",
+      "title": "Review gates and the review record"
+    },
+    {
+      "index": 7,
+      "start": 901.0,
+      "start_iso": "00:15:01",
+      "end": 946.0,
+      "end_iso": "00:15:46",
+      "title": "Teach agents to subtract"
+    },
+    {
+      "index": 8,
+      "start": 946.0,
+      "start_iso": "00:15:46",
+      "end": 1069.0,
+      "end_iso": "00:17:49",
+      "title": "Release gates and continuous security"
+    },
+    {
+      "index": 9,
+      "start": 1069.0,
+      "start_iso": "00:17:49",
+      "end": 1118.0,
+      "end_iso": "00:18:38",
+      "title": "Try the Kiro Crew workshop"
+    }
+  ]
+}

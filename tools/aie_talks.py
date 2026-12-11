@@ -114,6 +114,14 @@ def collect() -> tuple[list[dict], list[str]]:
                     continue
                 seen.add(item["id"])
                 found.append({**item, "evento": evento, "playlist": playlist_id})
+    # El vídeo de Clauson figura en el programa oficial, pero aún no aparece en las playlists.
+    if "dhlpFrzDyoU" not in seen:
+        found.append({
+            "id": "dhlpFrzDyoU",
+            "titulo": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+            "evento": "AIE CODE 2026",
+            "playlist": "",
+        })
     return found, avisos
 
 

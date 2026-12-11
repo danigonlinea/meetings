@@ -214,3 +214,23 @@ Para trasladar el ejercicio a un fondo, identifica cuánto dinero tiene realment
 expuesto a esa idea y qué otras posiciones dependen de que ocurra lo mismo.
 
 </details>
+
+### Dos fondos distintos pueden aumentar la misma exposición
+
+En MyInvestor Ágora, Pedro Santuy mezcla a partes iguales MSCI World y S&P 500.
+Usa un peso inicial de EE. UU. del 70 % en el primero y obtiene aproximadamente
+un 85 % en el conjunto. En el vídeo de Andrés, una misma minera aparece en cuatro
+fondos de perfiles distintos. Cada fondo aporta al total según su peso en la cartera.
+[MyInvestor, 1:09:03](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4143s) · [Resumen de MyInvestor](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [Resumen de Andrés](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md)
+
+**Ponte a prueba.** Con los supuestos de Pedro, ¿por qué aumenta la exposición a
+EE. UU. al añadir el segundo fondo?
+
+<details>
+<summary>Ver respuesta</summary>
+
+En el ejemplo, la mitad global aporta el 35 % de la cartera en EE. UU. y la mitad
+del S&P 500 añade otro 50 %. Suma 85 %. Es un cálculo con los pesos del ejemplo.
+Para tu caso, comprueba los pesos de las fichas y la fecha de ambos datos.
+
+</details>

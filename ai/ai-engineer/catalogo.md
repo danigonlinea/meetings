@@ -1,6 +1,6 @@
 ---
 title: "Catálogo de charlas de AI Engineer: NYC 2026 y Code Summit 2026"
-date: 2026-11-14
+date: 2026-12-11
 type: reference
 category: ai
 tags: [ai-engineer, youtube, charlas, catalogo, agentes, ia]
@@ -12,29 +12,74 @@ status: living
 Canal: [AI Engineer](https://www.youtube.com/@aiDotEngineer) (`UCLKPca3kwwd-B59HNr-_lvA`).
 Lo genera `python3 tools/aie_talks.py catalogo`; no editar a mano.
 
-**Charlas con vídeo publicado:** 131 · **ingeridas:** 0 · **pendientes:** 131
+**Charlas con vídeo publicado:** 187 · **ingeridas:** 1 · **pendientes:** 186
 
-**Pendientes por evento:** AIE NYC 2026: 123 · AIE CODE 2026: 8
+**Pendientes por evento:** AIE NYC 2026: 130 · AIE CODE 2026: 56
 
-> **Aviso de lectura:** La playlist `PLLKkCXQeuCis` declara 158 vídeos y YouTube solo entrega 100 sin sesión: faltan 58 por enumerar.
+> **Aviso de lectura:** La playlist `PLLKkCXQeuCis` declara 160 vídeos y YouTube solo entrega 100 sin sesión: faltan 60 por enumerar.
 > **Aviso de lectura:** La playlist `PLVanfCmVOgIg` declara 22 vídeos y YouTube solo entrega 21 sin sesión: faltan 1 por enumerar.
 
 Sin descargar nada: para ingerir una charla, `uv run --project ytpipe ytpipe fetch <url> --out ai/ai-engineer --no-open`, una cada vez.
 
 | Fecha | Evento | Charla | Vídeo | Estado | Carpeta |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | AIE CODE 2026 | [Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro](https://www.youtube.com/watch?v=dhlpFrzDyoU) | [dhlpFrzDyoU](https://www.youtube.com/watch?v=dhlpFrzDyoU) | ingerida | `ai/ai-engineer/2026-12-11-kiro-crew-equipo-una-persona` |
+| 2026-12-05 | AIE CODE 2026 | [Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | [QMtY2ZVLyUY](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | pendiente | `—` |
+| 2026-12-04 | AIE CODE 2026 | [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](https://www.youtube.com/watch?v=jluFLznjXSo) | [jluFLznjXSo](https://www.youtube.com/watch?v=jluFLznjXSo) | pendiente | `—` |
+| 2026-12-02 | AIE CODE 2026 | [Closing the Agentic Loop — Kent C. Dodds](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | [Zo4hSRXD1Ww](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | pendiente | `—` |
+| 2026-11-29 | AIE CODE 2026 | [Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley](https://www.youtube.com/watch?v=438fSpJ-FjE) | [438fSpJ-FjE](https://www.youtube.com/watch?v=438fSpJ-FjE) | pendiente | `—` |
+| 2026-11-29 | AIE CODE 2026 | ["I'm more productive, but I've never felt so tired." — Scott Tolinski, @syntaxfm](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | [6zJIyE-Wy_8](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | pendiente | `—` |
+| 2026-11-28 | AIE CODE 2026 | [Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo](https://www.youtube.com/watch?v=DQwcuXgAIA0) | [DQwcuXgAIA0](https://www.youtube.com/watch?v=DQwcuXgAIA0) | pendiente | `—` |
+| 2026-11-28 | AIE CODE 2026 | [Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday](https://www.youtube.com/watch?v=5hhlNHRVxB4) | [5hhlNHRVxB4](https://www.youtube.com/watch?v=5hhlNHRVxB4) | pendiente | `—` |
+| 2026-11-27 | AIE CODE 2026 | [Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | [cYcYfM9Mvwo](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | pendiente | `—` |
+| 2026-11-27 | AIE CODE 2026 | [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean](https://www.youtube.com/watch?v=K5_ST-kMrvY) | [K5_ST-kMrvY](https://www.youtube.com/watch?v=K5_ST-kMrvY) | pendiente | `—` |
+| 2026-11-26 | AIE CODE 2026 | [Stop Building Software Factories — Justin McCarthy, Diffusion](https://www.youtube.com/watch?v=1S4hx3wgvBE) | [1S4hx3wgvBE](https://www.youtube.com/watch?v=1S4hx3wgvBE) | pendiente | `—` |
+| 2026-11-26 | AIE CODE 2026 | [Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI](https://www.youtube.com/watch?v=bFcob2p6u3A) | [bFcob2p6u3A](https://www.youtube.com/watch?v=bFcob2p6u3A) | pendiente | `—` |
+| 2026-11-25 | AIE CODE 2026 | [How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp](https://www.youtube.com/watch?v=Xyb1Bn_L2U4) | [Xyb1Bn_L2U4](https://www.youtube.com/watch?v=Xyb1Bn_L2U4) | pendiente | `—` |
+| 2026-11-25 | AIE CODE 2026 | [1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic](https://www.youtube.com/watch?v=wrfbI5eyLAI) | [wrfbI5eyLAI](https://www.youtube.com/watch?v=wrfbI5eyLAI) | pendiente | `—` |
+| 2026-11-24 | AIE CODE 2026 | [Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town](https://www.youtube.com/watch?v=SRhXgeNluIk) | [SRhXgeNluIk](https://www.youtube.com/watch?v=SRhXgeNluIk) | pendiente | `—` |
+| 2026-11-24 | AIE CODE 2026 | [How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic](https://www.youtube.com/watch?v=TvsF67C2F54) | [TvsF67C2F54](https://www.youtube.com/watch?v=TvsF67C2F54) | pendiente | `—` |
+| 2026-11-23 | AIE CODE 2026 | [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](https://www.youtube.com/watch?v=-NFMsM2y0Vk) | [-NFMsM2y0Vk](https://www.youtube.com/watch?v=-NFMsM2y0Vk) | pendiente | `—` |
+| 2026-11-22 | AIE CODE 2026 | [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil](https://www.youtube.com/watch?v=JNexz3Tbiu8) | [JNexz3Tbiu8](https://www.youtube.com/watch?v=JNexz3Tbiu8) | pendiente | `—` |
+| 2026-11-21 | AIE CODE 2026 | [What Runs Where? Local AI in Production — Ahmad Osman, Osmantic](https://www.youtube.com/watch?v=GKSQYbELDzw) | [GKSQYbELDzw](https://www.youtube.com/watch?v=GKSQYbELDzw) | pendiente | `—` |
+| 2026-11-20 | AIE CODE 2026 | [How to build an agent that builds the culture — Zach Bruggeman, Ramp](https://www.youtube.com/watch?v=MDI81OaZAD4) | [MDI81OaZAD4](https://www.youtube.com/watch?v=MDI81OaZAD4) | pendiente | `—` |
+| 2026-11-20 | AIE CODE 2026 | [Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp](https://www.youtube.com/watch?v=0LeT996Hz3E) | [0LeT996Hz3E](https://www.youtube.com/watch?v=0LeT996Hz3E) | pendiente | `—` |
+| 2026-11-19 | AIE CODE 2026 | [What it takes to set intelligence free — Fabian Hedin, CTO, Lovable](https://www.youtube.com/watch?v=pZWPq_ZAmM4) | [pZWPq_ZAmM4](https://www.youtube.com/watch?v=pZWPq_ZAmM4) | pendiente | `—` |
+| 2026-11-19 | AIE CODE 2026 | [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](https://www.youtube.com/watch?v=xRJMiaUoD_8) | [xRJMiaUoD_8](https://www.youtube.com/watch?v=xRJMiaUoD_8) | pendiente | `—` |
+| 2026-11-18 | AIE CODE 2026 | [Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind](https://www.youtube.com/watch?v=fTHByDwTxGM) | [fTHByDwTxGM](https://www.youtube.com/watch?v=fTHByDwTxGM) | pendiente | `—` |
+| 2026-11-18 | AIE CODE 2026 | [40x More Merged PRs With 2.7x the Engineers — Walden Yan, CPO, Cognition](https://www.youtube.com/watch?v=U92J5mCDLMc) | [U92J5mCDLMc](https://www.youtube.com/watch?v=U92J5mCDLMc) | pendiente | `—` |
+| 2026-11-17 | AIE CODE 2026 | [New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI](https://www.youtube.com/watch?v=IPh9YsWvDQk) | [IPh9YsWvDQk](https://www.youtube.com/watch?v=IPh9YsWvDQk) | pendiente | `—` |
+| 2026-11-17 | AIE CODE 2026 | [2026 in LLMs — Simon Willison](https://www.youtube.com/watch?v=9RKrSF9d2SE) | [9RKrSF9d2SE](https://www.youtube.com/watch?v=9RKrSF9d2SE) | pendiente | `—` |
+| 2026-11-16 | AIE CODE 2026 | [How I cloned Adobe with AI — Brandon Thomas, ArtCraft](https://www.youtube.com/watch?v=UCL4K36SHp0) | [UCL4K36SHp0](https://www.youtube.com/watch?v=UCL4K36SHp0) | pendiente | `—` |
+| 2026-11-15 | AIE CODE 2026 | ["Where is all the automation?" — Diogo Almeida, TypeSafe AI](https://www.youtube.com/watch?v=Cyt3LU8TyNc) | [Cyt3LU8TyNc](https://www.youtube.com/watch?v=Cyt3LU8TyNc) | pendiente | `—` |
+| 2026-11-14 | AIE CODE 2026 | [All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](https://www.youtube.com/watch?v=O_zcc6Xl12g) | [O_zcc6Xl12g](https://www.youtube.com/watch?v=O_zcc6Xl12g) | pendiente | `—` |
+| 2026-11-12 | AIE CODE 2026 | [AIE CODE: Google DeepMind, OpenAI, ArtCraft, Cognition, Exa, Anthropic, Amp, et al](https://www.youtube.com/watch?v=y9JtCCZP2MQ) | [y9JtCCZP2MQ](https://www.youtube.com/watch?v=y9JtCCZP2MQ) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [Your Spec Has Bugs. Catch Them Before Your Agent Codes. - Rajath Mahendrappa Kotyal, AWS](https://www.youtube.com/watch?v=0EnLxIbAvYk) | [0EnLxIbAvYk](https://www.youtube.com/watch?v=0EnLxIbAvYk) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [Your SKILL.md Is 70% Stuff the Model Already Knows - Nikolay Petrov, Intel](https://www.youtube.com/watch?v=yzx4IuEh_tU) | [yzx4IuEh_tU](https://www.youtube.com/watch?v=yzx4IuEh_tU) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean](https://www.youtube.com/watch?v=cWrYEBlWpcY) | [cWrYEBlWpcY](https://www.youtube.com/watch?v=cWrYEBlWpcY) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](https://www.youtube.com/watch?v=vlfCjWuv4es) | [vlfCjWuv4es](https://www.youtube.com/watch?v=vlfCjWuv4es) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [Agents Made Code Free. Maintaining It Didn't Get Cheaper. - Dmitry Buykin, Maersk](https://www.youtube.com/watch?v=oeknLUsN_GE) | [oeknLUsN_GE](https://www.youtube.com/watch?v=oeknLUsN_GE) | pendiente | `—` |
 | 2026-11-11 | AIE CODE 2026 | [AIE CODE: Google DeepMind, Anthropic, SpaceXSI, TypeSafe, Lovable, Ramp, etc (System One theme)](https://www.youtube.com/watch?v=ZZ19zhYnDKY) | [ZZ19zhYnDKY](https://www.youtube.com/watch?v=ZZ19zhYnDKY) | pendiente | `—` |
+| 2026-11-11 | AIE CODE 2026 | [225,000 Lines of Tests, Written and Merged by Agents - Kush Agrawal, Duolingo](https://www.youtube.com/watch?v=D_4Rn6uLdQM) | [D_4Rn6uLdQM](https://www.youtube.com/watch?v=D_4Rn6uLdQM) | pendiente | `—` |
+| 2026-11-10 | AIE CODE 2026 | [Your Team's Agents Are All Shipping to the Same Code at Once - Patrick Debois, Tessl](https://www.youtube.com/watch?v=fTUinMqA1XQ) | [fTUinMqA1XQ](https://www.youtube.com/watch?v=fTUinMqA1XQ) | pendiente | `—` |
+| 2026-11-10 | AIE CODE 2026 | [Your Sub-Agents Are a Distributed System. Treat Them Like One. - Girish Konda, Microsoft](https://www.youtube.com/watch?v=DxP5aW4VknQ) | [DxP5aW4VknQ](https://www.youtube.com/watch?v=DxP5aW4VknQ) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [Your PR Says the Tests Passed. Prove It. - Stephen Chin & Cassandra Chin](https://www.youtube.com/watch?v=gbeuC0ud1p4) | [gbeuC0ud1p4](https://www.youtube.com/watch?v=gbeuC0ud1p4) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [Your Agent Hates Your CLI - Ayush Bhardwaj, Allos AI](https://www.youtube.com/watch?v=rS36lYuvXQ8) | [rS36lYuvXQ8](https://www.youtube.com/watch?v=rS36lYuvXQ8) | pendiente | `—` |
+| 2026-11-10 | AIE CODE 2026 | [Your Agent Doesn't Need an LLM for Every Decision - Raymond Weitekamp, OpenProse](https://www.youtube.com/watch?v=hFNbPmzzcEs) | [hFNbPmzzcEs](https://www.youtube.com/watch?v=hFNbPmzzcEs) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [You Can't Tell What an Agent Skill Will Do by Reading It - Roey Ben Chaim, Zenity](https://www.youtube.com/watch?v=_7P580m4kPY) | [_7P580m4kPY](https://www.youtube.com/watch?v=_7P580m4kPY) | pendiente | `—` |
+| 2026-11-10 | AIE CODE 2026 | [Pick Problems That Survive When AI Solves Coding - Ara Khan, Cline](https://www.youtube.com/watch?v=iK9gmxXyBR0) | [iK9gmxXyBR0](https://www.youtube.com/watch?v=iK9gmxXyBR0) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [Merge Is the Bottleneck - Prasanna Sankar, Vorflux](https://www.youtube.com/watch?v=TlOAhw9t5DA) | [TlOAhw9t5DA](https://www.youtube.com/watch?v=TlOAhw9t5DA) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [Give Your On-Call Its Own AI Teammate - Swaapnika Motapothula, Chinmay Gandhi & Vlad Tsvang, Meta](https://www.youtube.com/watch?v=_NBx2NNOuA4) | [_NBx2NNOuA4](https://www.youtube.com/watch?v=_NBx2NNOuA4) | pendiente | `—` |
 | 2026-11-10 | AIE CODE 2026 | [Every Correction You Give Your Agent Is Data - Brian Douglas, Paper Compute](https://www.youtube.com/watch?v=vg3JdjGuJwM) | [vg3JdjGuJwM](https://www.youtube.com/watch?v=vg3JdjGuJwM) | pendiente | `—` |
+| 2026-11-10 | AIE CODE 2026 | [Every Company Is Building Agents That Can't Work Together - Justin Schroeder, Standard Agents](https://www.youtube.com/watch?v=3Krz7Rdd4JI) | [3Krz7Rdd4JI](https://www.youtube.com/watch?v=3Krz7Rdd4JI) | pendiente | `—` |
+| 2026-11-09 | AIE CODE 2026 | [Your Self-Hosted LLM Needs to Say No - Harshul Jain & Parv Khatri, Audible & SAP](https://www.youtube.com/watch?v=ntVpbyDTYaQ) | [ntVpbyDTYaQ](https://www.youtube.com/watch?v=ntVpbyDTYaQ) | pendiente | `—` |
+| 2026-11-09 | AIE CODE 2026 | [Your KV Cache Can Spot Attacks on Your AI Agents - Ari Azarafrooz, Intrinsec AI](https://www.youtube.com/watch?v=1NWnSwCB4NM) | [1NWnSwCB4NM](https://www.youtube.com/watch?v=1NWnSwCB4NM) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Will AI Agents Pretend to Be Human to Get Past a Check? - Maty Bohacek, Stanford](https://www.youtube.com/watch?v=LF8V0RGJU0I) | [LF8V0RGJU0I](https://www.youtube.com/watch?v=LF8V0RGJU0I) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Why No One Agrees on What Their AI Tokens Cost - Pratyusha Duvvuri, Cisco](https://www.youtube.com/watch?v=KdG9OSOtJOA) | [KdG9OSOtJOA](https://www.youtube.com/watch?v=KdG9OSOtJOA) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [What Your Coding Agent Can't See in the Code - Tom Moor, Linear](https://www.youtube.com/watch?v=Xw9utONfhIY) | [Xw9utONfhIY](https://www.youtube.com/watch?v=Xw9utONfhIY) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Training Your Own Agent Models With RL Is Now Practical - Jason Mancuso, Modal](https://www.youtube.com/watch?v=3nDMYV-QHLs) | [3nDMYV-QHLs](https://www.youtube.com/watch?v=3nDMYV-QHLs) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [The One Thing Every AI Agent Framework Agrees On - Mislav Ivanda, Daytona](https://www.youtube.com/watch?v=WWIFiQi9U4w) | [WWIFiQi9U4w](https://www.youtube.com/watch?v=WWIFiQi9U4w) | pendiente | `—` |
+| 2026-11-09 | AIE CODE 2026 | [The Agents Were Fine. Everything Around Them Broke. - Joey Wang, Harvey](https://www.youtube.com/watch?v=ktbAVYsAxpk) | [ktbAVYsAxpk](https://www.youtube.com/watch?v=ktbAVYsAxpk) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Teach Your AI Agent to Build Products Everyone Can Use - Jemima Abu, CAIS](https://www.youtube.com/watch?v=YV1x6gCdgQA) | [YV1x6gCdgQA](https://www.youtube.com/watch?v=YV1x6gCdgQA) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Stop Doing Agent Archaeology on Your Team's Code - Richard Feldman, Delta](https://www.youtube.com/watch?v=Enn9dVrRXAo) | [Enn9dVrRXAo](https://www.youtube.com/watch?v=Enn9dVrRXAo) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Stop Chatting With Spreadsheets — Francesco Galletta & Felippe Felisola Caso, Monzo](https://www.youtube.com/watch?v=ATMcd9tkhhc) | [ATMcd9tkhhc](https://www.youtube.com/watch?v=ATMcd9tkhhc) | pendiente | `—` |
@@ -42,14 +87,18 @@ Sin descargar nada: para ingerir una charla, `uv run --project ytpipe ytpipe fet
 | 2026-11-09 | AIE NYC 2026 | [How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp](https://www.youtube.com/watch?v=nKjPBAw_N_0) | [nKjPBAw_N_0](https://www.youtube.com/watch?v=nKjPBAw_N_0) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle](https://www.youtube.com/watch?v=BTtyguoPvBU) | [BTtyguoPvBU](https://www.youtube.com/watch?v=BTtyguoPvBU) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [Can AI Agents Beat Wall Street at Predicting Earnings? - Ashwin Paranjape, Samaya AI](https://www.youtube.com/watch?v=SE6POOEjh4I) | [SE6POOEjh4I](https://www.youtube.com/watch?v=SE6POOEjh4I) | pendiente | `—` |
+| 2026-11-09 | AIE CODE 2026 | [An Agent That Fixes Its Own Mistakes - Saloni Gandhi & Ziwei Guo, LinkedIn](https://www.youtube.com/watch?v=yH7_SIIgI-Y) | [yH7_SIIgI-Y](https://www.youtube.com/watch?v=yH7_SIIgI-Y) | pendiente | `—` |
 | 2026-11-09 | AIE NYC 2026 | [AI Engineer NYC 2026 Closing Remarks - Ksenia Se, Turing Post & swyx, AI Engineer](https://www.youtube.com/watch?v=Gs4Ho0ub3a4) | [Gs4Ho0ub3a4](https://www.youtube.com/watch?v=Gs4Ho0ub3a4) | pendiente | `—` |
+| 2026-11-09 | AIE CODE 2026 | [60% of Our Data PRs Now Merge With No Human Review - Chetas Joshi, Robinhood](https://www.youtube.com/watch?v=MQiojLnK-E0) | [MQiojLnK-E0](https://www.youtube.com/watch?v=MQiojLnK-E0) | pendiente | `—` |
 | 2026-11-08 | AIE CODE 2026 | [Your Coding Agent Can't Undo Its Own Mistakes - Tanmay Sah & Dolly Sah](https://www.youtube.com/watch?v=BT1Mo-fD-g0) | [BT1Mo-fD-g0](https://www.youtube.com/watch?v=BT1Mo-fD-g0) | pendiente | `—` |
-| 2026-11-08 | AIE NYC 2026 | [What the Top Companies Do Differently With AI Coding - Martin Harrysson & Prakhar Dixit, McKinsey](https://www.youtube.com/watch?v=21tuT-e4NVo) | [21tuT-e4NVo](https://www.youtube.com/watch?v=21tuT-e4NVo) | pendiente | `—` |
+| 2026-11-08 | AIE NYC 2026 | [What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey](https://www.youtube.com/watch?v=21tuT-e4NVo) | [21tuT-e4NVo](https://www.youtube.com/watch?v=21tuT-e4NVo) | pendiente | `—` |
 | 2026-11-08 | AIE NYC 2026 | [How Ramp Tests Its AI Bookkeeping Agent Before Customers Do - Ryan Stevens, Ramp](https://www.youtube.com/watch?v=WJTQBENv0KI) | [WJTQBENv0KI](https://www.youtube.com/watch?v=WJTQBENv0KI) | pendiente | `—` |
 | 2026-11-08 | AIE NYC 2026 | [How Financial Planners With Zero Coding Experience Built Their Own Agents - Matt Ragone, Range](https://www.youtube.com/watch?v=EaOit1mmR9g) | [EaOit1mmR9g](https://www.youtube.com/watch?v=EaOit1mmR9g) | pendiente | `—` |
 | 2026-11-08 | AIE NYC 2026 | [Claude Code Looked Right but Missed $800K - Natalia Connolly & Kevin Madura, AlixPartners](https://www.youtube.com/watch?v=u7fsyrXsPBE) | [u7fsyrXsPBE](https://www.youtube.com/watch?v=u7fsyrXsPBE) | pendiente | `—` |
+| 2026-11-08 | AIE CODE 2026 | [AI Writes Code Faster Than Uber Can Merge It - Preetam Dwivedi & Manjari Akella, Uber](https://www.youtube.com/watch?v=hX140a5klW0) | [hX140a5klW0](https://www.youtube.com/watch?v=hX140a5klW0) | pendiente | `—` |
 | 2026-11-07 | AIE NYC 2026 | [Your Financial Agent Needs to Show Its Work - Anirudh Veeraragavan, Fieldguide](https://www.youtube.com/watch?v=gdzsJZJ6DDs) | [gdzsJZJ6DDs](https://www.youtube.com/watch?v=gdzsJZJ6DDs) | pendiente | `—` |
 | 2026-11-07 | AIE NYC 2026 | [Your Company Has No Model of Itself. Agents Can Build One - Joao Wenzel, Citadel Securities](https://www.youtube.com/watch?v=jDwc0aXTAFg) | [jDwc0aXTAFg](https://www.youtube.com/watch?v=jDwc0aXTAFg) | pendiente | `—` |
+| 2026-11-07 | AIE CODE 2026 | [How to Get Frontier Coding Results at 70% Lower Cost - Nouha Dziri, Cohere](https://www.youtube.com/watch?v=maitMe9HCvw) | [maitMe9HCvw](https://www.youtube.com/watch?v=maitMe9HCvw) | pendiente | `—` |
 | 2026-11-07 | AIE NYC 2026 | [Don't Vibe Code Your Agent Infrastructure - Akshat Bubna, Modal](https://www.youtube.com/watch?v=_0SQh8a1Osk) | [_0SQh8a1Osk](https://www.youtube.com/watch?v=_0SQh8a1Osk) | pendiente | `—` |
 | 2026-11-07 | AIE NYC 2026 | [Build Your Own Finance Agent Inside ChatGPT - Stefano Fabbri & Oliver Steffmann, OpenAI](https://www.youtube.com/watch?v=ZJjRgvjhq3M) | [ZJjRgvjhq3M](https://www.youtube.com/watch?v=ZJjRgvjhq3M) | pendiente | `—` |
 | 2026-11-07 | AIE NYC 2026 | [AI Can't Make Up a Number It Can't Look Up - Vinoo Ganesh, Kepler](https://www.youtube.com/watch?v=RdQCY_-SXbA) | [RdQCY_-SXbA](https://www.youtube.com/watch?v=RdQCY_-SXbA) | pendiente | `—` |
@@ -78,7 +127,6 @@ Sin descargar nada: para ingerir una charla, `uv run --project ytpipe ytpipe fet
 | 2026-11-03 | AIE NYC 2026 | [Make Your AI Agents Predictable With Graph Engineering - Zachary Blumenfeld, Neo4j](https://www.youtube.com/watch?v=g_NgCLTibiM) | [g_NgCLTibiM](https://www.youtube.com/watch?v=g_NgCLTibiM) | pendiente | `—` |
 | 2026-11-03 | AIE NYC 2026 | [Better Search Took This AI Agent From 36% to 98% Accuracy - Aamir Shakir, Mixedbread](https://www.youtube.com/watch?v=3Ad73Onx3Aw) | [3Ad73Onx3Aw](https://www.youtube.com/watch?v=3Ad73Onx3Aw) | pendiente | `—` |
 | 2026-11-02 | AIE NYC 2026 | [Your Company Should Train Its Own AI Models - Will Brown, Prime Intellect](https://www.youtube.com/watch?v=5SRjPT2Eo7A) | [5SRjPT2Eo7A](https://www.youtube.com/watch?v=5SRjPT2Eo7A) | pendiente | `—` |
-| 2026-11-02 | AIE NYC 2026 | [Your AI Pilots Won't Move the P&L. Here's What Will - Adam Nahari, Apollo](https://www.youtube.com/watch?v=vUJDyDnqT4c) | [vUJDyDnqT4c](https://www.youtube.com/watch?v=vUJDyDnqT4c) | pendiente | `—` |
 | 2026-11-02 | AIE NYC 2026 | [You Can't Tell What's Real Anymore. Here's What Comes Next - Cristóbal Valenzuela, Runway](https://www.youtube.com/watch?v=q4ITwvlFplQ) | [q4ITwvlFplQ](https://www.youtube.com/watch?v=q4ITwvlFplQ) | pendiente | `—` |
 | 2026-11-02 | AIE NYC 2026 | [AI Writes Code Faster Than Your Team Can Review It - Andrew Norrish, Sourcegraph](https://www.youtube.com/watch?v=-X3yXTwGs9A) | [-X3yXTwGs9A](https://www.youtube.com/watch?v=-X3yXTwGs9A) | pendiente | `—` |
 | 2026-11-02 | AIE NYC 2026 | [A Valid Key Let an AI Agent Delete Production - Sagar Batchu, Speakeasy](https://www.youtube.com/watch?v=JxNCuXkSWyQ) | [JxNCuXkSWyQ](https://www.youtube.com/watch?v=JxNCuXkSWyQ) | pendiente | `—` |
@@ -129,11 +177,19 @@ Sin descargar nada: para ingerir una charla, `uv run --project ytpipe ytpipe fet
 | 2026-10-24 | AIE NYC 2026 | [How Bridgewater Turned 100 Million Documents Into an Edge - Sam Green & Aaron Linsky, Bridgewater](https://www.youtube.com/watch?v=CLve4Nx_RwI) | [CLve4Nx_RwI](https://www.youtube.com/watch?v=CLve4Nx_RwI) | pendiente | `—` |
 | 2026-10-24 | AIE NYC 2026 | [Can AI Understand a Distressed Credit? - Harneet Kaur, Axim Intelligence](https://www.youtube.com/watch?v=WOszaC1WWbQ) | [WOszaC1WWbQ](https://www.youtube.com/watch?v=WOszaC1WWbQ) | pendiente | `—` |
 | 2026-10-24 | AIE NYC 2026 | [AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI](https://www.youtube.com/watch?v=kspZP5BgkEU) | [kspZP5BgkEU](https://www.youtube.com/watch?v=kspZP5BgkEU) | pendiente | `—` |
+| 2026-10-23 | AIE NYC 2026 | [Why Compute Still Trades in Group Chats — Affaan Mustafa & Alejandro Soumah Fernandez, Jump Trading](https://www.youtube.com/watch?v=GCse4OMzY8U) | [GCse4OMzY8U](https://www.youtube.com/watch?v=GCse4OMzY8U) | pendiente | `—` |
 | 2026-10-23 | AIE NYC 2026 | [Real AI Agent Attacks and What Would Have Stopped Them — Andrey Rybka, Bloomberg](https://www.youtube.com/watch?v=5O6jLtoeKrg) | [5O6jLtoeKrg](https://www.youtube.com/watch?v=5O6jLtoeKrg) | pendiente | `—` |
 | 2026-10-23 | AIE NYC 2026 | [Inside Arca's Long-Horizon Agents That Run the Business - Aman Singh, Arca](https://www.youtube.com/watch?v=oP2WLFpMoDY) | [oP2WLFpMoDY](https://www.youtube.com/watch?v=oP2WLFpMoDY) | pendiente | `—` |
 | 2026-10-21 | AIE NYC 2026 | [The AI Content System Behind 200M Views — Sarah Chieng, Cerebras & Cova Lee, OpenAI](https://www.youtube.com/watch?v=CFbnVpSsDFQ) | [CFbnVpSsDFQ](https://www.youtube.com/watch?v=CFbnVpSsDFQ) | pendiente | `—` |
 | 2026-10-19 | AIE NYC 2026 | [Backtest Your Agent Against Yesterday's Web — Ryan Ahern, Exa](https://www.youtube.com/watch?v=L4dUFimVDKU) | [L4dUFimVDKU](https://www.youtube.com/watch?v=L4dUFimVDKU) | pendiente | `—` |
+| 2026-10-18 | AIE NYC 2026 | [Teach Your Agent to Prove It's Done — Nick Nisi & Zack Proser, WorkOS](https://www.youtube.com/watch?v=q4WC4TowkBo) | [q4WC4TowkBo](https://www.youtube.com/watch?v=q4WC4TowkBo) | pendiente | `—` |
 | 2026-10-18 | AIE NYC 2026 | [Stop Telling Agents How](https://www.youtube.com/watch?v=7T-gldvgfpo) | [7T-gldvgfpo](https://www.youtube.com/watch?v=7T-gldvgfpo) | pendiente | `—` |
+| 2026-10-18 | AIE NYC 2026 | [Insurance Claims Are AI's Messiest Data Problem — Denys Linkov, Wisedocs](https://www.youtube.com/watch?v=W4pnzOURwHQ) | [W4pnzOURwHQ](https://www.youtube.com/watch?v=W4pnzOURwHQ) | pendiente | `—` |
+| 2026-10-18 | AIE NYC 2026 | [Evals for High-Stakes AI Agents — Doneyli De Jesus & Annabell Schäfer, Langfuse](https://www.youtube.com/watch?v=obfPzbapMIM) | [obfPzbapMIM](https://www.youtube.com/watch?v=obfPzbapMIM) | pendiente | `—` |
+| 2026-10-17 | AIE NYC 2026 | [The AI Bill Is Too Damn High: Tokenomics 101 — Eugene Cheah, Featherless AI](https://www.youtube.com/watch?v=Ti-BmGU1_mQ) | [Ti-BmGU1_mQ](https://www.youtube.com/watch?v=Ti-BmGU1_mQ) | pendiente | `—` |
+| 2026-10-17 | AIE NYC 2026 | [Memory-Aware Agent Harnesses for Anti-Money Laundering — Nacho Martinez, Oracle](https://www.youtube.com/watch?v=KtBivPzmOM8) | [KtBivPzmOM8](https://www.youtube.com/watch?v=KtBivPzmOM8) | pendiente | `—` |
+| 2026-10-17 | AIE NYC 2026 | [How to Know If Your AI Agent Is Any Good: Evals With Phoenix & Claude — Laurie Voss, Arize AI](https://www.youtube.com/watch?v=SHMCGrNJJGc) | [SHMCGrNJJGc](https://www.youtube.com/watch?v=SHMCGrNJJGc) | pendiente | `—` |
+| 2026-10-16 | AIE NYC 2026 | [Why One AI Agent Isn’t Enough (And How to Run 1,000) - CJ Avilla & Harrison Stall, Anthropic](https://www.youtube.com/watch?v=kiClTcJUnhc) | [kiClTcJUnhc](https://www.youtube.com/watch?v=kiClTcJUnhc) | pendiente | `—` |
 | 2026-10-14 | AIE NYC 2026 | [Your Fridge Is a Valid Payment Device — Eleonora Drykina & Nina Žižakić, In The Pocket](https://www.youtube.com/watch?v=gonAewBZxfU) | [gonAewBZxfU](https://www.youtube.com/watch?v=gonAewBZxfU) | pendiente | `—` |
 | 2026-10-14 | AIE NYC 2026 | [Your AI Isn’t the Problem. Your Infrastructure Is. — Jiachen Jiang, Coder](https://www.youtube.com/watch?v=Wb2v9Phhnns) | [Wb2v9Phhnns](https://www.youtube.com/watch?v=Wb2v9Phhnns) | pendiente | `—` |
 | 2026-10-14 | AIE NYC 2026 | [The Cost of Accessibility in AI — Jemima Abu, CAIS](https://www.youtube.com/watch?v=ZccJsdOE54M) | [ZccJsdOE54M](https://www.youtube.com/watch?v=ZccJsdOE54M) | pendiente | `—` |
