@@ -14,6 +14,9 @@ Si quieres comparar fondos, usa la lista de comprobación de abajo. Resuelve los
 antes de abrir las respuestas. Intenta explicar qué aprendiste de memoria y apunta qué
 dato te haría cambiar de opinión.
 
+Para analizar una cartera completa, usa las
+[35 comprobaciones de La Pizarra de Andrés y MyInvestor](#35-comprobaciones-para-fondos-carteras-y-gestores).
+
 ## Qué comprobar antes de comprar una acción
 
 Estos son mínimos de análisis. El precio y los derechos que compras son datos verificables.
@@ -87,6 +90,72 @@ en qué se está invirtiendo el dinero. [CNMV, fondos de inversión](https://www
 exactas y explica en una frase qué justificaría pagar más por uno. Si se parecen mucho,
 identifica la diferencia que de verdad importaría. El histórico sirve para estudiar lo
 que ocurrió bajo ciertas condiciones. Una expectativa exige explicar qué tendría que repetirse.
+
+## 35 comprobaciones para fondos, carteras y gestores
+
+Las preguntas convierten las enseñanzas de los dos vídeos en ejercicios de análisis.
+Las cifras ilustran los casos de los ponentes. Antes de usarlas para una cartera,
+comprueba las fichas y la fecha de tus propios datos.
+
+### Construir la cartera
+
+1. **¿Para qué inviertes y cuándo necesitarás el dinero?** Empieza por el objetivo y el plazo para acotar el riesgo que puedes asumir.
+2. **¿Podrías mantener la cartera durante una caída?** Imagina qué harías en un mal año y cuánto dinero necesitarías mientras tanto. Una cartera diversificada también puede perder.
+3. **¿Qué función tiene cada fondo?** Anota si busca crecimiento, estabilidad, liquidez o acceso a una exposición distinta. Escribe qué observarías para saber si cumple esa función.
+4. **¿Qué empresas aparecen en varios fondos?** Suma su peso en la cartera completa. En el ejemplo de Andrés, cuatro fondos de perfiles distintos llevaban la misma minera.
+5. **¿Qué país o sector estás aumentando al añadir el fondo?** Si das el mismo peso al MSCI World y al S&P 500, las exposiciones de ambos se suman. Practica con el [ejemplo del 70 % al 85 %](#dos-fondos-distintos-pueden-aumentar-la-misma-exposición).
+6. **¿Qué significa «global» en ese producto?** MSCI World cubre mercados desarrollados. FTSE All-World incluye también emergentes. Revisa qué mercados y tamaños de empresa cubre el índice.
+7. **¿Cuánto pesan sus mayores posiciones?** Mira las primeras empresas, los países y los sectores. Una cesta con muchos nombres puede depender de unos pocos.
+8. **¿Qué justifica llevar dos fondos parecidos?** Identifica qué aporta cada uno y si esa diferencia compensa el coste y el trabajo de seguir ambos.
+9. **¿Cómo esperas que se comporte cada clase de activo?** Acciones, bonos, oro y fondos alternativos cumplen funciones distintas según la estrategia. Las mineras de oro son empresas y pueden oscilar mucho.
+
+[Andrés, composición y solapamientos, 09:57–20:55](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, exposición de la cartera, 1:07:52–1:12:38](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4072s) · [MyInvestor, índices globales y clases de activos, 1:28:40–1:37:56](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=5320s)
+
+### Elegir un fondo indexado o un ETF
+
+10. **¿Qué exposición quieres comprar?** Decide qué activos buscas y luego compara el formato. Un fondo y un ETF pueden seguir la misma cesta. También existen ETF de gestión activa.
+11. **¿Cómo se construye el índice?** Averigua qué entra, cuánto pesa cada valor y cuándo se revisa. Dos índices de la misma región pueden dar exposiciones distintas.
+12. **¿Cómo sigue el producto al índice?** Puede comprar todos los valores, usar una muestra o pactar con otra entidad que le entregue el rendimiento. Comprueba qué riesgos y costes introduce el método.
+13. **¿Cuándo y a qué precio se ejecuta la compra?** El ETF cotiza durante la sesión. En un fondo, revisa qué valor liquidativo se aplicará a tu orden y cuál es la hora límite.
+14. **¿Cuánto pagarías por la horquilla?** La diferencia entre el precio de compra y el de venta añade coste. Compárala para la cantidad que querrías mover.
+15. **¿Qué sostiene la liquidez del ETF?** Además del volumen visible, examina la facilidad de negociar los activos que lleva y los precios que muestran quienes facilitan su compra y venta.
+16. **¿Qué coste total tendrías?** Suma gastos corrientes, negociación, custodia y plataforma según corresponda. Usa el mismo importe y plazo al comparar.
+17. **¿Cuánto se desvía del índice?** Comprueba la diferencia de rentabilidad acumulada y cuánto varía esa diferencia de un periodo a otro. Cada dato responde a una pregunta distinta.
+18. **¿Quieres cobrar los ingresos o reinvertirlos?** Una clase de reparto abona dividendos o intereses. Una de acumulación los mantiene invertidos.
+19. **¿Qué divisas afectan al resultado?** Comprueba la exposición de los activos y si la clase la cubre. La moneda en que se cotiza es otro dato.
+20. **¿Qué opciones tendrás al cambiar de producto?** Comprueba si puedes traspasarlo, qué costes se aplican y qué tratamiento fiscal corresponde a tu caso.
+21. **¿Puedes explicar con tus palabras cómo gana y pierde?** Hazlo especialmente si usa deuda, apuesta por un movimiento inverso o incorpora opciones. Una protección frente a parte de las caídas puede reducir también la participación en las subidas.
+
+[MyInvestor, fondo frente a ETF, 21:24–26:45](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=1284s) · [MyInvestor, comparar productos, 50:26–1:02:00](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3026s) · [MyInvestor, productos con opciones, 1:16:41](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4601s)
+
+### Evaluar a un gestor y sus resultados
+
+22. **¿La comparación corresponde al encargo?** Pide una referencia con riesgos similares y comprueba su composición, las fechas, la moneda y los costes de cada resultado.
+23. **¿Cuándo empezó la gestión real?** Marca en el gráfico qué parte es una simulación y qué parte corresponde a dinero efectivamente gestionado.
+24. **¿Qué ocurrió en varios periodos?** Separa el dinero ganado o perdido de la diferencia respecto a la referencia. Mira cómo cambia la conclusión al ampliar el plazo.
+25. **¿Qué caídas tuvo que soportar para conseguir ese resultado?** Mira cuánto cayó y qué pasó en periodos difíciles, además de cuánto oscila un mes normal.
+26. **¿Quién gestionó en cada tramo?** Si cambió el equipo o la estrategia, comprueba cuándo y qué parte del histórico corresponde al método actual.
+27. **¿Qué aportaría la gestión activa después de costes?** Compara fondos de la misma categoría y busca una ventaja que puedas explicar y comprobar. En la mesa advierten que los resultados dentro de una categoría pueden diferir de los de otra.
+28. **¿Qué te falta para juzgar una cartera ajena?** Una duplicidad visible abre una pregunta. Antes de sacar conclusiones pide el objetivo, los pesos, los costes y los resultados.
+29. **¿Quién presenta la cifra o el producto?** Identifica si quien lo explica gestiona o comercializa el fondo. Contrasta la clase exacta con una alternativa equivalente y con su documentación.
+
+[Andrés, simulación y resultados reales, 02:03–09:57](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=123s) · [Andrés, carteras de otros gestores, 12:48–20:55](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=768s) · [MyInvestor, gestión activa e indexada, 09:20–21:20](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=560s)
+
+### Mantener el plan e investigar oportunidades
+
+30. **¿Cuándo revisarías lo que tienes?** Anota una fecha y qué cambio en tus objetivos, el producto o su riesgo justificaría actuar.
+31. **¿Qué tendrías que acertar para salir y volver a entrar?** Considera tanto la caída como la recuperación. Las aportaciones periódicas permiten seguir un plan sin intentar acertar cada entrada.
+32. **¿A quién presta el fondo de bonos y cuánto le afectan los tipos?** Revisa el riesgo de impago y la sensibilidad del precio de los bonos si los tipos cambian. Dos fondos de renta fija pueden reaccionar de forma muy distinta.
+33. **¿Qué esperas que proteja la cartera y cuándo podría fallar?** Describe la caída concreta en la que esperas que ayude la posición. Los bonos pueden sufrir si suben los tipos, incluso durante un mal periodo para la bolsa.
+34. **¿Qué tendría que pasar para que la caída sea una oportunidad?** Averigua por qué bajó el precio y qué hechos apoyarían la recuperación o el papel que le asignas a la posición. Andrés usa un fondo de bonos estadounidenses como ejemplo de esa hipótesis.
+35. **¿Cómo se convierte una tendencia en dinero para la empresa?** En el debate sobre IA, Fidelity pregunta qué negocios podrán convertir la inversión en beneficios y caja. Al analizar una empresa, añade qué parte de esa mejora parece ya incluida en el precio.
+
+[MyInvestor, volatilidad y aportaciones, 36:32–45:35](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=2192s) · [Andrés, bonos y mineras, 09:57–11:34](https://www.youtube.com/watch?v=kbVcXgsQYG8&t=597s) · [MyInvestor, renta fija y selección de empresas, 1:02:37–1:07:52](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3757s)
+
+**Ejercicio.** Elige un fondo que podrías añadir a una cartera y completa esta
+frase con las fichas delante. «Lo añadiría para conseguir ___, aumentaría también
+mi exposición a ___, me costaría ___ y revisaría la decisión si ___». Anota qué
+dato te falta para resolver cada hueco.
 
 ## Cómo investigar una posible oportunidad
 
