@@ -8,13 +8,18 @@ Repositorio personal de vídeos, webinars, transcripciones y análisis de invers
 ## Estructura
 
 ```
-finance/                        inversión y finanzas
+finance/                        fuentes y conocimiento de finanzas
   videos/                       todas las transcripciones de vídeo y webinar
     la-pizarra-de-andres/       vídeos del canal La Pizarra de Andrés
     myinvestor-webinars/        webinars y entrevistas de MyInvestor
       catalogo.md               catálogo generado de los webinars y su estado
+    myinvestor/                  grabaciones de otros eventos de MyInvestor
     el-arte-de-invertir/        canal El Arte de Invertir
     others/                     piezas sueltas de otros canales (Big Think, ...)
+  conocimiento/                 base de reglas, criterios por tema, ejercicios y fuentes
+    README.md                   índice de la base y criterio para clasificar enseñanzas
+  reference/                    glosarios de nombres y términos financieros
+investment/                     inversión aplicada
   portfolio/                    las dos carteras reales (no se consolidan)
     README.md                   mapa de las carteras y sus reglas
     cartera-myinvestor/         MyInvestor: 97.000 € (manual + Rock), la foto
@@ -31,7 +36,7 @@ ai/                             IA
   ai-engineer/                  charlas de AI Engineer: NYC 2026 y Code Summit 2026
     catalogo.md                 catálogo generado de las charlas y su estado
   reports/                      informes y síntesis de IA
-reference/                      glosario de ponentes y nombres, glosario técnico
+  reference/                    glosarios de nombres y términos de IA
 tools/                          catálogo de webinars, generador de INDEX.md y verificación
 ytpipe/                         CLI que descarga la transcripción de YouTube
 .agents/skills/                 skills del agente
@@ -82,7 +87,7 @@ Las skills viven en `.agents/skills/` (`ingest-meeting`, `ingest-channel`,
 
 ## Reports: qué es cada uno
 
-`<categoria>/reports/` es la salida analítica. Cada documento tiene un trabajo distinto y ninguno
+`investment/reports/` y `ai/reports/` son las salidas analíticas. Cada documento tiene un trabajo distinto y ninguno
 repite al otro.
 
 | `type` | Qué contiene | Cuándo se escribe |
@@ -91,7 +96,7 @@ repite al otro.
 | `synthesis` | **Juicio propio sobre un periodo**: foto en una página, dónde se contradicen, qué no dar por bueno, plan de acción y señales a vigilar. | Al cerrar un periodo o cuando hay dos o más tandas |
 | `revision` | **Auditoría de resúmenes**: qué decía el resumen, qué dice la transcripción, qué se corrigió. | Tras una ingesta con revisión adversarial |
 
-En `finance/portfolio/` (carteras vivas) y `finance/laboratorio-carteras/` (diseños a estudio) viven
+En `investment/portfolio/` (carteras vivas) y `investment/laboratorio-carteras/` (diseños a estudio) viven
 además los documentos de cartera (`portfolio-snapshot`,
 `portfolio-diagnosis`, `portfolio-analysis`, `portfolio-proposal`, `portfolio-research`,
 `portfolio-alternative`): cruzan las fuentes con las posiciones reales y caducan con la cartera, por eso

@@ -13,7 +13,7 @@ description: Usar cuando el dueño pida buscar, cribar o listar acciones para in
 
 ## Reglas duras (no se negocian)
 
-1. **Dividendo = 0, sin excepciones.** Es la regla de `finance/portfolio/README.md` y el dueño la
+1. **Dividendo = 0, sin excepciones.** Es la regla de `investment/portfolio/README.md` y el dueño la
    confirmó el 05/11/2026: «company stock that distribute dividends stay out of the analysis». Se
    verifica **en dos fuentes** (ficha + histórico de eventos) y se escribe en la tabla el resultado.
    Un rendimiento del 0,3 % también descalifica.

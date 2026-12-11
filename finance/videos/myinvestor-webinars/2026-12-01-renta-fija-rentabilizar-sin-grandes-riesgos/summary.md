@@ -213,7 +213,7 @@ source: "https://www.youtube.com/watch?v=p8wekDXsQGY"
 - `Ignacio Dolf` (00:12, 02:33, 18:49, 01:31:18) → **Ignacio Dolz** (confirmado en `source.description`).
 - `mutoactivos` / `motoactivos` / `mutuoactivos` (00:16, 01:46, 02:36, 02:39, 26:47, 50:51, 01:16:55) → **Mutuactivos**.
 - `Muto Madrileña` (02:41) → **Mutua Madrileña**.
-- `Clarissa` (05:50) / `Claris` (30:16) → **Clarisa** (forma canónica en `reference/glossary.md`).
+- `Clarissa` (05:50) / `Claris` (30:16) → **Clarisa** (forma canónica en `finance/reference/glossary.md`).
 - `My Investor` (00:58, 29:47, 01:30:35) → **MyInvestor**.
 - `Markovic` (05:54) → **Harry Markowitz**.
 - `BBV` (07:21, 47:04) → **BBVA**.

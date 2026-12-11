@@ -5,8 +5,8 @@ description: Analiza una empresa cotizada para decidir si su acción merece una 
 
 # Analiza una empresa
 
-Lee [los criterios de la guía](../../../finance/reports/guia-aprendizaje-inversor.md#qué-comprobar-antes-de-comprar-una-acción).
-Usa el [registro de vídeos](../../../finance/reports/seguimiento-videos-analisis-empresas.md)
+Lee [los criterios de la guía](../../../finance/conocimiento/acciones.md#qué-comprobar-antes-de-comprar-una-acción).
+Usa el [registro de vídeos](../../../finance/conocimiento/seguimiento-videos.md)
 para encontrar ejemplos relacionados. Las ideas de los vídeos sirven para plantear
 preguntas. Contrasta los datos decisivos sobre la empresa con sus cuentas y comunicados.
 
@@ -38,7 +38,7 @@ replantearlo y qué hecho invalidaría la tesis incluso aunque el precio cayera.
 Expresa el veredicto como resultado del ejercicio y sus supuestos, sin usar la
 cartera del lector para decidir importes ni cursar órdenes.
 
-Si el encargo pide guardar el análisis, escríbelo en `finance/reports/analisis-empresa-<slug>-<YYYY-MM-DD>.md`
+Si el encargo pide guardar el análisis, escríbelo en `investment/reports/analisis-empresa-<slug>-<YYYY-MM-DD>.md`
 con `type: reference`. Comprueba aritmética, fechas, enlaces y que la
 conclusión se desprenda de la valoración antes de cerrar. Usa español corriente
 y explica cualquier término imprescindible al introducirlo.

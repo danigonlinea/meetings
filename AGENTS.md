@@ -1,39 +1,39 @@
 # AGENTS.md
 
-Enrutado para agentes. Repositorio `investing-meetings`: transcripciones, resúmenes y análisis
-de inversión (`finance/`) e IA (`ai/`).
+Enrutado para agentes. `finance/` reúne fuentes y conocimiento financiero, `investment/`
+reúne inversión aplicada y `ai/` reúne fuentes, análisis y referencias de IA.
 
 **Orden de lectura: este archivo → `INDEX.md` → el artefacto concreto.** Si el tema es la
-cartera viva, añade `finance/portfolio/README.md` como cuarto paso; si es un diseño a estudio,
-`finance/laboratorio-carteras/README.md`.
+cartera viva, añade `investment/portfolio/README.md` como cuarto paso; si es un diseño a estudio,
+`investment/laboratorio-carteras/README.md`.
 
 ## 1. Enrutado
 
 | Pregunta del usuario | Ruta | Empezar por |
 | --- | --- | --- |
-| Su cartera, rebalanceo, traspasos, "¿qué hago con mi dinero?" | `finance/portfolio/` | El `README.md` de la carpeta y luego `cartera-actual.md` → `propuesta-actual.md` |
-| Cartera de MyInvestor (manual + Rock) | `finance/portfolio/cartera-myinvestor/` | `cartera-actual.md` |
-| Cartera de Renta 4 Banco | `finance/portfolio/cartera-renta4/` | `cartera-actual.md` para la foto, `../cartera-renta4-propuesta-deepseek/propuesta-actual.md` para la propuesta elegida |
-| La propuesta final de su cartera de MyInvestor (Opción A), "¿ejecuto lo que decidí?" | `finance/portfolio/cartera-myinvestor-propuesta/` | `propuesta-actual.md` |
-| "¿Y las otras 25 propuestas / por qué se descartó esta?" | `finance/laboratorio-carteras/` | Su `README.md` → carpeta del diseño → `auditoria-ranking.md` si es del contenedor final |
-| Un fondo, ETF o acción que tiene o le han recomendado | `finance/portfolio/` | Su ficha en el `cartera-actual.md` de la carpeta que lo tenga, luego los `summary.md` que lo nombran |
+| Su cartera, rebalanceo, traspasos, "¿qué hago con mi dinero?" | `investment/portfolio/` | El `README.md` de la carpeta y luego `cartera-actual.md` → `propuesta-actual.md` |
+| Cartera de MyInvestor (manual + Rock) | `investment/portfolio/cartera-myinvestor/` | `cartera-actual.md` |
+| Cartera de Renta 4 Banco | `investment/portfolio/cartera-renta4/` | `cartera-actual.md` para la foto, `../cartera-renta4-propuesta-deepseek/propuesta-actual.md` para la propuesta elegida |
+| La propuesta final de su cartera de MyInvestor (Opción A), "¿ejecuto lo que decidí?" | `investment/portfolio/cartera-myinvestor-propuesta/` | `propuesta-actual.md` |
+| "¿Y las otras 25 propuestas / por qué se descartó esta?" | `investment/laboratorio-carteras/` | Su `README.md` → carpeta del diseño → `auditoria-ranking.md` si es del contenedor final |
+| Un fondo, ETF o acción que tiene o le han recomendado | `investment/portfolio/` | Su ficha en el `cartera-actual.md` de la carpeta que lo tenga, luego los `summary.md` que lo nombran |
 | Macro, tipos, inflación, renta fija, mercados | `finance/videos/la-pizarra-de-andres/` | `summary.md` más reciente del tema |
-| Aprender a evaluar fondos o identificar oportunidades de inversión | `finance/reports/guia-aprendizaje-inversor.md` | Lista para comparar fondos y casos prácticos enlazados a sus vídeos |
+| Aprender a evaluar fondos, ETF, carteras o empresas | `finance/conocimiento/README.md` | Método general → comprobaciones del instrumento → ejercicios y fuentes |
 | Analizar una cotizada y decidir si la comprarías al precio actual | `.agents/skills/analiza-empresa/SKILL.md` | Guía de aprendizaje → cuentas y precio fechado → veredicto razonado |
 | Gestoras, entrevistas, "qué dice MyInvestor" | `finance/videos/myinvestor-webinars/` | `catalogo.md` → carpeta del webinar → `summary.md` |
-| Visión consolidada o discrepancias entre vídeos | `finance/reports/` | `informe-canal-*`, `informe-semanal-*` y `sintesis-inversor-*` |
+| Visión consolidada o discrepancias entre vídeos | `investment/reports/` | `informe-canal-*`, `informe-semanal-*` y `sintesis-inversor-*` |
 | Agentes de IA, LLMs, Claude | `ai/dev-docs-explained/` | `summary.md` del vídeo |
 | Charlas de AI Engineer (NYC, Code Summit), agentes de código, evals | `ai/ai-engineer/` | `catalogo.md` → carpeta de la charla → `summary.md` |
-| Nombre de una persona, canal o entidad | `reference/glossary.md` | Tabla de ponentes |
-| Terminología (IA o finanzas) | `reference/glossary-technical.md` | — |
-| Revisión trimestral de la cartera, "¿toca cambiar el % de RV?" | `finance/portfolio/` | Skill `revision-cartera` → propuesta vigente de la cuenta |
+| Nombres y términos de finanzas | `finance/reference/` | `glossary.md` para nombres, `glossary-technical.md` para términos |
+| Nombres y términos de IA | `ai/reference/` | `glossary.md` para nombres, `glossary-technical.md` para términos |
+| Revisión trimestral de la cartera, "¿toca cambiar el % de RV?" | `investment/portfolio/` | Skill `revision-cartera` → propuesta vigente de la cuenta |
 
 Las dos carteras reales (MyInvestor, con la foto en una carpeta y su propuesta final en otra, y Renta 4)
 son independientes entre sí, y los 25 diseños del laboratorio no son carteras reales: no se suman, ni se
 comparan, ni se rebalancea una contra otra.
 
-Si la pregunta cruza `finance/` y `ai/` (p. ej. "¿la burbuja de la IA afecta a mi cartera?"),
-responde desde `finance/` y usa `ai/` solo como contexto.
+Si la pregunta cruza finanzas e IA (p. ej. "¿la burbuja de la IA afecta a mi cartera?"),
+responde desde la cartera en `investment/` y usa `finance/` y `ai/` como fuentes.
 
 Cada vídeo o reunión es una carpeta `YYYY-MM-DD-<slug>/`. Conserva intactos `transcript.json`
 y la transcripción `.txt`. En `summary.md` selecciona lo relevante y anota errores de reconocimiento.
@@ -45,7 +45,7 @@ Nombres de carpeta, frontmatter YAML y comandos: `README.md`.
 - **`git pull --rebase` antes de editar.** El agente cloud commitea en `main`. Para revisiones
   de solo lectura, sigue la comprobación de la sección 5.
 - **Ninguna cifra sin respaldo** en la transcripción. Sin dato del hablante, el criterio va sin número.
-- **Ninguna atribución inventada**: sin etiquetas de hablante, marca `inferida` o `no atribuible con certeza`. Un nombre solo entra si es el presentador del canal, un invitado nombrado o un fondo/gestora nombrados literalmente (ver la regla de atribución de `reference/glossary.md`).
+- **Ninguna atribución inventada**: sin etiquetas de hablante, marca `inferida` o `no atribuible con certeza`. Usa los criterios de atribución del glosario de la categoría, en `finance/reference/` o `ai/reference/`.
 - **Una mención no es una recomendación**: `recomienda` exige cita literal; si el hablante vende el producto, `(lo comercializa)` en la misma fila.
 - **Hedges y magnitudes se conservan** ("si no me equivoco", `trillion` = billón).
 - Cada tip pertenece a su hablante: el agente no da consejo financiero.
@@ -65,7 +65,7 @@ Nombres de carpeta, frontmatter YAML y comandos: `README.md`.
 - `cribado-acciones` — barre el universo global de acciones sin dividendo (`dividendo = 0` verificado
   en dos fuentes) y devuelve la tabla con nivel A/B dentro de `propuesta-acciones.md`.
 - `cartera-andres` — actualiza, consulta y analiza la cartera personal de Andrés
-  (`finance/laboratorio-carteras/cartera-de-andres/`) al ingerir un vídeo de resultados mensuales.
+  (`investment/laboratorio-carteras/cartera-de-andres/`) al ingerir un vídeo de resultados mensuales.
 - `analiza-empresa` — aplica la guía del inversor a una cotizada y documenta un veredicto al precio comprobado.
 
 Las skills de ingesta guardan las reuniones en `finance/videos/<fuente>/YYYY-MM-DD-<slug>/`
@@ -77,9 +77,9 @@ o `ai/<fuente>/YYYY-MM-DD-<slug>/` y usan `ingest-meeting` para resumirlas.
 | --- | --- |
 | `README.md` | Mapa completo, convenciones de nombres, frontmatter, comandos |
 | `INDEX.md` | Artefactos indexados, con ruta, tipo, categoría, fecha, título y tags |
-| `finance/fondos-myinvestor/README.md` | Catálogo de fichas de fondos, fuera de `INDEX.md` |
-| `finance/portfolio/README.md` | Las dos carteras reales y sus reglas; cada subcarpeta tiene su propio `README.md` |
-| `finance/laboratorio-carteras/README.md` | Las 25 propuestas a estudio y la cartera de un tercero; ninguna se ejecuta ni se consolida |
+| `investment/fondos-myinvestor/README.md` | Catálogo de fichas de fondos, fuera de `INDEX.md` |
+| `investment/portfolio/README.md` | Las dos carteras reales y sus reglas; cada subcarpeta tiene su propio `README.md` |
+| `investment/laboratorio-carteras/README.md` | Las 25 propuestas a estudio y la cartera de un tercero; ninguna se ejecuta ni se consolida |
 | `ytpipe/README.md` | Formato de `transcript.json` y opciones del CLI |
 
 ## 5. Definición de hecho
@@ -141,14 +141,14 @@ salvo encargo del dueño; el goteo semanal sigue siendo de finanzas. Las 131 cha
 de golpe.
 
 El informe semanal usa como única referencia de cartera
-`finance/portfolio/cartera-myinvestor/cartera-actual.md`, en solo lectura. La revisión de cartera,
+`investment/portfolio/cartera-myinvestor/cartera-actual.md`, en solo lectura. La revisión de cartera,
 los cambios y las órdenes quedan en local. El merge a `main` en repos de código queda en local.
 Una pieza sin subtítulos se salta y se reporta, no se resume de memoria.
 
 ### Entrega del informe
 
 Sin canal de mensajería configurado, un cron del cloud corre en silencio. Hoy no hay ninguno
-conectado: el informe queda en `finance/reports/` y la sesión del agente se lee en la app de Hermes.
+conectado: el informe queda en `investment/reports/` y la sesión del agente se lee en la app de Hermes.
 Para recibirlo como mensaje hay que conectar Telegram (o Slack) en esa instancia; entonces la skill
 `informe-semanal` envía el resumen de 5 líneas.
 

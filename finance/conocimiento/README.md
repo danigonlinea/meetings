@@ -1,0 +1,37 @@
+# Base de conocimiento del inversor
+
+Criterios de análisis extraídos de los vídeos, con sus fuentes y ejercicios para aprender
+a aplicarlos. Empieza por el principio más general y añade las comprobaciones del
+instrumento concreto.
+
+| Buscas aprender a… | Empieza aquí |
+| --- | --- |
+| Investigar cualquier inversión | [Método general](guia-aprendizaje-inversor.md) |
+| Elegir fondos y comparar indexados que siguen el mismo mercado | [Fondos de inversión e indexación](fondos.md) |
+| Entender la negociación, el precio y la liquidez de un ETF | [ETF](etf.md) |
+| Analizar bonos y fondos de deuda | [Renta fija y crédito](renta-fija.md) |
+| Elegir exposiciones, revisar solapamientos y mantener el plan | [Carteras y diversificación](carteras.md) |
+| Evaluar un gestor, su referencia y sus resultados | [Gestores y resultados](gestores.md) |
+| Analizar un negocio, valorar una acción y buscar oportunidades | [Acciones y valoración](acciones.md) |
+| Practicar y comprobar de dónde sale una enseñanza | [Ejercicios](casos.md) · [Seguimiento de vídeos](seguimiento-videos.md) |
+| Consultar términos, personas o entidades | [Glosario técnico financiero](../reference/glossary-technical.md) · [Glosario de nombres](../reference/glossary.md) |
+
+## Cómo se incorpora una enseñanza
+
+1. Confirma el pasaje en la transcripción. Enlaza el resumen y el tramo del vídeo,
+   con minuto cuando exista, y conserva la atribución y las condiciones.
+2. Elige el ámbito por la comprobación que cambia. La valoración frente al riesgo
+   sirve para cualquier inversión. La calidad de réplica sirve para vehículos que
+   siguen un índice. La horquilla de compraventa pertenece a la negociación de un ETF.
+   Cada criterio tiene una página de referencia. Los demás temas enlazan a ella.
+3. Formula el criterio como una comprobación que puedas aplicar. Una definición,
+   una operación aritmética o un dato de un documento se pueden verificar. Una
+   previsión, una tesis del ponente o un ejercicio con datos fechados se presenta
+   con sus supuestos y la evidencia que podría cambiar la conclusión. Las reglas
+   fiscales o del producto se contrastan con sus fuentes vigentes cuando se aplican.
+4. Registra el aporte del vídeo en el [seguimiento](seguimiento-videos.md). Si
+   repite una enseñanza, enlaza el criterio existente. Si lo matiza, actualiza
+   esa página y conserva el ejemplo con su fecha.
+
+Las fichas de productos, las carteras y los análisis fechados están en
+[investment/](../../investment/README.md).

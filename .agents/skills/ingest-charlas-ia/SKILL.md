@@ -65,9 +65,8 @@ Aplica `ingest-meeting` para el frontmatter y las convenciones, con estas difere
 
 ## Paso 4: Cierra
 
-Añade una fila por resumen nuevo al
-[seguimiento de vídeos](../../../finance/reports/seguimiento-videos-analisis-empresas.md).
-Si la charla es técnica, registra que queda como contexto y conserva el resumen en su categoría.
+El catálogo de AI Engineer registra el estado de cada charla. Usa
+[`ai/reference/`](../../../ai/reference/) para los nombres y términos técnicos.
 
 ```bash
 python3 tools/aie_talks.py catalogo      # la charla pasa a "ingerida"

@@ -2,7 +2,7 @@
 """Gestión por lotes de las fichas web del listado de la app MyInvestor.
 
 El estado es el propio sistema de ficheros: una ficha existe si hay un
-`<clase>/<ISIN>.md` en finance/fondos-myinvestor/. No hay estado duplicado.
+`<clase>/<ISIN>.md` en investment/fondos-myinvestor/. No hay estado duplicado.
 
 Uso:
     python3 tools/fichas_listado.py estado          # progreso por clase
@@ -22,7 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "finance" / "fondos-myinvestor"
+DB = ROOT / "investment" / "fondos-myinvestor"
 LISTADO = DB / "listado-app" / "fondos.json"
 
 ORDEN = [

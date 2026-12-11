@@ -7,10 +7,10 @@ description: Usar cuando toque la revisión trimestral de una cartera o cuando e
 
 ## Metadatos
 
-- Carpeta: `finance/portfolio/`. Las dos cuentas tienen su foto en
+- Carpeta: `investment/portfolio/`. Las dos cuentas tienen su foto en
   `cartera-myinvestor/cartera-actual.md` y `cartera-renta4/cartera-actual.md`.
   Usa las propuestas del Paso 1 como criterio de revisión local.
-- Salida: `finance/portfolio/revision-YYYY-QN.md` con `type: portfolio-review`.
+- Salida: `investment/portfolio/revision-YYYY-QN.md` con `type: portfolio-review`.
 - Esta skill **no decide** el % de RV ni ejecuta órdenes. Ordena los hechos y escribe la revisión.
 
 ## Regla de oro
@@ -49,7 +49,7 @@ Solo datos con fuente y fecha; sin dato, `no verificado`:
 
 ## Paso 3: Escribe la revisión
 
-`finance/portfolio/revision-YYYY-QN.md`, con estas secciones:
+`investment/portfolio/revision-YYYY-QN.md`, con estas secciones:
 
 1. **Criterio de cada cartera** (tabla del Paso 1, actualizada).
 2. **Hechos que han cambiado** desde la revisión anterior, con fuente y fecha.
@@ -64,5 +64,5 @@ Solo datos con fuente y fecha; sin dato, `no verificado`:
 python3 tools/build_index.py && python3 tools/verify.py
 ```
 
-Actualiza el estado en `finance/portfolio/README.md` solo si el dueño aprueba el cambio. Si no hay decisión,
+Actualiza el estado en `investment/portfolio/README.md` solo si el dueño aprueba el cambio. Si no hay decisión,
 el estado sigue siendo el vigente.

@@ -30,7 +30,7 @@ Las ideas se atribuyen a Emérito Quintana por el contexto del diálogo *(inferi
 - **Conocer una marca es un punto de partida.** Con Nike y otros ejemplos, distingue entender por qué gusta un producto de saber si la empresa tiene una ventaja frente a sus competidores y si el precio ya da por hecho que le irá muy bien. Evita convertir una posición en parte de su identidad. Mantiene Brookfield porque sigue cumpliendo sus condiciones, pero explica que una subida hipotética muy fuerte podría dejar a otras ideas como mejor uso del dinero (82:55–90:35).
 - **Se puede defender la indexación y esperar precios excesivos a veces.** Quintana apoya los fondos indexados y rechaza el argumento de que, por sí solos, retroalimenten la subida de las compañías grandes. También reconoce que un índice puede incluir empresas sobrevaloradas. Dice que cambió de opinión y remite a su conferencia de Numantia de 2025 para la demostración, que no desarrolla en esta entrevista (70:50–78:45).
 
-[Guía de aprendizaje y ejercicios](../../../reports/guia-aprendizaje-inversor.md)
+[Guía de aprendizaje y ejercicios](../../../conocimiento/guia-aprendizaje-inversor.md)
 
 ## Resumen ejecutivo
 

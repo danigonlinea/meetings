@@ -7,7 +7,7 @@ La tabla trae una fila por fondo (con duplicados por columnas fijas):
 Nombre+ISIN, Tipo, Divisa, Categoría Morningstar, NAV, 2026 (YTD), 1A, 3A, 5A,
 TER, riesgo SRRI (x/7) y rating Morningstar (estrellas, slider aria).
 
-Salida (en finance/fondos-myinvestor/listado-app/):
+Salida (en investment/fondos-myinvestor/listado-app/):
   - fondos.json   Base de datos estructurada, un registro por ISIN.
   - catalogo.md   Índice generado agrupado por clase, ordenado por TER.
 
@@ -32,8 +32,8 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEST = ROOT / "finance" / "fondos-myinvestor" / "listado-app"
-DB_DIR = ROOT / "finance" / "fondos-myinvestor"
+DEST = ROOT / "investment" / "fondos-myinvestor" / "listado-app"
+DB_DIR = ROOT / "investment" / "fondos-myinvestor"
 
 # Categoría Morningstar -> clase de la base de datos.
 # `alternativos` amplía el esquema de clases para este listado: el MCP solo

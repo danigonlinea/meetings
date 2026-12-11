@@ -26,7 +26,7 @@ source: "https://www.youtube.com/watch?v=KZ3dtoKf2Zc"
 - **Distingue el objetivo de cada cartera antes de copiar una posición.** La cartera que enseña en el canal se formó para mostrar productos y estrategias. Andrés la distingue de la que usa con clientes y de su cartera personal de acciones, que acepta más riesgo. Pide que cada uno valore su plazo, cuánto dinero tiene y qué sabe evaluar. Considera útil una base indexada para mucha gente y reserva las acciones individuales para quien pueda y quiera asumir mayor riesgo (00:55–04:11, 09:45–10:38).
 - **Una pequeña ventaja puede cambiar de signo al mes siguiente.** En su hoja de cálculo compara la Cartera Meta con una combinación de MSCI World y acciones de países emergentes. Ambas se han ido adelantando y han obtenido resultados parecidos. Un resultado muy próximo invita a preguntar qué cambia en costes, composición y trabajo necesario para mantener cada opción *(pregunta inferida)* (04:18–05:06).
 
-[Guía de aprendizaje y ejercicios](../../../reports/guia-aprendizaje-inversor.md)
+[Guía de aprendizaje y ejercicios](../../../conocimiento/guia-aprendizaje-inversor.md)
 
 ## Resumen ejecutivo
 

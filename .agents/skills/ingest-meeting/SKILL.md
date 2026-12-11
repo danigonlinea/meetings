@@ -16,8 +16,8 @@ Esta skill trabaja solo en este repositorio, el repositorio `investing-meetings`
 - Ruta de la skill: `.agents/skills/ingest-meeting/`.
 - Ruta de las carpetas de reunión: `<project-root>/finance/videos/<fuente>/YYYY-MM-DD-<topic-slug>/` para los vídeos de finanzas y `<project-root>/ai/<fuente>/YYYY-MM-DD-<topic-slug>/` para los de IA.
 - La categoría vale `finance` o `ai`. La fuente es el canal o el programa del vídeo: `la-pizarra-de-andres`, `myinvestor-webinars`, `el-arte-de-invertir`, `dev-docs-explained`.
-- Ruta de los informes y artefactos analíticos: `<project-root>/<categoria>/reports/` y, para la cartera personal, `<project-root>/finance/portfolio/`. Las auditorías de resúmenes también van en `reports/`, con `type: revision`.
-- Ruta de las referencias: `<project-root>/reference/`.
+- Los informes y auditorías van en `investment/reports/` para finanzas y `ai/reports/` para IA. Las auditorías usan `type: revision`. Las carteras reales viven en `investment/portfolio/`.
+- Glosarios en `finance/reference/` o `ai/reference/`, según la categoría.
 - Todo artefacto `.md` lleva frontmatter YAML (title, date, type, category, tags, status). Ver `README.md` del repositorio.
 - El agente elige la categoría y la fuente por el tema y el canal de la reunión antes de crear la carpeta. No crea una fuente nueva si ya existe una subcarpeta para ese canal.
 El nombre de la carpeta de reunión usa el patrón `YYYY-MM-DD-<topic-slug>`.
@@ -304,16 +304,16 @@ comprobación de palabras corruptas devuelve 0 líneas.
 
 ## Paso 7. Actualiza la guía de aprendizaje en finanzas
 
-Después de verificar el resumen, consulta
-[la guía de aprendizaje](../../../finance/reports/guia-aprendizaje-inversor.md).
+Después de verificar el resumen, abre el
+[README de la base de conocimiento](../../../finance/conocimiento/README.md).
 Añade una fila por resumen nuevo al
-[seguimiento de vídeos](../../../finance/reports/seguimiento-videos-analisis-empresas.md)
+[seguimiento de vídeos](../../../finance/conocimiento/seguimiento-videos.md)
 con su aporte a la guía o el motivo por el que queda como contexto. Usa la ruta
 del resumen para evitar duplicados.
-Añade un caso al final de «Casos de los vídeos» cuando la fuente aporte una lección
-reutilizable, un ejemplo distinto que ayude a practicar o una condición que matice un
-criterio anterior. Si la enseñanza ya está cubierta y el vídeo solo la repite, basta
-con incluirla en su resumen.
+Actualiza la página temática si el pasaje verificado añade un criterio reutilizable
+o matiza sus límites. Si ilustra una regla existente con un ejemplo distinto, incorpora
+el ejercicio a [Casos](../../../finance/conocimiento/casos.md). Para una repetición,
+enlaza el criterio existente desde el seguimiento.
 
 Cada caso indica qué puede aprender el lector, incluye un ejercicio con respuesta
 razonada y enlaza al resumen y al minuto de la fuente. Enlaza la lección anterior
@@ -323,7 +323,7 @@ y decisiones sobre carteras fuera de la guía.
 
 ### Modo de práctica
 
-Abre la guía y el resumen relacionado. Plantea un caso cada vez y espera la respuesta
+Abre la página temática y el resumen relacionado. Plantea un caso cada vez y espera la respuesta
 del usuario antes de dar la solución. Al corregir, explica en palabras corrientes
 qué razonamiento aplicó bien, qué dato le faltó comprobar y por qué cambia la conclusión.
 Enlaza la fuente y el minuto. Si quiere continuar, usa otro ejemplo que le obligue
@@ -331,7 +331,7 @@ a aplicar el mismo criterio. Esta práctica usa los archivos existentes en solo 
 
 ## Nombres y atribuciones
 
-Escribe un nombre propio solo cuando esté claro por la transcripción o por `reference/glossary.md`. Hay tres casos claros.
+Escribe un nombre propio solo cuando esté claro por la transcripción o por el glosario de nombres de la categoría. Hay tres casos claros.
 
 1. **El presentador del canal.** Mira la tabla **Canales** del glosario. En "La Pizarra de Andrés" el entrevistador es siempre Andrés, también cuando el invitado lo llama por su nombre.
 2. **El invitado** que se presenta o al que el presentador nombra literalmente, escrito con la forma canónica de la tabla **Ponentes**.
@@ -343,7 +343,7 @@ Fuera de esos tres casos no pongas nombre.
 - Escribe `(inferida)` cuando deduces el turno por el contenido y no por una etiqueta de hablante.
 - El título del vídeo sirve para confirmar un nombre que ya aparece en la transcripción, no para introducirlo.
 - No deduzcas a un invitado por el slug de la carpeta ni por el nombre del archivo `.txt`.
-- Añade el nombre nuevo a `reference/glossary.md` antes de usarlo en el resumen.
+- Añade el nombre nuevo al glosario de nombres de la categoría antes de usarlo en el resumen.
 
 ## Convenciones
 

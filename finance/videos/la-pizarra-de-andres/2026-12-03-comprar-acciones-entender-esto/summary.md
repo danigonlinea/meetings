@@ -26,7 +26,7 @@ source: "https://www.youtube.com/watch?v=ju_NG75EAGQ"
 - **El descuento depende de lo que siga valiendo el negocio.** Andrés cree que NagaCorp cotiza muy por debajo de lo que estima que vale. Ese descuento es su margen de seguridad. Prueba qué pasaría si el beneficio bajase un 30 %, un supuesto para examinar el riesgo, y mantiene su posición sin ampliarla. Se plantearía vender si las restricciones a los viajes de clientes se endurecieran. La explicación normativa procede de sus bots de IA y el vídeo deja pendiente verificar el texto oficial (06:15–08:27).
 - **El tamaño de la posición limita el impacto en la cartera.** Andrés dice que había puesto aproximadamente un 2–2,5 % en cada empresa. Al principio explica por qué cree que comprar acciones individuales compensa a pocas personas y pone como excepción a quien, con criterio, ahorra e invierte bastante más porque le interesa hacerlo (00:15–00:54, 01:51–02:28).
 
-[Guía de aprendizaje y ejercicios](../../../reports/guia-aprendizaje-inversor.md)
+[Guía de aprendizaje y ejercicios](../../../conocimiento/guia-aprendizaje-inversor.md)
 
 ## Resumen ejecutivo
 
@@ -174,7 +174,7 @@ Fuentes consultadas para verificación de tickers:
 - `Witzen` → **Wizz Air** (02:24). Confirmado por contexto con la compra en directo del vídeo anterior (`2026-11-29`, donde fue transcrita «Whiter»).
 - `Alfil` → `no verificado` (04:09; aparece en el listado de fondos españoles con Grifols, sin confirmación del nombre oficial del fondo o gestora).
 - `Gesco` → `no verificado` (04:14; podría corresponder a Gescooperativo o a un corte de Gesconsult, citada en 04:21).
-- `Oros` → **Horos** (10:09; variación ya registrada en `reference/glossary.md`).
+- `Oros` → **Horos** (10:09; variación ya registrada en `finance/reference/glossary.md`).
 - `la pizarra Andrés` → **La Pizarra de Andrés** (11:02).
 
 ### Palabras corruptas

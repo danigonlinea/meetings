@@ -12,8 +12,8 @@ description: Usar cuando corra la revisión semanal de canales (cron del agente 
   `@LaPizarradeAndrésLive` es otro canal: no se ingiere.
 - Webinars: `finance/videos/myinvestor-webinars/`, catálogo generado por
   `python3 tools/myinvestor_webinars.py`.
-- Salida: `finance/reports/informe-semanal-YYYY-MM-DD.md`, `type: synthesis`. La carpeta se crea con
-  `mkdir -p finance/reports` antes de escribir; el 14/11/2026 se vació y no debe darse por existente.
+- Salida: `investment/reports/informe-semanal-YYYY-MM-DD.md`, `type: synthesis`. La carpeta se crea con
+  `mkdir -p investment/reports` antes de escribir; el 14/11/2026 se vació y no debe darse por existente.
 - Dependencias: `yt-dlp`, `uv` + `ytpipe`, skill `ingest-meeting`, skill `ingest-webinars`.
 
 ## Límites duros
@@ -25,7 +25,7 @@ description: Usar cuando corra la revisión semanal de canales (cron del agente 
 - **Máximo 3 piezas por ejecución.** En serie: YouTube responde 429 en paralelo.
 - Nada de `--force`. Un `transcript.json` existente no se toca.
 - **Referencia de cartera en solo lectura:** usa únicamente
-  `finance/portfolio/cartera-myinvestor/cartera-actual.md`. El informe identifica candidatos;
+  `investment/portfolio/cartera-myinvestor/cartera-actual.md`. El informe identifica candidatos;
   los cambios y las órdenes los decide el dueño.
 - Una pieza sin subtítulos se salta y se anota; no se resume de memoria.
 - Si una semana no hay nada publicado, **no se escribe informe ni se commitea**: se responde el
@@ -93,7 +93,7 @@ Reglas:
 
 ## Paso 6: Encaje en la cartera
 
-Lee `finance/portfolio/cartera-myinvestor/cartera-actual.md`. Para cada candidato escribe:
+Lee `investment/portfolio/cartera-myinvestor/cartera-actual.md`. Para cada candidato escribe:
 
 | Candidato | ISIN | Clase de activo | Solape con la cartera | Coste (TER + entrada/salida) | Encaje |
 | --- | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ rentabilidad futura.
 
 ## Paso 7: Escribe el informe
 
-`finance/reports/informe-semanal-YYYY-MM-DD.md`:
+`investment/reports/informe-semanal-YYYY-MM-DD.md`:
 
 ```yaml
 ---

@@ -1,0 +1,91 @@
+---
+title: "Ejercicios a partir de los vídeos"
+date: 2026-12-11
+type: reference
+category: finance
+tags: [aprendizaje, ejercicios, fuentes]
+status: living
+---
+
+# Ejercicios a partir de los vídeos
+
+### Comparar la rentabilidad antes de juzgar a un gestor
+
+Andrés compara su cartera divulgativa con el MSCI World, una cesta de acciones
+internacionales. Advierte que su cartera también tiene activos distintos de las acciones
+y atribuye parte de la diferencia de noviembre al dólar. El resultado cambia según el
+periodo que se observe. [Resumen del 1 de diciembre](../videos/la-pizarra-de-andres/2026-12-01-indexados-baten-mi-cartera-resultados-noviembre/summary.md) · [Vídeo, 06:05–09:27](https://www.youtube.com/watch?v=KZ3dtoKf2Zc&t=365s)
+
+**Ponte a prueba.** Un fondo mixto pierde menos que una cesta de acciones durante un mes.
+¿Qué necesitas saber para averiguar si lo hizo bien?
+
+<details>
+<summary>Ver respuesta</summary>
+
+Comprueba cuántas acciones llevaba, qué hicieron el resto de activos y la moneda, y
+busca una referencia con una mezcla parecida. Compara el mismo periodo con los costes
+incluidos y mira también otros años. La diferencia de ese mes puede venir de haber
+asumido riesgos distintos.
+
+</details>
+
+### Una caída cambia el precio. Una noticia puede cambiar lo que vale el negocio
+
+Andrés mantiene Grifols tras un cambio de consejero delegado porque cree que el negocio
+puede seguir funcionando como esperaba. Ve más dudas en NagaCorp porque las restricciones
+que comenta podrían afectar a los clientes del casino. La explicación normativa le llegó
+a través de una IA. Para el análisis queda pendiente comprobar el texto original.
+[Resumen del 3 de diciembre](../videos/la-pizarra-de-andres/2026-12-03-comprar-acciones-entender-esto/summary.md) · [Vídeo, 02:18–08:05](https://www.youtube.com/watch?v=ju_NG75EAGQ&t=138s)
+
+**Ponte a prueba.** Una empresa cae justo después de comprarla. ¿Qué pregunta harías antes de pensar en vender o comprar más?
+
+<details>
+<summary>Ver respuesta</summary>
+
+¿Qué cambió en lo que espero que gane la empresa o en el riesgo de que eso ocurra?
+En Grifols, revisaría los cambios en el plan y en los resultados que Andrés esperaba.
+En NagaCorp, comprobaría la norma y su efecto real sobre los visitantes y los ingresos.
+Así se puede volver a valorar la idea con información nueva.
+
+</details>
+
+### Buscar la parte débil de una buena historia
+
+Quintana, que gestiona Numantia, ve interés en algunos apartamentos de EE. UU. porque
+cuestan menos que construir otros parecidos. Su argumento incluye que los tipos altos
+frenan las obras nuevas, lo que podría limitar la oferta futura. En aseguradoras de vida
+busca riesgos poco probables pero de gran impacto, como un aumento de la longevidad para
+quien se compromete a pagar rentas de por vida. Las atribuciones se infieren del diálogo.
+[Resumen del 6 de diciembre](../videos/la-pizarra-de-andres/2026-12-06-indexacion-distorsionando-mercado-emerito-quintana/summary.md) · [Vídeo, 60:15–67:45](https://www.youtube.com/watch?v=1rIO076ACeQ&t=3615s)
+
+**Ponte a prueba.** ¿Qué podría hacer que un inmueble barato comparado con lo que cuesta construirlo siguiera siendo una mala inversión?
+
+<details>
+<summary>Ver respuesta</summary>
+
+Una demanda de alquiler más débil de lo esperado, gastos imprevistos o deuda cara
+pueden comerse la ganancia. Comprueba qué rentas quedarán después de pagar esos gastos.
+Para trasladar el ejercicio a un fondo, identifica cuánto dinero tiene realmente
+expuesto a esa idea y qué otras posiciones dependen de que ocurra lo mismo.
+
+</details>
+
+### Dos fondos distintos pueden aumentar la misma exposición
+
+En MyInvestor Ágora, Pedro Santuy mezcla a partes iguales MSCI World y S&P 500.
+Usa un peso inicial de EE. UU. del 70 % en el primero y obtiene aproximadamente
+un 85 % en el conjunto. En el vídeo de Andrés, una misma minera aparece en cuatro
+fondos de perfiles distintos. Cada fondo aporta al total según su peso en la cartera.
+[MyInvestor, 1:09:03](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=4143s) · [Resumen de MyInvestor](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md) · [Resumen de Andrés](../videos/la-pizarra-de-andres/2026-12-09-gestion-dinero-grandes-patrimonios/summary.md)
+
+**Ponte a prueba.** Con los supuestos de Pedro, ¿por qué aumenta la exposición a
+EE. UU. al añadir el segundo fondo?
+
+<details>
+<summary>Ver respuesta</summary>
+
+En el ejemplo, la mitad global aporta el 35 % de la cartera en EE. UU. y la mitad
+del S&P 500 añade otro 50 %. Suma 85 %. Es un cálculo con los pesos del ejemplo.
+Para tu caso, comprueba los pesos de las fichas y la fecha de ambos datos.
+
+</details>

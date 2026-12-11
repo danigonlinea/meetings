@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Base de datos de fondos de acumulación del catálogo MyInvestor (MCP).
 
-Genera una ficha markdown por fondo en `finance/fondos-myinvestor/<clase>/<ISIN>.md`,
+Genera una ficha markdown por fondo en `investment/fondos-myinvestor/<clase>/<ISIN>.md`,
 clasificada por su papel en una cartera, más un `catalogo.md` índice y un
 `estado.json` que permite reanudar el trabajo por lotes.
 
@@ -37,7 +37,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from myinvestor_mcp import MCP, datos  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-DB = ROOT / "finance" / "fondos-myinvestor"
+DB = ROOT / "investment" / "fondos-myinvestor"
 ESTADO = DB / "estado.json"
 CATALOGO = DB / "catalogo.md"
 

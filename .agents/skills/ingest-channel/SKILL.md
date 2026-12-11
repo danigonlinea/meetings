@@ -12,8 +12,7 @@ Esta skill trabaja solo en este repositorio, el repositorio `investing-meetings`
 - Ruta de la skill: `.agents/skills/ingest-channel/`.
 - Ruta de las carpetas de reunión: `<project-root>/finance/videos/<fuente>/YYYY-MM-DD-<topic-slug>/` para los vídeos de finanzas y `<project-root>/ai/<fuente>/YYYY-MM-DD-<topic-slug>/` para los de IA.
 - La categoría vale `ai` o `finance`. La fuente es el canal: `la-pizarra-de-andres`, `myinvestor-webinars`, `el-arte-de-invertir`. La regla de la categoría y de la fuente es la de `ingest-meeting`; el agente las elige por el tema del vídeo antes de descargar. Ver `AGENTS.md`.
-- Ruta del informe: `<project-root>/<categoria>/reports/informe-canal-<canal-slug>-<YYYY-MM-DD>.md`.
-- Ruta de los artefactos analíticos: `<project-root>/<categoria>/reports/`.
+- Guarda `informe-canal-<canal-slug>-<YYYY-MM-DD>.md` y los artefactos analíticos en `investment/reports/` para finanzas o `ai/reports/` para IA.
 
 Dependencias:
 
@@ -113,13 +112,13 @@ Busca en este orden.
 5. **Atribuciones.** Con `has_speaker_labels: false`, marcar `no atribuible con certeza` cuando el contexto no baste.
 6. **Aritmética de los propios hablantes.** Si su cuenta no cuadra, decirlo en la revisión, no reproducirla como dato.
 
-Corrige el `summary.md` y deja la trazabilidad en un archivo aparte. No escribas el archivo de auditoría dentro de la carpeta de la reunión: esa carpeta guarda `transcript.json`, el `.txt` y `summary.md`. Los archivos de revisión/auditoría van a `<project-root>/<categoria>/reports/` con `type: revision`.
+Corrige el `summary.md` y deja la trazabilidad con `type: revision` en la carpeta de informes del canal. La carpeta de la reunión guarda `transcript.json`, el `.txt` y `summary.md`.
 
 ## Paso 6: Escribe el informe del canal
 
 Antes de escribir el cuerpo, abre el archivo con un bloque de frontmatter YAML (title, date, type: channel-report, category, tags, status).
 
-Escribe el informe en `<categoria>/reports/` con este nombre: `informe-canal-<canal-slug>-<YYYY-MM-DD>.md`. La fecha es la fecha de la ejecución.
+Usa la fecha de ejecución en el nombre del informe.
 
 Escribe estas secciones, en este orden.
 
@@ -174,7 +173,7 @@ Da al usuario una lista numerada de 8 a 12 puntos clave en el chat.
 
 ## Guardarraíles
 
-- Limita los cambios a las reuniones nuevas, su informe, el seguimiento de vídeos y los casos nuevos de la guía de aprendizaje.
+- Limita los cambios a las reuniones nuevas y su informe. En finanzas incluye el seguimiento y las páginas pertinentes de la base de conocimiento.
 - No toques ninguna otra carpeta de reunión.
 - No escribas nunca `transcript.json`.
 - No inventes nunca una fecha, un hablante, una cifra ni una fuente.
