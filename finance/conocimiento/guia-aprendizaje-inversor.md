@@ -34,6 +34,8 @@ Rellena la ficha en la fecha del análisis. La ficha es una síntesis operativa 
 | Define las señales de revisión | Escribe qué confirmarías en la próxima publicación y qué deterioro invalidaría la tesis. Ante una noticia, contrasta el documento primario y vuelve a estimar el rango. | Mantén una tesis vigente si el precio actual y el papel siguen justificando la exposición. Revisa una ampliación como una compra nueva y evalúa el peso posterior. |
 | Compara conservar con salir | Ignora el precio de entrada como ancla de valor. Consérvalo para contabilizar costes e impuestos. Compara el activo al precio de hoy con la alternativa después de todos los costes de cambio. | Reduce por exceso de peso o por deterioro parcial si queda una tesis defendible. Vende cuando se rompe la tesis, el retorno residual deja de compensar o el mandato exige liquidez. |
 
+[Ejecuta las comprobaciones con los datos del activo](scripts/README.md#aplicar-una-regla-a-un-activo).
+
 **Estados de la ficha.** Comprar si la tesis es verificable, el precio ofrece compensación frente al riesgo y la alternativa, y el tamaño es asumible. Mantener si el papel y la tesis justifican el coste de oportunidad. Reducir o vender según el motivo y su alcance. Esperar si falta evidencia esencial o precio. Descartar si no puedes entender el mecanismo, asumir el daño o reunir evidencia suficiente. Adjunta el dato que haría cambiar el estado.
 
 **Formato de salida.** Activo y fecha · acción al precio observado · motivo · rango de retorno y pérdida · alternativa · tamaño · dato que cambiaría la conclusión · próxima revisión. Si el informe trata un instrumento ajeno al corpus, aplica esta ficha y busca documentación específica de sus derechos, flujos y riesgos antes de emitir un veredicto.
