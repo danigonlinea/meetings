@@ -29,7 +29,7 @@ source: "https://www.youtube.com/watch?v=yZbJwCRiRus"
 - El conflicto con Irán y la subida del petróleo se sumaron ese día, que fue «bastante malo» (02:24-02:42).
 - El jueves llegan datos mixtos: inflación subyacente 0,1 frente a 0,2 esperado, PIB 1,5 frente a 2,1 esperado y paro semanal en 227.000 frente a 201.000 previstos (03:06-03:32).
 - Su lectura: datos malos y buenos que apuntan todos a menos probabilidad de subida de tipos, que «es lo que más miedo le da al mercado» (03:37-04:05).
-- Corea, el activo que más se había apreciado, pasó de 327 a 1.199, un 365% en «un año y pico», y ahora corrige (04:17-04:45).
+- Corea, el activo que más se había apreciado, pasó de 327 a 1.199 y ahora corrige. Andrés dice «365%» en «un año y pico», mientras que la subida calculada con esos niveles es de aproximadamente el 267% (04:17-04:45).
 - El Nasdaq corrige un 8 y pico en el mes y un 11 desde máximos, mientras el S&P 500 está en 7.400 y pico: lo llama rotación y lo ve positivo (05:39-06:22).
 - Un gestor llamado Leopold apalancó su fondo un 400%, le ejecutaron por garantías y perdió las posiciones en el día malo (08:43-09:31).
 - SpaceX salió a 150, llegó a 226 y está un -26% desde la salida y cerca del -50% desde máximos: «no entréis a salidas a bolsa» (10:44-11:18).
@@ -134,7 +134,7 @@ source: "https://www.youtube.com/watch?v=yZbJwCRiRus"
 | 201.000 esperadas / 227.000 reales | Peticiones de desempleo semanales (03:32) |
 | 2% | Target de inflación que menciona la Fed, del que dice estar «muy lejos» (02:24) |
 | 327 a 1.199 | Recorrido del índice de Corea desde inicios de 2025 (04:31-04:37) |
-| 365% | Subida del índice de Corea en «un año y pico» (04:37-04:45) |
+| 365% | Porcentaje citado. Los niveles implican una subida de aproximadamente el 267%, calculada como 1.199 / 327 − 1 (04:31–04:45). |
 | 8 y pico | Corrección del Nasdaq en el mes (05:44) |
 | 11 | Corrección del Nasdaq desde máximos (05:51) |
 | 21% | Caída adicional que llevaría al Nasdaq a los niveles anteriores (06:32) |
@@ -157,7 +157,7 @@ source: "https://www.youtube.com/watch?v=yZbJwCRiRus"
 - **Andrés** — Con volatilidad alta, operar detrás del precio deja al inversor fuera de juego o comprando y vendiendo en el peor momento.
 - **Andrés** — Lo especulativo se gestiona como especulativo; el resto de la cartera se aguanta sin operar.
 - **Andrés** — El mercado teme más una subida de tipos que un dato malo de actividad; por eso un PIB flojo con inflación contenida es buena noticia.
-- **Andrés** — Una subida del 365% en un índice sectorial en año y medio no es normal y anticipa corrección.
+- **Andrés** — Usa una fuerte subida seguida de corrección para preguntar cuánto crecimiento se está pagando. El porcentaje de subida que enuncia difiere del que se obtiene con los niveles de partida y llegada.
 - **Andrés** — Que la tecnología corrija sin que caiga el S&P 500 es rotación, y la rotación es positiva para el índice.
 - **Andrés** — Comprar por FOMO a cualquier precio es el error que deja al inversor sin margen cuando llega la corrección.
 - **Andrés** — El apalancamiento del 400% convierte una caída del 20% en una liquidación forzosa, incluso para alguien considerado un genio.
@@ -217,7 +217,7 @@ source: "https://www.youtube.com/watch?v=yZbJwCRiRus"
 | --- | --- | --- |
 | Andrés: no operar por la volatilidad si la cartera no es especulativa | Dice que quien va detrás del precio compra y vende en el peor momento [00:15-00:29] | Separar la parte especulativa de la cartera y no tocar el resto en semanas de ruido |
 | Andrés: leer los datos macro por su efecto en los tipos | Explica que PIB malo e inflación contenida reducen la probabilidad de subida, que es lo que teme el mercado [03:37-04:05] | Anotar qué implica cada dato para los tipos antes de reaccionar al índice |
-| Andrés: desconfiar de subidas del 350-365% | Pone Corea como ejemplo de activo sobredimensionado que acabó corrigiendo [04:31-05:34] | Revisar cuánto ha subido un sector antes de entrar y con qué fundamento |
+| Andrés: revisar el fundamento detrás de una subida fuerte | Pone Corea como ejemplo de activo sobredimensionado que acabó corrigiendo [04:31-05:34] | Revisar cuánto ha subido un sector antes de entrar y con qué fundamento |
 | Andrés: evitar el FOMO | Dice que comprar «me lo estoy perdiendo» a cualquier precio deja sin margen ante la corrección [04:49-05:02] | Escribir una tesis y un precio máximo de entrada antes de comprar |
 | Andrés: no usar apalancamiento alto | Con el caso de Leopold: 400% de apalancamiento y una caída del 10-20% acabaron en liquidación [09:03-10:38] | Calcular a qué caída del subyacente se produce el margin call antes de apalancarse |
 | Andrés: no comprar en salidas a bolsa | SpaceX salió a 150, llegó a 226 y está un -26% desde la salida [10:44-11:18] | Esperar a que la acción tenga histórico y valoración contrastada |

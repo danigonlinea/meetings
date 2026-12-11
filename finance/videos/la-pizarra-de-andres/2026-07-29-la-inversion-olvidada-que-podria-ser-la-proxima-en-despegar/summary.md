@@ -124,7 +124,7 @@ source: "https://www.youtube.com/watch?v=SfasDfNUGlQ"
 - **Andrés** — La rentabilidad de un bono viene del cupón y de la variación de precio; con tipos subiendo, la segunda resta.
 - **Andrés** — El yield to maturity es la referencia de lo que el fondo debería rentar hasta vencimiento; el yield to worst sería el escenario conservador.
 - **Andrés** — La diferencia entre lo esperado y lo obtenido no es una pérdida definitiva, sino rentabilidad pendiente si se mantiene el bono.
-- **Andrés** — Vender un fondo de renta fija tras una caída de tipos es «vender abajo», porque se renuncia a la recuperación.
+- **Andrés** — Compara vender después de que la subida de tipos haya reducido el precio de los bonos con vender en una fase desfavorable. Su posible recuperación depende del escenario y del cobro (08:14–08:43).
 - **Andrés** — El cálculo con el yield actual es aproximado: el yield ha subido con el año malo, así que la comparación es generosa con el fondo.
 - **Andrés** — Tras un año de caída fuerte por tipos suelen venir años buenos, porque hay mucho retorno pendiente que recuperar.
 - **Andrés** — La tesis se rompe si los emisores quiebran o si el gestor no mantiene los bonos hasta vencimiento.
@@ -166,7 +166,7 @@ source: "https://www.youtube.com/watch?v=SfasDfNUGlQ"
 - El vídeo ofrece un método, no una recomendación: valorar un fondo de renta fija por su yield to maturity y no solo por la rentabilidad del año.
 - La rentabilidad que falta en 2026 no se presenta como pérdida definitiva, sino como rentabilidad pendiente condicionada a mantener el bono y a que no haya impagos.
 - El cálculo es explícitamente aproximado y el propio hablante advierte de que el yield actual es más alto que el del inicio del año, lo que sobrestima lo que se debería haber ganado.
-- La conclusión práctica es no vender tras una caída de tipos si la cartera se puede mantener a vencimiento.
+- Compara vender después de la caída del precio de los bonos con conservar la exposición. El fondo puede renovar posiciones, por lo que comprueba su duración, el horizonte de uso del dinero y el riesgo de crédito.
 - Los riesgos que él mismo enumera son dos: que los emisores quiebren y que el gestor no mantenga los bonos.
 - La calidad crediticia de la cartera (mayoritariamente BBB y high yield) es el punto débil que hace relevante el riesgo de impago.
 - El vídeo no da ningún fondo alternativo ni una recomendación de compra: usa el Carmignac Portfolio Credit como caso de estudio.
@@ -179,7 +179,7 @@ source: "https://www.youtube.com/watch?v=SfasDfNUGlQ"
 | Andrés: mirar el yield to maturity de la ficha | Dice que es la referencia de lo que el fondo debería rentar si se mantienen los bonos a vencimiento [05:58-06:16] | Localizar el dato en la ficha y compararlo con la rentabilidad del año |
 | Andrés: preferir el yield to worst si está disponible | Lo considera técnicamente mejor porque plantea el peor escenario [05:40-05:52] | Comprobar si la ficha publica yield to worst y usarlo como suelo |
 | Andrés: separar cupón de variación de precio | Explica que un bono renta por cupón y por precio, y que los tipos mueven el segundo [02:57-03:30] | Descomponer la rentabilidad del año en cupón y efecto tipos |
-| Andrés: no vender tras una caída de tipos | Afirma que vender ahí «sería como vender abajo» porque renuncias a la recuperación [08:14-08:20] | Revisar el vencimiento de los bonos antes de decidir una venta |
+| Andrés: revisar el efecto de una subida de tipos sobre el precio de los bonos | Dice que vender ahí «sería como vender abajo» y admite que las condiciones pueden empeorar [08:14–08:43] | Comparar precio de salida, duración y TIR de la cartera en escenarios de tipos y crédito |
 | Andrés: comprobar la calidad crediticia de la cartera | Detalla que solo un 20% es A y un 46% es BBB, con el resto en bonos dudosos [05:00-05:10] | Mirar el reparto por rating y el peso de high yield |
 | Andrés: asumir que el cálculo es una foto estática | Reconoce que no sabe qué cartera tenía el gestor en cada mes y que el yield ha cambiado [04:04-04:14 y 07:21] | Rehacer el cálculo con el yield de cada fecha si se quiere precisión |
 | Andrés: contar con el riesgo de impago | La tesis se apoya en que los emisores no quiebren [08:26-08:38] | Revisar la exposición a high yield y la diversificación de emisores |

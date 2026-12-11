@@ -31,7 +31,7 @@ source: "https://www.youtube.com/watch?v=j7FT8hFBjKw"
 - La equilibrada da un 7 % y bate su índice en 1,70 puntos.
 - La agresiva da un 9,15 %, 0,89 puntos por encima.
 - La agresiva plus, 100 % renta variable, se queda un 1 % por debajo y no tiene clientes.
-- Cinco de las seis carteras baten su índice; la excepción es la de solo renta variable.
+- Cuatro de los seis perfiles mostrados baten su referencia. Moderado y Agresivo Plus quedan por detrás. El segundo carece de clientes (08:04–09:52 y 10:17–11:36).
 - Las clases limpias explican entre 0,30 y 0,40 puntos del resultado, no la habilidad del gestor.
 
 ## Temas tratados
@@ -124,7 +124,7 @@ source: "https://www.youtube.com/watch?v=j7FT8hFBjKw"
 - **Andrés:** comparar carteras a tres o cinco años reconstruidos no tiene sentido si la cartera no existía.
 - **Andrés:** el objetivo de un gestor es dar el retorno de la categoría, no ganar a un índice sintético.
 - **Andrés:** batir un índice sin comisiones exige una ventaja que casi siempre viene de las comisiones.
-- **Andrés:** cinco de seis carteras batiendo al índice en seis meses es un buen resultado, pero no una garantía.
+- **Andrés:** destaca los resultados a seis meses. Cuatro perfiles baten su referencia en el corte presentado.
 - **Andrés:** una cartera 100 % renta variable diversificada tiene menos riesgo que el MSCI World puro.
 - **Andrés:** para una cartera 100 % bolsa no hace falta un gestor; basta con buenos fondos y paciencia.
 - **Andrés:** con comisiones imposibles y fondos subóptimos, el resultado se rompe aunque el reparto sea correcto.
@@ -188,7 +188,7 @@ No se nombra ningún fondo individual de las carteras en el audio; solo aparecen
 ## Conclusiones para el inversor
 
 - Andrés pone el listón en la categoría, no en el índice: el objetivo es el retorno esperado, no ganar la carrera.
-- Cinco de seis perfiles baten su referencia en seis meses, con la excepción del 100 % renta variable.
+- Cuatro perfiles baten su referencia en seis meses. Moderado y Agresivo Plus quedan rezagados.
 - La comparación honesta exige descontar comisiones, y él lo dice: los índices no las llevan.
 - El tramo conservador se presenta como razonable frente al monetario, con un 1,45 % frente al 1,05 %.
 - El mensaje práctico: comprar buenos fondos en clases limpias y mantener el reparto coherente.
@@ -200,7 +200,7 @@ No se nombra ningún fondo individual de las carteras en el audio; solo aparecen
 | Tip | Por qué | Acción |
 | --- | --- | --- |
 | Comparar la cartera con su categoría, no con la bolsa | 06:18, cada perfil tiene su índice | Buscar el índice de la categoría y comparar el mismo periodo |
-| Descontar las comisiones al comparar | 11:37, los benchmarks sintéticos no las llevan | Restar la comisión del fondo antes de sacar conclusiones |
+| Comparar sobre bases de costes equivalentes | 11:37, los índices sintéticos carecen de costes de implementación | Identificar los gastos que ya incluye cada retorno y calcular el coste de replicar la referencia |
 | Usar clases limpias cuando estén disponibles | 05:13, entre 0,30 y 0,40 % al año de diferencia | Comprobar si el fondo tiene clase con comisión más baja |
 | No juzgar una cartera por seis meses | 08:25, el propio presentador avisa del track record corto | Mirar periodos largos y el objetivo del perfil |
 | Revisar la ficha de la cartera una vez al año | 06:18, propone el método con Morningstar | Descargar la ficha y comparar pesos y rentabilidad |

@@ -53,7 +53,7 @@ source: "https://www.youtube.com/watch?v=cThx_rmjhjI"
 - El segundo es el número de contratos; «normalmente un contrato equivale a 100 acciones» (02:23-02:38).
 - El valor del contrato es 100 por el precio de la acción, y con Intel a 110 eso da 11.000 dólares de exposición (02:46-03:03).
 - Insiste en la diferencia entre exposición y desembolso: «no significa que vayamos a depositar los 11.000» (03:03-03:10).
-- El tercer elemento es el strike, «el precio mínimo al que tiene que estar para yo ganar dinero» (04:17-04:35).
+- El tercer elemento es el strike o precio de ejercicio (04:17–04:35). Andrés lo mezcla verbalmente con el punto de equilibrio, que en el ejemplo posterior calcula sumando la prima por acción al strike (08:00–08:48).
 - Con strike 50 e Intel a 110, la opción está muy a favor del comprador y por eso la prima es alta (03:42-04:46).
 - Compara la mecánica con una apuesta deportiva: se paga una prima y, si sale mal, se pierde la prima (03:10-03:35).
 
@@ -68,7 +68,7 @@ source: "https://www.youtube.com/watch?v=cThx_rmjhjI"
 - Escenario bueno: si Intel vale 160, gana 4.600 dólares, «más o menos un 40 y pico por ciento» sobre la acción (09:48-10:13).
 - Sobre el dinero puesto, ese mismo resultado da un 72%: 4.600 entre 6.400 (10:50-11:41).
 - Aclara que el 72% se compara contra la prima y no contra el nocional; «euro por euro» contra el subyacente el resultado es similar (10:56-11:08).
-- Escenario de pérdida total: si Intel «mañana vale 40», pierde los 6.000 y pico de prima (08:50-09:06).
+- Andrés usa una caída del subyacente por debajo del strike para ilustrar la pérdida de la prima (08:50–09:06). Para que el valor intrínseco sea todo el valor de la opción, el resultado se evalúa al vencimiento. Antes aún puede tener valor temporal.
 
 ### In the money: cuando la opción se parece a la acción
 
@@ -152,7 +152,7 @@ source: "https://www.youtube.com/watch?v=cThx_rmjhjI"
 - "comprar una call es apostar a que un subyacente sube, apostar a que una acción sube" — 02:05, definición.
 - "normalmente un contrato equivale a 100 acciones" — 02:30, tamaño del contrato.
 - "Cuidado, no significa que vayamos a depositar los 11,000" — 03:03, exposición frente a desembolso.
-- "strike es el precio mínimo en el que yo [...] a partir del cual yo empiezo a ganar dinero" — 04:17-04:28, definición de strike.
+- "strike es el precio mínimo en el que yo [...] a partir del cual yo empiezo a ganar dinero" — 04:17-04:28. En este pasaje mezcla precio de ejercicio y punto de equilibrio.
 - "entrar en este contrato vale 6.300 dólares" — 05:31-05:38, prima calculada.
 - "el apalancamiento sería lo que vemos entre 6000 y 10000, que es como 1,5 veces, es un apalancamiento pequeño" — 05:52-06:06.
 - "yo me he expuesto a algo muy similar a 11000 euros de Intel pero me he expuesto con 6400" — 07:32, efecto del apalancamiento.

@@ -89,3 +89,24 @@ del S&P 500 añade otro 50 %. Suma 85 %. Es un cálculo con los pesos del ejempl
 Para tu caso, comprueba los pesos de las fichas y la fecha de ambos datos.
 
 </details>
+
+### Una TIR más alta puede venir de una caída de precio
+
+En la entrevista de Ábaco, Pablo González (atribución inferida) ilustra el efecto
+de ampliar el diferencial en 300 puntos básicos para un bono con duración de 6 años.
+[Resumen de Ábaco](../videos/la-pizarra-de-andres/2026-10-25-la-renta-fija-puede-salvarnos-en-estos-momentos-abaco-capital/summary.md)
+
+**Ponte a prueba.** Si los tipos de referencia no cambian y la duración describe
+también la sensibilidad a ese diferencial, ¿cuál es la primera aproximación de
+precio? ¿Qué falta para decidir si el bono interesa después de caer?
+
+<details>
+<summary>Ver respuesta</summary>
+
+La estimación del caso es `−6 × 0,03 = −18 %` antes de cupón. El cálculo de duración
+es una aproximación. Si el crédito empeora, hay que volver a estimar cobros,
+refinanciación, impago y recuperación. Si faltan el precio realizable o las
+condiciones de prelación y garantía, la decisión sigue pendiente. Aplica la
+[comprobación de duración y crédito](renta-fija.md#comparar-carry-crédito-duración-y-protección).
+
+</details>

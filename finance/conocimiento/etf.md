@@ -18,3 +18,8 @@ Para cursar la compra o la venta durante la sesión, consulta
 
 [Resumen de MyInvestor Ágora](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md#elegir-estrategia-y-vehículo) ·
 [MyInvestor Ágora, fondo frente a ETF, 21:24–26:45](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=1284s)
+
+## Liquidez y precio realizable
+
+Guarda hora, mercado, referencia de valor liquidativo disponible, mejor comprador y vendedor, profundidad para tu tamaño y si cotiza el mercado de la cesta. Calcula la horquilla relativa sobre el punto medio y el coste de ejecutarte a ambos lados. Si hay desviación amplia respecto a la cesta, revisa si la referencia está desactualizada y repite en otra franja. Con poca profundidad, estima el precio medio ejecutable según [el libro de órdenes](negociacion-en-bolsa.md#precio-tamaño-y-límite). Si no puedes medir un precio realizable aceptable, la orden queda pendiente.
+[SEC, ETF y formación de precios](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-24)

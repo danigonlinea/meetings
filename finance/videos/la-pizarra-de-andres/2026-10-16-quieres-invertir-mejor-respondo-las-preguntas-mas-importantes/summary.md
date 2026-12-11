@@ -22,7 +22,7 @@ status: final
 
 - Andrés responde 10 preguntas de la audiencia. Las recogió en un directo anterior y las contesta en un vídeo de formato pregunta-respuesta.
 - El vídeo tiene una sola voz. Andrés usa un asistente de IA entrenado con su contenido, lee las respuestas del asistente y después amplía o corrige lo que dice.
-- Sobre rentabilidad y volatilidad, busca como mínimo una unidad de rentabilidad por cada unidad de riesgo. No decide una inversión solo con ese ratio.
+- Sobre rentabilidad y volatilidad, presenta la relación uno a uno como referencia inicial. También aparece en la respuesta de IA que lee y luego la matiza según categoría, ventana y régimen de tipos (01:38–03:30).
 - Sobre el DCA, Andrés dice que no se sabe y que, con los datos en mano, cuanto antes entra el dinero en el mercado, mejor. El perfil y el importe cambian la respuesta.
 - Para el dinero con una fecha a 1,5 o 2 años, solo acepta fondos monetarios o renta fija investment grade de muy corto plazo.
 - Sobre la hipoteca, prefiere el tipo fijo en un entorno de tipos bajos o aceptables (en torno al 3%). En tipos altos (5% o más) prefiere la variable y fijar más adelante.
@@ -47,7 +47,7 @@ status: final
 
 - Andrés dice que no tiene sentido hablar de rentabilidad sin hablar del riesgo que se paga por ella.
 - El ratio de Sharpe combina rentabilidad, volatilidad y activo libre de riesgo.
-- Andrés busca como mínimo una unidad de beneficio por cada unidad de riesgo.
+- Andrés menciona la relación uno a uno y después explica por qué hace falta comparar por mandato, periodo y régimen de tipos.
 - El binomio se compara entre fondos de la misma categoría, "peras con peras".
 - Trae el ejemplo del Fidelity MSCI World: a 5 años no cumple el criterio de una unidad, pero se queda muy cerca.
 - Un binomio malo puede deberse al momento del activo, no al gestor. Usa China como ejemplo.
@@ -245,7 +245,7 @@ status: final
 
 ## Citas textuales
 
-- "lo interesante es buscar como mínimo una unidad de beneficio por cada unidad de riesgo" — Andrés fija el criterio mínimo del binomio rentabilidad-volatilidad (01:38).
+- "lo interesante es buscar como mínimo una unidad de beneficio por cada unidad de riesgo" — Andrés presenta una heurística que después matiza al comentar una respuesta de IA (01:38–03:30).
 - "cuanto antes metas el dinero en el mercado mejor" — la conclusión de Andrés sobre el DCA cuando se miran los datos (05:03).
 - "ese dinero tiene fecha, nada de renta variable" — Andrés cita y respalda la respuesta de la IA sobre el dinero a 1,5 o 2 años (07:29).
 - "una hipoteca fija de en torno al 3%, una cosa así [...] me puede valer" — el tipo fijo que Andrés considera razonable (08:53).
@@ -422,7 +422,7 @@ status: final
 
 | Tip | Por qué | Acción |
 | --- | --- | --- |
-| Andrés: "Busca como mínimo una unidad de beneficio por cada unidad de riesgo." | Es el criterio que usa para comparar fondos de la misma categoría (01:38). | Compara el binomio rentabilidad-volatilidad a 5 años de dos fondos de la misma categoría. |
+| Comparar retorno y volatilidad entre mandatos equivalentes | Andrés presenta la relación uno a uno, comenta una respuesta de IA y matiza la cifra por ventana y régimen (01:38–03:30) | Contrastar clase, periodo y categoría antes de juzgar la gestión |
 | Andrés: "Cuanto antes metas el dinero en el mercado mejor, con los datos en mano." | El mercado sube más veces de las que baja (05:03). | Decide la entrada con el importe y el perfil delante, no con una predicción de mercado (inferida). |
 | Andrés: "Ese dinero tiene fecha, nada de renta variable." | El plan no se puede romper por una caída del mercado (07:29). | Para 1,5 o 2 años, elige monetarios o renta fija investment grade de muy corto plazo. |
 | Andrés: "Pasados los 10 o 12 primeros meses, tu dinero debería pasar totalmente a monetarios." | El riesgo debe bajar según se acerca la fecha (07:07). | Fija un calendario de salida de la renta fija hacia monetarios. |

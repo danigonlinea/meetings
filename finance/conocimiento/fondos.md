@@ -52,3 +52,18 @@ Una protección frente a parte de las caídas puede reducir también la particip
 - **¿Cuánto se desvía del índice?** Comprueba la diferencia de rentabilidad acumulada y cuánto varía esa diferencia de un periodo a otro. Cada dato responde a una pregunta distinta.
 
 [Resumen de MyInvestor Ágora](../videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md#disciplina-concentración-y-coste) · [La mesa, comparar productos, 50:26–57:30](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3026s)
+
+## Clase, costes y condiciones de salida
+
+Compara la clase a la que puedes acceder con las otras disponibles usando ISIN, moneda, cobertura, reparto, mínimo y horizonte. Constata en folleto cómo se calcula cualquier comisión de éxito, con qué referencia, cuándo se cobra y si hay marca de agua. Usa rendimientos con coste equivalente y evita restar dos veces los gastos incorporados al valor liquidativo. En una sustitución guarda condiciones y fecha estimada de reembolso, coste de estar fuera del mercado y tratamiento aplicable al inversor.
+[CNMV, comisiones de los fondos](https://www.cnmv.es/portal/Inversor/Fondos-Comisiones?lang=es) · [CNMV, suscripciones, reembolsos y traspasos](https://www.cnmv.es/Portal/inversor/Fondos-Como-Invertir?lang=es)
+
+## Índice, mandato y fondos mixtos
+
+Revisa el patrimonio de cada bloque, límites de exposición, cambios históricos de asignación, concentración y papel de las coberturas. En un mixto, contrasta con una mezcla comparable de índices y comprueba cuánto riesgo tomó para obtener la diferencia. En uno indexado compara el índice exacto, su versión de retorno, método de réplica, desviación y dispersión por periodos. Si una clase cubierta cuesta más, mide qué riesgo elimina y cuál conserva.
+
+## Qué revisar cuando dos vehículos siguen el mismo mercado
+
+Compara la metodología y versión del índice, calendario, réplica, política de dividendos, gastos y desviación en la misma moneda y periodo. Incluye tamaño efectivo, antigüedad y préstamo de valores cuando lo haya, junto con ingreso neto, colateral y contraparte. Comprueba cuánto cuestan entrada, permanencia y salida en tu intermediario. Si la política permite desviaciones relevantes, estudia cuándo se han usado. En un fondo mixto pide que el gestor explique qué función tuvo cada bloque cuando cayó la bolsa.
+
+[BlackRock, indexación y liquidez](../videos/la-pizarra-de-andres/2026-05-27-blackrock-revela-los-secretos-de-la-inversion-indexada-evento-lpda/summary.md) · [Cómo analizar un fondo mixto](../videos/la-pizarra-de-andres/2026-09-06-aprende-a-detectar-un-mal-fondo-mixto-antes-de-invertir/summary.md) · [MyInvestor Ágora, réplica, desviación y costes](https://www.youtube.com/watch?v=Xjzly1_L2uI&t=3026s)

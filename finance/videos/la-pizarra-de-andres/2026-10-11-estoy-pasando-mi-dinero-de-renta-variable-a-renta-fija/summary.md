@@ -24,8 +24,8 @@ status: final
 - El invitado, Rafael, lleva más de 30 años en renta fija y defiende la reconversión parcial del capital a renta fija cuando los mercados son volátiles.
 - Rafael recorre su trayectoria: broker y trader en renta fija, trabajo en Londres (Bestman Bank) con derivados y productos estructurados, y fondos gestionados en Banco Madrid.
 - Fundó Bayan Hall (EAF) en 2017 junto a Julián Pascual y Antonio Aspas, una gestora pequeña y totalmente independiente sin contratos de gestión con terceros.
-- Su fondo es investment grade, de larga duración (alrededor de 19 años) y con muy poco renta variable, lo que le da certidumbre y cupones estables.
-- El punto clave es la certidumbre: un bono es un activo tangible, de plazo corto o medio, y de vocación de perpetuidad, mientras que la acción implica dilución y riesgo de quiebre.
+- Rafael Valera (atribución inferida) compara duración y TIR de varias carteras. Para el fondo de renta fija que describe como insignia cita de 2,2 a 2,5 años de duración (14:14). En otra cartera menciona una duración neta de 1,9 años tras derivados (30:46–31:06).
+- Rafael Valera (atribución inferida) compara el plazo y cupón pactados del bono con la vocación de permanencia de la sociedad que emite acciones (32:50–33:39). Los cobros del bono dependen de la solvencia y del contrato.
 - Rafael critica la inversión a corto plazo y lo aconseja aprovechar la incertidumbre para comprar con paciencia.
 - El tema central es la retransmisión de capital: no se trata de vender todo, sino de ajustar la ratio de renta fija/variable según el entorno.
 
@@ -49,9 +49,9 @@ status: final
 
 ### La cartera de Rafael y su filosofía
 
-- El fondo es investment grade, de larga duración (19 años) y con poco renta variable.
-- Rentabilidad de la parte fija alrededor del 18-22% y de la parte variable un 21%.
-- El invitado defiende la certidumbre de la renta fija: un bono tiene plazo, cupón y vocación de perpetuidad.
+- El invitado (atribución inferida) describe un fondo investment grade en 13:05–15:35 y da cifras distintas para el fondo insignia y la cartera con exposición a bolsa.
+- Distingue duración neta, rentabilidad a vencimiento y volatilidad en su comparación con la bolsa (30:00–31:06).
+- Contrapone el plazo y el cupón del bono a la vocación de permanencia de una sociedad (32:50–33:39).
 - La acción implica dilución y riesgo de quiebre; un bonista tiene más seguridad que un accionista.
 - Recomienda no endeudarse para invertir y no buscar la rentabilidad de la bolsa en meses cortos.
 - La estrategia es comprar cuando hay incertidumbre y esperar la estabilidad para mantener la posición.
@@ -63,7 +63,7 @@ status: final
 - Andrés introduce el tema: ¿cómo y cuándo poner dinero en renta fija?
 - Rafael dice que no se trata de vender todo, sino de ajustar la ratio de renta fija/variable.
 - Recomienda no invertir dinero que se necesite a corto plazo.
-- Para la renta fija se prefieren bonos de buena calidad, con plazo razonable y sin riesgo de quiebre.
+- Para la renta fija, Rafael Valera (atribución inferida) expone su preferencia por emisores solventes y por un plazo coherente con la exposición buscada.
 - La retransmisión de capital es un proceso gradual, no un movimiento único.
 - Señala que la renta fija ha ofrecido buenas rentabilidades en entornos de alto tipo de interés.
 
@@ -99,7 +99,7 @@ La transcripción viene de YouTube. Tiene errores de reconocimiento de voz. Los 
 
 ## Fondo mencionado
 
-El invitado (Rafael Valera) recomienda invertir en el fondo **B&H Renta Fija, FI** de **Buy & Hold Capital SGIIC, S.A.**. El transcript del vídeo dice "Bayan Hall", pero el nombre correcto es **Buy & Hold** (la gestora se escuchó mal).
+Rafael Valera (atribución inferida) comenta sus estrategias de **Buy & Hold** (lo comercializa) y presenta su opinión como tal alrededor de 08:00. La ficha de **B&H Renta Fija, FI** de esta sección añade información de producto. Las cifras de las distintas carteras comentadas en la entrevista requieren identificar a cuál corresponden.
 
 ### Datos identificativos
 
@@ -114,7 +114,7 @@ El invitado (Rafael Valera) recomienda invertir en el fondo **B&H Renta Fija, FI
 | **Fecha constitución** | 25/07/2017 |
 | **Divisa** | EUR |
 | **Categoría VDOS** | RF EURO LARGO PLAZO RENTA FIJA |
-| **Rating VDOS** | ***** (5 estrellas - muy bajo riesgo) |
+| **Rating VDOS** | ***** (5 estrellas de VDOS) |
 | **Patrimonio** | 56.723.450 € (56,7 MM€) |
 | **Valor líquido** | 13,364400 EUR |
 | **Fecha de datos** | 07/10/2026 |

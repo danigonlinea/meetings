@@ -102,7 +102,7 @@ source: "https://www.youtube.com/watch?v=l60dNEH_r7U"
 - El primer motivo de venta es el fraude o la sospecha de cuentas maquilladas.
 - Reconoce que les han pillado Pescanova y Gowex.
 - El segundo motivo es que la valoración llega a un pico y el modelo ya no da más.
-- El tercero son los factores externos: vendieron consumo cíclico y turismo al empezar la guerra y consumo gregario al empezar la pandemia.
+- El tercer motivo que enumera Solana (atribución inferida) es una burbuja, cuya detección considera muy difícil (16:30–16:37). Después menciona cambios de factores externos y pone ejemplos de ventas en consumo cíclico y turismo.
 - El más habitual es rotar hacia un valor con más potencial.
 - Están siempre 100% invertidos, no hacen market timing ni cortos.
 

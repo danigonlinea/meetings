@@ -176,7 +176,7 @@ source: "https://www.youtube.com/watch?v=FSkbaVwDy_M"
 | Medir la rentabilidad sobre el dinero puesto, no sobre el precio del activo | «Lo que yo no he puesto, ¿qué más me da?» (min 5:56) | Calcular entrada más impuestos y dividir el retorno por esa cifra |
 | Separar flujo de caja de amortización al analizar un alquiler | El retorno incluye 3.300 € de liquidez y 2.700 € de amortización en su ejemplo | Desglosar las dos partidas antes de dar el visto bueno |
 | Poner un umbral mínimo de rentabilidad y respetarlo | Su regla es no comprar por debajo del 10 % anual (min 11:03) | Fijar el umbral antes de ver pisos, no después |
-| Añadir la revalorización como escenario aparte | La calculadora no la incluye y en dos años ha aportado 80.000 € en su ejemplo | Estimar un 2 % anual como suelo y no contarlo como seguro |
+| Añadir la revalorización como escenario aparte | La calculadora no la incluye y en dos años ha aportado 80.000 € en su ejemplo | Probar escenarios de revalorización, estabilidad y caída por separado. Su hipótesis alrededor de 11:35 es ilustrativa. |
 | Desconfiar de los dobles dígitos en capitales | Solo los ve ya en ciudades dormitorio y pueblos grandes | Ajustar expectativas si se busca en Madrid, Barcelona o Valencia |
 | Usar el apalancamiento con criterio, no a tocateja | Defiende el inmueble apalancado y descarta la compra sin deuda | Comparar la cuota y el patrimonio generado antes de firmar |
 

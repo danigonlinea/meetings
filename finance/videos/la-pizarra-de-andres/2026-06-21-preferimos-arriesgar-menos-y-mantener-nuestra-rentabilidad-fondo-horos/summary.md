@@ -68,7 +68,7 @@ source: "https://www.youtube.com/watch?v=PUNGea9Tbq8"
 - En materias primas eligen siempre la compañía sin deuda y del primer cuartil de costes.
 - En 2022 eso les defendió: tenían un 30-35 % en materias primas y fue un buen año para el sector.
 - En 2020 cayeron un 35 % en marzo-abril, cerraron el año en -2 % y en 2021 hicieron +37 %.
-- En 2020 no cambiaron la cartera: salieron de una compañía de acero inoxidable y reponderaron Aperam.
+- En 2020 mantuvieron el planteamiento de la cartera. Alejandro (atribución inferida) recuerda que, por riesgo fundamental, cree que vendieron una compañía de acero inoxidable y aumentaron otra (26:00).
 - Tuvieron entradas netas de patrimonio en marzo y abril de 2020, cuando la CNMV les llamó para preguntar por los reembolsos.
 - El partícipe que suscribe periódicamente convierte la caída en oportunidad.
 - Sobre el tamaño: cada euro que entra hace el fondo más difícil de gestionar.
@@ -369,7 +369,7 @@ source: "https://www.youtube.com/watch?v=PUNGea9Tbq8"
 |---|---|---|
 | Mirar el potencial a tres años, no el precio de hoy | 12:06: es la brújula con la que deciden comprar y vender | Calcular qué descuenta el precio antes de entrar |
 | Elegir la compañía sin deuda y del primer cuartil de costes | 22:12: así el error máximo es empatar, no perder el 50 % | En sectores baratos, priorizar balance sobre potencial |
-| No cambiar la cartera por una caída | 26:00: en 2020 no tocaron nada y cerraron en -2 % con 2021 en +37 % | Reponderar lo que cae, no vender lo que cae |
+| Revisar la tesis en una caída | Alejandro (atribución inferida) recuerda que mantuvieron el planteamiento de 2020 y que cree que vendieron una empresa por el riesgo que detectaron (26:00) | Comprobar si la tesis sigue y cuánto riesgo añadiría incrementar el peso |
 | Desconfiar de los equipos que mueven la portería | 54:00: el registro de reuniones detecta inconsistencias | Guardar las promesas de cada conference call |
 | Revisar si el fondo cobra retrocesiones | 34:36: una clase única evita pagar dos veces | Comprobar la clase antes de comprar |
 | Invertir el plan de pensiones en renta variable | 66:30: el 80 y pico % está en renta fija con menos del 3 % anual | Revisar el horizonte y el vehículo |

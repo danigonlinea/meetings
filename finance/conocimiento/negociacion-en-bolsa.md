@@ -21,3 +21,7 @@ Estas comprobaciones sirven al cursar órdenes sobre acciones y ETF.
 
 [Resumen de La Pizarra de Andrés](../videos/la-pizarra-de-andres/2026-07-08-el-error-que-cometen-muchos-inversores-al-ejecutar-una-orden/summary.md#cómo-leer-el-libro-de-órdenes) ·
 [Andrés, horquilla y tipos de orden, 2:29–5:41](https://www.youtube.com/watch?v=HqBmtoGZp9w&t=149s)
+
+## Precio, tamaño y límite
+
+Con el libro abierto, una compra consume el lado vendedor y una venta el comprador. Pondera cada precio por los títulos que consumiría y suma comisiones y cambio de moneda sobre el tamaño completo. Valida el impacto con volumen reciente y profundidad de hoy. Si el precio medio excede tu coste de entrada o queda por debajo de tu mínimo de salida, calcula el tamaño admisible, limita la orden o espera. Define vigencia y qué harías si solo se ejecuta una parte. Revisa el resultado frente al precio esperado.

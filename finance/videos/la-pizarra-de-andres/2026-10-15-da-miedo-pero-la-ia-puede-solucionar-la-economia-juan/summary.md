@@ -123,7 +123,7 @@ status: final
 - El invitado explica el reparto de las comunicaciones ópticas por empresas y por distancia de conexión.
 - El invitado avisa de que un ataque chino a Taiwán no está factorizado en las carteras.
 - Las memorias han cerrado precios a un año y medio vista. Las fábricas nuevas llegan a dos o tres años.
-- El invitado cita un margen bruto del 95% en Micron y márgenes netos antes de impuestos cercanos al 50%.
+- En la pregunta previa a la respuesta de Santamaría se menciona un margen bruto del 95 % para Micron y márgenes antes de impuestos cercanos al 50 % para las tres compañías (atribución inferida).
 - El invitado dice que ese nivel de márgenes no se ha mantenido nunca en la historia.
 - El invitado compara el ciclo con el del teletrabajo. Las memorias cayeron en 2022 y el sector no cayó entero.
 - El invitado dice que los márgenes brutos de las memorias estaban entre el 50% y el 60% en las épocas buenas.
@@ -214,8 +214,8 @@ status: final
 | 5 minutos / 10 minutos / 15 minutos | Presentación, grabación y monetización en el ejemplo de Andrés |
 | 850.000 millones de dólares | Inversión en IA del año que viene, según el consenso que cita el invitado |
 | 1,1 trillion | Inversión en IA del año siguiente, según el mismo consenso |
-| 95% | Margen bruto de Micron que cita el invitado |
-| Cerca del 50% | Margen neto antes de impuestos de las tres memorias, según el invitado |
+| 95% | Margen bruto de Micron mencionado en la pregunta al invitado (atribución inferida) |
+| Cerca del 50% | Margen antes de impuestos de las tres compañías mencionado en la pregunta al invitado (atribución inferida) |
 | 50% al 60% | Margen bruto de las memorias en las épocas buenas anteriores |
 | 85% | Margen bruto actual de las memorias, según el invitado |
 | PER de 4 o 5 | Valoración de Hynix, Micron y Samsung, según el invitado |
@@ -435,7 +435,7 @@ Otros nombres citados. No se investigaron, por el límite de 6 nombres.
 | Tip | Por qué | Acción |
 | --- | --- | --- |
 | Vigilar la financiación de los data centers como riesgo de corto plazo | Juan Santamaría dice que es el problema principal a meses vista y que algunos proyectos no van a salir (minuto 42:29) | Seguir las emisiones de deuda de los hiperescaladores y los tipos americanos |
-| Mirar la normalización de márgenes de las memorias | Juan Santamaría dice que un margen bruto del 95% no es sostenible y que la corrección llega más tarde y más suave (minuto 47:12) | Comparar el margen bruto actual con el rango histórico del 50% al 60% en cada trimestre |
+| Mirar la normalización de márgenes de las memorias | Juan Santamaría (atribución inferida) menciona un 85 % de margen bruto en memorias y plantea una normalización más tardía y suave de lo que, a su juicio, descontaba el mercado (47:00–47:45) | Comparar el margen bruto actual con el rango histórico del 50% al 60% en cada trimestre |
 | Leer el equilibrio entre inversión en IA e ingresos de IA | Juan Santamaría dice que los ingresos de IA se acercan a la inversión anual de IA y que esa zona es la que miran los financiadores (minuto 44:14) | Sumar los ingresos de IA de OpenAI, Anthropic y los hiperescaladores y compararlos con el CAPEX |
 | Separar la productividad personal de la productividad de organizaciones | Juan Santamaría dice que la adopción en empresas empieza ahora y que los procesos horizontales son el paso que falta (minuto 17:16) | Buscar en los resultados la parte de ingresos de IA vendida a empresas, no a personas |
 | Seguir la programación y el soporte al cliente como los dos casos dominantes | Juan Santamaría dice que son los dos casos donde la IA ya transforma grupos de personas (minuto 18:21) | Revisar el crecimiento de ingresos de las herramientas de código y de atención al cliente |
