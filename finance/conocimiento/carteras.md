@@ -17,7 +17,7 @@ Estas comprobaciones se aplican al conjunto de la cartera, con independencia del
 - **¿Podrías mantener la cartera durante una caída?** Imagina qué harías en un mal año y cuánto dinero necesitarías mientras tanto. Una cartera diversificada también puede perder.
 - **¿Qué función tiene cada fondo?** Anota si busca crecimiento, estabilidad, liquidez o acceso a una exposición distinta. Escribe qué observarías para saber si cumple esa función.
 - **¿Qué empresas aparecen en varios fondos?** Suma su peso en la cartera completa. En el ejemplo de Andrés, cuatro fondos de perfiles distintos llevaban la misma minera.
-- **¿Qué país o sector estás aumentando al añadir el fondo?** Si das el mismo peso al MSCI World y al S&P 500, las exposiciones de ambos se suman. Practica con el [ejemplo del 70 % al 85 %](casos.md#dos-fondos-distintos-pueden-aumentar-la-misma-exposición).
+- **¿Qué país o sector estás aumentando al añadir el fondo?** Multiplica el peso de cada posición por su exposición al país o sector y suma las contribuciones. Compara los totales antes y después. [Ejemplo del 70 % al 85 %](casos.md#dos-fondos-distintos-pueden-aumentar-la-misma-exposición) · [Script de comprobación](scripts/README.md#comparar-una-exposición)
 - **¿Qué significa «global» en ese producto?** MSCI World cubre mercados desarrollados. FTSE All-World incluye también emergentes. Revisa qué mercados y tamaños de empresa cubre el índice.
 - **¿Cuánto pesan sus mayores posiciones?** Mira las primeras empresas, los países y los sectores. Una cesta con muchos nombres puede depender de unos pocos.
 - **¿Qué justifica llevar dos fondos parecidos?** Identifica qué aporta cada uno y si esa diferencia compensa el coste y el trabajo de seguir ambos.

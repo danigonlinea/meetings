@@ -15,6 +15,7 @@ instrumento concreto.
 | Evaluar un gestor, su referencia y sus resultados | [Gestores y resultados](gestores.md) |
 | Analizar un negocio, valorar una acción y buscar oportunidades | [Acciones y valoración](acciones.md) |
 | Practicar y comprobar de dónde sale una enseñanza | [Ejercicios](casos.md) · [Seguimiento de vídeos](seguimiento-videos.md) |
+| Ejecutar una comprobación con tus propios datos | [Scripts de comprobación](scripts/README.md) |
 | Consultar términos, personas o entidades | [Glosario técnico financiero](../reference/glossary-technical.md) · [Glosario de nombres](../reference/glossary.md) |
 
 ## Cómo se incorpora una enseñanza
