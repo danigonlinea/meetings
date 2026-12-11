@@ -7,6 +7,7 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | --- | --- | --- | --- | --- | --- |
 | `investment/reports/informe-canal-la-pizarra-de-andres-2026-12-11.md` | channel-report | finance | 2026-12-11 | La Pizarra de Andrés · informe del 11 de diciembre de 2026 | [la-pizarra-de-andres, diversificacion, fondos, banca-privada] |
 | `investment/reports/auditoria-reorganizacion-2026-12-11.md` | revision | finance | 2026-12-11 | Revisión adversarial de la reorganización del repositorio | [auditoría, trazabilidad, ingesta, documentación] |
+| `investment/reports/auditoria-base-conocimiento-2026-12-11.md` | revision | finance | 2026-12-11 | Auditoría de la base de conocimiento del inversor | [auditoría, aprendizaje, reglas, trazabilidad] |
 | `finance/videos/myinvestor/2026-12-11-agora-barcelona-indexados-etf/summary.md` | meeting-summary | finance | 2026-12-11 | MyInvestor Ágora Barcelona \| Fondos Indexados y ETFs \| 24 de noviembre | [myinvestor, indexacion, etf, costes, diversificacion, renta-fija] |
 | `finance/conocimiento/renta-fija.md` | reference | finance | 2026-12-11 | Renta fija y crédito | [renta-fija, bonos, credito, duracion] |
 | `finance/conocimiento/negociacion-en-bolsa.md` | reference | finance | 2026-12-11 | Negociación en bolsa | [acciones, etf, horquilla, liquidez, órdenes] |
@@ -203,6 +204,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 197
+**Total de artefactos indexados:** 198
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.
