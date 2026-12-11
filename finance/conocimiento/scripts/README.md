@@ -4,6 +4,45 @@ Usa [comprobar.py](comprobar.py) con Python 3 para calcular una regla de la guí
 El resultado incluye el enlace a la regla, los supuestos y el dato que falta si la
 comprobación queda pendiente. El [script de exposición](exposicion.py) recibe un CSV.
 
+## Consultar una empresa por ticker
+
+El comando `empresa` consulta Yahoo Finance con `yfinance`. Usa el símbolo
+de la clase que quieres estudiar, por ejemplo `AAPL` o `GRF.MC`. El comando
+requiere conexión y la dependencia opcional. Para instalarla en un entorno
+aislado y hacer la consulta desde la raíz del repositorio:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install yfinance==1.8.0
+.venv/bin/python finance/conocimiento/scripts/comprobar.py empresa GRF.MC
+```
+
+| Bloque | Datos devueltos |
+| --- | --- |
+| Cotización | Precio de sesión regular con hora UTC, moneda, mercado y capitalización cuando estén disponibles. |
+| Ratios de Yahoo | Precio/valor en libros (P/B), valor en libros por acción, PER, EV/EBITDA y EBITDA de los últimos doce meses. |
+| Balance | Deuda total, caja, deuda neta del proveedor y patrimonio. El comando distingue el balance anual del último balance trimestral si es posterior. Calcula también deuda total menos caja y equivalentes. |
+| Resultados y flujos anuales | Ingresos, resultado operativo, beneficio, EBITDA, caja operativa, capex y flujo libre cuando Yahoo los publica. El EBITDA anual aproximado usa resultado operativo más depreciación y amortización de flujos del mismo ejercicio. |
+
+Los importes tienen la moneda declarada para su bloque. Yahoo puede presentar
+la fecha de un periodo al cierre del mes y omitir campos según la empresa.
+Comprueba el cierre fiscal, la definición de deuda y los ajustes de EBITDA
+contra las cuentas originales. Distingue la deuda menos caja calculada de la
+deuda neta que reporta el proveedor. En ocasiones difieren. [Documentación de
+yfinance](https://ranaroussi.github.io/yfinance/reference/yfinance.stock.html) ·
+[Relaciones con inversores de Grifols](https://www.grifols.com/en/investors) ·
+[SEC, datos de las cuentas presentadas](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
+
+Añade `--plantilla` para generar la ficha JSON de `caja-deuda` con el ticker, el
+periodo del balance, la fuente y la deuda total. Completa la caja efectivamente
+disponible, el EBITDA que uses para normalizar, la caja prevista y los
+vencimientos antes de pasarla a `activo`. La cifra de deuda de Yahoo se puede
+sustituir por la medida de deuda financiera que hayas contrastado.
+
+```bash
+.venv/bin/python finance/conocimiento/scripts/comprobar.py empresa GRF.MC --plantilla
+```
+
 ## Consultar un fondo por ISIN
 
 Ejecuta desde la raíz del repositorio. El primer ejemplo muestra el TER de la

@@ -15,7 +15,7 @@ Estos son mínimos de análisis. El precio y los derechos que compras son datos 
 El beneficio futuro, el valor de la acción y cuándo reaccionará la bolsa son estimaciones.
 Los criterios de abajo condensan las lecciones de los vídeos y sus aplicaciones. Las fuentes
 comerciales y las opiniones de los gestores conservan su atribución.
-[Seguimiento de todos los vídeos revisados](seguimiento-videos.md)
+[Seguimiento de todos los vídeos revisados](seguimiento-videos.md) · [Consultar deuda, EBITDA y múltiplos por ticker](scripts/README.md#consultar-una-empresa-por-ticker)
 
 | Comprobación | Qué debe poder explicar el inversor |
 | --- | --- |

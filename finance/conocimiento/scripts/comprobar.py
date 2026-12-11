@@ -131,6 +131,9 @@ def main():
     regla.add_argument("archivo", help="objeto JSON con los campos de la regla, o - para stdin")
     activo = opciones.add_parser("activo", help="ejecuta varias reglas sobre un activo")
     activo.add_argument("archivo", help="ficha JSON con un objeto comprobaciones, o - para stdin")
+    empresa = opciones.add_parser("empresa", help="consulta una acción por ticker en Yahoo Finance")
+    empresa.add_argument("ticker", type=str.upper, help="símbolo de Yahoo Finance (por ejemplo, GRF.MC)")
+    empresa.add_argument("--plantilla", action="store_true", help="genera la ficha de caja y deuda para completar")
     consulta = opciones.add_parser("fondo", help="consulta el TER por ISIN en la captura local")
     consulta.add_argument("isin", type=str.upper)
     consulta.add_argument("--comparar", type=str.upper, metavar="ISIN")
@@ -147,8 +150,16 @@ def main():
             resultado = comprobar(args.regla, leer_json(args.archivo))
         elif args.orden == "activo":
             resultado = ficha(leer_json(args.archivo))
+        elif args.orden == "empresa":
+            from empresa import consulta_empresa, plantilla_empresa
+
+            resultado = consulta_empresa(args.ticker)
+            if args.plantilla:
+                resultado = plantilla_empresa(resultado)
         else:
             resultado = fondo(args)
+    except DatosInsuficientes as error:
+        resultado = {"estado": "datos_insuficientes", "detalle": str(error)}
     except (ValueError, OSError, DecimalException) as error:
         resultado = {"estado": "entrada_invalida", "detalle": str(error)}
     print(json.dumps(resultado, ensure_ascii=False, indent=2, default=str))
