@@ -5,9 +5,11 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
+| `investment/reports/sintesis-videos-2026-12-07-a-13.md` | synthesis | finance | 2026-12-14 | Qué aportaron los vídeos del 7 al 13 de diciembre de 2026 | [fuentes, auditoría, fondos, mercados, agentes-de-codigo] |
 | `investment/reports/informe-semanal-2026-12-14.md` | synthesis | finance | 2026-12-14 | Informe semanal — 14 de diciembre de 2026 | [informe-semanal, candidatos, cartera] |
 | `finance/conocimiento/seguimiento-videos.md` | reference | finance | 2026-12-14 | Seguimiento de vídeos de la base de conocimiento del inversor | [aprendizaje, inversión, fuentes, seguimiento] |
 | `finance/conocimiento/casos.md` | reference | finance | 2026-12-14 | Ejercicios a partir de los vídeos | [aprendizaje, ejercicios, fuentes] |
+| `auditoria-videos-2026-12-07-a-13.md` | revision | finance | 2026-12-14 | Auditoría de fidelidad de los vídeos del 7 al 13 de diciembre de 2026 | [auditoría, trazabilidad, transcripciones, ingesta, ai-engineer] |
 | `finance/videos/la-pizarra-de-andres/2026-12-13-actualizacion-mercados-hacia-donde/summary.md` | meeting-summary | finance | 2026-12-13 | 🚨 Actualización de los MERCADOS: ¿Hacia Dónde nos Dirigimos? | [mercados, fed, tipos, renta-fija, divisas, indexacion, nvidia, petroleo] |
 | `investment/reports/informe-canal-la-pizarra-de-andres-2026-12-11.md` | channel-report | finance | 2026-12-11 | La Pizarra de Andrés · informe del 11 de diciembre de 2026 | [la-pizarra-de-andres, diversificacion, fondos, banca-privada] |
 | `investment/reports/auditoria-reorganizacion-2026-12-11.md` | revision | finance | 2026-12-11 | Revisión adversarial de la reorganización del repositorio | [auditoría, trazabilidad, ingesta, documentación] |
@@ -210,6 +212,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 204
+**Total de artefactos indexados:** 206
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.
