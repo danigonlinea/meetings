@@ -1,0 +1,3777 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=T5ThaRcqFXE",
+    "video_id": "T5ThaRcqFXE",
+    "title": "🚨 Actualización de los MERCADOS: ¿Hacia Dónde nos Dirigimos?",
+    "description": "¡Bienvenidos a la Pizarra de Andrés! \n\nEn el vídeo de hoy vamos a repasar la situación actual de los mercados financieros, analizando la reciente decisión sobre los tipos de interés, el caso de Nvidia, la caída del precio del petróleo y otros acontecimientos relevantes para entender hacia dónde se dirigen los mercados.\n\n💸 Empieza a invertir con MyInvestor (apóyame usando este link) con el código PIZARRA 20€ de regalo: https://myinvestor.es/landings/promociones/la_pizarra/  \n\n🚀 Recursos y herramientas recomendadas:\n\n🔹 Mi plataforma de fondos: https://artemisafunds.com\n🔹 15% de descuento extra en InvestingPro con el código PIZARRA: https://es.investing.com/pro/pricing/partners/pizarra?oid=3&affid=1180&transaction_id=4bf65ea864e041beb6ae06bd5ba58596&couponCode=pizarra&utm_source=1180&utm_medium=affiliates&sm_channel \n🔹 Newsletter (contenido exclusivo): https://news.lapizarradeandres.com/\n🔹 Web + servicios: https://lapizarradeandres.com/\n\n 📲 Sígueme para aprender a invertir mejor:\n\nTwitch (directos): https://www.twitch.tv/lapizarradeandres \nTikTok: https://www.tiktok.com/@lapizarradeandres1 \nInstagram: https://www.instagram.com/lapizarradeandres \nX (Twitter): https://x.com/pizarradeandres\nCanal secundario: https://www.youtube.com/@lapizarradeandreslive \n\n#invertirdinero #fondosindexados #finanzaspersonales #libertadfinanciera #ingresospasivos #myinvestor #lapizarradeandres    \n\n-----DISCLAIMER--------\nTodos los vídeos de este canal se basan en análisis propios, experiencias y opiniones. En ningún caso se tratan de consejos de venta/recomendaciones.\nInvertir conlleva riesgos. Todo inversor debe realizar un análisis previo antes de tomar una decisión de inversión y ser responsable de sus acciones.\n\nLa información aquí contenida se expone a título meramente informativo y no constituye una recomendación de inversión, ni invitación, oferta, solicitud u obligación por parte de su creador La Pizarra De Andrés. Al reflejar opiniones personales, su contenido es meramente informativo y por tanto, su autor no será responsable de ninguna pérdida financiera, ni decisión tomada sobre la base de la información contenida en este canal.",
+    "channel": "La Pizarra de Andrés",
+    "uploader": "La Pizarra de Andrés",
+    "uploader_id": "@lapizarradeandres",
+    "upload_date": "2026-12-13",
+    "duration_seconds": 958,
+    "language_code": "es",
+    "language_name": "Spanish",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-14T16:06:01+00:00"
+  },
+  "stats": {
+    "segment_count": 513,
+    "chunk_count": 17,
+    "speaker_count": 0,
+    "word_count": 3686,
+    "character_count": 19466,
+    "time_span_seconds": 959
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1175,
+      "time_start_iso": "00:00:00",
+      "time_end_iso": "00:01:02",
+      "speakers": [],
+      "text": "Hola a todos y bienvenidos un día más a mi canal La Pizarra de Andrés. En el día de hoy traigo un vídeo con un montón de actualizaciones de los mercados financieros. Y es que como habréis podido notar en probablemente en vuestras la mayoría de vosotros en vuestras carteras, los mercados está, bueno, está pasando de todo en los mercados, ¿no? Con lo cual lo que he intentado es recoger las principales eh cosas más importantes que hemos visto recientemente, tanto que afectan quizá a inversiones mías como que afectan a inversiones más generales y vengo a explicárselas todas. Intentaré en menos de 10 o 15 minutos. Así que sin más preámbulo, vamos con ello. Para los que no lo sabéis, ha habido [bufido] decisión de tipos de interés en Estados Unidos. Normalmente siempre decimos o se suele decir habitualmente que el momento más importante de los mercados cada mes es la decisión de tipos americana. ¿Por qué? Porque esto es al final la decisión de ese coste del dinero y eh es lo que hace que la economía pues adopte eh una visión a largo o a medio plazo más optimista o más pesimista. Por lo general, que es lo que ha pasado aquí? Aquí lo vemos como los tipos de interés"
+    },
+    {
+      "index": 1,
+      "text_start": 1176,
+      "text_end": 2369,
+      "time_start_iso": "00:01:00",
+      "time_end_iso": "00:02:02",
+      "speakers": [],
+      "text": "previos eran del 4%, el forecast, es decir, lo que se esperaba era 425 y lo que [bufido] acaba pasando es que subieron tipos al 425%. Esto, como muchos ya sabéis, implica que la economía eh la quieren guiar de una forma restrictiva, es decir, haciendo que el coste del dinero sea mayor y por tanto, pues que esas financiaciones de de diferentes empresas particulares o lo que sea, pues acaben siendo más costosas. Esto afectaría pues a cosas tan sencillas como la hipoteca de tu casa, de si financias un coche o eh simplemente de cómo se financia una empresa. Y esto hace que eh en parte [se aclara la garganta] pues se pueda eh venir abajo un poco esa esa demanda de por por por los productos, esa demanda de créditos, el consumo, etcétera, etcétera. Y con esto lo que se intenta y dirás, Andrés, ¿y por qué harán esto? Pues porque básicamente la inflación, que fue el día siguiente, si no si no recuerdo mal, sí, sigue elevada, ¿vale? Eh, mucha gente incluso entiende que estos datos pues ya sabéis que la inflación se calcula de cierta forma y eh que estos datos deberían ser aún mayores. Entonces esto está lejos del target del de los bancos centrales del 2% por tanto, cuando creen que la"
+    },
+    {
+      "index": 2,
+      "text_start": 2370,
+      "text_end": 3561,
+      "time_start_iso": "00:02:01",
+      "time_end_iso": "00:03:04",
+      "speakers": [],
+      "text": "inflación está disparada, lo que hacen es subir tipos de interés para para reducir un poco eh toda esa rueda de de de gasto eh y por tanto pues para que los precios bajen. De momento no se está consiguiendo y por eso eh la Fed sube tipos, ¿no? Inmediatamente vemos como eh bueno, a todo esto, algo que no veis aquí es que además de esta decisión, luego hay una conferencia de prensa en la que se dan un poco las directrices para el futuro. Eh se esperan hasta dos subidas de tipo más el año que viene, cosa que al mercado no le ha gustado y puede ser uno de los principales motivos por los cuales los mercados de renta variable cayeron la semana pasada, ¿no? Eh sí que es cierto que si nos vamos a la renta fija y ya sabéis un poco lo que te paga un bono es inverso al precio del bono y lo que te paga un bono va relacionado con eh los tipos de interés que marca la Fed, ¿vale? Sin embargo, muchas veces el mercado que se va anticipando a todo, eh cuando ya se pone o ya estaba en una muy mala eh opinión sobre estos tipos de interés y ya estaba asumiendo que estas subidas vendrían, es decir, que gran parte de esto estaba descontado, si nos metemos, por ejemplo, en un bono a 20 años, esto"
+    },
+    {
+      "index": 3,
+      "text_start": 3562,
+      "text_end": 4741,
+      "time_start_iso": "00:03:01",
+      "time_end_iso": "00:04:03",
+      "speakers": [],
+      "text": "es el gráfico del cupón que pagaría cada bono. Este bono llegó a pagar un 5,70% y ahora que han subido tipos y que han dicho que van a subir más tipos en el futuro, sin embargo, paga un 5,32. Esto solamente lo quería sacar para explicaros que normalmente no queréis operar en función a las noticias que van saliendo. El mercado es mucho más rápido que vosotros y va teniendo todo en cuenta mucho antes que vosotros. Probablemente aquí, cuando esto hizo nuevos máximos en 5,70, los mercados ya estaban descontando que a largo plazo los tipos iban a seguir subiendo, con lo cual, a partir de ahí han ido llegando las noticias y el el mercado ya no ha subido más, ya no ha hecho que el bono pague más porque ya se estaba dando eh por descontado todo eso. Entonces, cuando la noticia parece bastante obvia, eh el mercado no termina de eh reaccionar cuando la noticia ocurre, ¿por qué? Porque reacciona mucho antes. Se dice que los mercados siempre van varios meses de con antelación sobre las noticias. Entonces, cuando el día de mañana suban tipos, si Dios quiere, eh todo este precio o todo este cupón ya estará descontado y no tiene por qué haber eh un cupón mayor en en este tipo"
+    },
+    {
+      "index": 4,
+      "text_start": 4742,
+      "text_end": 5932,
+      "time_start_iso": "00:04:02",
+      "time_end_iso": "00:05:01",
+      "speakers": [],
+      "text": "de productos, ¿no? En este caso un bono americano. Esto también pasaría con con las acciones, pues por poneros un un ejemplo, si a ti te gustaba mucho una empresa, saca los resultados y da un guidance, unas expectativas de resultados para el futuro, en el futuro cuando saque los resultados nuevos, pueden ser buenos resultados, pero si son peores de lo que el mercado esperaba por ese guidance, entonces en la bolsa el el la acción caerá. ¿Por qué? Porque el mercado ya había descontado el guidance de los resultados pasados. Pues esto mismo con resultados empresariales es lo mismo que ha pasado con tipos de interés. Por lo tanto, eh yo no sé si esto ya es el el pico de lo máximo que que va a llegar a pagar en los próximos X años el bono americano a 20 años, que era un 5,70% que es una barbaridad, dicho sea de paso. Eh, pero sí que puedo decir que el mercado ya está preparado para lo peor en términos de tipos, porque que suban los tipos dos veces más el año que viene, eh parece un escenario bastante negativo. De hecho, yo me atrevería a decir que al final a lo mejor no lo hacen, ¿no? Todo veremos, todo esto va a ir eh siempre de la mano de cómo esté la inflación, por supuesto,"
+    },
+    {
+      "index": 5,
+      "text_start": 5933,
+      "text_end": 7116,
+      "time_start_iso": "00:04:59",
+      "time_end_iso": "00:06:00",
+      "speakers": [],
+      "text": "que es el principal driver, ¿no? Estos tipos de interés han conseguido algo, eh os lo voy a poner por aquí, que mucha gente pues hm a lo mejor no no era no era capaz de predecir. Yo no es que intente predecir lo que hace una divisa, lo que sí que digo es que normalmente las divisas se mueven en rango. Sin quererme liarme mucho, oye, Andrés, ¿y por qué eso de las divisas se mueven en rango? Pues muy sencillo. Al final las divisas eh son la moneda de cambio de diferentes, habémoslo así, tipos de producción. Si tú el euro lo devalúas mucho, si el euro dólar se va muy muy muy abajo, llegará un punto que a un americano le cueste menos comprarse un Mercedes que comprarse un Ford. Entonces mucha gente compraría Mercedes y por tanto mucho dinero entraría en euros y el euro volvería a subir. Por eso las divisas normalmente siempre operan en un rango. En este caso, ¿cuál es el rango del euro dólar habitual? Pues podría ser algo entre uno o sí, entre uno y uno 20 podría ser el rango histórico del euro dólar, más o menos, ¿no? Te tendrías que ir muy lejos para ver valores de euro dólar diferentes. Esto lo que hace es que habitualmente eh los mercados se puedan mover un poco en"
+    },
+    {
+      "index": 6,
+      "text_start": 7117,
+      "text_end": 8304,
+      "time_start_iso": "00:05:58",
+      "time_end_iso": "00:07:03",
+      "speakers": [],
+      "text": "función de esas políticas monetarias, pero normalmente siempre respetando unos ciertos eh valores para que no ocurra arbitraje de eh pues yo que sé, compro Mercedes en Europa y los vendo en Estados Unidos, me lo invento, ¿no? Eh, entonces, eso es lo que hace que muchas veces eh los las divisas fluctúen en esos rangos eh y esos movimientos bruscos suelen venir dados por las decisiones de los bancos centrales. También eh es bastante sencillo entender, que no voy a entrar con eso, ya lo tenéis en otros vídeos, que si un país sube sus tipos de interés, entonces la remuneración de esa divisa será mayor y, por tanto, eh la gente comprará más esa divisa haciendo que el eh esa moneda se revalorice. En este caso, lo que se ha revalorizado es el dólar y por eso lo que vemos caer caer aquí es el eurodólar, es decir, el euro vale menos porque el dólar vale más. Esta caída tan grande de eurodólar, que en este caso pues estamos hablando de que en el durante este año estamos hablando de un 10% aproximadamente, ¿vale? Que es una barbaridad. Eh, es el principal motivo por el cual mucha gente se está salvando en los fondos indexados. Yo no quiero decir que eh que no se lo merezcan, pero"
+    },
+    {
+      "index": 7,
+      "text_start": 8305,
+      "text_end": 9478,
+      "time_start_iso": "00:07:00",
+      "time_end_iso": "00:08:04",
+      "speakers": [],
+      "text": "si hablamos del resultado real del S&P 500 o de los mercados mundiales, que principalmente es S&P 500 eh en en en en las empresas, o mejor dicho, cuánto han supuesto ese resultado en tu fondo del S&P 500 el retorno de las empresas, ha sido muy bajo. De hecho, esto lo podemos ver aquí. Si cogemos el fondo EuroHedge, que es el que no tiene en cuenta la divisa, eh tu fondo de tu tu tu dinero debería estar subiendo un 4 y pico por ciento y eh si cogemos el el fondo normal, que es el que se ha visto apreciado o se ha visto revalorizado por la apreciación del dólar, vemos como es un 15%, es decir, estás ganando aproximadamente 10 10 puntos de divisa, que es un dinero que no digo que no te merezcas, simplemente que ha sido fruto de la suerte. También es cierto que fue la misma mala suerte que tuviste el año pasado. El año pasado el fondo EuroHedge subió un 16 y el fondo normal subió un seis, con lo cual una por otra. Esto explicado muchas veces cómo aprovecharlo o cómo intentar aprovecharlo, sobre todo para los que van a largo plazo, pero para que entendáis esto una vez más, que los dos fondos representan el MSCI World, pero el cómo se comportan con la divisa es"
+    },
+    {
+      "index": 8,
+      "text_start": 9479,
+      "text_end": 10661,
+      "time_start_iso": "00:08:02",
+      "time_end_iso": "00:09:03",
+      "speakers": [],
+      "text": "diferente y, por tanto, los retornos son diferentes. No son ni mejores ni peores, los dos fondos hacen lo mismo, simplemente la divisa eh tiene un eh tiene un comportamiento u otro en función de si has cogido el Euro Hedge o si has cogido el normal. Eh, entonces esto quizá lo explique más adelante, lo he explicado una y mil veces. Eh, creo que cuanto más barato está el euro dólar, más sentido tiene que tener el Euro Hedge, con lo cual entiendo que si esto sigue cayendo, mucha gente pues lo ve atractivo y decida pasarse a este porque digamos que este es el que estará barato, ¿no? El año pasado era al revés, el año pasado el que estaba barato era este, porque vimos como eh hizo mucha menos rentabilidad que este, pero bueno, habría que entender exactamente qué se está haciendo y no comprar al tuntún. Y si no entiendes nada, directamente irte al normal, que ya sabéis que es este y eh dejar que la divisa en gran parte eh mueva tus beneficios eh a pesar de que en algunos casos como este año, pues no te no te correspondan, ¿no? Como podríamos ver aquí. Y es que el el año del S&P 500 está siendo un poco mediocre. Eh, hablando del S&P 500, ¿vale? Tenemos otra vez Nvidia en"
+    },
+    {
+      "index": 9,
+      "text_start": 10662,
+      "text_end": 11840,
+      "time_start_iso": "00:09:01",
+      "time_end_iso": "00:09:58",
+      "speakers": [],
+      "text": "mínimos, aquí lo vemos, ¿vale? Eh, de hecho, bueno, para los que creáis en en esto de tirar líneas en los gráficos y todo esto, pues ha perdido su tendencia alcista de largo plazo, una tendencia que venía pues desde 2022 y se está pues tirando por el abismo. Esto es solo solo lo quiero poner como un pequeño recordatorio, de esto ya hice un vídeo en su día, de que en los mercados no hay dinero fácil. Cuando alguien te diga compra esto que es dinero fácil, no es verdad. Si el mercado te está diciendo que Nvidia vale 127, es que hay cosas que no convencen a los mercados. Es que probablemente haya gestores de fondos que hayan perdido eh la confianza en esta empresa o crean que no tiene la credibilidad suficiente para ser una una de sus principales posiciones. Es que a lo mejor el último archivo que han presentado a la SEC, que por cierto, lo han presentado tarde y mal, eh no convence. Es que pueden ser mil cosas, es que pueden ser las dudas de que el día de mañana eh las empresas, no Nvidia, las empresas que compran a Nvidia no pueden mantener ese ese nivel de de de compromiso en la compra de de de más eh de más chips y de más. No lo sé, no soy experto en esto, de"
+    },
+    {
+      "index": 10,
+      "text_start": 11841,
+      "text_end": 13016,
+      "time_start_iso": "00:09:56",
+      "time_end_iso": "00:10:53",
+      "speakers": [],
+      "text": "hecho siempre digo que me siento afortunado de no tener que depender de esta empresa porque me parece eh un una tesitura muy complicada la de tener que decidir qué hacer aquí, tener una esta empresa en 127 y eh decidir si hm o pensar si esto puede remontar, si puede remontar parcialmente y salirte, si crees que es una empresa para volver a hacer máximos el día de mañana y para dominar el mundo, si aquí hay gato encerrado y esto se va a caer. No tengo ni idea. Sí que es cierto que eh lo pongo aquí para que la gente entienda, oye, que no hay dinero fácil, que se ha escuchado durante toda esta caída que era compra, compra, compra, compra, compra, compra y ahora estamos en 127. Hay mucha gente perdiendo ya 20s, 30% y no hay dinero fácil, no hay ninguna garantía de que esto mañana vaya a subir. Eh, por tanto, hm simplemente pues buscar eh tomar una decisión en base a todos los conocimientos que tengáis y aferraros a ella. No empecéis ahora compra, ahora vendo, ahora compro, ahora vendo, porque lo que vais a hacer es una una situación que es ya difícil, volverla más difícil aún. Sí que es cierto que si nos vamos aquí a Investing Pro, que por cierto, con el código"
+    },
+    {
+      "index": 11,
+      "text_start": 13017,
+      "text_end": 14197,
+      "time_start_iso": "00:10:51",
+      "time_end_iso": "00:11:52",
+      "speakers": [],
+      "text": "pizarra tenéis acceso a todo esto, la empresa a 127 dólares aparentemente está tremendamente barata porque tanto los analistas como los modelos estiman que debería valer 200. Esto ya lo explico en otros vídeos, esto es debido a que la empresa a día de hoy a un PER 13 y a un EVita de 12 está tremendamente barata. Recordemos que no tiene deuda y sobre todo que con los resultados que se le esperan, estos mismos ratios a futuro se se esperan que sean aún más baratos, con lo cual se espera que la empresa lo siga haciendo bien y aun así está tremendamente barata. Esto es una anomalía y por tanto, si esta anomalía existe, una de dos, o el mercado es tremendamente ineficiente y son todos tontos, que no lo creo, o probablemente aquí hay un montón de cosas que se os están escapando a los que tengáis eh un conocimiento de Nvidia más básico. Yo, por ejemplo, como no estoy de aquí dentro directamente, pues no me toca investigarlo, pero está claro que el castigo que lleva eh por parte del mercado no eh tendría sentido solo con los con los múltiplos que estamos viendo que son tremendamente baratos. Recordemos que está cayendo un 48% desde arriba, ¿no? Más cosas. Em, tenemos el"
+    },
+    {
+      "index": 12,
+      "text_start": 14198,
+      "text_end": 15379,
+      "time_start_iso": "00:11:50",
+      "time_end_iso": "00:12:47",
+      "speakers": [],
+      "text": "Brent, ¿vale? Por lo visto parece ser que se enfría las tensiones, sobre todo por parte de Israel, que va a cambiar de gobernador, etcétera, etcétera. Y por tanto, eh el Brent cae un 6%. Em, esto es el último día, esto es el viernes, probablemente durante la semana incluso cayera más, tenéis el WTI a 77 y el Brent hoy la 84. Estos ya son niveles muy parecidos, bueno, muy parecidos, todavía un poco por encima, pero ya empiezan a ser niveles parecidos a pre-guerra, ¿vale? Eh, este es el enésimo ejemplo de que, bueno, la guerra importa cuando recién sale y luego las cosas se van enfriando poco a poco y ahora ya parece que nadie se acuerda de ella. Hm, parece que esto parece que esto se enfría, que esto vuelve a a niveles más normales y, ¿cuáles son los principales beneficiados? Las aerolíneas, ¿vale? Aquí lo vemos, por ejemplo, esta aerolínea la sigo yo, que es Wizz Air, que es una eh una aerolínea low cost que está saliendo de un proceso de reestructuración, como lo queramos llamar. Aquí tenemos la vela que hizo el viernes, ¿vale? Que subió un 8% pero si os vais a empresas más consolidadas, simplemente la vela fue un poco más pequeña, pero esta, por ejemplo, que si"
+    },
+    {
+      "index": 13,
+      "text_start": 15380,
+      "text_end": 16569,
+      "time_start_iso": "00:12:45",
+      "time_end_iso": "00:13:42",
+      "speakers": [],
+      "text": "a G pues también más de lo mismo. Mucho cuidado porque si si el Brent, si al final todo esto se enfría y acabamos viendo un barril de Brent cerca de los 60 y pico, 70, eh todo esto tendría vía libre para seguir subiendo. De igual forma, lo que digo, el que no esté dentro ya, eh quizá es ir un poco detrás del precio, querer subirse cuando algo ya pues ha rebotado un poquillo, ¿no? Porque fijaros que, pues sin ir más lejos, esto si a G, aquí hay una un un una subida de un 20% desde mínimos. Por supuesto que el mínimo no lo no lo no lo va a acertar nadie, pero hay mucha gente aquí ya ganando un 10, un 12, un 15 y algo parecido eh podría pasar con Wizz Air, que si te vas a estos mínimos, estamos hablando de un 28% y el que fuera evidente y cogiera los mínimos reales, que son momento en torno aquí, estaría ganando un 40, ¿no? Entonces, no digo que sea ir detrás del precio, pero sí que digo que cuidado con querer continuamente subirse a las cosas, como hemos explicado antes con los tipos de interés, justo después de las noticias. O sea, tú tendrías que estar dentro de las cosas cuando están baratas esperando a que salga una noticia que te favorezca, como puede ser lo que hemos"
+    },
+    {
+      "index": 14,
+      "text_start": 16570,
+      "text_end": 17758,
+      "time_start_iso": "00:13:40",
+      "time_end_iso": "00:14:40",
+      "speakers": [],
+      "text": "visto aquí, que el Brent eh mejore, ¿no? Y luego, por último, nada, simplemente dedicarle 30 segundos. Esta es una empresa que llevo yo en cartera, se llama OHL y el otro día sacó una noticia muy buena, con lo que eh llegó a subir en el día un 25, acabó cerrando como más 18, una cosa así. Básicamente vendieron una filial con la que eh por con una plusvalía importante con la que pretenden repagar un bono que es súper tóxico, que tiene un tipo de interés muy alto y, por tanto, hacer la compañía pues mucho más estable financieramente, eh con lo cual es un paso más por apostar por eh por el funcionamiento de la compañía a largo plazo y esto el mercado pues lo valora increíblemente bien porque la empresa pasa a tener muchísimas dudas a eh pues tener un un un negocio mucho más sólido, con menos deuda y con una buena operación financiera, ¿no? Entonces, es verdad que falta por cerrarse todo eso, pero bueno, ahí tenéis que una buena noticia en una empresa así más pequeña eh puede hacerla subir un 20% en un día. Llegó a subir, lo dicho, un 25. Nada, yo aún así no me he salido y sigo esperando que la empresa siga remontando. Es una de esas empresas que llevo yo en cartera a nivel"
+    },
+    {
+      "index": 15,
+      "text_start": 17759,
+      "text_end": 18943,
+      "time_start_iso": "00:14:38",
+      "time_end_iso": "00:15:33",
+      "speakers": [],
+      "text": "personal, ¿vale? Ya, insisto, una vez más, no invirtáis en empresas, la mayoría de vosotros hacerlo en fondos, tener un un plan a largo plazo y no os preocupéis por estas cosas. Dicho esto, el el el saber no quita lugar y yo vengo aquí a contaros un poco todo lo que está pasando. Entonces, muchas cosas, ya lo veis. Eh, no es que este es el típico vídeo para gente que le gusta los mercados, la mayoría tendría que seguir su plan, no cambia prácticamente nada. Es cierto que de todo esto sí que podéis sacar en claro que a lo mejor el que se que va a largo plazo y tiene un indexado, a lo mejor puede aprovechar una parte en indexado EuroHedge, si es que quiere beneficiarse de ese euro que cada vez está más barato o de esa apreciación del dólar que le da un rendimiento que no debería ser suyo, él debería ser suyo el rendimiento de las empresas, no el rendimiento de la divisa. Em, y alguna cosilla de esas pues siempre podéis eh implementar incluso en en inversiones de largo plazo y el resto no es más que conocimiento pues para que sepáis que, oye, que los mercados normalmente, aunque sea a toro pasado, que es lo que hago yo, pues tiene una explicación. Ojalá eh ser capaz de"
+    },
+    {
+      "index": 16,
+      "text_start": 18944,
+      "text_end": 19466,
+      "time_start_iso": "00:15:32",
+      "time_end_iso": "00:15:59",
+      "speakers": [],
+      "text": "predecir, no hagáis caso al que lo haga porque eh el mercado es demasiado complejo y demasiado eh racional como para pricear las cosas bastante bien y bastante rápido, con lo cual querer tú ser el que adivine qué van a hacer las cosas antes de que ocurran, normalmente no acaba saliendo bien y la mayoría de gurús no acaban siéndolo. Dicho esto, chicos, eh se agradece un like, un comentario. Si os gustan este tipo de vídeos, me lo hacéis saber y nosotros nos vemos en el siguiente vídeo. Se despide la pizarra de Andrés."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 0.239,
+      "end": 3.319,
+      "text": "Hola a todos y bienvenidos un día más a"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 1.759,
+      "end": 5.519,
+      "text": "mi canal La Pizarra de Andrés. En el día"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 3.319,
+      "end": 6.76,
+      "text": "de hoy traigo un vídeo con un montón de"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 5.519,
+      "end": 8.239,
+      "text": "actualizaciones de los mercados"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 6.76,
+      "end": 9.92,
+      "text": "financieros. Y es que como habréis"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 8.239,
+      "end": 11.8,
+      "text": "podido notar en probablemente en"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 9.92,
+      "end": 14.318999999999999,
+      "text": "vuestras la mayoría de vosotros en"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 11.8,
+      "end": 15.920000000000002,
+      "text": "vuestras carteras, los mercados está,"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 14.319,
+      "end": 17.28,
+      "text": "bueno, está pasando de todo en los"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 15.92,
+      "end": 20.079,
+      "text": "mercados, ¿no? Con lo cual lo que he"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 17.28,
+      "end": 21.559,
+      "text": "intentado es recoger las principales eh"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 20.079,
+      "end": 23.92,
+      "text": "cosas más importantes que hemos visto"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 21.559,
+      "end": 25.959000000000003,
+      "text": "recientemente, tanto que afectan quizá a"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 23.92,
+      "end": 27.6,
+      "text": "inversiones mías como que afectan a"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 25.959,
+      "end": 29.959,
+      "text": "inversiones más generales y vengo a"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 27.6,
+      "end": 31.92,
+      "text": "explicárselas todas. Intentaré en menos"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 29.959,
+      "end": 33.479,
+      "text": "de 10 o 15 minutos. Así que sin más"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 31.92,
+      "end": 34.88,
+      "text": "preámbulo, vamos con ello. Para los que"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 33.479,
+      "end": 36.4,
+      "text": "no lo sabéis, ha habido [bufido]"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 34.88,
+      "end": 39.0,
+      "text": "decisión de tipos de interés en Estados"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 36.4,
+      "end": 40.958999999999996,
+      "text": "Unidos. Normalmente siempre decimos o se"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 39.0,
+      "end": 43.119,
+      "text": "suele decir habitualmente que el momento"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 40.959,
+      "end": 44.659000000000006,
+      "text": "más importante de los mercados cada mes"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 43.119,
+      "end": 46.459,
+      "text": "es la decisión de tipos americana. ¿Por"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 44.659,
+      "end": 49.06,
+      "text": "qué? Porque esto es al final la decisión"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 46.459,
+      "end": 53.34,
+      "text": "de ese coste del dinero y eh es lo que"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 49.06,
+      "end": 55.74,
+      "text": "hace que la economía pues adopte eh una"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 53.34,
+      "end": 57.259,
+      "text": "visión a largo o a medio plazo más"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 55.74,
+      "end": 58.419000000000004,
+      "text": "optimista o más pesimista. Por lo"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 57.259,
+      "end": 60.18,
+      "text": "general, que es lo que ha pasado aquí?"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 58.419,
+      "end": 62.379999999999995,
+      "text": "Aquí lo vemos como los tipos de interés"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 60.18,
+      "end": 64.819,
+      "text": "previos eran del 4%, el forecast, es"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 62.38,
+      "end": 65.699,
+      "text": "decir, lo que se esperaba era 425 y lo"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 64.819,
+      "end": 67.9,
+      "text": "que [bufido] acaba pasando es que"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 65.699,
+      "end": 70.099,
+      "text": "subieron tipos al 425%."
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 67.9,
+      "end": 72.30000000000001,
+      "text": "Esto, como muchos ya sabéis, implica que"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 70.099,
+      "end": 74.41900000000001,
+      "text": "la economía eh la quieren guiar de una"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 72.3,
+      "end": 75.86,
+      "text": "forma restrictiva, es decir, haciendo"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 74.419,
+      "end": 78.37899999999999,
+      "text": "que el coste del dinero sea mayor y por"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 75.86,
+      "end": 80.099,
+      "text": "tanto, pues que esas financiaciones de"
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 78.379,
+      "end": 81.18,
+      "text": "de diferentes empresas particulares o lo"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 80.099,
+      "end": 82.68,
+      "text": "que sea, pues acaben siendo más"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 81.18,
+      "end": 84.55900000000001,
+      "text": "costosas. Esto afectaría pues a cosas"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 82.68,
+      "end": 87.319,
+      "text": "tan sencillas como la hipoteca de tu"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 84.559,
+      "end": 88.72,
+      "text": "casa, de si financias un coche o eh"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 87.319,
+      "end": 91.7,
+      "text": "simplemente de cómo se financia una"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 88.72,
+      "end": 93.239,
+      "text": "empresa. Y esto hace que eh en parte"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 91.7,
+      "end": 95.919,
+      "text": "[se aclara la garganta] pues se pueda eh"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 93.239,
+      "end": 97.72,
+      "text": "venir abajo un poco esa esa demanda de"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 95.919,
+      "end": 99.47999999999999,
+      "text": "por por por los productos, esa demanda"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 97.72,
+      "end": 101.08,
+      "text": "de créditos, el consumo, etcétera,"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 99.48,
+      "end": 102.27900000000001,
+      "text": "etcétera. Y con esto lo que se intenta y"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 101.08,
+      "end": 104.519,
+      "text": "dirás, Andrés, ¿y por qué harán esto?"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 102.279,
+      "end": 106.67999999999999,
+      "text": "Pues porque básicamente la inflación,"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 104.519,
+      "end": 108.72,
+      "text": "que fue el día siguiente, si no si no"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 106.68,
+      "end": 110.91900000000001,
+      "text": "recuerdo mal, sí, sigue elevada, ¿vale?"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 108.72,
+      "end": 112.72,
+      "text": "Eh, mucha gente incluso"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 110.919,
+      "end": 113.959,
+      "text": "entiende que estos datos pues ya sabéis"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 112.72,
+      "end": 115.76,
+      "text": "que la inflación se calcula de cierta"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 113.959,
+      "end": 117.839,
+      "text": "forma y eh que estos datos deberían ser"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 115.76,
+      "end": 119.519,
+      "text": "aún mayores. Entonces esto está lejos"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 117.839,
+      "end": 121.612,
+      "text": "del target del de los bancos centrales"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 119.519,
+      "end": 122.97200000000001,
+      "text": "del 2% por tanto, cuando creen que la"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 121.612,
+      "end": 124.612,
+      "text": "inflación está disparada, lo que hacen"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 122.972,
+      "end": 128.412,
+      "text": "es subir tipos de interés para para"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 124.612,
+      "end": 130.53199999999998,
+      "text": "reducir un poco eh toda esa rueda de de"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 128.412,
+      "end": 132.012,
+      "text": "de gasto eh y por tanto pues para que"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 130.532,
+      "end": 134.452,
+      "text": "los precios bajen. De momento no se está"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 132.012,
+      "end": 137.092,
+      "text": "consiguiendo y por eso eh la Fed sube"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 134.452,
+      "end": 138.772,
+      "text": "tipos, ¿no? Inmediatamente vemos como eh"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 137.092,
+      "end": 140.93200000000002,
+      "text": "bueno, a todo esto, algo que no veis"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 138.772,
+      "end": 142.25199999999998,
+      "text": "aquí es que además de esta decisión,"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 140.932,
+      "end": 144.172,
+      "text": "luego hay una conferencia de prensa en"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 142.252,
+      "end": 146.77200000000002,
+      "text": "la que se dan un poco las directrices"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 144.172,
+      "end": 148.772,
+      "text": "para el futuro. Eh se esperan hasta dos"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 146.772,
+      "end": 150.292,
+      "text": "subidas de tipo más el año que viene,"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 148.772,
+      "end": 151.53199999999998,
+      "text": "cosa que al mercado no le ha gustado y"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 150.292,
+      "end": 152.732,
+      "text": "puede ser uno de los principales motivos"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 151.532,
+      "end": 154.572,
+      "text": "por los cuales los mercados de renta"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 152.732,
+      "end": 156.412,
+      "text": "variable cayeron la semana pasada, ¿no?"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 154.572,
+      "end": 158.412,
+      "text": "Eh sí que es cierto que si nos vamos a"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 156.412,
+      "end": 160.532,
+      "text": "la renta fija y ya sabéis un poco lo que"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 158.412,
+      "end": 162.21200000000002,
+      "text": "te paga un bono es inverso al precio del"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 160.532,
+      "end": 164.49200000000002,
+      "text": "bono y lo que te paga un bono va"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 162.212,
+      "end": 166.212,
+      "text": "relacionado con eh los tipos de interés"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 164.492,
+      "end": 167.97199999999998,
+      "text": "que marca la Fed, ¿vale?"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 166.212,
+      "end": 170.172,
+      "text": "Sin embargo, muchas veces el mercado que"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 167.972,
+      "end": 172.692,
+      "text": "se va anticipando a todo, eh cuando ya"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 170.172,
+      "end": 174.252,
+      "text": "se pone o ya estaba en una muy mala eh"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 172.692,
+      "end": 176.172,
+      "text": "opinión sobre estos tipos de interés y"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 174.252,
+      "end": 177.852,
+      "text": "ya estaba asumiendo que estas subidas"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 176.172,
+      "end": 179.772,
+      "text": "vendrían, es decir, que gran parte de"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 177.852,
+      "end": 181.332,
+      "text": "esto estaba descontado, si nos metemos,"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 179.772,
+      "end": 184.172,
+      "text": "por ejemplo, en un bono a 20 años, esto"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 181.332,
+      "end": 186.732,
+      "text": "es el gráfico del cupón que pagaría cada"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 184.172,
+      "end": 188.252,
+      "text": "bono. Este bono llegó a pagar un 5,70% y"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 186.732,
+      "end": 189.892,
+      "text": "ahora que han subido tipos y que han"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 188.252,
+      "end": 192.21200000000002,
+      "text": "dicho que van a subir más tipos en el"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 189.892,
+      "end": 193.492,
+      "text": "futuro, sin embargo, paga un 5,32. Esto"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 192.212,
+      "end": 195.932,
+      "text": "solamente lo quería sacar para"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 193.492,
+      "end": 197.41199999999998,
+      "text": "explicaros que normalmente no queréis"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 195.932,
+      "end": 199.052,
+      "text": "operar en función a las noticias que van"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 197.412,
+      "end": 200.572,
+      "text": "saliendo. El mercado es mucho más rápido"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 199.052,
+      "end": 202.09199999999998,
+      "text": "que vosotros y va teniendo todo en"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 200.572,
+      "end": 203.452,
+      "text": "cuenta mucho antes que vosotros."
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 202.092,
+      "end": 206.292,
+      "text": "Probablemente aquí, cuando esto hizo"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 203.452,
+      "end": 207.812,
+      "text": "nuevos máximos en 5,70, los mercados ya"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 206.292,
+      "end": 209.532,
+      "text": "estaban descontando que a largo plazo"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 207.812,
+      "end": 211.012,
+      "text": "los tipos iban a seguir subiendo, con lo"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 209.532,
+      "end": 213.49200000000002,
+      "text": "cual, a partir de ahí han ido llegando"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 211.012,
+      "end": 215.052,
+      "text": "las noticias y el el mercado ya no ha"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 213.492,
+      "end": 217.332,
+      "text": "subido más, ya no ha hecho que el bono"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 215.052,
+      "end": 218.81199999999998,
+      "text": "pague más porque ya se estaba dando eh"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 217.332,
+      "end": 220.97199999999998,
+      "text": "por descontado todo eso. Entonces,"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 218.812,
+      "end": 224.21200000000002,
+      "text": "cuando la noticia parece bastante obvia,"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 220.972,
+      "end": 225.77200000000002,
+      "text": "eh el mercado no termina de eh"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 224.212,
+      "end": 227.85199999999998,
+      "text": "reaccionar cuando la noticia ocurre,"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 225.772,
+      "end": 229.41199999999998,
+      "text": "¿por qué? Porque reacciona mucho antes."
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 227.852,
+      "end": 231.452,
+      "text": "Se dice que los mercados siempre van"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 229.412,
+      "end": 232.732,
+      "text": "varios meses de con antelación sobre las"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 231.452,
+      "end": 235.332,
+      "text": "noticias. Entonces, cuando el día de"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 232.732,
+      "end": 237.492,
+      "text": "mañana suban tipos, si Dios quiere, eh"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 235.332,
+      "end": 239.612,
+      "text": "todo este precio o todo este cupón ya"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 237.492,
+      "end": 242.332,
+      "text": "estará descontado y no tiene por qué"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 239.612,
+      "end": 243.654,
+      "text": "haber eh un cupón mayor en en este tipo"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 242.332,
+      "end": 245.494,
+      "text": "de productos, ¿no? En este caso un bono"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 243.654,
+      "end": 247.57399999999998,
+      "text": "americano. Esto también pasaría con con"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 245.494,
+      "end": 249.614,
+      "text": "las acciones, pues por poneros un un"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 247.574,
+      "end": 251.454,
+      "text": "ejemplo, si a ti te gustaba mucho una"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 249.614,
+      "end": 253.014,
+      "text": "empresa, saca los resultados y da un"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 251.454,
+      "end": 254.97400000000002,
+      "text": "guidance, unas expectativas de"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 253.014,
+      "end": 256.374,
+      "text": "resultados para el futuro, en el futuro"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 254.974,
+      "end": 258.094,
+      "text": "cuando saque los resultados nuevos,"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 256.374,
+      "end": 260.014,
+      "text": "pueden ser buenos resultados, pero si"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 258.094,
+      "end": 261.974,
+      "text": "son peores de lo que el mercado esperaba"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 260.014,
+      "end": 263.814,
+      "text": "por ese guidance, entonces en la bolsa"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 261.974,
+      "end": 265.294,
+      "text": "el el la acción caerá. ¿Por qué? Porque"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 263.814,
+      "end": 267.41400000000004,
+      "text": "el mercado ya había descontado el"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 265.294,
+      "end": 269.334,
+      "text": "guidance de los resultados pasados. Pues"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 267.414,
+      "end": 270.534,
+      "text": "esto mismo con resultados empresariales"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 269.334,
+      "end": 273.05400000000003,
+      "text": "es lo mismo que ha pasado con tipos de"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 270.534,
+      "end": 275.174,
+      "text": "interés. Por lo tanto, eh yo no sé si"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 273.054,
+      "end": 277.57399999999996,
+      "text": "esto ya es el el pico de lo máximo que"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 275.174,
+      "end": 279.37399999999997,
+      "text": "que va a llegar a pagar en los próximos"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 277.574,
+      "end": 281.494,
+      "text": "X años el bono americano a 20 años, que"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 279.374,
+      "end": 283.494,
+      "text": "era un 5,70% que es una barbaridad,"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 281.494,
+      "end": 285.774,
+      "text": "dicho sea de paso. Eh, pero sí que puedo"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 283.494,
+      "end": 287.21400000000006,
+      "text": "decir que el mercado ya está preparado"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 285.774,
+      "end": 288.734,
+      "text": "para lo peor en términos de tipos,"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 287.214,
+      "end": 291.294,
+      "text": "porque que suban los tipos dos veces más"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 288.734,
+      "end": 292.37399999999997,
+      "text": "el año que viene, eh parece un escenario"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 291.294,
+      "end": 293.93399999999997,
+      "text": "bastante negativo. De hecho, yo me"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 292.374,
+      "end": 295.97400000000005,
+      "text": "atrevería a decir que al final a lo"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 293.934,
+      "end": 297.65400000000005,
+      "text": "mejor no lo hacen, ¿no? Todo veremos,"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 295.974,
+      "end": 299.094,
+      "text": "todo esto va a ir eh siempre de la mano"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 297.654,
+      "end": 301.054,
+      "text": "de cómo esté la inflación, por supuesto,"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 299.094,
+      "end": 304.014,
+      "text": "que es el principal driver, ¿no? Estos"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 301.054,
+      "end": 305.734,
+      "text": "tipos de interés han conseguido algo, eh"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 304.014,
+      "end": 309.534,
+      "text": "os lo voy a poner por aquí, que mucha"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 305.734,
+      "end": 311.454,
+      "text": "gente pues hm a lo mejor no"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 309.534,
+      "end": 312.93399999999997,
+      "text": "no era no era capaz de predecir. Yo no"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 311.454,
+      "end": 314.374,
+      "text": "es que intente predecir lo que hace una"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 312.934,
+      "end": 315.65400000000005,
+      "text": "divisa, lo que sí que digo es que"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 314.374,
+      "end": 318.014,
+      "text": "normalmente las divisas se mueven en"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 315.654,
+      "end": 319.214,
+      "text": "rango. Sin quererme liarme mucho, oye,"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 318.014,
+      "end": 320.874,
+      "text": "Andrés, ¿y por qué eso de las divisas se"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 319.214,
+      "end": 323.434,
+      "text": "mueven en rango? Pues muy sencillo. Al"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 320.874,
+      "end": 325.514,
+      "text": "final las divisas eh son la moneda de"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 323.434,
+      "end": 327.67400000000004,
+      "text": "cambio de diferentes, habémoslo así,"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 325.514,
+      "end": 329.23400000000004,
+      "text": "tipos de producción. Si tú el euro lo"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 327.674,
+      "end": 331.154,
+      "text": "devalúas mucho, si el euro dólar se va"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 329.234,
+      "end": 333.354,
+      "text": "muy muy muy abajo, llegará un punto que"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 331.154,
+      "end": 334.754,
+      "text": "a un americano le cueste menos comprarse"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 333.354,
+      "end": 336.31399999999996,
+      "text": "un Mercedes que comprarse un Ford."
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 334.754,
+      "end": 337.834,
+      "text": "Entonces mucha gente compraría Mercedes"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 336.314,
+      "end": 339.954,
+      "text": "y por tanto mucho dinero entraría en"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 337.834,
+      "end": 341.514,
+      "text": "euros y el euro volvería a subir. Por"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 339.954,
+      "end": 342.994,
+      "text": "eso las divisas normalmente siempre"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 341.514,
+      "end": 344.474,
+      "text": "operan en un rango. En este caso, ¿cuál"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 342.994,
+      "end": 347.274,
+      "text": "es el rango del euro dólar habitual?"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 344.474,
+      "end": 349.43399999999997,
+      "text": "Pues podría ser algo entre uno o sí,"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 347.274,
+      "end": 350.794,
+      "text": "entre uno y uno 20 podría ser el rango"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 349.434,
+      "end": 352.874,
+      "text": "histórico del euro dólar, más o menos,"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 350.794,
+      "end": 354.514,
+      "text": "¿no? Te tendrías que ir muy lejos para"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 352.874,
+      "end": 356.47400000000005,
+      "text": "ver valores de euro dólar diferentes."
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 354.514,
+      "end": 358.55400000000003,
+      "text": "Esto lo que hace es que habitualmente eh"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 356.474,
+      "end": 360.474,
+      "text": "los mercados se puedan mover un poco en"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 358.554,
+      "end": 362.674,
+      "text": "función de esas políticas monetarias,"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 360.474,
+      "end": 365.295,
+      "text": "pero normalmente siempre respetando unos"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 362.674,
+      "end": 368.135,
+      "text": "ciertos eh valores para que no ocurra"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 365.295,
+      "end": 369.415,
+      "text": "arbitraje de eh pues yo que sé, compro"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 368.135,
+      "end": 371.255,
+      "text": "Mercedes en Europa y los vendo en"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 369.415,
+      "end": 373.57500000000005,
+      "text": "Estados Unidos, me lo invento, ¿no? Eh,"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 371.255,
+      "end": 376.055,
+      "text": "entonces, eso es lo que hace que muchas"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 373.575,
+      "end": 378.615,
+      "text": "veces eh los las divisas fluctúen en"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 376.055,
+      "end": 380.495,
+      "text": "esos rangos eh y esos movimientos"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 378.615,
+      "end": 381.65500000000003,
+      "text": "bruscos suelen venir dados por las"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 380.495,
+      "end": 383.975,
+      "text": "decisiones de los bancos centrales."
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 381.655,
+      "end": 385.215,
+      "text": "También eh es bastante sencillo"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 383.975,
+      "end": 387.33500000000004,
+      "text": "entender, que no voy a entrar con eso,"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 385.215,
+      "end": 389.53499999999997,
+      "text": "ya lo tenéis en otros vídeos, que si un"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 387.335,
+      "end": 391.97499999999997,
+      "text": "país sube sus tipos de interés, entonces"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 389.535,
+      "end": 394.095,
+      "text": "la remuneración de esa divisa será mayor"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 391.975,
+      "end": 396.855,
+      "text": "y, por tanto, eh la gente comprará más"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 394.095,
+      "end": 398.33500000000004,
+      "text": "esa divisa haciendo que el eh esa moneda"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 396.855,
+      "end": 399.89500000000004,
+      "text": "se revalorice. En este caso, lo que se"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 398.335,
+      "end": 401.335,
+      "text": "ha revalorizado es el dólar y por eso lo"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 399.895,
+      "end": 404.215,
+      "text": "que vemos caer caer aquí es el"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 401.335,
+      "end": 406.17499999999995,
+      "text": "eurodólar, es decir, el euro vale menos"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 404.215,
+      "end": 407.61499999999995,
+      "text": "porque el dólar vale más. Esta caída tan"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 406.175,
+      "end": 409.495,
+      "text": "grande de eurodólar, que en este caso"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 407.615,
+      "end": 411.055,
+      "text": "pues estamos hablando de que en el"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 409.495,
+      "end": 413.055,
+      "text": "durante este año estamos hablando de un"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 411.055,
+      "end": 415.615,
+      "text": "10% aproximadamente, ¿vale? Que es una"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 413.055,
+      "end": 417.175,
+      "text": "barbaridad. Eh, es el principal motivo"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 415.615,
+      "end": 418.815,
+      "text": "por el cual mucha gente se está salvando"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 417.175,
+      "end": 420.855,
+      "text": "en los fondos indexados. Yo no quiero"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 418.815,
+      "end": 423.09499999999997,
+      "text": "decir que eh que no se lo merezcan, pero"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 420.855,
+      "end": 425.77500000000003,
+      "text": "si hablamos del resultado real del S&P"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 423.095,
+      "end": 429.83500000000004,
+      "text": "500 o de los mercados mundiales, que"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 425.775,
+      "end": 432.395,
+      "text": "principalmente es S&P 500 eh en en en en"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 429.835,
+      "end": 433.875,
+      "text": "las empresas, o mejor dicho, cuánto han"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 432.395,
+      "end": 435.835,
+      "text": "supuesto ese resultado en tu fondo del"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 433.875,
+      "end": 437.235,
+      "text": "S&P 500 el retorno de las empresas, ha"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 435.835,
+      "end": 439.47499999999997,
+      "text": "sido muy bajo. De hecho, esto lo podemos"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 437.235,
+      "end": 440.555,
+      "text": "ver aquí. Si cogemos el fondo EuroHedge,"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 439.475,
+      "end": 442.915,
+      "text": "que es el que no tiene en cuenta la"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 440.555,
+      "end": 444.555,
+      "text": "divisa, eh tu fondo de tu tu tu dinero"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 442.915,
+      "end": 447.51500000000004,
+      "text": "debería estar subiendo un 4 y pico por"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 444.555,
+      "end": 449.71500000000003,
+      "text": "ciento y eh si cogemos el"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 447.515,
+      "end": 451.47499999999997,
+      "text": "el fondo normal, que es el que se ha"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 449.715,
+      "end": 452.91499999999996,
+      "text": "visto apreciado o se ha visto"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 451.475,
+      "end": 454.95500000000004,
+      "text": "revalorizado por la apreciación del"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 452.915,
+      "end": 457.475,
+      "text": "dólar, vemos como es un 15%, es decir,"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 454.955,
+      "end": 459.515,
+      "text": "estás ganando aproximadamente 10 10"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 457.475,
+      "end": 461.15500000000003,
+      "text": "puntos de divisa, que es un dinero que"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 459.515,
+      "end": 462.35499999999996,
+      "text": "no digo que no te merezcas, simplemente"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 461.155,
+      "end": 464.315,
+      "text": "que ha sido fruto de la suerte. También"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 462.355,
+      "end": 465.995,
+      "text": "es cierto que fue la misma mala suerte"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 464.315,
+      "end": 468.395,
+      "text": "que tuviste el año pasado. El año pasado"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 465.995,
+      "end": 470.115,
+      "text": "el fondo EuroHedge subió un 16 y el"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 468.395,
+      "end": 471.79499999999996,
+      "text": "fondo normal subió un seis, con lo cual"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 470.115,
+      "end": 473.27500000000003,
+      "text": "una por otra. Esto explicado muchas"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 471.795,
+      "end": 474.435,
+      "text": "veces cómo aprovecharlo o cómo intentar"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 473.275,
+      "end": 476.395,
+      "text": "aprovecharlo, sobre todo para los que"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 474.435,
+      "end": 477.795,
+      "text": "van a largo plazo, pero para que"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 476.395,
+      "end": 480.555,
+      "text": "entendáis esto una vez más, que los dos"
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 477.795,
+      "end": 482.39500000000004,
+      "text": "fondos representan el MSCI World, pero"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 480.555,
+      "end": 484.075,
+      "text": "el cómo se comportan con la divisa es"
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 482.395,
+      "end": 484.955,
+      "text": "diferente y, por tanto, los retornos son"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 484.075,
+      "end": 486.875,
+      "text": "diferentes."
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 484.955,
+      "end": 488.73699999999997,
+      "text": "No son ni mejores ni peores, los dos"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 486.875,
+      "end": 492.217,
+      "text": "fondos hacen lo mismo, simplemente la"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 488.737,
+      "end": 493.817,
+      "text": "divisa eh tiene un eh tiene un"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 492.217,
+      "end": 495.537,
+      "text": "comportamiento u otro en función de si"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 493.817,
+      "end": 497.97700000000003,
+      "text": "has cogido el Euro Hedge o si has cogido"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 495.537,
+      "end": 499.29699999999997,
+      "text": "el normal. Eh, entonces esto quizá lo"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 497.977,
+      "end": 501.49699999999996,
+      "text": "explique más adelante, lo he explicado"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 499.297,
+      "end": 503.697,
+      "text": "una y mil veces. Eh, creo que cuanto más"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 501.497,
+      "end": 505.09700000000004,
+      "text": "barato está el euro dólar, más sentido"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 503.697,
+      "end": 507.217,
+      "text": "tiene que tener el Euro Hedge, con lo"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 505.097,
+      "end": 508.777,
+      "text": "cual entiendo que si esto sigue cayendo,"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 507.217,
+      "end": 510.49699999999996,
+      "text": "mucha gente pues lo ve atractivo y"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 508.777,
+      "end": 512.257,
+      "text": "decida pasarse a este porque digamos que"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 510.497,
+      "end": 513.737,
+      "text": "este es el que estará barato, ¿no? El"
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 512.257,
+      "end": 515.497,
+      "text": "año pasado era al revés, el año pasado"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 513.737,
+      "end": 517.2969999999999,
+      "text": "el que estaba barato era este, porque"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 515.497,
+      "end": 518.336,
+      "text": "vimos como eh hizo mucha menos"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 517.297,
+      "end": 519.6560000000001,
+      "text": "rentabilidad que este, pero bueno,"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 518.336,
+      "end": 521.017,
+      "text": "habría que entender exactamente qué se"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 519.656,
+      "end": 523.257,
+      "text": "está haciendo y no comprar al tuntún. Y"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 521.017,
+      "end": 525.2170000000001,
+      "text": "si no entiendes nada, directamente irte"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 523.257,
+      "end": 528.217,
+      "text": "al normal, que ya sabéis que es este y"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 525.217,
+      "end": 531.137,
+      "text": "eh dejar que la divisa en gran parte eh"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 528.217,
+      "end": 533.097,
+      "text": "mueva tus beneficios eh a pesar de que"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 531.137,
+      "end": 535.0569999999999,
+      "text": "en algunos casos como este año, pues no"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 533.097,
+      "end": 536.7769999999999,
+      "text": "te no te correspondan, ¿no? Como"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 535.057,
+      "end": 538.097,
+      "text": "podríamos ver aquí. Y es que el el año"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 536.777,
+      "end": 540.2570000000001,
+      "text": "del S&P 500 está siendo un poco"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 538.097,
+      "end": 541.737,
+      "text": "mediocre. Eh, hablando del S&P 500,"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 540.257,
+      "end": 543.8969999999999,
+      "text": "¿vale? Tenemos otra vez Nvidia en"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 541.737,
+      "end": 545.6569999999999,
+      "text": "mínimos, aquí lo vemos, ¿vale? Eh, de"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 543.897,
+      "end": 547.177,
+      "text": "hecho, bueno, para los que creáis en en"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 545.657,
+      "end": 548.6170000000001,
+      "text": "esto de tirar líneas en los gráficos y"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 547.177,
+      "end": 550.337,
+      "text": "todo esto, pues ha perdido su tendencia"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 548.617,
+      "end": 553.217,
+      "text": "alcista de largo plazo, una tendencia"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 550.337,
+      "end": 555.257,
+      "text": "que venía pues desde 2022 y se está pues"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 553.217,
+      "end": 556.337,
+      "text": "tirando por el abismo. Esto es solo solo"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 555.257,
+      "end": 557.8969999999999,
+      "text": "lo quiero poner como un pequeño"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 556.337,
+      "end": 559.697,
+      "text": "recordatorio, de esto ya hice un vídeo"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 557.897,
+      "end": 561.017,
+      "text": "en su día, de que en los mercados no hay"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 559.697,
+      "end": 562.537,
+      "text": "dinero fácil. Cuando alguien te diga"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 561.017,
+      "end": 564.017,
+      "text": "compra esto que es dinero fácil, no es"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 562.537,
+      "end": 566.297,
+      "text": "verdad. Si el mercado te está diciendo"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 564.017,
+      "end": 567.697,
+      "text": "que Nvidia vale 127, es que hay cosas"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 566.297,
+      "end": 569.537,
+      "text": "que no convencen a los mercados. Es que"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 567.697,
+      "end": 571.457,
+      "text": "probablemente haya gestores de fondos"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 569.537,
+      "end": 572.777,
+      "text": "que hayan perdido eh la confianza en"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 571.457,
+      "end": 574.417,
+      "text": "esta empresa o crean que no tiene la"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 572.777,
+      "end": 576.2170000000001,
+      "text": "credibilidad suficiente para ser una una"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 574.417,
+      "end": 577.777,
+      "text": "de sus principales posiciones. Es que a"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 576.217,
+      "end": 579.217,
+      "text": "lo mejor el último archivo que han"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 577.777,
+      "end": 580.777,
+      "text": "presentado a la SEC, que por cierto, lo"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 579.217,
+      "end": 582.417,
+      "text": "han presentado tarde y mal, eh no"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 580.777,
+      "end": 584.017,
+      "text": "convence. Es que pueden ser mil cosas,"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 582.417,
+      "end": 585.897,
+      "text": "es que pueden ser las dudas de que el"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 584.017,
+      "end": 587.3370000000001,
+      "text": "día de mañana eh las empresas, no"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 585.897,
+      "end": 589.8570000000001,
+      "text": "Nvidia, las empresas que compran a"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 587.337,
+      "end": 592.297,
+      "text": "Nvidia no pueden mantener ese ese nivel"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 589.857,
+      "end": 595.297,
+      "text": "de de de compromiso en la compra de de"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 592.297,
+      "end": 596.977,
+      "text": "de más eh de más chips y de más."
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 595.297,
+      "end": 598.417,
+      "text": "No lo sé, no soy experto en esto, de"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 596.977,
+      "end": 600.0169999999999,
+      "text": "hecho siempre digo que me siento"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 598.417,
+      "end": 602.417,
+      "text": "afortunado de no tener que depender de"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 600.017,
+      "end": 604.697,
+      "text": "esta empresa porque me parece eh un una"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 602.417,
+      "end": 606.2570000000001,
+      "text": "tesitura muy complicada la de tener que"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 604.697,
+      "end": 610.217,
+      "text": "decidir qué hacer aquí, tener una esta"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 606.257,
+      "end": 612.3779999999999,
+      "text": "empresa en 127 y eh decidir si hm o"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 610.217,
+      "end": 613.898,
+      "text": "pensar si esto puede remontar, si puede"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 612.378,
+      "end": 615.138,
+      "text": "remontar parcialmente y salirte, si"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 613.898,
+      "end": 616.378,
+      "text": "crees que es una empresa para volver a"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 615.138,
+      "end": 618.0980000000001,
+      "text": "hacer máximos el día de mañana y para"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 616.378,
+      "end": 619.498,
+      "text": "dominar el mundo, si aquí hay gato"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 618.098,
+      "end": 621.6179999999999,
+      "text": "encerrado y esto se va a caer. No tengo"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 619.498,
+      "end": 622.6980000000001,
+      "text": "ni idea. Sí que es cierto que eh lo"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 621.618,
+      "end": 624.258,
+      "text": "pongo aquí para que la gente entienda,"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 622.698,
+      "end": 625.4979999999999,
+      "text": "oye, que no hay dinero fácil, que se ha"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 624.258,
+      "end": 626.818,
+      "text": "escuchado durante toda esta caída que"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 625.498,
+      "end": 629.018,
+      "text": "era compra, compra, compra, compra,"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 626.818,
+      "end": 631.818,
+      "text": "compra, compra y ahora estamos en 127."
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 629.018,
+      "end": 633.378,
+      "text": "Hay mucha gente perdiendo ya 20s, 30% y"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 631.818,
+      "end": 634.658,
+      "text": "no hay dinero fácil, no hay ninguna"
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 633.378,
+      "end": 636.898,
+      "text": "garantía de que esto mañana vaya a"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 634.658,
+      "end": 639.498,
+      "text": "subir. Eh, por tanto, hm simplemente"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 636.898,
+      "end": 640.458,
+      "text": "pues buscar eh tomar una decisión en"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 639.498,
+      "end": 642.178,
+      "text": "base a todos los conocimientos que"
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 640.458,
+      "end": 643.2579999999999,
+      "text": "tengáis y aferraros a ella. No empecéis"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 642.178,
+      "end": 644.618,
+      "text": "ahora compra, ahora vendo, ahora compro,"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 643.258,
+      "end": 646.5780000000001,
+      "text": "ahora vendo, porque lo que vais a hacer"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 644.618,
+      "end": 648.3380000000001,
+      "text": "es una una situación que es ya difícil,"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 646.578,
+      "end": 649.898,
+      "text": "volverla más difícil aún. Sí que es"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 648.338,
+      "end": 651.218,
+      "text": "cierto que si nos vamos aquí a Investing"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 649.898,
+      "end": 653.258,
+      "text": "Pro, que por cierto, con el código"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 651.218,
+      "end": 655.298,
+      "text": "pizarra tenéis acceso a todo esto, la"
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 653.258,
+      "end": 657.178,
+      "text": "empresa a 127 dólares aparentemente está"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 655.298,
+      "end": 658.778,
+      "text": "tremendamente barata porque tanto los"
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 657.178,
+      "end": 660.7379999999999,
+      "text": "analistas como los modelos estiman que"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 658.778,
+      "end": 662.778,
+      "text": "debería valer 200. Esto ya lo explico en"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 660.738,
+      "end": 664.898,
+      "text": "otros vídeos, esto es debido a que la"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 662.778,
+      "end": 667.058,
+      "text": "empresa a día de hoy a un PER 13 y a un"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 664.898,
+      "end": 668.818,
+      "text": "EVita de 12 está tremendamente barata."
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 667.058,
+      "end": 670.218,
+      "text": "Recordemos que no tiene deuda y sobre"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 668.818,
+      "end": 672.458,
+      "text": "todo que con los resultados que se le"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 670.218,
+      "end": 673.858,
+      "text": "esperan, estos mismos ratios a futuro se"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 672.458,
+      "end": 675.538,
+      "text": "se esperan que sean aún más baratos, con"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 673.858,
+      "end": 676.978,
+      "text": "lo cual se espera que la empresa lo siga"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 675.538,
+      "end": 678.298,
+      "text": "haciendo bien y aun así está"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 676.978,
+      "end": 680.458,
+      "text": "tremendamente barata. Esto es una"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 678.298,
+      "end": 682.218,
+      "text": "anomalía y por tanto, si esta anomalía"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 680.458,
+      "end": 683.978,
+      "text": "existe, una de dos, o el mercado es"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 682.218,
+      "end": 685.978,
+      "text": "tremendamente ineficiente y son todos"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 683.978,
+      "end": 687.5379999999999,
+      "text": "tontos, que no lo creo, o probablemente"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 685.978,
+      "end": 689.298,
+      "text": "aquí hay un montón de cosas que se os"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 687.538,
+      "end": 690.9780000000001,
+      "text": "están escapando a los que tengáis eh un"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 689.298,
+      "end": 692.778,
+      "text": "conocimiento de Nvidia más básico. Yo,"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 690.978,
+      "end": 694.978,
+      "text": "por ejemplo, como no estoy de aquí"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 692.778,
+      "end": 697.2180000000001,
+      "text": "dentro directamente, pues no me toca"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 694.978,
+      "end": 699.058,
+      "text": "investigarlo, pero está claro que el"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 697.218,
+      "end": 702.218,
+      "text": "castigo que lleva eh por parte del"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 699.058,
+      "end": 703.898,
+      "text": "mercado no eh tendría sentido solo con"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 702.218,
+      "end": 704.8979999999999,
+      "text": "los con los múltiplos que estamos viendo"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 703.898,
+      "end": 707.2180000000001,
+      "text": "que son tremendamente baratos."
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 704.898,
+      "end": 710.3380000000001,
+      "text": "Recordemos que está cayendo un 48% desde"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 707.218,
+      "end": 712.6179999999999,
+      "text": "arriba, ¿no? Más cosas. Em, tenemos el"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 710.338,
+      "end": 714.6179999999999,
+      "text": "Brent, ¿vale? Por lo visto parece ser"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 712.618,
+      "end": 715.898,
+      "text": "que se enfría las tensiones, sobre todo"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 714.618,
+      "end": 717.6980000000001,
+      "text": "por parte de Israel, que va a cambiar de"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 715.898,
+      "end": 720.938,
+      "text": "gobernador, etcétera, etcétera. Y por"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 717.698,
+      "end": 722.2579999999999,
+      "text": "tanto, eh el Brent cae un 6%. Em, esto"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 720.938,
+      "end": 723.4979999999999,
+      "text": "es el último día, esto es el viernes,"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 722.258,
+      "end": 726.2180000000001,
+      "text": "probablemente durante la semana incluso"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 723.498,
+      "end": 728.4580000000001,
+      "text": "cayera más, tenéis el WTI a 77 y el"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 726.218,
+      "end": 730.298,
+      "text": "Brent hoy la 84. Estos ya son niveles"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 728.458,
+      "end": 731.818,
+      "text": "muy parecidos, bueno, muy parecidos,"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 730.298,
+      "end": 733.419,
+      "text": "todavía un poco por encima, pero ya"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 731.818,
+      "end": 735.659,
+      "text": "empiezan a ser niveles parecidos a"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 733.419,
+      "end": 737.499,
+      "text": "pre-guerra, ¿vale? Eh, este es el"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 735.659,
+      "end": 739.819,
+      "text": "enésimo ejemplo de que, bueno, la guerra"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 737.499,
+      "end": 741.379,
+      "text": "importa cuando recién sale y luego las"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 739.819,
+      "end": 742.659,
+      "text": "cosas se van enfriando poco a poco y"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 741.379,
+      "end": 744.939,
+      "text": "ahora ya parece que nadie se acuerda de"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 742.659,
+      "end": 746.619,
+      "text": "ella. Hm, parece que esto parece que"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 744.939,
+      "end": 748.539,
+      "text": "esto se enfría, que esto vuelve a a"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 746.619,
+      "end": 749.859,
+      "text": "niveles más normales y, ¿cuáles son los"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 748.539,
+      "end": 751.2189999999999,
+      "text": "principales beneficiados? Las"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 749.859,
+      "end": 752.539,
+      "text": "aerolíneas, ¿vale? Aquí lo vemos, por"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 751.219,
+      "end": 754.379,
+      "text": "ejemplo, esta aerolínea la sigo yo, que"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 752.539,
+      "end": 755.899,
+      "text": "es Wizz Air, que es una eh una aerolínea"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 754.379,
+      "end": 757.139,
+      "text": "low cost que está saliendo de un proceso"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 755.899,
+      "end": 759.259,
+      "text": "de reestructuración, como lo queramos"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 757.139,
+      "end": 761.5790000000001,
+      "text": "llamar. Aquí tenemos la vela que hizo el"
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 759.259,
+      "end": 762.859,
+      "text": "viernes, ¿vale? Que subió un 8% pero si"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 761.579,
+      "end": 764.579,
+      "text": "os vais a empresas más consolidadas,"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 762.859,
+      "end": 765.8190000000001,
+      "text": "simplemente la vela fue un poco más"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 764.579,
+      "end": 767.4989999999999,
+      "text": "pequeña, pero esta, por ejemplo, que si"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 765.819,
+      "end": 769.559,
+      "text": "a G pues también más de lo mismo. Mucho"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 767.499,
+      "end": 770.879,
+      "text": "cuidado porque si si el Brent, si al"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 769.559,
+      "end": 772.519,
+      "text": "final todo esto se enfría y acabamos"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 770.879,
+      "end": 775.559,
+      "text": "viendo un barril de Brent cerca de los"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 772.519,
+      "end": 776.919,
+      "text": "60 y pico, 70, eh todo esto tendría vía"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 775.559,
+      "end": 777.959,
+      "text": "libre para seguir subiendo. De igual"
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 776.919,
+      "end": 780.239,
+      "text": "forma, lo que digo, el que no esté"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 777.959,
+      "end": 782.559,
+      "text": "dentro ya, eh quizá es ir un poco detrás"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 780.239,
+      "end": 784.1990000000001,
+      "text": "del precio, querer subirse cuando algo"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 782.559,
+      "end": 785.5989999999999,
+      "text": "ya pues ha rebotado un poquillo, ¿no?"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 784.199,
+      "end": 787.8389999999999,
+      "text": "Porque fijaros que, pues sin ir más"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 785.599,
+      "end": 789.719,
+      "text": "lejos, esto si a G, aquí hay una un un"
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 787.839,
+      "end": 791.479,
+      "text": "una subida de un 20% desde mínimos. Por"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 789.719,
+      "end": 793.119,
+      "text": "supuesto que el mínimo no lo no lo no lo"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 791.479,
+      "end": 795.159,
+      "text": "va a acertar nadie, pero hay mucha gente"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 793.119,
+      "end": 797.119,
+      "text": "aquí ya ganando un 10, un 12, un 15 y"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 795.159,
+      "end": 798.639,
+      "text": "algo parecido eh podría pasar con Wizz"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 797.119,
+      "end": 800.879,
+      "text": "Air, que si te vas a estos mínimos,"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 798.639,
+      "end": 802.879,
+      "text": "estamos hablando de un 28% y el que"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 800.879,
+      "end": 804.759,
+      "text": "fuera evidente y cogiera los mínimos"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 802.879,
+      "end": 806.719,
+      "text": "reales, que son momento en torno aquí,"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 804.759,
+      "end": 807.919,
+      "text": "estaría ganando un 40, ¿no? Entonces, no"
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 806.719,
+      "end": 809.9190000000001,
+      "text": "digo que sea ir detrás del precio, pero"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 807.919,
+      "end": 811.919,
+      "text": "sí que digo que cuidado con querer"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 809.919,
+      "end": 813.079,
+      "text": "continuamente subirse a las cosas, como"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 811.919,
+      "end": 814.939,
+      "text": "hemos explicado antes con los tipos de"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 813.079,
+      "end": 816.2189999999999,
+      "text": "interés, justo después de las noticias."
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 814.939,
+      "end": 818.139,
+      "text": "O sea, tú tendrías que estar dentro de"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 816.219,
+      "end": 819.139,
+      "text": "las cosas cuando están baratas esperando"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 818.139,
+      "end": 820.779,
+      "text": "a que salga una noticia que te"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 819.139,
+      "end": 822.899,
+      "text": "favorezca, como puede ser lo que hemos"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 820.779,
+      "end": 824.579,
+      "text": "visto aquí, que el Brent eh mejore, ¿no?"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 822.899,
+      "end": 825.779,
+      "text": "Y luego, por último, nada, simplemente"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 824.579,
+      "end": 826.819,
+      "text": "dedicarle 30 segundos. Esta es una"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 825.779,
+      "end": 829.019,
+      "text": "empresa que llevo yo en cartera, se"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 826.819,
+      "end": 831.579,
+      "text": "llama OHL y el otro día sacó una noticia"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 829.019,
+      "end": 833.419,
+      "text": "muy buena, con lo que eh llegó a subir"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 831.579,
+      "end": 836.019,
+      "text": "en el día un 25, acabó cerrando como más"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 833.419,
+      "end": 838.419,
+      "text": "18, una cosa así. Básicamente vendieron"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 836.019,
+      "end": 839.619,
+      "text": "una filial con la que eh por con una"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 838.419,
+      "end": 841.259,
+      "text": "plusvalía importante con la que"
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 839.619,
+      "end": 842.619,
+      "text": "pretenden repagar un bono que es súper"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 841.259,
+      "end": 844.6990000000001,
+      "text": "tóxico, que tiene un tipo de interés muy"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 842.619,
+      "end": 847.019,
+      "text": "alto y, por tanto, hacer la compañía"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 844.699,
+      "end": 848.699,
+      "text": "pues mucho más estable financieramente,"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 847.019,
+      "end": 850.939,
+      "text": "eh con lo cual es un paso más por"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 848.699,
+      "end": 852.2189999999999,
+      "text": "apostar por eh por el funcionamiento de"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 850.939,
+      "end": 854.0989999999999,
+      "text": "la compañía a largo plazo y esto el"
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 852.219,
+      "end": 855.581,
+      "text": "mercado pues lo valora increíblemente"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 854.099,
+      "end": 858.981,
+      "text": "bien porque la empresa pasa a tener"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 855.581,
+      "end": 860.581,
+      "text": "muchísimas dudas a eh pues tener un un"
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 858.981,
+      "end": 862.101,
+      "text": "un negocio mucho más sólido, con menos"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 860.581,
+      "end": 863.621,
+      "text": "deuda y con una buena operación"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 862.101,
+      "end": 865.021,
+      "text": "financiera, ¿no? Entonces, es verdad que"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 863.621,
+      "end": 866.781,
+      "text": "falta por cerrarse todo eso, pero bueno,"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 865.021,
+      "end": 870.021,
+      "text": "ahí tenéis que una buena noticia en una"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 866.781,
+      "end": 871.9409999999999,
+      "text": "empresa así más pequeña eh puede hacerla"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 870.021,
+      "end": 874.261,
+      "text": "subir un 20% en un día. Llegó a subir,"
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 871.941,
+      "end": 875.6610000000001,
+      "text": "lo dicho, un 25. Nada, yo aún así no me"
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 874.261,
+      "end": 877.381,
+      "text": "he salido y sigo esperando que la"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 875.661,
+      "end": 878.661,
+      "text": "empresa siga remontando. Es una de esas"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 877.381,
+      "end": 880.661,
+      "text": "empresas que llevo yo en cartera a nivel"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 878.661,
+      "end": 881.9409999999999,
+      "text": "personal, ¿vale? Ya, insisto, una vez"
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 880.661,
+      "end": 883.3409999999999,
+      "text": "más, no invirtáis en empresas, la"
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 881.941,
+      "end": 885.461,
+      "text": "mayoría de vosotros hacerlo en fondos,"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 883.341,
+      "end": 887.501,
+      "text": "tener un un plan a largo plazo y no os"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 885.461,
+      "end": 889.381,
+      "text": "preocupéis por estas cosas. Dicho esto,"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 887.501,
+      "end": 890.821,
+      "text": "el el el saber no quita lugar y yo vengo"
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 889.381,
+      "end": 892.501,
+      "text": "aquí a contaros un poco todo lo que está"
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 890.821,
+      "end": 894.981,
+      "text": "pasando. Entonces, muchas cosas, ya lo"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 892.501,
+      "end": 896.141,
+      "text": "veis. Eh, no es que este es el típico"
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 894.981,
+      "end": 897.621,
+      "text": "vídeo para gente que le gusta los"
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 896.141,
+      "end": 899.8209999999999,
+      "text": "mercados, la mayoría tendría que seguir"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 897.621,
+      "end": 901.381,
+      "text": "su plan, no cambia prácticamente nada."
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 899.821,
+      "end": 902.861,
+      "text": "Es cierto que de todo esto sí que podéis"
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 901.381,
+      "end": 903.981,
+      "text": "sacar en claro que a lo mejor el que se"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 902.861,
+      "end": 905.941,
+      "text": "que va a largo plazo y tiene un"
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 903.981,
+      "end": 907.741,
+      "text": "indexado, a lo mejor puede aprovechar"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 905.941,
+      "end": 909.501,
+      "text": "una parte en indexado EuroHedge, si es"
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 907.741,
+      "end": 910.701,
+      "text": "que quiere beneficiarse de ese euro que"
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 909.501,
+      "end": 912.341,
+      "text": "cada vez está más barato o de esa"
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 910.701,
+      "end": 914.301,
+      "text": "apreciación del dólar que le da un"
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 912.341,
+      "end": 915.821,
+      "text": "rendimiento que no debería ser suyo, él"
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 914.301,
+      "end": 916.981,
+      "text": "debería ser suyo el rendimiento de las"
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 915.821,
+      "end": 917.7810000000001,
+      "text": "empresas, no el rendimiento de la"
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 916.981,
+      "end": 919.741,
+      "text": "divisa."
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 917.781,
+      "end": 922.4209999999999,
+      "text": "Em, y alguna cosilla de esas pues"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 919.741,
+      "end": 923.981,
+      "text": "siempre podéis eh implementar incluso en"
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 922.421,
+      "end": 925.581,
+      "text": "en inversiones de largo plazo y el resto"
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 923.981,
+      "end": 927.101,
+      "text": "no es más que conocimiento pues para que"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 925.581,
+      "end": 928.9010000000001,
+      "text": "sepáis que, oye, que los mercados"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 927.101,
+      "end": 929.981,
+      "text": "normalmente, aunque sea a toro pasado,"
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 928.901,
+      "end": 932.101,
+      "text": "que es lo que hago yo, pues tiene una"
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 929.981,
+      "end": 933.661,
+      "text": "explicación. Ojalá eh ser capaz de"
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 932.101,
+      "end": 935.781,
+      "text": "predecir, no hagáis caso al que lo haga"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 933.661,
+      "end": 938.861,
+      "text": "porque eh el mercado es demasiado"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 935.781,
+      "end": 940.8209999999999,
+      "text": "complejo y demasiado eh racional como"
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 938.861,
+      "end": 942.941,
+      "text": "para pricear las cosas bastante bien y"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 940.821,
+      "end": 944.341,
+      "text": "bastante rápido, con lo cual querer tú"
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 942.941,
+      "end": 946.621,
+      "text": "ser el que adivine qué van a hacer las"
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 944.341,
+      "end": 948.261,
+      "text": "cosas antes de que ocurran, normalmente"
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 946.621,
+      "end": 950.3009999999999,
+      "text": "no acaba saliendo bien y la mayoría de"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 948.261,
+      "end": 952.4209999999999,
+      "text": "gurús no acaban siéndolo. Dicho esto,"
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 950.301,
+      "end": 953.821,
+      "text": "chicos, eh se agradece un like, un"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 952.421,
+      "end": 955.221,
+      "text": "comentario. Si os gustan este tipo de"
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 953.821,
+      "end": 956.341,
+      "text": "vídeos, me lo hacéis saber y nosotros"
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 955.221,
+      "end": 959.221,
+      "text": "nos vemos en el siguiente vídeo. Se"
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 956.341,
+      "end": 959.221,
+      "text": "despide la pizarra de Andrés."
+    }
+  ]
+}

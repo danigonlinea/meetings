@@ -1,6 +1,6 @@
 ---
 title: "Ejercicios a partir de los vídeos"
-date: 2026-12-11
+date: 2026-12-14
 type: reference
 category: finance
 tags: [aprendizaje, ejercicios, fuentes]
@@ -108,5 +108,27 @@ es una aproximación. Si el crédito empeora, hay que volver a estimar cobros,
 refinanciación, impago y recuperación. Si faltan el precio realizable o las
 condiciones de prelación y garantía, la decisión sigue pendiente. Aplica la
 [comprobación de duración y crédito](renta-fija.md#comparar-carry-crédito-duración-y-protección).
+
+</details>
+
+### El dólar puede invertir el orden de dos clases indexadas
+
+Andrés (atribución inferida) muestra una clase con cobertura a euros y otra sin
+cubrir. En el periodo que comenta cita «4 y pico» por ciento para la cubierta
+y un 15 % para la clase sin cubrir. En el año anterior cita un 16 % y un 6 %,
+respectivamente. [Resumen del vídeo](../videos/la-pizarra-de-andres/2026-12-13-actualizacion-mercados-hacia-donde/summary.md) · [Comparación desde 07:15](https://www.youtube.com/watch?v=T5ThaRcqFXE&t=435s)
+
+**Ponte a prueba.** ¿Qué podría explicar que se invierta el orden? ¿Qué necesitas
+verificar antes de atribuir toda la diferencia a la divisa?
+
+<details>
+<summary>Ver respuesta</summary>
+
+En el ejemplo de Andrés, un dólar más fuerte eleva en euros el retorno de una
+exposición en dólares sin cubrir. Si el dólar se debilita, el efecto puede
+invertirse. Para cuantificarlo (aplicación inferida), identifica las clases por
+ISIN y usa fechas, índice y moneda de cálculo comparables. Comprueba el coste de
+cubrir la divisa y la diferencia de seguimiento de cada clase. El vídeo deja
+los ISIN y las fechas exactas abiertos. [Comprobación de vehículos comparables](fondos.md#qué-revisar-cuando-dos-vehículos-siguen-el-mismo-mercado)
 
 </details>
