@@ -1,6 +1,6 @@
 ---
 title: "Opción A — MyInvestor en 7 fondos (100.000 € invertibles, 15.000 € objetivo en Cobas Renta FI)"
-date: 2026-12-08
+date: 2026-12-17
 type: portfolio-proposal
 category: finance
 tags: [cartera, propuesta, opcion-a, myinvestor, 100k, 110k, 40-anos, 15-anos, 7-fondos, indexado-regional, small-caps, value, cobas-renta, cero-exito, traspasos, cartera-ai-80-20-7-fondos]
@@ -17,12 +17,15 @@ related:
 
 # Opción A — MyInvestor en 7 fondos con Cobas Renta FI y Ardtur
 
-**Estado a 08/12/2026.** El titular recupera el objetivo de `15.000 €` en Cobas Renta FI
-y `10.000 €` en Ardtur, con `10.000 €` en Goldman Sachs. Comunicó que canceló la orden
-original de Neuberger a Cobas de unos `22.000 €` y cursó una nueva hacia Cobas.
-Quedan por confirmar su importe, su modalidad y el saldo disponible en Neuberger.
-El traspaso a Ardtur sigue pendiente. El [plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd)
-recoge el resto de órdenes cursadas, incluida la de DNCA a Fidelity MSCI Europe.
+**Estado a 17/12/2026.** Cartera Rock ya está deshecha y liquidada en BlackRock
+(`IE00B1B82251`), y el titular ha cursado el traspaso total de BlackRock a
+**iShares Developed World S** (`IE000ZYRH0Q7`) y el traspaso de Neuberger a
+**Ardtur European Focus A** (`IE000267N380`), ambos a la espera de liquidación.
+En la cartera manual se mantienen los objetivos de `15.000 €` en Cobas Renta FI,
+`10.000 €` en Ardtur y `10.000 €` en Goldman Sachs. Quedan por confirmar los importes
+liquidados de las órdenes cursadas (incluidas Neuberger → Cobas y Neuberger → Ardtur)
+y completar las entradas en Goldman Sachs y el ajuste en efectivo de World. El
+[plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd) recoge el detalle.
 
 ## Composición vigente
 
@@ -51,7 +54,7 @@ incluidos sus escenarios, costes y proyecciones. El saldo de partida sigue docum
 > 2. **Un solo fondo en el escudo (`15 %`):** sale `iShares Euro Government Bond D` (`IE00BD0NC037`) y queda `DWS Floating Rate Notes LC` (`LU0034353002`, `15.000 €`) como único fondo líquido/escudo dentro de los `100k` invertibles (los `10.000 €` de `Groupama Trésorerie IC` siguen aparte e intocables).
 > 3. **Segundo motor activo complementario (`10 %`):** entra `Ardtur European Focus Fund EUR A ACC` (`IE000267N380`, *deep value* europeo descorrelacionado, `0 %` éxito, `28 %` interno en bonos y caja) financiado con `5.000 €` de `Fidelity MSCI Europe` (`15 % → 10 %`) y `5.000 €` de `DWS FRN` (`20 % → 15 %`).
 
-- **Fecha de actualización:** 08/12/2026 (diseño base: 26/11/2026)
+- **Fecha de actualización:** 17/12/2026 (diseño base: 26/11/2026)
 - **Perfil:** Inversor de **40 años** con horizonte de **15 años vista (2026 → 2041, hasta los 55 años)** que prioriza renta variable (`~82 %` real), bajo coste compuesto (`0,362 %` TER, más barata que Cartera Rock al `0,410 %`), desconcentración de EE. UU. y de las 10 megacaps tecnológicas, y sencillez operativa en **7 fondos** con un mínimo estricto de **`10.000 €` por línea**.
 - **Estructura patrimonial (`110.000 €` totales en MyInvestor):**
   - **Capital invertible (`100.000,00 €`):** `60.000 €` en los 8 fondos manuales de [`cartera-actual.md`](../cartera-myinvestor/cartera-actual.md) + unos `30.000 €` de `Cartera Rock` por traspaso a World vía `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` + `10.000 €` de liquidez nueva.
@@ -148,31 +151,34 @@ Comparación directa bajo la **misma hipótesis neutra (`6 %` RV / `3 %` resto, 
 
 ## 5. Plan de ejecución desde `cartera-actual.md`
 
-**Ruta de Rock.** La app muestra como cursado el traspaso de Rock al **BlackRock ICS Euro
-Ultra Short Bond Fund Core Acc EUR** (`IE00B1B82251`). Cuando aparezcan las participaciones
-disponibles, traspasar directamente a **iShares Developed World S** (`IE000ZYRH0Q7`). Los
-`10.000 €` del colchón en **Groupama Trésorerie IC** (`FR0000989626`) quedan reservados para
-emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/products/229233/blackrock-ics-euro-ultra-short-bond-core-acc-fund)
+**Ruta de Rock.** Cartera Rock ya está deshecha y su saldo se liquidó en el fondo puente
+**BlackRock ICS Euro Ultra Short Bond Fund Core Acc EUR** (`IE00B1B82251`). El 17/12/2026
+el titular comunicó que ya ha cursado el traspaso total de BlackRock a **iShares Developed
+World S** (`IE000ZYRH0Q7`), quedando a la espera de liquidación (importe exacto por
+confirmar). Los `10.000 €` del colchón en **Groupama Trésorerie IC** (`FR0000989626`)
+quedan reservados para emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/products/229233/blackrock-ics-euro-ultra-short-bond-core-acc-fund)
 
 ### Punto de reanudación de la cartera manual
 
 - **En espera de liquidación.** El titular comunicó que ya cursó el parcial de
-  `10.000 €` de DNCA a Fidelity MSCI Europe. Al retomar, comprobar en la app los
-  abonos de las órdenes cursadas, el saldo disponible en BlackRock y los remanentes
-  de Carmignac y DNCA antes de continuar con las órdenes pendientes.
-- **Neuberger → Cobas Renta FI.** El titular canceló el total original de unos
-  `22.000 €` y cursó una nueva orden a Cobas antes de cursar Ardtur. Confirmar en
-  MyInvestor el importe y la modalidad de la nueva orden. Si fue por el total,
-  el saldo disponible en Neuberger podría ser insuficiente para Ardtur.
-- **Ardtur sigue pendiente.** Objetivo de `10.000 €`. El origen previsto es
-  Neuberger si quedan al menos `10.000 €` disponibles. Si el saldo es insuficiente,
-  determinar el origen con los abonos reales antes de cursar la orden.
+  `10.000 €` de DNCA a Fidelity MSCI Europe, el traspaso total de BlackRock a
+  iShares Developed World S y el traspaso de Neuberger a Ardtur European Focus A.
+  Al retomar, comprobar en la app los abonos de las órdenes cursadas, el importe
+  liquidado en World y los remanentes de Carmignac y DNCA antes de continuar con
+  las órdenes pendientes.
+- **Neuberger → Cobas Renta FI y Ardtur (cursadas).** El titular canceló el total
+  original de unos `22.000 €` a Cobas, cursó una nueva orden a Cobas y, el
+  17/12/2026, cursó también el traspaso desde Neuberger a **Ardtur European Focus A**
+  (`IE000267N380`), pendiente de liquidación. Confirmar en MyInvestor los importes
+  liquidados en ambos destinos (objetivos: `15.000 €` en Cobas y `10.000 €` en Ardtur).
 - **Cobas Renta FI tiene un objetivo de `15.000 €`.** Conciliar la nueva orden de
   Neuberger y las otras tres entradas ya cursadas. Los `12.000 €` de Neuberger eran
   la estimación del remanente en el plan inicial, tras enviar `10.000 €` a Ardtur.
-- **Goldman Sachs tiene un objetivo de `10.000 €`.** Traspasar los restos de DNCA
-  y Carmignac tras liquidar sus parciales. Completar el objetivo con el efectivo
-  que quede tras ajustar World, según los abonos reales.
+- **Goldman Sachs tiene un objetivo de `10.000 €` (mínimo inicial `5.000 €`).**
+  Al exigir `5.000 €` en la primera aportación, no se puede abrir primero con los
+  restos individuales de DNCA (~`3.000 €`) ni Carmignac (~`2.000 €`): abrir primero
+  con `5.000 €` de efectivo nuevo (confirmando `0,00 %` de entrada) o agrupar antes
+  ambos remanentes para superar los `5.000 €` en un solo traspaso.
 - **Si se necesita un puente**, usar Groupama Trésorerie IC (`FR0000989626`) para
   capital invertible que entre expresamente como saldo de paso. Registrar sus
   entradas y salidas por separado y preservar los `10.000 €` del colchón. Cobas
@@ -180,10 +186,10 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 
 ### Órdenes que dependen de Rock
 
-- **BlackRock → World.** Confirmar en la app que la posición está disponible y que la clase S
-  se puede contratar desde la cuenta de valores donde se abone Rock. Si la app no permite usar
-  esa cuenta o se quiere consolidar World con la cuenta manual, MyInvestor indica que se puede
-  consultar un cambio de referencia en el **910 005 961**.
+- **BlackRock → World (cursada el 17/12/2026).** Orden de traspaso total cursada según el
+  titular; a la espera de liquidación y confirmación del importe abonado y de la cuenta de
+  valores en la que quede la posición. Si se quisiera consolidar World con la cuenta manual,
+  MyInvestor indica que se puede consultar un cambio de referencia en el **910 005 961**.
   [Operativa de carteras automatizadas de MyInvestor](https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/)
 - **Suscripción de ajuste a World.** Descontar de `35.000 €` el importe realmente abonado en
   World. Si el resultado queda por encima de la liquidez libre, o si el importe abonado ya
@@ -193,18 +199,18 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 
 | Estado o condición | Origen | ISIN origen | Destino | ISIN destino | Importe | Tipo |
 | --- | --- | --- | --- | --- | ---: | --- |
-| **Cursada** | Cartera Rock (entera) | *9 fondos Rock* | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | ~30.000 € | Traspaso total, abono por comprobar |
+| **Liquidada según el titular (17/12/2026)** | Cartera Rock (entera) | *9 fondos Rock* | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | ~30.000 € | Traspaso total, saldo exacto por confirmar |
 | **Cursada según el titular** | `Carmignac Portfolio Credit A` | `LU1623762843` | `Fidelity MSCI EM P` | `IE00BYX5M476` | 10.000 € | Traspaso parcial |
 | **Cursada según el titular** | `Gamma Global A` | `ES0140794001` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | ~8.000 € | Traspaso total |
 | **Cancelada según el titular** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `Cobas Renta FI` | `ES0119207001` | ~22.000 € | Traspaso total original |
 | **Nueva orden cursada según el titular** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `Cobas Renta FI` | `ES0119207001` | Por confirmar | Modalidad y liquidación por confirmar |
-| **Pendiente** | Neuberger si hay saldo disponible | `IE00BL1GVT98` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso por cursar |
+| **Cursada según el titular (17/12/2026)** | `Neuberger Short Duration U` | `IE00BL1GVT98` | `Ardtur European Focus A` | `IE000267N380` | 10.000 € | Traspaso, pendiente de liquidación |
 | **Cursada según el titular** | `MyInvestor Value C` | `ES0165243025` | `Fidelity MSCI Japan Hedged P` | `IE00BYX5NH74` | ~2.000 € | Traspaso total |
 | **Cursada según el titular** | `Cobas International P` | `LU1598719752` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
 | **Cursada según el titular** | `NB Next Gen Space Economy` | `IE00018YKVN0` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
 | **Cursada según el titular** | `UBS MSCI China All Shares` | `LU1815002040` | `Cobas Renta FI` | `ES0119207001` | ~1.000 € | Traspaso total |
 | **Cursada según el titular** | `DNCA Invest Alpha Bonds A` | `LU1694789451` | `Fidelity MSCI Europe P` | `IE00BYX5MD61` | 10.000 € | Traspaso parcial |
-| **Tras liquidar Rock** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total previsto |
+| **Cursada según el titular (17/12/2026)** | `BlackRock ICS Euro Ultra Short Bond Core Acc EUR` | `IE00B1B82251` | `iShares Developed World S` | `IE000ZYRH0Q7` | Saldo liquidado de Rock | Traspaso total, pendiente de liquidación |
 | **Tras conocer el abono en World** | Liquidez nueva | *Cuenta* | `iShares Developed World S` | `IE000ZYRH0Q7` | Diferencia hasta 35.000 €, estimada en 5.000 € | Suscripción |
 | **Tras liquidar su parcial** | Resto de `DNCA Invest Alpha Bonds A` | `LU1694789451` | `GS Global Small CORE Acc` | `LU1599216113` | ~3.000 € | Traspaso directo |
 | **Tras liquidar su parcial** | Resto de `Carmignac Portfolio Credit A` | `LU1623762843` | `GS Global Small CORE Acc` | `LU1599216113` | ~2.000 € | Traspaso directo |
@@ -216,23 +222,24 @@ emergencias. [Ficha oficial de BlackRock](https://www.blackrock.com/cash/en-gb/p
 - `Fidelity MSCI EM P`: `10.000 €`
 - `Fidelity MSCI Japan Hedged P`: `8.000 + 2.000 = 10.000 €`
 - `GS Global Small CORE Acc`: `10.000 €` objetivo, con los remanentes de DNCA y Carmignac y el ajuste en efectivo.
-- `Ardtur European Focus A`: `10.000 €` objetivo, orden pendiente.
+- `Ardtur European Focus A`: `10.000 €` objetivo; orden desde Neuberger cursada el 17/12/2026, pendiente de liquidación.
 - `Cobas Renta FI`: `15.000 €` objetivo. Confirmar el importe de la nueva orden de Neuberger y el total abonado por las cuatro entradas.
 - `Groupama Trésorerie IC`: `10.000 €` reservados para el colchón.
 
 
 ### Seguimiento de la migración
 
-Registro del 08/12/2026, a partir de lo comunicado por el titular. El estado y el importe
-de cada orden se actualizarán con el justificante o la posición liquidada de MyInvestor.
+Registro inicial del 08/12/2026, actualizado el 17/12/2026 a partir de lo comunicado por
+el titular. El estado y el importe de cada orden se actualizarán con el justificante o la
+posición liquidada de MyInvestor.
 
 | Paso | Decisión o estado | Confirmación pendiente |
 | --- | --- | --- |
-| 1. Salida de Rock | Se eligió «Traspasar a un fondo» al cancelar Rock. La app ofreció BlackRock ICS Euro Ultra Short Bond Core Acc EUR (`IE00B1B82251`) como destino y mostró «la orden se ha realizado». | Fecha de liquidación, importe y participaciones disponibles en la cuenta de valores. |
-| 2. Elección del destino siguiente | Se valoró usar Groupama Trésorerie IC como puente. Una vez identificado BlackRock como primer destino, el titular decidió continuar por traspaso directo a iShares Developed World S (`IE000ZYRH0Q7`). Los `10.000 €` de Groupama son el colchón de emergencia. | Confirmar en la app que World admite el traspaso desde la cuenta de BlackRock. |
-| 3. Migración de la cartera manual | Ocho órdenes cursadas según el titular, incluidas las siete desde Carmignac hasta UBS MSCI China y el parcial de DNCA a Fidelity MSCI Europe por 10.000 €. El titular espera a que se liquiden antes de seguir. | Confirmar los abonos, los saldos restantes en Carmignac y DNCA y el saldo disponible en BlackRock. |
-| Ajuste de Neuberger y Ardtur | Orden original de Neuberger a Cobas cancelada y nueva orden al mismo destino cursada según el titular. Ardtur pendiente. | Verificar importe, modalidad y saldo disponible en Neuberger antes de cursar Ardtur. |
-| 4. Abono y ajuste de World | El traspaso BlackRock → World se cursará cuando las participaciones de BlackRock estén disponibles. La suscripción de ajuste se calcula con el abono real y el objetivo de `35.000 €`. | Registrar ambos importes y su cuenta de valores. |
+| 1. Salida de Rock | Cartera Rock deshecha y liquidada en BlackRock ICS Euro Ultra Short Bond Core Acc EUR (`IE00B1B82251`) según el titular (17/12/2026). | Fecha exacta de liquidación e importe final abonado en BlackRock. |
+| 2. Elección del destino siguiente | Se valoró usar Groupama Trésorerie IC como puente. Una vez identificado BlackRock como primer destino, el titular decidió continuar por traspaso directo a iShares Developed World S (`IE000ZYRH0Q7`). Los `10.000 €` de Groupama son el colchón de emergencia. | Confirmada en la práctica al cursar el traspaso BlackRock → World el 17/12/2026. |
+| 3. Migración de la cartera manual | Ocho órdenes cursadas según el titular, incluidas las siete desde Carmignac hasta UBS MSCI China y el parcial de DNCA a Fidelity MSCI Europe por 10.000 €. El titular espera a que se liquiden antes de seguir. | Confirmar los abonos y los saldos restantes en Carmignac y DNCA. |
+| Ajuste de Neuberger y Ardtur | Orden original de Neuberger a Cobas cancelada; nueva orden a Cobas y traspaso de Neuberger a Ardtur (`IE000267N380`) cursados según el titular (Ardtur el 17/12/2026). | Confirmar fechas e importes liquidados en Cobas y Ardtur. |
+| 4. Abono y ajuste de World | Traspaso total BlackRock → World (`IE000ZYRH0Q7`) cursado el 17/12/2026 según el titular; a la espera de liquidación. La suscripción de ajuste se calculará con el abono real y el objetivo de `35.000 €`. | Registrar importe liquidado en World, fecha, cuenta de valores y ajuste final en efectivo. |
 | 5. Cierre | Completar los traspasos pendientes de la cartera manual y contrastar las siete posiciones con sus objetivos. | Registrar saldos finales, diferencias frente al objetivo y fecha de cierre. |
 
 Para cada orden que se confirme, anotar **fecha, origen y destino con ISIN, tipo de orden,
