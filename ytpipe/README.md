@@ -23,6 +23,12 @@ El script usa `uv`.
 uv sync
 ```
 
+## Node.js auxiliar
+
+El proyecto y `yt-dlp` se ejecutan con Python. Si una herramienta auxiliar local
+usa Node.js, activa la versión fijada en `.nvmrc` desde la raíz del repositorio
+con `nvm install` y `nvm use`.
+
 ## Uso
 
 1. Ejecuta el comando con la URL del vídeo.
