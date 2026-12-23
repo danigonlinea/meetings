@@ -81,7 +81,7 @@ Cada vídeo o reunión es una carpeta `YYYY-MM-DD-<slug>/` dentro de la subcarpe
 
 Las skills viven en `.agents/skills/` (`ingest-meeting`, `ingest-channel`,
 `ingest-webinars`, `ingest-charlas-ia`, `informe-semanal`, `revision-cartera`,
-`cribado-acciones`, `cartera-andres`); cuándo usar cada una, en `AGENTS.md`.
+`cribado-acciones`, `cartera-andres`, `cobertura-divisa`); cuándo usar cada una, en `AGENTS.md`.
 
 ## Reports: qué es cada uno
 

@@ -47,6 +47,11 @@ Solo datos con fuente y fecha; sin dato, `no verificado`:
 - **Caída asumida** con las dos fórmulas de la cartera: −(40 % × RV + 3 % × RF) y el caso estresado.
 - **Vehículos**: *soft close*, cambio de gestor, cambio de política, historial que ya se puede juzgar.
 
+- **Divisa y clases de destino.** Si hay exposición material o un cambio pendiente,
+  aplica [cobertura-divisa](../cobertura-divisa/SKILL.md). Compara la foto con el destino
+  y comprueba si alguna lección desde la propuesta anterior afecta a una orden aún abierta.
+  Registra la alternativa, el criterio aplicado y la decisión o el dato pendiente.
+
 ## Paso 3: Escribe la revisión
 
 `investment/portfolio/revision-YYYY-QN.md`, con estas secciones:

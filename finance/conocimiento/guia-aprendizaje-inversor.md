@@ -42,6 +42,12 @@ Rellena la ficha en la fecha del análisis. La ficha es una síntesis operativa 
 
 [Revisar la tesis en acciones](acciones.md#revisar-la-tesis-y-decidir-la-salida) · [Inventario de aportes por vídeo](seguimiento-videos.md)
 
+Antes de cerrar una propuesta o preparar su ejecución, contrasta esta ficha con las
+[comprobaciones temáticas](README.md) y las enseñanzas incorporadas desde la última
+decisión. Registra el criterio que cambia la comparación, su aplicación y el dato que
+queda pendiente. Repite la comprobación si cambia la clase de destino o aparece una
+fuente que puede cambiar la elección.
+
 ## Datos, hipótesis y decisión
 
 - Registra el documento primario, su periodo y cuándo estuvo disponible. Marca por separado cifras citadas por el ponente, estimaciones suyas, comprobaciones propias y datos pendientes. Una posición publicada, un ranking o un cálculo de IA abre una comprobación. La compra necesita poder reconstruir la tesis con información disponible al precio de análisis.

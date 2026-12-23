@@ -255,6 +255,12 @@ pendiente confirmar los importes liquidados y las fechas con la app o los justif
 ## 6. Operativa, descartes y gobierno a 15 años
 
 ### 6.1. Comprobaciones previas obligatorias en MyInvestor
+
+Antes de fijar la clase para el ajuste pendiente del World, aplica
+[cobertura-divisa](../../../.agents/skills/cobertura-divisa/SKILL.md) a la cartera objetivo.
+La revisión de la clase para ese ajuste queda pendiente de la comparación y de la decisión
+del titular. Las órdenes cursadas se consultan en el seguimiento de la migración.
+
 1. **Suscripción bonificada al `0 %` en pantalla:** el folleto de `GS Global Small CORE` declara hasta un `5,50 %` de comisión máxima de entrada. Confirmar `0,00 %` en la boleta previa antes de firmar.
 2. **Acceso y custodia en clase S:** `iShares Developed World S` (`IE000ZYRH0Q7`) declara mínimo institucional de `200 M€` en folleto (comercializado en MyInvestor con mínimo `0 €`); confirmar en pantalla que sigue abierto sin comisión de custodia.
 3. **Aportación mensual (ejemplo `1.000 €/mes`):** repartir proporcionalmente (`350 / 100 / 100 / 100 / 100 / 250 €`) o dirigir la aportación entera al bloque más alejado de su peso objetivo para rebalancear sin traspasos.

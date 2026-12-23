@@ -38,9 +38,11 @@ las dos carteras, no entran en su look-through y no se rebalancean contra ellas.
   decisiones en su `propuesta-actual.md`. En MyInvestor, además, **la foto y la propuesta están en
   carpetas distintas**: el saldo no se copia en la propuesta y la propuesta no se copia en la foto. Las
   carteras del laboratorio no tienen foto: nacen de cero y un solo documento es la cartera entera.
-- **Nada se mueve de una carpeta a otra.** Un traspaso entre plataformas es un reembolso con peaje
-  fiscal; si se plantea, se documenta en las dos propuestas antes de ejecutarlo.
-- Cada carpeta ejecuta por **traspaso entre fondos armonizados** (0 € de impuestos), nunca por reembolso.
+- **Cada cuenta sigue su propio plan.** Un movimiento entre cuentas requiere una decisión
+  documentada en ambas propuestas.
+- Cada carpeta ejecuta mediante **traspaso elegible entre fondos**, con diferimiento del IRPF.
+  Comprueba que se cumplen los requisitos aunque intervengan dos comercializadoras.
+  [Fiscalidad de fondos](../../finance/conocimiento/fiscalidad-y-jubilacion.md#fiscalidad-y-elección-de-vehículo).
 - Nada se mueve sin verificar antes la clase del fondo y su coste real en la plataforma.
 - **Solo clases de acumulación.** Ningún fondo, ETF **ni acción** que reparta dividendos entra en la
   cartera: al buscar vehículos nuevos se filtra `distributing = 0` en la ficha y se descarta el que

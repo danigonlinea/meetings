@@ -35,6 +35,14 @@ Identifica al deudor legal, vencimientos, liquidez y prelación, garantías, pac
 
 Distingue dinero con fecha de uso, deuda que quieres mantener a vencimiento y duración elegida para amortiguar otro riesgo. Contrasta depósito, cuenta, monetario, deuda corta y flexible en liquidez, exposición cambiaria, comisiones, protección aplicable y pérdida posible. En fondos comprueba concentración por emisor, salidas y qué puede vender la gestora en estrés. La deuda larga puede ayudar bajo ciertos shocks y caer si suben los rendimientos. Examina ambos antes de asignarle una función.
 
+Para un monetario o un fondo de deuda defensivo, estima cuánto podría cambiar su
+resultado en la moneda de los gastos si la divisa se mueve. Compáralo con la
+rentabilidad y la pérdida esperadas del instrumento. En los webinars de MyInvestor,
+Ignasi Viladesau ilustra que la divisa puede dominar el retorno de un monetario e
+Ignacio Dolz aplica el mismo criterio a la deuda emergente (atribuciones inferidas,
+Dolz comercializa fondos al presentar los productos propios).
+[Webinar de indexación, 01:21:01](https://www.youtube.com/watch?v=QODqi94bW0o&t=4861s) · [Webinar de renta fija, 01:13:28](https://www.youtube.com/watch?v=p8wekDXsQGY&t=4408s)
+
 ## Comparar carry, crédito, duración y protección
 
 - Estima qué cobrarías si conservas el bono y qué precio podrías obtener si necesitas vender. Separa cupón, acercamiento a vencimiento, movimiento de curva, diferencial, crédito y moneda. Estresa tipos y diferencial por separado, y prueba un escenario en el que ambos empeoran. Una emisión con tipo flotante también puede perder por deterioro crediticio o falta de liquidez.

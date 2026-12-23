@@ -16,6 +16,7 @@ cartera viva, añade `investment/portfolio/README.md` como cuarto paso; si es un
 | Cartera de Renta 4 Banco | `investment/portfolio/cartera-renta4/` | `cartera-actual.md` para la foto, `../cartera-renta4-propuesta-deepseek/propuesta-actual.md` para la propuesta elegida |
 | La propuesta final de su cartera de MyInvestor (Opción A), "¿ejecuto lo que decidí?" | `investment/portfolio/cartera-myinvestor-propuesta/` | `propuesta-actual.md` |
 | "¿Y las otras 25 propuestas / por qué se descartó esta?" | `investment/laboratorio-carteras/` | Su `README.md` → carpeta del diseño → `auditoria-ranking.md` si es del contenedor final |
+| Cobertura EUR Hedged, euro barato o caro, cambio de clase por divisa | `.agents/skills/cobertura-divisa/SKILL.md` | `finance/conocimiento/cobertura-divisa.md` → fondo y cartera objetivo |
 | Un fondo, ETF o acción que tiene o le han recomendado | `investment/portfolio/` | Su ficha en el `cartera-actual.md` de la carpeta que lo tenga, luego los `summary.md` que lo nombran |
 | Macro, tipos, inflación, renta fija, mercados | `finance/videos/la-pizarra-de-andres/` | `summary.md` más reciente del tema |
 | Aprender a evaluar fondos, ETF, carteras o empresas | `finance/conocimiento/README.md` | Método general → comprobaciones del instrumento → ejercicios y fuentes |
@@ -58,6 +59,7 @@ Nombres de carpeta, frontmatter YAML y comandos: `README.md`.
 - `ingest-webinars` — webinars o entrevistas de MyInvestor (lista el catálogo y salta lo ya ingerido).
 - `ingest-charlas-ia` — charlas de AI Engineer (NYC 2026, Code Summit 2026): el catálogo manda
   qué falta, y el resumen es técnico, no de inversión.
+- `cobertura-divisa` — evalúa clases ordinarias y cubiertas al diseñar, revisar o preparar órdenes con exposición material a moneda. Aplica la lección de Andrés sobre EUR/USD a la cartera de destino.
 - `revision-cartera` — revisión trimestral: revisa cada cartera contra sus propios criterios y
   escribe la revisión; no puntúa señales y no decide el % de RV.
 - `informe-semanal` — la pasada semanal del agente cloud: descubre, ingiere, escribe el informe con
@@ -152,6 +154,13 @@ Para recibirlo como mensaje hay que conectar Telegram (o Slack) en esa instancia
 `informe-semanal` envía el resumen de 5 líneas.
 
 ## 7. Cuándo una señal de cartera obliga a revisar
+
+Al proponer una cartera o preparar un cambio de clase u orden material, consulta las páginas
+temáticas aplicables en `finance/conocimiento/` y las novedades desde la decisión anterior.
+Registra en la propuesta o revisión qué criterio cambió la comparación, cómo se aplicó y
+qué falta por confirmar. Antes de fijar el ISIN de destino con exposición material a
+moneda, aplica `cobertura-divisa`. Una lección recién publicada puede aplicar al destino
+aunque el informe semanal solo examine la foto de cartera.
 
 La decisión sobre el % de RV es siempre del dueño. La skill `revision-cartera` enlaza
 las reglas de revisión de la propuesta vigente de cada cuenta.

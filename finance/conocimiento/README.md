@@ -8,6 +8,7 @@ instrumento concreto.
 | --- | --- |
 | Investigar cualquier inversión | [Método general](guia-aprendizaje-inversor.md) |
 | Elegir fondos y comparar indexados que siguen el mismo mercado | [Fondos de inversión e indexación](fondos.md) |
+| Evaluar cuándo comparar un fondo normal y uno cubierto a euros | [Cobertura de divisa](cobertura-divisa.md) |
 | Entender qué determina la liquidez de un fondo cotizado | [ETF](etf.md) |
 | Comprobar el precio y elegir el tipo de orden para una acción o un ETF | [Negociación en bolsa](negociacion-en-bolsa.md) |
 | Analizar bonos y fondos de deuda | [Renta fija y crédito](renta-fija.md) |
@@ -38,6 +39,11 @@ instrumento concreto.
 4. Registra el aporte del vídeo en el [seguimiento](seguimiento-videos.md) y enlaza las comprobaciones pertinentes. Si
    repite una enseñanza, enlaza el criterio existente. Si lo matiza, actualiza
    esa página y conserva el ejemplo con su fecha.
+
+Si una lección nueva o matizada puede cambiar una propuesta, una clase o una orden,
+registra también qué decisión habría que revisar y con qué condición. En la revisión
+de cartera, enlaza esa comprobación desde el destino propuesto. Deja escrito si se
+aplicó, se descartó con motivo o quedó pendiente de un dato concreto.
 
 Las fichas de productos, las carteras y los análisis fechados están en
 [investment/](../../investment/README.md).

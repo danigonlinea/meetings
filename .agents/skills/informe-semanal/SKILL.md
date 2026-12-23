@@ -102,7 +102,11 @@ Lee `investment/portfolio/cartera-myinvestor/cartera-actual.md`. Para cada candi
 - **Solape**: compara geografía y sector con las posiciones que recoge la foto.
 - **Encaje**: di si cubre un hueco real (geografía, factor, duración) o si duplica.
 - Si un hecho de la semana afecta a una posición de la foto, indica la posición y la fuente.
-  La revisión de la estrategia y del % de RV queda en local.
+  Si una enseñanza verificable puede afectar a la elección de clase o al destino de
+  un traspaso, enlaza el criterio de la guía y deja la comprobación indicada para revisión
+  local. En cobertura de divisa, una clase citada sin identificar limita la atribución
+  del ejemplo del vídeo. Se puede aplicar la lección a las clases verificadas de la cartera
+  mediante `cobertura-divisa`. La revisión de la estrategia y del % de RV queda en local.
 
 Describe el encaje con los datos disponibles. Evita recomendar compras o ventas y dar cifras de
 rentabilidad futura.

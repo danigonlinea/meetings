@@ -13,9 +13,24 @@ status: living
 
 Proyecta gastos, deuda, colchón y ahorro disponible antes de buscar un activo. Expresa rentabilidad y poder de compra en escenarios coherentes. Separa dinero que puedes exponer durante años y dinero que necesitarás en fecha próxima. Conserva por escrito cómo se financiaría ese gasto en un mal escenario.
 
+Al decidir entre empezar a invertir ya o emplear parte del ahorro en formación,
+compara aportaciones netas futuras, coste de la formación, ingresos dejados de
+percibir y posibles cambios salariales, con el colchón como restricción. Es una
+aplicación inferida del matiz de Andrés sobre el ahorro de los jóvenes. Su argumento
+es que una mayor capacidad de ahorro posterior puede compensar esperar. El resultado
+depende de que el aumento de ingresos se materialice.
+[Andrés, 11:31–12:27](https://www.youtube.com/watch?v=JHq6cQrdug0&t=691s)
+
 ## Fiscalidad y elección de vehículo
 
 Distingue compra, venta, traspaso, distribución y rescate. Guarda justificantes, lotes, fechas, divisa y retenciones. Calcula el efectivo disponible y el coste neto en distintas alternativas al mismo plazo. Comprueba la norma vigente, la residencia, el vehículo y la operación antes de usar las cifras de un vídeo.
+
+Distingue tres operaciones. En el traspaso elegible se difiere la tributación y se
+conservan el valor y la fecha fiscal de adquisición, incluso entre comercializadoras
+cuando se cumplen los requisitos. En un cambio de comercializador del mismo fondo
+se mantiene la inversión. En un reembolso con el dinero a disposición del titular
+se computa la ganancia o pérdida fiscal. Confirma la modalidad que tramita la entidad.
+[CNMV, traspasos entre fondos](https://www.cnmv.es/DocPortal/Publicaciones/Fichas/TraspasosEntreFondosDeInversion.pdf#page=4) · [AEAT, requisitos del diferimiento](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/determinacion-importe-ganancias-perdidas-patrimon-especificas/transmisiones-reembolsos-acciones-iic/regimen-especial-diferimiento-tributacion.html)
 
 ## Plan de pensiones y rescates
 

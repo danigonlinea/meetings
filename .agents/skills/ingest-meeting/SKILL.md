@@ -314,7 +314,11 @@ aporte, actualiza su fila y cualquier criterio o ejercicio que dependa del dato 
 Actualiza la página temática si el pasaje verificado añade un criterio reutilizable
 o matiza sus límites. Si ilustra una regla existente con un ejemplo distinto, incorpora
 el ejercicio a [Casos](../../../finance/conocimiento/casos.md). Para una repetición,
-enlaza el criterio existente desde el seguimiento.
+enlaza el criterio existente desde el seguimiento. Si cambia la elección de
+instrumento, clase o momento de entrada, guarda también la condición que activa la
+comprobación, sus límites y el enlace a la página temática. Si puede afectar a una
+decisión de cartera, deja indicada esa decisión para revisión en el informe que use
+el vídeo.
 
 Cada caso indica qué puede aprender el lector, incluye un ejercicio con respuesta
 razonada y enlaza al resumen y al minuto de la fuente. Enlaza la lección anterior

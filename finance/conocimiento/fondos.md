@@ -58,6 +58,9 @@ Una protección frente a parte de las caídas puede reducir también la particip
 Compara la clase a la que puedes acceder con las otras disponibles usando ISIN, moneda, cobertura, reparto, mínimo y horizonte. Constata en folleto cómo se calcula cualquier comisión de éxito, con qué referencia, cuándo se cobra y si hay marca de agua. Usa rendimientos con coste equivalente y evita restar dos veces los gastos incorporados al valor liquidativo. En una sustitución guarda condiciones y fecha estimada de reembolso, coste de estar fuera del mercado y tratamiento aplicable al inversor.
 [CNMV, comisiones de los fondos](https://www.cnmv.es/portal/Inversor/Fondos-Comisiones?lang=es) · [CNMV, suscripciones, reembolsos y traspasos](https://www.cnmv.es/Portal/inversor/Fondos-Como-Invertir?lang=es)
 
+Para evaluar el momento de una cobertura, distinguir su función táctica o estructural
+y comparar dos clases del mismo índice, usa [Cobertura de divisa](cobertura-divisa.md).
+
 ## Índice, mandato y fondos mixtos
 
 Revisa el patrimonio de cada bloque, límites de exposición, cambios históricos de asignación, concentración y papel de las coberturas. En un mixto, contrasta con una mezcla comparable de índices y comprueba cuánto riesgo tomó para obtener la diferencia. En uno indexado compara el índice exacto, su versión de retorno, método de réplica, desviación y dispersión por periodos. Si una clase cubierta cuesta más, mide qué riesgo elimina y cuál conserva.
