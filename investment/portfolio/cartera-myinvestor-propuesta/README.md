@@ -34,7 +34,7 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 - **7 fondos objetivo** (mínimo objetivo de `10.000 €` por fondo): `65 %` indexado regional (`35 %` World + `10 %` Europa + `10 %` EM + `10 %` Japón cubierto), `10 %` en Goldman Sachs Global Small CORE, `10 %` en Ardtur y `15 %` en Cobas Renta FI.
 - **Monetario de paso, si hace falta:** Groupama Trésorerie IC (`FR0000989626`) para capital invertible registrado aparte de los `10.000 €` del colchón.
-- **Salida de Rock por traspaso.** La solicitud hacia BlackRock ya está cursada. Una vez liquidada, el saldo pasa directamente a `iShares Developed World S`. El [plan de ejecución](propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd) recoge las órdenes cursadas y pendientes de la cartera manual.
+- **Salida de Rock por traspaso.** Rock se liquidó en BlackRock y su saldo se traspasó a `iShares Developed World S`. Según el titular (25/12/2026), todas las órdenes de migración ya están realizadas; solo queda pendiente la suscripción de ajuste en efectivo a World. El [plan de ejecución](propuesta-actual.md#5-plan-de-ejecución-desde-cartera-actualmd) recoge el detalle.
 
 ## De dónde viene y con qué se compara
 
@@ -50,11 +50,6 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Pendientes
 
-- Confirmar el importe de la nueva orden Neuberger → Cobas y el saldo disponible para cursar el traspaso de `10.000 €` a Ardtur (`IE000267N380`).
-
-- En espera de liquidación de las órdenes cursadas. La última orden comunicada fue el parcial de `10.000 €` de DNCA Invest Alpha Bonds A (`LU1694789451`) a Fidelity MSCI Europe (`IE00BYX5MD61`).
-- Comprobar el abono y el saldo disponible en BlackRock para cursar el traspaso directo a World.
-- Validar en pantalla el acceso ómnibus a `iShares Developed World S` (mínimo de folleto `200 M€`).
-- Gastos mensuales reales para dimensionar el colchón y comisión de suscripción en pantalla.
-- Registrar los saldos y el precio de adquisición cuando se liquiden las órdenes. La última foto
-  verificada es la del 30/10/2026.
+- Ejecutar la suscripción de ajuste en efectivo a `iShares Developed World S` (`IE000ZYRH0Q7`), prevista para la próxima semana, tras confirmar el abono real de `BlackRock → World` y aplicar `cobertura-divisa` antes de fijar la clase.
+- Confirmar y registrar en `propuesta-actual.md` y en una nueva foto de `cartera-actual.md` las fechas e importes liquidados reales de todas las órdenes realizadas (la última foto verificada sigue siendo la del 30/10/2026).
+- Gastos mensuales reales para dimensionar el colchón de emergencia (`Groupama`).
