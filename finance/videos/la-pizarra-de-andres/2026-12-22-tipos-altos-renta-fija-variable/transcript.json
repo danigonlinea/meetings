@@ -1,0 +1,3467 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=czDd5XJW1_w",
+    "video_id": "czDd5XJW1_w",
+    "title": "¿Cómo afectan los TIPOS DE INTERÉS ALTOS a la renta fija y variable?",
+    "description": "¡Bienvenidos a la Pizarra de Andrés! \n\nEn el vídeo de hoy vamos a analizar cómo afectan los tipos de interés a la renta fija y a la renta variable, para entender cómo se comportan nuestras inversiones en diferentes escenarios económicos.\n\n💸 Empieza a invertir con MyInvestor (apóyame usando este link) con el código PIZARRA 20€ de regalo: https://myinvestor.es/landings/promociones/la_pizarra/  \n\n🚀 Recursos y herramientas recomendadas:\n\n🔹 Mi plataforma de fondos: https://artemisafunds.com\n🔹 15% de descuento extra en InvestingPro con el código PIZARRA: https://es.investing.com/pro/pricing/partners/pizarra?oid=3&affid=1180&transaction_id=4bf65ea864e041beb6ae06bd5ba58596&couponCode=pizarra&utm_source=1180&utm_medium=affiliates&sm_channel \n🔹 Newsletter (contenido exclusivo): https://news.lapizarradeandres.com/\n🔹 Web + servicios: https://lapizarradeandres.com/\n\n 📲 Sígueme para aprender a invertir mejor:\n\nTwitch (directos): https://www.twitch.tv/lapizarradeandres \nTikTok: https://www.tiktok.com/@lapizarradeandres1 \nInstagram: https://www.instagram.com/lapizarradeandres \nX (Twitter): https://x.com/pizarradeandres\nCanal secundario: https://www.youtube.com/@LaPizarradeAndrésLive \n\n#invertirdinero #fondosindexados #finanzaspersonales #libertadfinanciera #ingresospasivos #myinvestor #lapizarradeandres    \n\n-----DISCLAIMER--------\nTodos los vídeos de este canal se basan en análisis propios, experiencias y opiniones. En ningún caso se tratan de consejos de venta/recomendaciones.\nInvertir conlleva riesgos. Todo inversor debe realizar un análisis previo antes de tomar una decisión de inversión y ser responsable de sus acciones.\n\nLa información aquí contenida se expone a título meramente informativo y no constituye una recomendación de inversión, ni invitación, oferta, solicitud u obligación por parte de su creador La Pizarra De Andrés. Al reflejar opiniones personales, su contenido es meramente informativo y por tanto, su autor no será responsable de ninguna pérdida financiera, ni decisión tomada sobre la base de la información contenida en este canal.",
+    "channel": "La Pizarra de Andrés",
+    "uploader": "La Pizarra de Andrés",
+    "uploader_id": "@lapizarradeandres",
+    "upload_date": "2026-12-22",
+    "duration_seconds": 856,
+    "language_code": "es",
+    "language_name": "Spanish",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-25T22:59:30+00:00"
+  },
+  "stats": {
+    "segment_count": 470,
+    "chunk_count": 16,
+    "speaker_count": 0,
+    "word_count": 3422,
+    "character_count": 17772,
+    "time_span_seconds": 858
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1183,
+      "time_start_iso": "00:00:00",
+      "time_end_iso": "00:01:00",
+      "speakers": [],
+      "text": "Hola a todos y bienvenidos un día más a mi canal, La Pizarra de Andrés. En el día de hoy vamos a hablar de tipos de interés y perspectivas de la renta variable y la renta fija. Y es que, tras un par de vídeos que hemos hecho recientes en el canal más sencillos para todos esos que se van incorporando a la inversión, hoy toca conceptos un poco más difíciles, pero que todo el mundo debería tener claro. Y es que los tipos de interés, si bien es cierto que en teoría cuando suben impactan negativamente en la mayoría de las inversiones, la realidad es que no impactan de la misma manera en la renta variable y en la renta fija. Y puesto que estamos en una situación de mercado donde los tipos de interés han subido y parece que se van a mantener arriba un tiempo, quiero explicaros por qué, eh, afecta de diferente forma a estos dos, eh, tipos de activos y por qué uno de ellos sale beneficiado, especialmente cuando estos tipos se mantienen más tiempo arriba, ¿no? Entonces, ¿por qué los tipos altos dañan más a la bolsa que a los bonos? Bueno, ya os he descubierto parte del pastel y es que los tipos de interés altos son más dañinos para los mercados que para los bonos, a pesar de"
+    },
+    {
+      "index": 1,
+      "text_start": 1184,
+      "text_end": 2348,
+      "time_start_iso": "00:00:59",
+      "time_end_iso": "00:01:59",
+      "speakers": [],
+      "text": "que lo primero que te enseñan es lo es lo inverso. Te dicen que, oye, que un bono, el precio de un bono eh es inverso a eh los tipos de interés, con lo cual subidas de tipos de interés impactan negativamente en la renta fija. Aunque esto es cierto, hay algunas cosas que la gente no termina de entender, ¿no? El punto de partida actual es que los tipos han subido, ¿vale? En Estados Unidos tenemos el 10 años a un 5%, eh los tipos oficiales de la Fed están entre 4 y 4,25 y en Europa están un poquito más bajos. El 10 años, eh, español es 3,73; el bono alemán es 3,20 a 10 años. Es decir, que hay una diferencia clara entre los tipos de interés, eh, americanos y los tipos de interés europeos. Pero lo que sí podemos decir es que los tipos, pues, han subido y empiezan a estar en unos puntos más bien elevados, ¿no? Sobre todo en Estados Unidos, aunque en Europa subiendo un poco también, ¿no? Entonces, eh ¿qué es lo ¿qué es lo que voy a intentar explicaros en este vídeo? Que los tipos, los tipos altos, primero eh golpean, digamos que golpean un poco a la bolsa eh y a los bonos de forma diferente, ¿vale? En renta variable a largo plazo mantener tipos altos es"
+    },
+    {
+      "index": 2,
+      "text_start": 2349,
+      "text_end": 3524,
+      "time_start_iso": "00:01:57",
+      "time_end_iso": "00:02:53",
+      "speakers": [],
+      "text": "bastante dañino y en renta fija a largo plazo mantener tipos altos no es dañino, al contrario de lo que la gente pueda pueda pueda eh creer, ¿no? Porque es lo primero que te enseñan. Y entonces quiero que entendáis cómo funciona ese cambio de los tipos de interés en estos dos principales activos, ¿no? Entonces, empecemos por la renta variable. ¿Qué pasa cuando suben tipos? Bueno, esto te habla de que pues es bastante habitual que los techos en renta variable vengan con tipos altos. ¿Por qué es esto? Bueno, primero, lo primero que hay es cuando hay un una subida de tipos, hay un pequeño ajuste en los mercados donde pues, como puede ser este año, que se han subido tipos significativamente, pues acabes teniendo un año de renta variable flojo. Por lo menos flojo en lo que es la renta variable americana. Recordaros una vez más que los que tenéis renta variable global y al tenerla en euros, estáis viendo un año bueno, pero por el ajuste de la divisa, es decir, el dólar os ha, eh, el el el la apreciación del dólar, ha hecho que vuestra cartera, eh, tenga una rentabilidad que en realidad no viene del mercado, porque el mercado como tal, lo que es el S&P 500 o o los"
+    },
+    {
+      "index": 3,
+      "text_start": 3525,
+      "text_end": 4696,
+      "time_start_iso": "00:02:52",
+      "time_end_iso": "00:03:45",
+      "speakers": [],
+      "text": "principales mercados americanos, están ligeramente [bufido] positivos en el año, a lo mejor un 4, un 5%, que es un año, eh, con un resultado inferior a lo que históricamente, eh, se le exige a la renta variable. ¿Esto por qué es? Porque, como hemos visto, el primer impacto de la subida de tipos en los mercados suele ser pues de un año regulero, ¿no? Entonces, eh pero esto no es el daño de verdad, esto es el primer ajuste que llaman aquí, ¿no? El problema es cuando los tipos se quedan altos varios años. ¿Por qué es esto? Ojo, de aquí quiero decir una cosa, no sé si los tipos se van a quedar mucho tiempo altos. Lo que sí digo es que, de hacerlo, los tipos altos dañan mucho más a la renta variable que a la renta fija y ahora veremos por qué, ¿no? Entonces, ¿cuáles son los motivos por los cuales los tipos dañan a la renta variable? Bueno, en primer lugar, porque tipos altos implica una economía más restrictiva, con lo cual el crédito es más caro, también hay menos demanda para consumir y los beneficios de las empresas eh se reducen. Ahora veremos un ejemplo de esto, ¿vale? Por ejemplo, ¿por qué se reducen los beneficios de las empresas? Bueno, porque si una"
+    },
+    {
+      "index": 4,
+      "text_start": 4697,
+      "text_end": 5891,
+      "time_start_iso": "00:03:43",
+      "time_end_iso": "00:04:43",
+      "speakers": [],
+      "text": "empresa tiene 100 millones de deuda y 15 millones de beneficio con intereses al dos, el beneficio neto se le queda en 9,75 millones, pero al refinanciar, como los tipos han subido, el nuevo beneficio neto se queda en 7,5 millones. Es decir, la misma empresa con los mismos beneficios, el hecho de que hayan subido los intereses y de tener deuda hace que la empresa gane menos. Si tú a una empresa, por lo general, le pides que cada vez gane más para que su acción suba, eh, y encima le subes los tipos de interés, le estás pidiendo que pida que le estás pidiendo que gane aún más de lo esperado; que gane más porque crece y más porque tiene que, eh, cubrir este incremento de los costes de la refinanciación. Con lo cual, de primeras, cualquier empresa que tenga deuda eh y se vea en un entorno de tipos altos con la necesidad de mantener deuda y tener un esquema de deuda, va a hacer que su que su beneficio, manteniendo todo lo demás constante, eh se reduzca, ¿no? Con lo cual, de primeras, pues para las empresas que están en bolsa esto no es bueno. Además, esto se refleja en el valor intrínseco. ¿Qué es el valor intrínseco? Bueno, es calcular cuánto vale una empresa hoy en función de los"
+    },
+    {
+      "index": 5,
+      "text_start": 5892,
+      "text_end": 7055,
+      "time_start_iso": "00:04:41",
+      "time_end_iso": "00:05:39",
+      "speakers": [],
+      "text": "flujos de caja futuro, en función de lo que gana en el futuro. Lo que gana en el futuro se descuenta con una tasa de descuento que tiene que ver con el tipo de interés. Con lo cual, cuanto mayor es la tasa de descuento, menor es el valor intrínseco, menos vale la empresa. Más cuesta que la empresa valga dinero porque el tipo de interés es mayor, ¿no? Entonces, si hacemos un lo mismo que hemos hecho anteriormente, ¿no? Si descontamos eso esos flujos de caja con diferentes tipos de interés, con un tipo de interés mayor, eh los flujos de caja serán menores, ¿vale? A futuro. Entonces, esto qué es lo que hace? Pues que la misma empresa eh no tenga la valoración que tenía antes por culpa de que los tipos de interés ahora son más altos. Con lo cual, en los modelos de valoración también un tipo de interés mayor hace que tu valoración futura sea menor. Entonces, eh el matiz es que sí, la renta variable le puede seguir subiendo cuando los cuando los tipos de eh de interés suben o se mantienen altos, pero es más difícil, ¿no? Por por lo que hemos visto. Y aquí, pues bueno, en este caso con la ayuda de la IA, pues tenemos algunos motivos por los cuales pues"
+    },
+    {
+      "index": 6,
+      "text_start": 7056,
+      "text_end": 8221,
+      "time_start_iso": "00:05:38",
+      "time_end_iso": "00:06:37",
+      "speakers": [],
+      "text": "remar contra arriba pues siempre será más complicado, ¿no? Sin embargo, ¿qué es lo que pasa en la renta fija? En la renta fija primero recibes el golpe fuerte, ¿vale? Y luego el tiempo va a tu favor y esto es lo que la mayoría de gente no sabe, ¿sabes? Es decir, que si te pegas el golpe ya has pasado lo peor. Insisto, has pasado lo peor suponiendo que no vayan a seguir subiendo tipos, que ya te estableces en unos tipos altos, ¿no? ¿Por qué es esto? Porque en el corto plazo el precio del bono se mueve en en tu contra, por eso la renta fija, por ejemplo, este año lo ha hecho bastante mal. Y esto es porque si tienes un bono al 2% y salen bonos nuevos al cuatro, nadie quiere pagarte el 100% por tu bono. ¿Por qué? Porque es peor que los que hay en el mercado. Con lo cual, el precio cae al instante. Es decir, el el golpe te lo llevas de primeras. Aquí, pues tenemos un ejemplo. Si tú tienes un bono a 10 años, esto está explicado en el curso de renta fija. Si tú tienes un bono a 10 años y el cupón es del 2% y luego el mercado instantáneamente sube al 4%, tu bono, que es peor, caerá un 16,2% eh por eh bueno, en este caso eh un menos 18 y un menos 16 por la"
+    },
+    {
+      "index": 7,
+      "text_start": 8222,
+      "text_end": 9412,
+      "time_start_iso": "00:06:35",
+      "time_end_iso": "00:07:33",
+      "speakers": [],
+      "text": "convexidad. No quiero entrar en esto, pero simplemente lo que hace es que tu bono al 2% deja de ser atractivo porque los bonos nuevos pagan el cuatro. Como tu bono siempre te va a pagar un dos, la única forma que tienes de impactar negativamente a un bono, en este caso, es haciendo que valga menos. Y por eso tu bono te lo comprarían por menos de 1000, que es lo que tú pagaste. En este caso, pues por 900 por 840, ¿no? Aproximadamente. Aquí 837. Entonces, instantáneamente te has llevado el golpe de esa subida de dos puntos en los tipos de interés, ¿vale? Esto no ocurre de la noche a la mañana, con lo cual no se te cae un bono un 16% de la noche a la mañana, pero esto es lo que terminaría pasando en un entorno de subida de tipos, ¿no? Que a lo mejor en un año en el que han subido los puntos un 2%, pues tu bono a 10 años pierde un 16% de valor. Es decir, el golpe te lo llevas de primero, ¿no? Eh, después, eh ¿qué es lo que pasa? Que a largo plazo eh tienes un montón de cosas a favor. Lo primero es la vuelta a la par. Ese bono que hemos visto a 837 tiene que volver a 1000 para tú recuperar. Los cupones nuevos de si compras un bono nuevo o lo que sea, serán mayores, con lo cual"
+    },
+    {
+      "index": 8,
+      "text_start": 9413,
+      "text_end": 10582,
+      "time_start_iso": "00:07:31",
+      "time_end_iso": "00:08:30",
+      "speakers": [],
+      "text": "pagarán más. Y la tendrás una reinversión compuesta, que no quiero entrar en esto, pero es básicamente que eh tu bono, tus cupones del bono se reinvierten a un a un tipo mayor, ¿no? Con lo cual, estas tres cosas hacen que mantenerte en tipos altos en renta fija no sea malo. Es decir, es malo el golpe que te que te pegas al principio, pero es bueno el mantenerte en tipos altos porque tu bono, por una forma o por otra, ya sea porque el bono recupera hacia hacia la par, o porque los cupones son más altos, o por la reinversión de esos cupones, hace que estar en un entorno de tipos altos en renta fija no es malo, ¿vale? De hecho, pues aquí lo vemos, por ejemplo, en un gráfico. De primeras te pegas un golpe, pero poco a poco te tienes que ir recuperando hacia par y te recuperas con una TIR mayor, ¿no? Eh, entonces, ¿y qué pasaría si inviertes en un fondo de bonos? Insisto, todo esto creo que se explica en el fondo en el en el en curso de renta fija, pero en un fondo de renta fija, como los bonos no vencen, se renueva la cartera, pero tú vendes un bono y comprarás un bono similar que tiene un cupón mayor, es decir, estás asumiendo la pérdida por precio, pero"
+    },
+    {
+      "index": 9,
+      "text_start": 10583,
+      "text_end": 11782,
+      "time_start_iso": "00:08:28",
+      "time_end_iso": "00:09:28",
+      "speakers": [],
+      "text": "vas a recuperar con el cupón nuevo que será más alto, con lo cual, a largo plazo seguirás recuperando con una TIR eh atractiva, ¿vale? Que es lo que tú quieres al final del del del día, ¿vale? Pues aquí está, ¿vale? Eh, la TIR, ¿vale? Que básicamente lo que te voy a decir es eh esto esta esta frase es muy buena. En renta fija el dolor inicial es el precio de entrada a cupones mejores, ¿vale? Eh, entonces, es lo que digo, o recuperas por el precio, porque el bono se va se va a la par, o recuperas por los cupones de los bonos nuevos. Pero de una forma o de otra, la renta fija se se vuelve interesante cuando el tipo de interés ya ya ha subido y se y se mantiene arriba, ¿no? Entonces, ¿qué es lo que tenemos? Pues que eh a corto plazo eh en la renta variable una subida de tipos no impacta muy negativamente, o un poco sí, como hemos visto. Sin embargo, en la renta fija sí que impacta muy negativamente. Por ejemplo, podéis ver los retornos de de la renta fija este año que han sido bastante malos. También es verdad que nos hemos comido tres subidas de tipos, que es mucho. Pero a largo plazo el el tienes un una doble forma de recuperar en renta fija, mientras que en renta variable hace que"
+    },
+    {
+      "index": 10,
+      "text_start": 11783,
+      "text_end": 12964,
+      "time_start_iso": "00:09:26",
+      "time_end_iso": "00:10:28",
+      "speakers": [],
+      "text": "las empresas les cueste mucho más subir en bolsa. Con lo cual, cuidado, porque si lo que nos encontramos en el futuro, que yo no lo sé, son tipos altos que se mantienen en el tiempo, cuidado, porque la renta fija puede dar puede dar cierta sorpresas, ¿no? Eh, y y si creemos que los tipos no van a subir mucho más o o o si lo hacen van a van a subir muy poquito, eh una subida de tipos, por ejemplo, lo que sea, todo lo que sea mantenerse en tipos altos es muy positivo para la renta fija porque el carry, el el mantenerte en el bono eh va a ser mayor. ¿Y esto dónde nos lleva? Pues que a día de hoy con PER de 17 el el el retorno histórico del del S&P 500 es del 6%, mientras que el el 10 años americano te paga un cinco, con lo cual, la prima de invertir en renta variable con respecto al bono americano es solamente de 0,94, es muy poco. Es decir, día de hoy hay muy pocos incentivos, asumiendo que esto se vaya a volver a cumplir, de tener eh renta variable americana en lugar de su bono. Esto es algo que aún así la gente pues huye bastante un poco de la deuda americana, porque ahí ya entraríamos en quién va a pagar esta deuda el día de mañana y el descontrol que tienen las"
+    },
+    {
+      "index": 11,
+      "text_start": 12965,
+      "text_end": 14132,
+      "time_start_iso": "00:10:26",
+      "time_end_iso": "00:11:25",
+      "speakers": [],
+      "text": "cuentas americanas, pero la realidad es que si asumiéramos que hubiera gente competente a a los mandos de la deuda americana, eh esto no tendría mucho sentido, en mi opinión, invertir en renta variable a subir ese riesgo tan grande adicional para obtener una rentabilidad tan pequeña de 094 en promedio, eh comparando los riesgos que tiene uno y otro, ¿no? Eh, entonces, ¿qué es lo que dice este vídeo? Y ¿qué es lo que os quería enseñar? Pues oye, pues que la competencia ha vuelto, que si los mercados se mantienen en el entorno actual y se mantienen en este entorno durante muchos años, cuidado, porque la renta fija tiene un inicio de un 3,5% anual prácticamente garantizado, que a partir de ahí puedes seguir construyendo rentabilidad adicional dependiendo de qué tipo de renta fija compres, dependiendo del horizonte temporal, eh dependiendo de de la calidad crediticia, etcétera, etcétera. Y no sería descabellado ver fondos de renta fija que en los próximos años, si si los mercados vienen, o mejor dicho, si los tipos de interés y la inflación se mantiene un poco a raya, no sería descabellado ver fondos de renta fija que te hagan un 6 o un 7% anual durante"
+    },
+    {
+      "index": 12,
+      "text_start": 14133,
+      "text_end": 15318,
+      "time_start_iso": "00:11:22",
+      "time_end_iso": "00:12:21",
+      "speakers": [],
+      "text": "algunos años porque se están dando las condiciones adecuadas para ello. Em, pero bueno, aquí pues eso, en los próximos años la la pregunta del millón es, ¿los tipos se van a mantener altos sí o no? También ojo, cuidado, eh, que si los tipos bajan eh los retornos de la renta fija van a ser aún más bestias, ¿vale? Ahora lo veremos. Aquí lo vemos, ¿vale? Esto es un escenario en el que los tipos bajan un 1% y además eh tienes una cartera con con con una TIR medio decente, pues te puedes ir a una rentabilidad de un 9% en renta fija. Si los tipos se mantiene todo absolutamente plano, pues recibirás más o menos recibirás el cupón, ¿vale? Que que debe ser en torno a un cuatro, la TIR en este caso, eh que debe ser pues en torno a un cuatro, un cinco, dependiendo. Y si siguen subiendo los tipos, pues a lo mejor, insisto, esto está hecho creo que con bonos americanos del Tesoro, que no es el mejor ejemplo porque eh creo que este mismo ejemplo con con deuda eh corporativa en vez de gubernamental quedaría más bonito, ¿no? Pero que se puede ganar bastante dinero si bajan tipos, se puede ganar un dinero aceptable, bastante más que este 4% si me pides opinión. Eh, si todo va normal,"
+    },
+    {
+      "index": 13,
+      "text_start": 15319,
+      "text_end": 16515,
+      "time_start_iso": "00:12:19",
+      "time_end_iso": "00:13:19",
+      "speakers": [],
+      "text": "y a perder tienes bastante poco, ¿no? Pero eh pues eh también hay una posibilidad de que salga mal. ¿Qué es que salga mal? O que la que que la renta fija lo siga haciendo regular, que la inflación sea persistente y continúe, que se aumente el riesgo de crédito. De esto no hemos hablado porque hemos hablado mucho de deuda americana, pero pero bueno, si fueran deuda eh corporativa, habría que volver a hablar de lo que es el riesgo de crédito y los spreads de crédito. Em, y de que pues pues bueno, y de la de que la inflación te mine parte de la rentabilidad, aunque esto la rentabilidad real siempre tiene como eh como enemigo eh a la inflación, ¿no? Que si que si toda esta subida de tipos de interés y este incremento de lo que te va a dar la renta fija también viene acompañada de una inflación mayor, pues al final tu rentabilidad real real tampoco es que estés eh mejorando mucho, ¿no? Entonces, lo único que quería decir es, cuidado con la renta fija, se está poniendo interesante. Si queréis en otro vídeo os digo eh qué fondos de renta fija te deben dinero, como yo digo, te deben o o tendrían que tener una rentabilidad interesante suponiendo que los tipos no suben mucho más. Eh, y a"
+    },
+    {
+      "index": 14,
+      "text_start": 16516,
+      "text_end": 17685,
+      "time_start_iso": "00:13:16",
+      "time_end_iso": "00:14:14",
+      "speakers": [],
+      "text": "partir de ahí, em pues que cada uno decida si cree que es momento o no de tener algo de esto en su cartera, aunque normalmente el que el que tenía que tener renta fija en en su cartera la seguirá teniendo, y el que no tiene que tener renta fija en su cartera porque va a largo plazo y le encanta el riesgo, pues puede que ni siquiera en este eh escenario tenga que meter renta fija. Dicho esto, creo que se ha puesto bastante interesante y que este mal mal año de renta fija eh guiado por esa subida de tipos y, etcétera, etcétera, em puede ser un momento bueno para eh incorporar algo de esto en tu cartera, sobre todo si tienes un perfil más variado, ¿no? Entonces, lo que os quería contar es eso. De todas formas, en otro momento podemos eh con mi aplicación de fondos Artemisa podemos mirar algunos fondos eh de renta fija que este año no lo han hecho bien, pero que la TIR de la cartera se ha puesto muy interesante. Hablamos de TIR del 5, del 6% eh donde supuestamente los próximos años tienes bastante dinero a ganar con un riesgo moderado. Eh, de igual forma, eh si tenéis dudas me las podéis dejar en comentarios. Eh, haré más vídeos de estos si creéis que son"
+    },
+    {
+      "index": 15,
+      "text_start": 17686,
+      "text_end": 17772,
+      "time_start_iso": "00:14:12",
+      "time_end_iso": "00:14:18",
+      "speakers": [],
+      "text": "interesantes y nosotros nos vemos en el siguiente vídeo. Se despide la pizarra Andrés."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 0.039,
+      "end": 2.92,
+      "text": "Hola a todos y bienvenidos un día más a"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 1.519,
+      "end": 4.72,
+      "text": "mi canal, La Pizarra de Andrés. En el"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 2.92,
+      "end": 6.558999999999999,
+      "text": "día de hoy vamos a hablar de tipos de"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 4.72,
+      "end": 8.76,
+      "text": "interés y perspectivas de la renta"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 6.559,
+      "end": 10.159,
+      "text": "variable y la renta fija. Y es que, tras"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 8.76,
+      "end": 12.158999999999999,
+      "text": "un par de vídeos que hemos hecho"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 10.159,
+      "end": 13.600000000000001,
+      "text": "recientes en el canal más sencillos para"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 12.159,
+      "end": 15.64,
+      "text": "todos esos que se van incorporando a la"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 13.6,
+      "end": 17.319,
+      "text": "inversión, hoy toca conceptos un poco"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 15.64,
+      "end": 19.2,
+      "text": "más difíciles, pero que todo el mundo"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 17.319,
+      "end": 20.878999999999998,
+      "text": "debería tener claro. Y es que los tipos"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 19.2,
+      "end": 22.84,
+      "text": "de interés, si bien es cierto que en"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 20.879,
+      "end": 24.040000000000003,
+      "text": "teoría cuando suben impactan"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 22.84,
+      "end": 25.759999999999998,
+      "text": "negativamente en la mayoría de las"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 24.04,
+      "end": 28.319,
+      "text": "inversiones, la realidad es que no"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 25.76,
+      "end": 30.0,
+      "text": "impactan de la misma manera en la renta"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 28.319,
+      "end": 31.36,
+      "text": "variable y en la renta fija. Y puesto"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 30.0,
+      "end": 33.439,
+      "text": "que estamos en una situación de mercado"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 31.36,
+      "end": 35.159,
+      "text": "donde los tipos de interés han subido y"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 33.439,
+      "end": 37.72,
+      "text": "parece que se van a mantener arriba un"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 35.159,
+      "end": 40.68,
+      "text": "tiempo, quiero explicaros por qué, eh,"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 37.72,
+      "end": 43.0,
+      "text": "afecta de diferente forma a estos dos,"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 40.68,
+      "end": 44.959,
+      "text": "eh, tipos de activos y por qué uno de"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 43.0,
+      "end": 47.159,
+      "text": "ellos sale beneficiado, especialmente"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 44.959,
+      "end": 49.319,
+      "text": "cuando estos tipos se mantienen más"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 47.159,
+      "end": 51.24,
+      "text": "tiempo arriba, ¿no? Entonces, ¿por qué"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 49.319,
+      "end": 53.119,
+      "text": "los tipos altos dañan más a la bolsa que"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 51.24,
+      "end": 54.639,
+      "text": "a los bonos? Bueno, ya os he descubierto"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 53.119,
+      "end": 56.68,
+      "text": "parte del pastel y es que los tipos de"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 54.639,
+      "end": 59.0,
+      "text": "interés altos son más dañinos para los"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 56.68,
+      "end": 60.4,
+      "text": "mercados que para los bonos, a pesar de"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 59.0,
+      "end": 62.04,
+      "text": "que lo primero que te enseñan es lo es"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 60.4,
+      "end": 64.959,
+      "text": "lo inverso. Te dicen que, oye, que un"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 62.04,
+      "end": 66.639,
+      "text": "bono, el precio de un bono eh es inverso"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 64.959,
+      "end": 68.199,
+      "text": "a eh los tipos de interés, con lo cual"
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 66.639,
+      "end": 69.36,
+      "text": "subidas de tipos de interés impactan"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 68.199,
+      "end": 71.319,
+      "text": "negativamente en la renta fija. Aunque"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 69.36,
+      "end": 72.879,
+      "text": "esto es cierto, hay algunas cosas que la"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 71.319,
+      "end": 74.4,
+      "text": "gente no termina de entender, ¿no?"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 72.879,
+      "end": 75.839,
+      "text": "El punto de partida actual es que los"
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 74.4,
+      "end": 78.519,
+      "text": "tipos han subido, ¿vale? En Estados"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 75.839,
+      "end": 80.08,
+      "text": "Unidos tenemos el 10 años a un 5%, eh"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 78.519,
+      "end": 82.72,
+      "text": "los tipos oficiales de la Fed están"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 80.08,
+      "end": 85.0,
+      "text": "entre 4 y 4,25 y en Europa están un"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 82.72,
+      "end": 87.959,
+      "text": "poquito más bajos. El 10 años, eh,"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 85.0,
+      "end": 89.8,
+      "text": "español es 3,73; el bono alemán es 3,20"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 87.959,
+      "end": 91.959,
+      "text": "a 10 años. Es decir, que hay una"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 89.8,
+      "end": 93.75999999999999,
+      "text": "diferencia clara entre los tipos de"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 91.959,
+      "end": 95.239,
+      "text": "interés, eh, americanos y los tipos de"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 93.76,
+      "end": 97.239,
+      "text": "interés europeos. Pero lo que sí podemos"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 95.239,
+      "end": 99.319,
+      "text": "decir es que los tipos, pues, han subido"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 97.239,
+      "end": 100.559,
+      "text": "y empiezan a estar en unos puntos más"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 99.319,
+      "end": 101.839,
+      "text": "bien elevados, ¿no? Sobre todo en"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 100.559,
+      "end": 103.959,
+      "text": "Estados Unidos, aunque en Europa"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 101.839,
+      "end": 105.599,
+      "text": "subiendo un poco también, ¿no? Entonces,"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 103.959,
+      "end": 106.8,
+      "text": "eh ¿qué es lo ¿qué es lo que voy a"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 105.599,
+      "end": 109.4,
+      "text": "intentar explicaros en este vídeo? Que"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 106.8,
+      "end": 111.51899999999999,
+      "text": "los tipos, los tipos altos, primero eh"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 109.4,
+      "end": 113.4,
+      "text": "golpean, digamos que golpean un poco a"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 111.519,
+      "end": 115.63900000000001,
+      "text": "la bolsa eh y a los bonos de forma"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 113.4,
+      "end": 117.319,
+      "text": "diferente, ¿vale? En renta variable a"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 115.639,
+      "end": 119.59899999999999,
+      "text": "largo plazo mantener tipos altos es"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 117.319,
+      "end": 121.732,
+      "text": "bastante dañino y en renta fija a largo"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 119.599,
+      "end": 123.052,
+      "text": "plazo mantener tipos altos no es dañino,"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 121.732,
+      "end": 125.692,
+      "text": "al contrario de lo que la gente pueda"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 123.052,
+      "end": 126.73200000000001,
+      "text": "pueda pueda eh creer, ¿no? Porque es lo"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 125.692,
+      "end": 129.132,
+      "text": "primero que te enseñan. Y entonces"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 126.732,
+      "end": 130.772,
+      "text": "quiero que entendáis cómo funciona ese"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 129.132,
+      "end": 132.49200000000002,
+      "text": "cambio de los tipos de interés en estos"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 130.772,
+      "end": 133.572,
+      "text": "dos principales activos, ¿no?"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 132.492,
+      "end": 135.732,
+      "text": "Entonces, empecemos por la renta"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 133.572,
+      "end": 137.332,
+      "text": "variable. ¿Qué pasa cuando suben tipos?"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 135.732,
+      "end": 138.812,
+      "text": "Bueno, esto te habla de que pues es"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 137.332,
+      "end": 140.932,
+      "text": "bastante habitual que los techos en"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 138.812,
+      "end": 143.61200000000002,
+      "text": "renta variable vengan con tipos altos."
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 140.932,
+      "end": 145.172,
+      "text": "¿Por qué es esto? Bueno, primero, lo"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 143.612,
+      "end": 147.132,
+      "text": "primero que hay es cuando hay un una"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 145.172,
+      "end": 148.892,
+      "text": "subida de tipos, hay un pequeño ajuste"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 147.132,
+      "end": 150.21200000000002,
+      "text": "en los mercados donde pues, como puede"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 148.892,
+      "end": 151.612,
+      "text": "ser este año, que se han subido tipos"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 150.212,
+      "end": 153.332,
+      "text": "significativamente, pues acabes teniendo"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 151.612,
+      "end": 154.492,
+      "text": "un año de renta variable flojo. Por lo"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 153.332,
+      "end": 156.292,
+      "text": "menos flojo en lo que es la renta"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 154.492,
+      "end": 157.852,
+      "text": "variable americana. Recordaros una vez"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 156.292,
+      "end": 159.532,
+      "text": "más que los que tenéis renta variable"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 157.852,
+      "end": 160.972,
+      "text": "global y al tenerla en euros, estáis"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 159.532,
+      "end": 162.77200000000002,
+      "text": "viendo un año bueno, pero por el ajuste"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 160.972,
+      "end": 164.99200000000002,
+      "text": "de la divisa, es decir, el dólar os ha,"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 162.772,
+      "end": 167.232,
+      "text": "eh, el el el la apreciación del dólar,"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 164.992,
+      "end": 168.432,
+      "text": "ha hecho que vuestra cartera, eh, tenga"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 167.232,
+      "end": 170.192,
+      "text": "una rentabilidad que en realidad no"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 168.432,
+      "end": 172.392,
+      "text": "viene del mercado, porque el mercado"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 170.192,
+      "end": 173.952,
+      "text": "como tal, lo que es el S&P 500 o o los"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 172.392,
+      "end": 175.152,
+      "text": "principales mercados americanos, están"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 173.952,
+      "end": 176.952,
+      "text": "ligeramente [bufido] positivos en el"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 175.152,
+      "end": 179.59199999999998,
+      "text": "año, a lo mejor un 4, un 5%, que es un"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 176.952,
+      "end": 181.432,
+      "text": "año, eh, con un resultado inferior a lo"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 179.592,
+      "end": 182.472,
+      "text": "que históricamente, eh, se le exige a la"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 181.432,
+      "end": 183.832,
+      "text": "renta variable. ¿Esto por qué es?"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 182.472,
+      "end": 185.072,
+      "text": "Porque, como hemos visto, el primer"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 183.832,
+      "end": 186.992,
+      "text": "impacto de la subida de tipos en los"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 185.072,
+      "end": 189.632,
+      "text": "mercados suele ser pues de un año"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 186.992,
+      "end": 191.232,
+      "text": "regulero, ¿no? Entonces, eh pero esto no"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 189.632,
+      "end": 193.072,
+      "text": "es el daño de verdad, esto es el primer"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 191.232,
+      "end": 194.512,
+      "text": "ajuste que llaman aquí, ¿no? El problema"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 193.072,
+      "end": 196.472,
+      "text": "es cuando los tipos se quedan altos"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 194.512,
+      "end": 197.952,
+      "text": "varios años. ¿Por qué es esto? Ojo, de"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 196.472,
+      "end": 199.15200000000002,
+      "text": "aquí quiero decir una cosa, no sé si los"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 197.952,
+      "end": 200.632,
+      "text": "tipos se van a quedar mucho tiempo"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 199.152,
+      "end": 202.59199999999998,
+      "text": "altos. Lo que sí digo es que, de"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 200.632,
+      "end": 203.872,
+      "text": "hacerlo, los tipos altos dañan mucho más"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 202.592,
+      "end": 205.032,
+      "text": "a la renta variable que a la renta fija"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 203.872,
+      "end": 206.95200000000003,
+      "text": "y ahora veremos por qué, ¿no? Entonces,"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 205.032,
+      "end": 208.55200000000002,
+      "text": "¿cuáles son los motivos por los cuales"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 206.952,
+      "end": 209.992,
+      "text": "los tipos dañan a la renta variable?"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 208.552,
+      "end": 211.072,
+      "text": "Bueno, en primer lugar, porque tipos"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 209.992,
+      "end": 213.112,
+      "text": "altos implica una economía más"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 211.072,
+      "end": 215.312,
+      "text": "restrictiva, con lo cual el crédito es"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 213.112,
+      "end": 217.152,
+      "text": "más caro, también hay menos demanda para"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 215.312,
+      "end": 219.232,
+      "text": "consumir y los beneficios de las"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 217.152,
+      "end": 220.992,
+      "text": "empresas eh se reducen. Ahora veremos un"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 219.232,
+      "end": 222.352,
+      "text": "ejemplo de esto, ¿vale? Por ejemplo,"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 220.992,
+      "end": 223.512,
+      "text": "¿por qué se reducen los beneficios de"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 222.352,
+      "end": 225.832,
+      "text": "las empresas? Bueno, porque si una"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 223.512,
+      "end": 227.472,
+      "text": "empresa tiene 100 millones de deuda y 15"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 225.832,
+      "end": 229.072,
+      "text": "millones de beneficio con intereses al"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 227.472,
+      "end": 231.672,
+      "text": "dos, el beneficio neto se le queda en"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 229.072,
+      "end": 233.592,
+      "text": "9,75 millones, pero al refinanciar, como"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 231.672,
+      "end": 235.552,
+      "text": "los tipos han subido, el nuevo beneficio"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 233.592,
+      "end": 236.67200000000003,
+      "text": "neto se queda en 7,5 millones. Es decir,"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 235.552,
+      "end": 238.432,
+      "text": "la misma empresa con los mismos"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 236.672,
+      "end": 240.392,
+      "text": "beneficios, el hecho de que hayan subido"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 238.432,
+      "end": 241.792,
+      "text": "los intereses y de tener deuda hace que"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 240.392,
+      "end": 243.614,
+      "text": "la empresa gane menos. Si tú a una"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 241.792,
+      "end": 245.054,
+      "text": "empresa, por lo general, le pides que"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 243.614,
+      "end": 246.934,
+      "text": "cada vez gane más para que su acción"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 245.054,
+      "end": 248.534,
+      "text": "suba, eh, y encima le subes los tipos de"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 246.934,
+      "end": 250.334,
+      "text": "interés, le estás pidiendo que pida que"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 248.534,
+      "end": 252.414,
+      "text": "le estás pidiendo que gane aún más de lo"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 250.334,
+      "end": 255.374,
+      "text": "esperado; que gane más porque crece y"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 252.414,
+      "end": 256.65299999999996,
+      "text": "más porque tiene que, eh, cubrir este"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 255.374,
+      "end": 257.854,
+      "text": "incremento de los costes de la"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 256.653,
+      "end": 259.454,
+      "text": "refinanciación. Con lo cual, de"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 257.854,
+      "end": 261.974,
+      "text": "primeras, cualquier empresa que tenga"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 259.454,
+      "end": 264.134,
+      "text": "deuda eh y se vea en un entorno de tipos"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 261.974,
+      "end": 265.694,
+      "text": "altos con la necesidad de mantener deuda"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 264.134,
+      "end": 267.654,
+      "text": "y tener un esquema de deuda, va a hacer"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 265.694,
+      "end": 269.73400000000004,
+      "text": "que su que su beneficio, manteniendo"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 267.654,
+      "end": 271.734,
+      "text": "todo lo demás constante, eh se reduzca,"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 269.734,
+      "end": 273.854,
+      "text": "¿no? Con lo cual, de primeras, pues para"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 271.734,
+      "end": 276.854,
+      "text": "las empresas que están en bolsa esto no"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 273.854,
+      "end": 278.014,
+      "text": "es bueno. Además, esto se refleja en el"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 276.854,
+      "end": 279.81399999999996,
+      "text": "valor intrínseco. ¿Qué es el valor"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 278.014,
+      "end": 281.73400000000004,
+      "text": "intrínseco? Bueno, es calcular cuánto"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 279.814,
+      "end": 283.29400000000004,
+      "text": "vale una empresa hoy en función de los"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 281.734,
+      "end": 284.914,
+      "text": "flujos de caja futuro, en función de lo"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 283.294,
+      "end": 287.114,
+      "text": "que gana en el futuro. Lo que gana en el"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 284.914,
+      "end": 289.034,
+      "text": "futuro se descuenta con una tasa de"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 287.114,
+      "end": 290.95399999999995,
+      "text": "descuento que tiene que ver con el tipo"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 289.034,
+      "end": 292.554,
+      "text": "de interés. Con lo cual, cuanto mayor es"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 290.954,
+      "end": 294.314,
+      "text": "la tasa de descuento, menor es el valor"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 292.554,
+      "end": 295.87399999999997,
+      "text": "intrínseco, menos vale la empresa. Más"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 294.314,
+      "end": 297.514,
+      "text": "cuesta que la empresa valga dinero"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 295.874,
+      "end": 300.03400000000005,
+      "text": "porque el tipo de interés es mayor, ¿no?"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 297.514,
+      "end": 301.474,
+      "text": "Entonces, si hacemos un lo mismo que"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 300.034,
+      "end": 303.87399999999997,
+      "text": "hemos hecho anteriormente, ¿no? Si"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 301.474,
+      "end": 306.154,
+      "text": "descontamos eso esos flujos de caja con"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 303.874,
+      "end": 308.074,
+      "text": "diferentes tipos de interés, con un tipo"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 306.154,
+      "end": 309.674,
+      "text": "de interés mayor, eh los flujos de caja"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 308.074,
+      "end": 311.394,
+      "text": "serán menores, ¿vale? A futuro."
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 309.674,
+      "end": 313.75399999999996,
+      "text": "Entonces, esto qué es lo que hace? Pues"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 311.394,
+      "end": 316.034,
+      "text": "que la misma empresa eh no tenga la"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 313.754,
+      "end": 317.35400000000004,
+      "text": "valoración que tenía antes por culpa de"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 316.034,
+      "end": 318.554,
+      "text": "que los tipos de interés ahora son más"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 317.354,
+      "end": 320.794,
+      "text": "altos. Con lo cual, en los modelos de"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 318.554,
+      "end": 322.95399999999995,
+      "text": "valoración también un tipo de interés"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 320.794,
+      "end": 323.714,
+      "text": "mayor hace que tu valoración futura sea"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 322.954,
+      "end": 326.314,
+      "text": "menor."
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 323.714,
+      "end": 327.634,
+      "text": "Entonces, eh el matiz es que sí, la"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 326.314,
+      "end": 329.714,
+      "text": "renta variable le puede seguir subiendo"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 327.634,
+      "end": 331.274,
+      "text": "cuando los cuando los tipos de eh de"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 329.714,
+      "end": 332.794,
+      "text": "interés suben o se mantienen altos, pero"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 331.274,
+      "end": 334.794,
+      "text": "es más difícil, ¿no? Por por lo que"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 332.794,
+      "end": 336.514,
+      "text": "hemos visto. Y aquí, pues bueno, en este"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 334.794,
+      "end": 338.234,
+      "text": "caso con la ayuda de la IA, pues tenemos"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 336.514,
+      "end": 339.994,
+      "text": "algunos motivos por los cuales pues"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 338.234,
+      "end": 341.234,
+      "text": "remar contra arriba pues siempre será"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 339.994,
+      "end": 342.514,
+      "text": "más complicado, ¿no?"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 341.234,
+      "end": 344.43399999999997,
+      "text": "Sin embargo, ¿qué es lo que pasa en la"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 342.514,
+      "end": 347.034,
+      "text": "renta fija? En la renta fija primero"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 344.434,
+      "end": 348.754,
+      "text": "recibes el golpe fuerte, ¿vale? Y luego"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 347.034,
+      "end": 350.594,
+      "text": "el tiempo va a tu favor y esto es lo que"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 348.754,
+      "end": 352.754,
+      "text": "la mayoría de gente no sabe, ¿sabes? Es"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 350.594,
+      "end": 354.514,
+      "text": "decir, que si te pegas el golpe ya has"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 352.754,
+      "end": 355.67400000000004,
+      "text": "pasado lo peor. Insisto, has pasado lo"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 354.514,
+      "end": 357.23400000000004,
+      "text": "peor suponiendo que no vayan a seguir"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 355.674,
+      "end": 359.354,
+      "text": "subiendo tipos, que ya te estableces en"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 357.234,
+      "end": 361.354,
+      "text": "unos tipos altos, ¿no? ¿Por qué es esto?"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 359.354,
+      "end": 363.87399999999997,
+      "text": "Porque en el corto plazo el precio del"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 361.354,
+      "end": 364.995,
+      "text": "bono se mueve en en tu contra, por eso"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 363.874,
+      "end": 366.675,
+      "text": "la renta fija, por ejemplo, este año lo"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 364.995,
+      "end": 368.435,
+      "text": "ha hecho bastante mal. Y esto es porque"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 366.675,
+      "end": 370.315,
+      "text": "si tienes un bono al 2% y salen bonos"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 368.435,
+      "end": 372.035,
+      "text": "nuevos al cuatro, nadie quiere pagarte"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 370.315,
+      "end": 373.075,
+      "text": "el 100% por tu bono. ¿Por qué? Porque es"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 372.035,
+      "end": 374.51500000000004,
+      "text": "peor que los que hay en el mercado. Con"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 373.075,
+      "end": 375.875,
+      "text": "lo cual, el precio cae al instante. Es"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 374.515,
+      "end": 377.675,
+      "text": "decir, el el golpe te lo llevas de"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 375.875,
+      "end": 379.155,
+      "text": "primeras. Aquí, pues tenemos un ejemplo."
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 377.675,
+      "end": 380.315,
+      "text": "Si tú tienes un bono a 10 años, esto"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 379.155,
+      "end": 382.55499999999995,
+      "text": "está explicado en el curso de renta"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 380.315,
+      "end": 385.755,
+      "text": "fija. Si tú tienes un bono a 10 años y"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 382.555,
+      "end": 388.475,
+      "text": "el cupón es del 2% y luego el mercado"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 385.755,
+      "end": 391.355,
+      "text": "instantáneamente sube al 4%, tu bono,"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 388.475,
+      "end": 393.95500000000004,
+      "text": "que es peor, caerá un 16,2%"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 391.355,
+      "end": 395.595,
+      "text": "eh por eh bueno, en este caso eh un"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 393.955,
+      "end": 397.115,
+      "text": "menos 18 y un menos 16 por la"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 395.595,
+      "end": 398.435,
+      "text": "convexidad. No quiero entrar en esto,"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 397.115,
+      "end": 400.435,
+      "text": "pero simplemente lo que hace es que tu"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 398.435,
+      "end": 402.395,
+      "text": "bono al 2% deja de ser atractivo porque"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 400.435,
+      "end": 403.915,
+      "text": "los bonos nuevos pagan el cuatro. Como"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 402.395,
+      "end": 405.115,
+      "text": "tu bono siempre te va a pagar un dos, la"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 403.915,
+      "end": 406.755,
+      "text": "única forma que tienes de impactar"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 405.115,
+      "end": 408.575,
+      "text": "negativamente a un bono, en este caso,"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 406.755,
+      "end": 410.695,
+      "text": "es haciendo que valga menos. Y por eso"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 408.575,
+      "end": 411.97499999999997,
+      "text": "tu bono te lo comprarían por menos de"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 410.695,
+      "end": 414.735,
+      "text": "1000, que es lo que tú pagaste. En este"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 411.975,
+      "end": 417.45500000000004,
+      "text": "caso, pues por 900 por 840, ¿no?"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 414.735,
+      "end": 419.015,
+      "text": "Aproximadamente. Aquí 837. Entonces,"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 417.455,
+      "end": 420.695,
+      "text": "instantáneamente te has llevado el golpe"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 419.015,
+      "end": 422.29499999999996,
+      "text": "de esa subida de dos puntos en los tipos"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 420.695,
+      "end": 423.655,
+      "text": "de interés, ¿vale? Esto no ocurre de la"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 422.295,
+      "end": 425.855,
+      "text": "noche a la mañana, con lo cual no se te"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 423.655,
+      "end": 427.375,
+      "text": "cae un bono un 16% de la noche a la"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 425.855,
+      "end": 429.095,
+      "text": "mañana, pero esto es lo que terminaría"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 427.375,
+      "end": 430.295,
+      "text": "pasando en un entorno de subida de"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 429.095,
+      "end": 432.25500000000005,
+      "text": "tipos, ¿no? Que a lo mejor en un año en"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 430.295,
+      "end": 434.255,
+      "text": "el que han subido los puntos un 2%, pues"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 432.255,
+      "end": 435.975,
+      "text": "tu bono a 10 años pierde un 16% de"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 434.255,
+      "end": 438.815,
+      "text": "valor. Es decir, el golpe te lo llevas"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 435.975,
+      "end": 441.01500000000004,
+      "text": "de primero, ¿no? Eh, después, eh ¿qué es"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 438.815,
+      "end": 442.495,
+      "text": "lo que pasa? Que a largo plazo eh tienes"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 441.015,
+      "end": 443.935,
+      "text": "un montón de cosas a favor. Lo primero"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 442.495,
+      "end": 445.815,
+      "text": "es la vuelta a la par. Ese bono que"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 443.935,
+      "end": 448.335,
+      "text": "hemos visto a 837 tiene que volver a"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 445.815,
+      "end": 450.215,
+      "text": "1000 para tú recuperar. Los cupones"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 448.335,
+      "end": 451.61499999999995,
+      "text": "nuevos de si compras un bono nuevo o lo"
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 450.215,
+      "end": 453.375,
+      "text": "que sea, serán mayores, con lo cual"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 451.615,
+      "end": 454.495,
+      "text": "pagarán más. Y la tendrás una"
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 453.375,
+      "end": 456.175,
+      "text": "reinversión compuesta, que no quiero"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 454.495,
+      "end": 458.375,
+      "text": "entrar en esto, pero es básicamente que"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 456.175,
+      "end": 460.095,
+      "text": "eh tu bono, tus cupones del bono se"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 458.375,
+      "end": 462.135,
+      "text": "reinvierten a un a un tipo mayor, ¿no?"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 460.095,
+      "end": 463.855,
+      "text": "Con lo cual, estas tres cosas hacen que"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 462.135,
+      "end": 465.97499999999997,
+      "text": "mantenerte en tipos altos en renta fija"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 463.855,
+      "end": 467.695,
+      "text": "no sea malo. Es decir, es malo el golpe"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 465.975,
+      "end": 469.615,
+      "text": "que te que te pegas al principio, pero"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 467.695,
+      "end": 471.295,
+      "text": "es bueno el mantenerte en tipos altos"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 469.615,
+      "end": 473.295,
+      "text": "porque tu bono, por una forma o por"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 471.295,
+      "end": 475.095,
+      "text": "otra, ya sea porque el bono recupera"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 473.295,
+      "end": 476.535,
+      "text": "hacia hacia la par, o porque los cupones"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 475.095,
+      "end": 478.855,
+      "text": "son más altos, o por la reinversión de"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 476.535,
+      "end": 480.69500000000005,
+      "text": "esos cupones, hace que estar en un"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 478.855,
+      "end": 482.255,
+      "text": "entorno de tipos altos en renta fija no"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 480.695,
+      "end": 483.655,
+      "text": "es malo, ¿vale? De hecho, pues aquí lo"
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 482.255,
+      "end": 486.335,
+      "text": "vemos, por ejemplo, en un gráfico. De"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 483.655,
+      "end": 487.79699999999997,
+      "text": "primeras te pegas un golpe, pero poco a"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 486.335,
+      "end": 489.957,
+      "text": "poco te tienes que ir recuperando hacia"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 487.797,
+      "end": 491.71700000000004,
+      "text": "par y te recuperas con una TIR mayor,"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 489.957,
+      "end": 493.277,
+      "text": "¿no? Eh, entonces, ¿y qué pasaría si"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 491.717,
+      "end": 494.597,
+      "text": "inviertes en un fondo de bonos? Insisto,"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 493.277,
+      "end": 496.23699999999997,
+      "text": "todo esto creo que se explica en el"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 494.597,
+      "end": 499.037,
+      "text": "fondo en el en el"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 496.237,
+      "end": 501.03700000000003,
+      "text": "en curso de renta fija, pero en un fondo"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 499.037,
+      "end": 502.79699999999997,
+      "text": "de renta fija, como los bonos no vencen,"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 501.037,
+      "end": 504.757,
+      "text": "se renueva la cartera, pero tú vendes un"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 502.797,
+      "end": 506.757,
+      "text": "bono y comprarás un bono similar que"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 504.757,
+      "end": 508.837,
+      "text": "tiene un cupón mayor, es decir, estás"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 506.757,
+      "end": 510.517,
+      "text": "asumiendo la pérdida por precio, pero"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 508.837,
+      "end": 512.237,
+      "text": "vas a recuperar con el cupón nuevo que"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 510.517,
+      "end": 514.877,
+      "text": "será más alto, con lo cual, a largo"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 512.237,
+      "end": 516.757,
+      "text": "plazo seguirás recuperando con una TIR"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 514.877,
+      "end": 518.637,
+      "text": "eh atractiva, ¿vale? Que es lo que tú"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 516.757,
+      "end": 520.077,
+      "text": "quieres al final del del del día, ¿vale?"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 518.637,
+      "end": 521.9559999999999,
+      "text": "Pues aquí está, ¿vale? Eh, la TIR,"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 520.077,
+      "end": 524.156,
+      "text": "¿vale? Que básicamente lo que te voy a"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 521.956,
+      "end": 526.037,
+      "text": "decir es eh esto esta esta frase es muy"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 524.156,
+      "end": 527.5569999999999,
+      "text": "buena. En renta fija el dolor inicial es"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 526.037,
+      "end": 529.557,
+      "text": "el precio de entrada a cupones mejores,"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 527.557,
+      "end": 531.237,
+      "text": "¿vale? Eh, entonces, es lo que digo, o"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 529.557,
+      "end": 533.1370000000001,
+      "text": "recuperas por el precio, porque el bono"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 531.237,
+      "end": 535.497,
+      "text": "se va se va a la par, o recuperas por"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 533.137,
+      "end": 537.497,
+      "text": "los cupones de los bonos nuevos. Pero de"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 535.497,
+      "end": 538.6569999999999,
+      "text": "una forma o de otra, la renta fija se se"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 537.497,
+      "end": 540.857,
+      "text": "vuelve interesante cuando el tipo de"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 538.657,
+      "end": 542.1370000000001,
+      "text": "interés ya ya ha subido y se y se"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 540.857,
+      "end": 544.177,
+      "text": "mantiene arriba, ¿no? Entonces, ¿qué es"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 542.137,
+      "end": 546.4169999999999,
+      "text": "lo que tenemos? Pues que eh a corto"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 544.177,
+      "end": 548.857,
+      "text": "plazo eh en la renta variable una subida"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 546.417,
+      "end": 550.457,
+      "text": "de tipos no impacta muy negativamente, o"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 548.857,
+      "end": 552.177,
+      "text": "un poco sí, como hemos visto. Sin"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 550.457,
+      "end": 553.537,
+      "text": "embargo, en la renta fija sí que impacta"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 552.177,
+      "end": 555.177,
+      "text": "muy negativamente. Por ejemplo, podéis"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 553.537,
+      "end": 556.337,
+      "text": "ver los retornos de de la renta fija"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 555.177,
+      "end": 557.817,
+      "text": "este año que han sido bastante malos."
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 556.337,
+      "end": 559.857,
+      "text": "También es verdad que nos hemos comido"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 557.817,
+      "end": 563.1370000000001,
+      "text": "tres subidas de tipos, que es mucho."
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 559.857,
+      "end": 565.097,
+      "text": "Pero a largo plazo el el tienes un una"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 563.137,
+      "end": 566.6969999999999,
+      "text": "doble forma de recuperar en renta fija,"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 565.097,
+      "end": 568.497,
+      "text": "mientras que en renta variable hace que"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 566.697,
+      "end": 569.937,
+      "text": "las empresas les cueste mucho más subir"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 568.497,
+      "end": 571.377,
+      "text": "en bolsa. Con lo cual, cuidado, porque"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 569.937,
+      "end": 573.2570000000001,
+      "text": "si lo que nos encontramos en el futuro,"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 571.377,
+      "end": 575.1769999999999,
+      "text": "que yo no lo sé, son tipos altos que se"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 573.257,
+      "end": 577.137,
+      "text": "mantienen en el tiempo, cuidado, porque"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 575.177,
+      "end": 580.097,
+      "text": "la renta fija puede dar puede dar cierta"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 577.137,
+      "end": 582.497,
+      "text": "sorpresas, ¿no? Eh, y y si creemos que"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 580.097,
+      "end": 583.817,
+      "text": "los tipos no van a subir mucho más o o o"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 582.497,
+      "end": 586.257,
+      "text": "si lo hacen van a van a subir muy"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 583.817,
+      "end": 587.857,
+      "text": "poquito, eh una subida de tipos, por"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 586.257,
+      "end": 589.8169999999999,
+      "text": "ejemplo, lo que sea, todo lo que sea"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 587.857,
+      "end": 591.137,
+      "text": "mantenerse en tipos altos es muy"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 589.817,
+      "end": 593.1370000000001,
+      "text": "positivo para la renta fija porque el"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 591.137,
+      "end": 594.617,
+      "text": "carry, el el mantenerte en el bono eh va"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 593.137,
+      "end": 597.8169999999999,
+      "text": "a ser mayor. ¿Y esto dónde nos lleva?"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 594.617,
+      "end": 600.6569999999999,
+      "text": "Pues que a día de hoy con PER de 17 el"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 597.817,
+      "end": 603.1370000000001,
+      "text": "el el retorno histórico del del S&P 500"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 600.657,
+      "end": 604.4970000000001,
+      "text": "es del 6%, mientras que el el 10 años"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 603.137,
+      "end": 606.457,
+      "text": "americano te paga un cinco, con lo cual,"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 604.497,
+      "end": 608.097,
+      "text": "la prima de invertir en renta variable"
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 606.457,
+      "end": 610.377,
+      "text": "con respecto al bono americano es"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 608.097,
+      "end": 612.318,
+      "text": "solamente de 0,94, es muy poco. Es"
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 610.377,
+      "end": 614.2779999999999,
+      "text": "decir, día de hoy hay muy pocos"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 612.318,
+      "end": 616.838,
+      "text": "incentivos, asumiendo que esto se vaya a"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 614.278,
+      "end": 618.438,
+      "text": "volver a cumplir, de tener eh renta"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 616.838,
+      "end": 620.958,
+      "text": "variable americana en lugar de su bono."
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 618.438,
+      "end": 622.2379999999999,
+      "text": "Esto es algo que aún así la gente pues"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 620.958,
+      "end": 623.8779999999999,
+      "text": "huye bastante un poco de la deuda"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 622.238,
+      "end": 625.0780000000001,
+      "text": "americana, porque ahí ya entraríamos en"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 623.878,
+      "end": 626.518,
+      "text": "quién va a pagar esta deuda el día de"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 625.078,
+      "end": 628.718,
+      "text": "mañana y el descontrol que tienen las"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 626.518,
+      "end": 630.878,
+      "text": "cuentas americanas, pero la realidad es"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 628.718,
+      "end": 633.1179999999999,
+      "text": "que si asumiéramos que hubiera gente"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 630.878,
+      "end": 634.9580000000001,
+      "text": "competente a a los mandos de la deuda"
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 633.118,
+      "end": 636.238,
+      "text": "americana, eh esto no tendría mucho"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 634.958,
+      "end": 638.5179999999999,
+      "text": "sentido, en mi opinión, invertir en"
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 636.238,
+      "end": 640.3180000000001,
+      "text": "renta variable a subir ese riesgo tan"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 638.518,
+      "end": 642.8380000000001,
+      "text": "grande adicional para obtener una"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 640.318,
+      "end": 645.038,
+      "text": "rentabilidad tan pequeña de 094 en"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 642.838,
+      "end": 646.3779999999999,
+      "text": "promedio, eh comparando los riesgos que"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 645.038,
+      "end": 647.698,
+      "text": "tiene uno y otro, ¿no?"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 646.378,
+      "end": 648.778,
+      "text": "Eh, entonces, ¿qué es lo que dice este"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 647.698,
+      "end": 649.818,
+      "text": "vídeo? Y ¿qué es lo que os quería"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 648.778,
+      "end": 651.058,
+      "text": "enseñar? Pues oye, pues que la"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 649.818,
+      "end": 652.538,
+      "text": "competencia ha vuelto, que si los"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 651.058,
+      "end": 653.938,
+      "text": "mercados se mantienen en el entorno"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 652.538,
+      "end": 655.618,
+      "text": "actual y se mantienen en este entorno"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 653.938,
+      "end": 659.6179999999999,
+      "text": "durante muchos años, cuidado, porque la"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 655.618,
+      "end": 661.538,
+      "text": "renta fija tiene un inicio de un 3,5%"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 659.618,
+      "end": 663.0980000000001,
+      "text": "anual prácticamente garantizado, que a"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 661.538,
+      "end": 664.378,
+      "text": "partir de ahí puedes seguir construyendo"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 663.098,
+      "end": 665.7779999999999,
+      "text": "rentabilidad adicional dependiendo de"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 664.378,
+      "end": 668.0980000000001,
+      "text": "qué tipo de renta fija compres,"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 665.778,
+      "end": 669.818,
+      "text": "dependiendo del horizonte temporal, eh"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 668.098,
+      "end": 671.178,
+      "text": "dependiendo de de la calidad crediticia,"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 669.818,
+      "end": 672.698,
+      "text": "etcétera, etcétera. Y no sería"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 671.178,
+      "end": 674.498,
+      "text": "descabellado ver fondos de renta fija"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 672.698,
+      "end": 676.298,
+      "text": "que en los próximos años, si si los"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 674.498,
+      "end": 677.778,
+      "text": "mercados vienen, o mejor dicho, si los"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 676.298,
+      "end": 678.818,
+      "text": "tipos de interés y la inflación se"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 677.778,
+      "end": 680.0980000000001,
+      "text": "mantiene un poco a raya, no sería"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 678.818,
+      "end": 682.7379999999999,
+      "text": "descabellado ver fondos de renta fija"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 680.098,
+      "end": 685.058,
+      "text": "que te hagan un 6 o un 7% anual durante"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 682.738,
+      "end": 687.3380000000001,
+      "text": "algunos años porque se están dando las"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 685.058,
+      "end": 688.7379999999999,
+      "text": "condiciones adecuadas para ello. Em,"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 687.338,
+      "end": 690.7379999999999,
+      "text": "pero bueno, aquí pues eso, en los"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 688.738,
+      "end": 692.018,
+      "text": "próximos años la la pregunta del millón"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 690.738,
+      "end": 693.5780000000001,
+      "text": "es, ¿los tipos se van a mantener altos"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 692.018,
+      "end": 696.0980000000001,
+      "text": "sí o no? También ojo, cuidado, eh, que"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 693.578,
+      "end": 697.578,
+      "text": "si los tipos bajan eh los retornos de la"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 696.098,
+      "end": 699.0179999999999,
+      "text": "renta fija van a ser aún más bestias,"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 697.578,
+      "end": 700.818,
+      "text": "¿vale? Ahora lo veremos. Aquí lo vemos,"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 699.018,
+      "end": 704.258,
+      "text": "¿vale? Esto es un escenario en el que"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 700.818,
+      "end": 706.3779999999999,
+      "text": "los tipos bajan un 1% y además eh tienes"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 704.258,
+      "end": 707.658,
+      "text": "una cartera con con con una TIR medio"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 706.378,
+      "end": 709.618,
+      "text": "decente, pues te puedes ir a una"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 707.658,
+      "end": 711.258,
+      "text": "rentabilidad de un 9% en renta fija. Si"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 709.618,
+      "end": 713.018,
+      "text": "los tipos se mantiene todo absolutamente"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 711.258,
+      "end": 715.178,
+      "text": "plano, pues recibirás más o menos"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 713.018,
+      "end": 716.618,
+      "text": "recibirás el cupón, ¿vale? Que que debe"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 715.178,
+      "end": 719.058,
+      "text": "ser en torno a un cuatro, la TIR en este"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 716.618,
+      "end": 720.618,
+      "text": "caso, eh que debe ser pues en torno a un"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 719.058,
+      "end": 721.898,
+      "text": "cuatro, un cinco, dependiendo. Y si"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 720.618,
+      "end": 723.538,
+      "text": "siguen subiendo los tipos, pues a lo"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 721.898,
+      "end": 725.658,
+      "text": "mejor, insisto, esto está hecho creo que"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 723.538,
+      "end": 727.418,
+      "text": "con bonos americanos del Tesoro, que no"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 725.658,
+      "end": 729.578,
+      "text": "es el mejor ejemplo porque eh creo que"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 727.418,
+      "end": 731.178,
+      "text": "este mismo ejemplo con con deuda eh"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 729.578,
+      "end": 732.778,
+      "text": "corporativa en vez de gubernamental"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 731.178,
+      "end": 734.019,
+      "text": "quedaría más bonito, ¿no? Pero que se"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 732.778,
+      "end": 735.419,
+      "text": "puede ganar bastante dinero si bajan"
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 734.019,
+      "end": 737.539,
+      "text": "tipos, se puede ganar un dinero"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 735.419,
+      "end": 739.659,
+      "text": "aceptable, bastante más que este 4% si"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 737.539,
+      "end": 741.499,
+      "text": "me pides opinión. Eh, si todo va normal,"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 739.659,
+      "end": 743.699,
+      "text": "y a perder tienes bastante poco, ¿no?"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 741.499,
+      "end": 745.059,
+      "text": "Pero eh pues eh también hay una"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 743.699,
+      "end": 747.6189999999999,
+      "text": "posibilidad de que salga mal. ¿Qué es"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 745.059,
+      "end": 749.059,
+      "text": "que salga mal? O que la que que la renta"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 747.619,
+      "end": 750.779,
+      "text": "fija lo siga haciendo regular, que la"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 749.059,
+      "end": 752.659,
+      "text": "inflación sea persistente y continúe,"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 750.779,
+      "end": 753.539,
+      "text": "que se aumente el riesgo de crédito. De"
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 752.659,
+      "end": 755.259,
+      "text": "esto no hemos hablado porque hemos"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 753.539,
+      "end": 757.059,
+      "text": "hablado mucho de deuda americana, pero"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 755.259,
+      "end": 758.5790000000001,
+      "text": "pero bueno, si fueran deuda eh"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 757.059,
+      "end": 760.259,
+      "text": "corporativa, habría que volver a hablar"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 758.579,
+      "end": 761.7389999999999,
+      "text": "de lo que es el riesgo de crédito y los"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 760.259,
+      "end": 764.379,
+      "text": "spreads de crédito."
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 761.739,
+      "end": 765.979,
+      "text": "Em, y de que pues pues bueno, y de la de"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 764.379,
+      "end": 767.379,
+      "text": "que la inflación te mine parte de la"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 765.979,
+      "end": 769.779,
+      "text": "rentabilidad, aunque esto la"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 767.379,
+      "end": 772.5790000000001,
+      "text": "rentabilidad real siempre tiene como eh"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 769.779,
+      "end": 774.239,
+      "text": "como enemigo eh a la inflación, ¿no? Que"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 772.579,
+      "end": 775.7189999999999,
+      "text": "si que si toda esta subida de tipos de"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 774.239,
+      "end": 777.279,
+      "text": "interés y este incremento de lo que te"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 775.719,
+      "end": 778.9590000000001,
+      "text": "va a dar la renta fija también viene"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 777.279,
+      "end": 780.519,
+      "text": "acompañada de una inflación mayor, pues"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 778.959,
+      "end": 782.159,
+      "text": "al final tu rentabilidad real real"
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 780.519,
+      "end": 784.559,
+      "text": "tampoco es que estés eh mejorando mucho,"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 782.159,
+      "end": 786.039,
+      "text": "¿no? Entonces, lo único que quería decir"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 784.559,
+      "end": 787.2389999999999,
+      "text": "es, cuidado con la renta fija, se está"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 786.039,
+      "end": 788.959,
+      "text": "poniendo interesante. Si queréis en otro"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 787.239,
+      "end": 790.919,
+      "text": "vídeo os digo eh qué fondos de renta"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 788.959,
+      "end": 792.679,
+      "text": "fija te deben dinero, como yo digo, te"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 790.919,
+      "end": 794.959,
+      "text": "deben o o tendrían que tener una"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 792.679,
+      "end": 796.8389999999999,
+      "text": "rentabilidad interesante suponiendo que"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 794.959,
+      "end": 799.199,
+      "text": "los tipos no suben mucho más. Eh, y a"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 796.839,
+      "end": 800.6790000000001,
+      "text": "partir de ahí, em pues que cada uno"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 799.199,
+      "end": 802.519,
+      "text": "decida si cree que es momento o no de"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 800.679,
+      "end": 804.879,
+      "text": "tener algo de esto en su cartera, aunque"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 802.519,
+      "end": 806.639,
+      "text": "normalmente el que el que tenía que"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 804.879,
+      "end": 808.679,
+      "text": "tener renta fija en en su cartera la"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 806.639,
+      "end": 810.239,
+      "text": "seguirá teniendo, y el que no tiene que"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 808.679,
+      "end": 811.919,
+      "text": "tener renta fija en su cartera porque va"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 810.239,
+      "end": 813.879,
+      "text": "a largo plazo y le encanta el riesgo,"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 811.919,
+      "end": 815.639,
+      "text": "pues puede que ni siquiera en este eh"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 813.879,
+      "end": 817.0790000000001,
+      "text": "escenario tenga que meter renta fija."
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 815.639,
+      "end": 819.699,
+      "text": "Dicho esto, creo que se ha puesto"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 817.079,
+      "end": 821.8589999999999,
+      "text": "bastante interesante y que este"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 819.699,
+      "end": 823.0989999999999,
+      "text": "mal mal año de renta fija eh guiado por"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 821.859,
+      "end": 826.619,
+      "text": "esa subida de tipos y, etcétera,"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 823.099,
+      "end": 828.2990000000001,
+      "text": "etcétera, em puede ser un momento bueno"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 826.619,
+      "end": 829.739,
+      "text": "para eh incorporar algo de esto en tu"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 828.299,
+      "end": 831.019,
+      "text": "cartera, sobre todo si tienes un perfil"
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 829.739,
+      "end": 832.379,
+      "text": "más variado, ¿no? Entonces, lo que os"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 831.019,
+      "end": 834.339,
+      "text": "quería contar es eso. De todas formas,"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 832.379,
+      "end": 835.739,
+      "text": "en otro momento podemos eh con mi"
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 834.339,
+      "end": 837.5790000000001,
+      "text": "aplicación de fondos Artemisa podemos"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 835.739,
+      "end": 839.099,
+      "text": "mirar algunos fondos eh de renta fija"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 837.579,
+      "end": 840.7389999999999,
+      "text": "que este año no lo han hecho bien, pero"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 839.099,
+      "end": 842.339,
+      "text": "que la TIR de la cartera se ha puesto"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 840.739,
+      "end": 844.9390000000001,
+      "text": "muy interesante. Hablamos de TIR del 5,"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 842.339,
+      "end": 846.2990000000001,
+      "text": "del 6% eh donde supuestamente los"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 844.939,
+      "end": 847.819,
+      "text": "próximos años tienes bastante dinero a"
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 846.299,
+      "end": 849.659,
+      "text": "ganar con un riesgo moderado. Eh, de"
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 847.819,
+      "end": 851.459,
+      "text": "igual forma, eh si tenéis dudas me las"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 849.659,
+      "end": 852.699,
+      "text": "podéis dejar en comentarios. Eh, haré"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 851.459,
+      "end": 854.4989999999999,
+      "text": "más vídeos de estos si creéis que son"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 852.699,
+      "end": 855.819,
+      "text": "interesantes y nosotros nos vemos en el"
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 854.499,
+      "end": 858.019,
+      "text": "siguiente vídeo. Se despide la pizarra"
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 855.819,
+      "end": 858.019,
+      "text": "Andrés."
+    }
+  ]
+}

@@ -5,9 +5,14 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 
 | Ruta | Tipo | Categoría | Fecha | Título | Tags |
 | --- | --- | --- | --- | --- | --- |
+| `investment/reports/informe-semanal-2026-12-26.md` | synthesis | finance | 2026-12-26 | Informe semanal del 26 de diciembre de 2026 | [informe-semanal, candidatos, cartera] |
+| `finance/videos/myinvestor-webinars/catalogo.md` | reference | finance | 2026-12-26 | Catálogo de webinars de MyInvestor | [myinvestor, webinars, catalogo, youtube] |
 | `investment/portfolio/cartera-myinvestor-propuesta/propuesta-actual.md` | portfolio-proposal | finance | 2026-12-25 | Opción A — MyInvestor en 7 fondos (100.000 € invertibles, 15.000 € objetivo en Cobas Renta FI) | [cartera, propuesta, opcion-a, myinvestor, 100k, 110k, 40-anos, 15-anos, 7-fondos, indexado-regional, small-caps, value, cobas-renta, cero-exito, traspasos, cartera-ai-80-20-7-fondos] |
+| `finance/videos/la-pizarra-de-andres/2026-12-24-entrevista-ceo-nextil/summary.md` | meeting-summary | finance | 2026-12-24 | Mi compromiso es TOTAL para hacer crecer NEXTIL (Entrevista al CEO) | [nextil, adquisiciones, convertibles, dilucion, textil, small-caps] |
 | `investment/reports/auditoria-conocimiento-financiero-2026-12-23.md` | synthesis | finance | 2026-12-23 | Auditoría del conocimiento financiero y su aplicación a la cartera | [auditoría, aprendizaje, cartera, divisa, cobertura, myinvestor] |
 | `finance/conocimiento/cobertura-divisa.md` | reference | finance | 2026-12-23 | Cobertura de divisa en fondos: cuándo comparar clases cubiertas a euros | [divisa, euro-dolar, cobertura, indexados, carteras] |
+| `finance/videos/la-pizarra-de-andres/2026-12-22-tipos-altos-renta-fija-variable/summary.md` | meeting-summary | finance | 2026-12-22 | ¿Cómo afectan los TIPOS DE INTERÉS ALTOS a la renta fija y variable? | [tipos-de-interes, renta-fija, duracion, renta-variable, valoracion, divisa] |
+| `finance/videos/myinvestor-webinars/2026-12-21-balance-inversion-2027/summary.md` | meeting-summary | finance | 2026-12-21 | Balance del año y claves para invertir en 2027 | [myinvestor, flab, gestion-cuantitativa, mixtos, amplitud, renta-fija] |
 | `finance/conocimiento/seguimiento-videos.md` | reference | finance | 2026-12-17 | Seguimiento de vídeos de la base de conocimiento del inversor | [aprendizaje, inversión, fuentes, seguimiento] |
 | `finance/videos/la-pizarra-de-andres/2026-12-15-si-eres-joven-debes-conocer-estos-conceptos-financieros/summary.md` | meeting-summary | finance | 2026-12-15 | Si eres JOVEN, debes conocer estos Conceptos Financieros | [finanzas-personales, interes-compuesto, ahorro, deuda, fondos-indexados, inmobiliario, apalancamiento, horizontes, myinvestor, azvalor] |
 | `investment/reports/sintesis-videos-2026-12-07-a-13.md` | synthesis | finance | 2026-12-14 | Qué aportaron los vídeos del 7 al 13 de diciembre de 2026 | [fuentes, auditoría, fondos, mercados, agentes-de-codigo] |
@@ -52,7 +57,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `investment/reports/auditoria-myinvestor-propuestas-2026-12-03.md` | portfolio-research | finance | 2026-12-03 | Auditoría de propuestas MyInvestor — Opción A, Neon y cartera Sol | [cartera, myinvestor, auditoria, opcion-a, neon, sol, costes, traspasos] |
 | `finance/videos/la-pizarra-de-andres/2026-12-03-comprar-acciones-entender-esto/summary.md` | meeting-summary | finance | 2026-12-03 | Si vas a COMPRAR ACCIONES, antes debes Entender ESTO | [acciones-individuales, analisis-fundamental, gestion-de-perdidas, grifols, nagacorp, wizz-air, margen-de-seguridad, psicologia-inversor] |
 | `investment/reports/informe-semanal-2026-12-02.md` | synthesis | finance | 2026-12-02 | Informe semanal — 2026-12-02 | [informe-semanal, candidatos, cartera, renta-fija, mutuafondo, small-caps, resultados-mensuales, amper, nextil, ohla, wizz-air, nagacorp] |
-| `finance/videos/myinvestor-webinars/catalogo.md` | reference | finance | 2026-12-02 | Catálogo de webinars de MyInvestor | [myinvestor, webinars, catalogo, youtube] |
 | `investment/laboratorio-carteras/cartera-de-andres/cartera-actual.md` | portfolio-snapshot | finance | 2026-12-01 | Cartera de Andrés: la cartera personal del canal, al cierre de noviembre de 2026 | [cartera, cartera-de-andres, la-pizarra-de-andres, myinvestor, cartera-meta, small-caps, value, resultado-mensual] |
 | `finance/videos/myinvestor-webinars/2026-12-01-renta-fija-rentabilizar-sin-grandes-riesgos/summary.md` | meeting-summary | finance | 2026-12-01 | Renta fija: cómo rentabilizar tu dinero sin asumir grandes riesgos | [renta-fija, monetarios, mutuactivos, mutuafondo, gestion-activa, duracion, credito, myinvestor] |
 | `finance/videos/la-pizarra-de-andres/2026-12-01-indexados-baten-mi-cartera-resultados-noviembre/summary.md` | meeting-summary | finance | 2026-12-01 | Los INDEXADOS baten a mi cartera ¿Qué voy a Hacer? (Resultados de Noviembre) | [cartera, resultados-mensuales, indexados, msci-world, efecto-divisa, cartera-meta, acciones, myinvestor] |
@@ -215,6 +219,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 209
+**Total de artefactos indexados:** 213
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.

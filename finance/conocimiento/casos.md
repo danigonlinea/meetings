@@ -132,3 +132,11 @@ cubrir la divisa y la diferencia de seguimiento de cada clase. El vídeo deja
 los ISIN y las fechas exactas abiertos. [Comprobación de vehículos comparables](fondos.md#qué-revisar-cuando-dos-vehículos-siguen-el-mismo-mercado)
 
 </details>
+
+### Crecer y crear valor por acción
+
+Revenga, CEO de Nextil (atribución inferida), plantea que la financiación convertible de las adquisiciones puede compensar su efecto sobre la participación del accionista. Usa un múltiplo ilustrativo e ingresos operativos antes de intereses, impuestos, depreciación y amortización. [Resumen](../videos/la-pizarra-de-andres/2026-12-24-entrevista-ceo-nextil/summary.md) · [Vídeo, 01:14:47–01:18:36](https://www.youtube.com/watch?v=Wgu-ioGP6_s&t=4487s).
+
+**Ejercicio.** Una empresa anuncia que el EBITDA consolidado crecerá con filiales compradas mediante deuda convertible. Las familias vendedoras mantendrán una parte de esas filiales. ¿Qué comprobarías para saber si mejora la inversión del accionista que no participa en los convertibles?
+
+**Respuesta razonada (inferida).** Parte de la caja sostenible que corresponde al grupo después de impuestos, inversión, circulante, deuda y participación de minoritarios. Estima el valor del capital y divídelo por las acciones que habría tras convertir. Compara el resultado con el escenario sin compras y prueba qué sucede si se retrasa el cierre, el margen previsto tarda en llegar o el convertible se mantiene como deuda. [Derechos y dilución](acciones.md#derechos-dilución-y-eventos-corporativos).

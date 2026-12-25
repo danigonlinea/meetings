@@ -72,6 +72,9 @@ Fuera de esos casos: `no atribuible con certeza` si el turno es dudoso, `(inferi
 | Francisco García Paramés | Gestor / presidente de Cobas Asset Management (referenciado, no invitado). | "La Pizarra de Andrés" | 2026-11-29 | Citado por Andrés a raíz de la posición del 10 % de Cobas en Wizz Air. |
 | Emérito Quintana | Asesor / gestor de Numantia Patrimonio Global (Renta 4 Multigestión). | "La Pizarra de Andrés" | 2026-12-06 | Presentado literalmente por Andrés («Emérito» en 01:27; apellido en título y descripción). Los subtítulos escriben a veces «Mérito». Sin etiquetas de hablante: los turnos de esta entrevista van marcados como `inferida`. Su fondo y plan de pensiones llevan `(lo comercializa)`. |
 
+| César Revenga | Consejero delegado de Nextil. | La Pizarra de Andrés | 2026-12-24 | Andrés lo presenta por su nombre y cargo. [Comunicado de Nextil a la CNMV](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B5d297c7b-b1ca-4b02-84c1-8bcdf18289b9%7D) |
+| Óscar Álvarez | Presidente de fLAB fUNDS. | MyInvestor (webinar) | 2026-12-21 | Presentado por nombre y cargo. Sus fondos llevan `(lo comercializa)`. |
+
 ## Gestoras y vehículos citados
 
 | Nombre canónico | Tipo | Gestor / contexto | Aparece en | Notas |
@@ -81,6 +84,9 @@ Fuera de esos casos: `no atribuible con certeza` si el turno es dudoso, `(inferi
 | Sigma Internacional | Fondo de renta variable | Gabriel Castro | 2026-11-08 | Nombrado literalmente. |
 | Gamma Global | Fondo de renta fija / crédito | Gabriel Castro | 2026-11-08 | Nombrado literalmente; en el audio alterna "Gamma Global" y "Gamma Globales". |
 | Numantia Patrimonio Global | Fondo mixto / renta variable global (compartimento de Renta 4 Multigestión) | Emérito Quintana | 2026-12-06 | ISIN `ES0173311103` (CNMV n.º 1857, Renta 4 Gestora). En 2026-12-06 declara ~424 M€ entre fondo y plan de pensiones, +20,6 % YTD 2026 y 13,3 % anual compuesto desde el 2 de julio de 2017. |
+
+| fLAB Core | Fondo mixto flexible global | fLAB fUNDS / Pure Capital | 2026-12-21 | «Flap Core» o «Flapcore» en los subtítulos. |
+| fLAB Equity | Fondo de renta variable global | fLAB fUNDS / Pure Capital | 2026-12-21 | «flap equity» en los subtítulos. |
 
 ## Canales
 
