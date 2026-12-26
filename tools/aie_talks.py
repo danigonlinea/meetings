@@ -22,11 +22,14 @@ una charla cada vez.
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -49,6 +52,9 @@ MESES = {
     "Jul": 7, "Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12,
 }
 PAUSA = 0.3  # segundos entre peticiones a YouTube
+CACHE_FILE = Path.home() / ".cache" / "meetings" / "transcripts_meta.json"
+CACHE_FALLBACK = Path(tempfile.gettempdir()) / "meetings_transcripts_meta.json"
+MAX_WORKERS = 4
 
 
 def get(url: str) -> str:
@@ -96,24 +102,30 @@ def playlist(playlist_id: str) -> tuple[int, int, list[dict]]:
 
 def collect() -> tuple[list[dict], list[str]]:
     """Todas las charlas de los eventos registrados, sin repetir id, y los avisos de lectura."""
+    tasks = [
+        (evento, playlist_id)
+        for evento, playlists in FUENTES.items()
+        for playlist_id in playlists
+    ]
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        results = list(executor.map(lambda task: playlist(task[1]), tasks))
+
     seen: set[str] = set()
     found: list[dict] = []
     avisos: list[str] = []
-    for evento, playlists in FUENTES.items():
-        for playlist_id in playlists:
-            declarado, leidas, videos = playlist(playlist_id)
-            if declarado > leidas:
-                aviso = (
-                    f"La playlist `{playlist_id}` declara {declarado} vídeos y YouTube solo "
-                    f"entrega {leidas} sin sesión: faltan {declarado - leidas} por enumerar."
-                )
-                avisos.append(aviso)
-                print(f"aviso: {aviso}", file=sys.stderr)
-            for item in videos:
-                if item["id"] in seen:
-                    continue
-                seen.add(item["id"])
-                found.append({**item, "evento": evento, "playlist": playlist_id})
+    for (evento, playlist_id), (declarado, leidas, videos) in zip(tasks, results):
+        if declarado > leidas:
+            aviso = (
+                f"La playlist `{playlist_id}` declara {declarado} vídeos y YouTube solo "
+                f"entrega {leidas} sin sesión: faltan {declarado - leidas} por enumerar."
+            )
+            avisos.append(aviso)
+            print(f"aviso: {aviso}", file=sys.stderr)
+        for item in videos:
+            if item["id"] in seen:
+                continue
+            seen.add(item["id"])
+            found.append({**item, "evento": evento, "playlist": playlist_id})
     # El vídeo de Clauson figura en el programa oficial, pero aún no aparece en las playlists.
     if "dhlpFrzDyoU" not in seen:
         found.append({
@@ -125,21 +137,92 @@ def collect() -> tuple[list[dict], list[str]]:
     return found, avisos
 
 
-def ingested() -> dict[str, dict]:
-    """id → {carpeta, fecha} de cada transcripción del repositorio."""
-    done: dict[str, dict] = {}
-    for path in ROOT.rglob("transcript.json"):
-        if set(path.relative_to(ROOT).parts) & NO_RECORRER:
-            continue
+def _load_cache() -> tuple[dict[str, dict], Path]:
+    """Carga el caché de metadatos de transcripciones desde fuera del repo."""
+    for candidate in (CACHE_FILE, CACHE_FALLBACK):
         try:
-            source = json.loads(path.read_text(encoding="utf-8")).get("source", {})
+            data = json.loads(candidate.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data, candidate
         except (OSError, ValueError):
             continue
-        if source.get("video_id"):
-            done[source["video_id"]] = {
-                "carpeta": str(path.parent.relative_to(ROOT)),
-                "fecha": str(source.get("upload_date", ""))[:10],
+    return {}, CACHE_FILE
+
+
+def _write_cache(cache: dict[str, dict], preferred: Path) -> None:
+    """Escribe el caché atómicamente (tmp + os.replace), ignorando errores de E/S."""
+    payload = json.dumps(cache, ensure_ascii=False)
+    for target in (preferred, CACHE_FALLBACK):
+        tmp_path: str | None = None
+        try:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(
+                mode="w", encoding="utf-8", dir=target.parent, suffix=".tmp", delete=False
+            ) as tmp:
+                tmp_path = tmp.name
+                tmp.write(payload)
+            os.replace(tmp_path, target)
+            return
+        except OSError:
+            if tmp_path:
+                try:
+                    os.unlink(tmp_path)
+                except OSError:
+                    pass
+            if target == CACHE_FALLBACK:
+                return
+
+
+def ingested() -> dict[str, dict]:
+    """id → {carpeta, fecha} de cada transcripción del repositorio (con caché mtime_ns+size)."""
+    cache, cache_path = _load_cache()
+    new_cache: dict[str, dict] = {}
+    done: dict[str, dict] = {}
+    dirty = False
+
+    for path in ROOT.rglob("transcript.json"):
+        rel_path = path.relative_to(ROOT)
+        if set(rel_path.parts) & NO_RECORRER:
+            continue
+        rel = rel_path.as_posix()
+        try:
+            st = path.stat()
+        except OSError:
+            continue
+        mtime_ns = st.st_mtime_ns
+        size = st.st_size
+        entry = cache.get(rel)
+        if (
+            isinstance(entry, dict)
+            and entry.get("mtime_ns") == mtime_ns
+            and entry.get("size") == size
+        ):
+            video_id = entry.get("video_id")
+            fecha = str(entry.get("fecha", ""))[:10]
+            new_cache[rel] = entry
+        else:
+            try:
+                source = json.loads(path.read_text(encoding="utf-8")).get("source", {})
+            except (OSError, ValueError):
+                continue
+            video_id = source.get("video_id") or None
+            fecha = str(source.get("upload_date", ""))[:10]
+            new_cache[rel] = {
+                "mtime_ns": mtime_ns,
+                "size": size,
+                "video_id": video_id,
+                "fecha": fecha,
             }
+            dirty = True
+
+        if video_id:
+            done[video_id] = {
+                "carpeta": str(path.parent.relative_to(ROOT)),
+                "fecha": fecha,
+            }
+
+    if len(new_cache) != len(cache) or dirty:
+        _write_cache(new_cache, cache_path)
     return done
 
 
@@ -173,20 +256,41 @@ def published(video_id: str) -> str:
     return f"{year}-{MESES[month]:02d}-{int(day):02d}"
 
 
-def with_dates(items: list[dict]) -> list[dict]:
+def with_dates(items: list[dict], done: dict[str, dict] | None = None) -> list[dict]:
     """Rellena la fecha de cada charla: catálogo anterior, transcripción o página del vídeo."""
     known = cached_dates()
-    done = ingested()
+    if done is None:
+        done = ingested()
+    missing_ids: list[str] = []
+    seen_missing: set[str] = set()
     for item in items:
-        item["fecha"] = (
+        fecha = (
             item["id"] in done and done[item["id"]]["fecha"]
-        ) or known.get(item["id"]) or published(item["id"])
+        ) or known.get(item["id"])
+        if fecha:
+            item["fecha"] = fecha
+        else:
+            item["fecha"] = ""
+            if item["id"] not in seen_missing:
+                seen_missing.add(item["id"])
+                missing_ids.append(item["id"])
+    if missing_ids:
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+            fetched = dict(zip(missing_ids, executor.map(published, missing_ids)))
+        for item in items:
+            if not item["fecha"]:
+                item["fecha"] = fetched.get(item["id"], "")
     return items
 
 
-def write_catalogo(items: list[dict], avisos: list[str] | None = None) -> Path:
+def write_catalogo(
+    items: list[dict],
+    avisos: list[str] | None = None,
+    done: dict[str, dict] | None = None,
+) -> Path:
     """Reescribe el catálogo markdown con el estado de cada charla."""
-    done = ingested()
+    if done is None:
+        done = ingested()
     rows = sorted(items, key=lambda i: (i.get("fecha") or "0000-00-00", i["titulo"]), reverse=True)
     pending = [i for i in rows if i["id"] not in done]
     por_evento = {evento: sum(1 for i in pending if i["evento"] == evento) for evento in FUENTES}
@@ -258,14 +362,15 @@ def main(argv: list[str]) -> int:
     if command == "pendientes":
         done = ingested()
         pendientes = [item for item in items if item["id"] not in done]
-        pendientes = with_dates(pendientes)
+        pendientes = with_dates(pendientes, done=done)
         pendientes.sort(key=lambda i: (i.get("fecha") or "0000-00-00"), reverse=True)
         for item in pendientes:
             print("\t".join([item["id"], item["fecha"], item["evento"], item["titulo"]]))
         return 0
 
     if command == "catalogo":
-        path = write_catalogo(with_dates(items), avisos)
+        done = ingested()
+        path = write_catalogo(with_dates(items, done=done), avisos, done=done)
         print(f"escrito: {path.relative_to(ROOT)} ({len(items)} charlas)")
         return 0
 

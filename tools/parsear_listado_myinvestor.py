@@ -114,10 +114,19 @@ NOMBRE_CLASE = {
 
 CAMPOS_NUMERICOS = ["nav", "ytd_2026", "r1a", "r3a", "r5a", "ter", "srri"]
 
+TR_RE = re.compile(r"<tr[^>]*>.*?</tr>", re.S)
+TD_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
+ISIN_RE = re.compile(r'/app/explore/investments/funds/([A-Z0-9]+)"')
+TITLE_RE = re.compile(r'title="([^"]+)"')
+SLIDER_RE = re.compile(r'role="slider"[^>]*aria-valuenow="(\d+)"')
+TAG_RE = re.compile(r"<[^>]+>")
+WS_RE = re.compile(r"\s+")
+SRRI_RE = re.compile(r"^\d/7$")
+
 
 def texto(td: str) -> str:
-    t = re.sub(r"<[^>]+>", " ", td)
-    return html.unescape(re.sub(r"\s+", " ", t)).strip()
+    t = TAG_RE.sub(" ", td)
+    return html.unescape(WS_RE.sub(" ", t)).strip()
 
 
 def numero(v: str) -> float | None:
@@ -134,24 +143,24 @@ def numero(v: str) -> float | None:
 
 def parsear(html_path: Path) -> list[dict]:
     data = html_path.read_text(encoding="utf-8", errors="replace")
-    filas = re.findall(r"<tr[^>]*>.*?</tr>", data, re.S)
+    filas = TR_RE.findall(data)
     vistos: dict[str, dict] = {}
     for fila in filas:
-        m = re.search(r"/app/explore/investments/funds/([A-Z0-9]+)\"", fila)
+        m = ISIN_RE.search(fila)
         if not m:
             continue
         isin = m.group(1)
         if isin in vistos:
             continue  # duplicado de columna fija: gana la primera fila completa
-        tds = re.findall(r"<td[^>]*>(.*?)</td>", fila, re.S)
+        tds = TD_RE.findall(fila)
         if len(tds) != 12:
             continue
-        nombre_m = re.search(r'title="([^"]+)"', tds[0])
-        estrellas_m = re.search(r'role="slider"[^>]*aria-valuenow="(\d+)"', tds[0])
+        nombre_m = TITLE_RE.search(tds[0])
+        estrellas_m = SLIDER_RE.search(tds[0])
         tipo = texto(tds[1])
         categoria = texto(tds[3])
         riesgo = texto(tds[10])
-        srri = int(riesgo.split("/")[0]) if re.match(r"^\d/7$", riesgo) else None
+        srri = int(riesgo.split("/")[0]) if SRRI_RE.match(riesgo) else None
         reg = {
             "isin": isin,
             "nombre": html.unescape(nombre_m.group(1)) if nombre_m else None,
