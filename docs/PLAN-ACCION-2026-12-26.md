@@ -43,8 +43,8 @@ Estado verificado: `main` en `29c1872` igual a `origin/main`; `verify.py` con 0 
 ## Por revisar
 
 - Dos avisos de `verify.py`: resúmenes con transcripción pegada (07/10 y 09/10/2026). No bloquean.
-- Backlog de AI Engineer: 186 charlas pendientes en `ai/ai-engineer/catalogo.md`; fuera de la
-  pasada financiera salvo encargo.
+- Backlog de AI Engineer: 176 charlas pendientes en `ai/ai-engineer/catalogo.md` (10 ingeridas el
+  26/12: de Yacine Mahdid a George Fraser); fuera de la pasada financiera salvo encargo.
 - Candidatos del 26/12 (fLAB Core, fLAB Equity, Nextil) sin incorporar; solo seguimiento.
 
 ## Por implementar (mejoras del repo, opcionales)
