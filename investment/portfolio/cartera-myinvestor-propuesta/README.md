@@ -50,6 +50,6 @@ Es independiente de `../cartera-renta4/`: no comparte saldos, ni propuesta, ni c
 
 ## Pendientes
 
-- Ejecutar la suscripción de ajuste en efectivo a `iShares Developed World S` (`IE000ZYRH0Q7`), prevista para la próxima semana, tras confirmar el abono real de `BlackRock → World` y aplicar `cobertura-divisa` antes de fijar la clase.
+- Ejecutar la suscripción de ajuste en efectivo a `iShares Developed World S` (`IE000ZYRH0Q7`), prevista para la próxima semana, tras confirmar el abono real de `BlackRock → World` y decidir la clase con la revisión de `cobertura-divisa` ya registrada en `propuesta-actual.md` §6.1 (26/12/2026).
 - Confirmar y registrar en `propuesta-actual.md` y en una nueva foto de `cartera-actual.md` las fechas e importes liquidados reales de todas las órdenes realizadas (la última foto verificada sigue siendo la del 30/10/2026).
 - Gastos mensuales reales para dimensionar el colchón de emergencia (`Groupama`).

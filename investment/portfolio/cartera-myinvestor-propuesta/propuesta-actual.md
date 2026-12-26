@@ -30,8 +30,8 @@ Cobas Renta FI, `10.000 €` en Ardtur y `10.000 €` en Goldman Sachs. **Solo q
 orden pendiente:** la suscripción de ajuste en efectivo desde cuenta hacia
 **iShares Developed World S** (`IE000ZYRH0Q7`) por la diferencia hasta `35.000 €`
 (estimada en `~5.000 €`), prevista para la próxima semana (semana del 28/12/2026), tras
-confirmar el abono liquidado en World y completar la revisión de clase con
-`cobertura-divisa` ([§6.1](#61-comprobaciones-previas-obligatorias-en-myinvestor)). El
+confirmar el abono liquidado en World y con la revisión de clase hecha con
+`cobertura-divisa` (decisión del titular pendiente, [§6.1](#61-comprobaciones-previas-obligatorias-en-myinvestor)). El
 [plan de ejecución](#5-plan-de-ejecución-desde-cartera-actualmd) recoge el detalle.
 
 ## Composición vigente
@@ -269,10 +269,33 @@ pendiente confirmar los importes liquidados y las fechas con la app o los justif
 
 ### 6.1. Comprobaciones previas obligatorias en MyInvestor
 
-Antes de fijar la clase para el ajuste pendiente del World, aplica
-[cobertura-divisa](../../../.agents/skills/cobertura-divisa/SKILL.md) a la cartera objetivo.
-La revisión de la clase para ese ajuste queda pendiente de la comparación y de la decisión
-del titular. Las órdenes cursadas se consultan en el seguimiento de la migración.
+**Revisión de clase con cobertura-divisa (26/12/2026).** EUR/USD de referencia: **1,0695** a
+24/12/2026 (último dato del BCE), percentil 0,8 del rango del último año (1,0678–1,1974), 12 %
+del de 3 años y 26 % del de 5 años. Es zona baja del rango reciente; Andrés dijo el 18/12 que
+anunciaría un vídeo sobre el Euro Hedge y el 13/12 consideró más atractiva la cobertura cuanto
+más barato está el euro. La cartera objetivo tiene 35 % en el World sin cubrir (`IE000ZYRH0Q7`).
+Clases comparadas con datos del MCP de MyInvestor a 23–24/12/2026:
+
+| Clase | ISIN | TER | Mínimo en MyInvestor | Corte | YTD 2026 | 1A | 2025 |
+| --- | --- | ---: | ---: | --- | ---: | ---: | ---: |
+| iShares Developed World S EUR (sin cubrir) | `IE000ZYRH0Q7` | 0,06 % | 0 € | 09:00 | +18,2 % | +18,2 % | — |
+| iShares Developed World D EUR Hedged | `IE000M0KK797` | 0,14 % | 1 € | 12:00 | +7,4 % | +7,3 % | +16,8 % |
+| Fidelity MSCI World P Acc EUR Hedged | `IE00BYX5P602` | 0,17 % | 1 € | 16:00 | +8,7 % | +7,7 % | +16,6 % |
+
+- **Coste de cubrir:** +0,08 pp de TER con la clase D (28 €/año sobre 35.000 €) y +0,11 pp con
+  Fidelity (38,50 €/año), más el carry de los forwards estimado en 0,85–1,10 pp/año por el
+  diferencial de tipos (Fed 3,75–4,00 % frente a BCE 2,90 %), unos 300–385 €/año sobre 35.000 €.
+- **Efecto de la divisa sobre el bloque de 35.000 €:** un movimiento del ±10 % del EUR/USD mueve
+  el valor en euros unos +3.889 € (euro a 0,9625) o −3.182 € (euro a 1,1765), diez veces el
+  coste anual de la cobertura. En 2026 el euro cayó y la clase sin cubrir ganó unos 10,8 pp más
+  que la cubierta; en 2025, con el euro al alza, la cubierta ganó 9,6 pp más.
+- **Estado:** comparación registrada; la elección de la clase para la suscripción de ajuste
+  (~5.000 €) es del titular. Las tres clases son contratables con mínimo 0–1 € en el MCP, así
+  que el tamaño del ticket no limita la opción cubierta. Señal de revisión: EUR/USD y decisión
+  del titular antes de cursar la orden; si se opta por cubrir, valorar el traspaso del bloque
+  completo (0 € IRPF) y no solo el ajuste.
+
+Las órdenes cursadas se consultan en el seguimiento de la migración.
 
 1. **Suscripción bonificada al `0 %` en pantalla:** el folleto de `GS Global Small CORE` declara hasta un `5,50 %` de comisión máxima de entrada. Confirmar `0,00 %` en la boleta previa antes de firmar.
 2. **Acceso y custodia en clase S:** `iShares Developed World S` (`IE000ZYRH0Q7`) declara mínimo institucional de `200 M€` en folleto (comercializado en MyInvestor con mínimo `0 €`); confirmar en pantalla que sigue abierto sin comisión de custodia.

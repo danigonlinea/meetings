@@ -18,10 +18,12 @@ description: Usar cuando corra la revisión semanal de canales (cron del agente 
 
 ## Límites duros
 
-- **Solo lo nuevo.** Se ingiere lo que devuelve `python3 tools/nuevos.py`: vídeos publicados
-  **desde** la última transcripción ingerida (misma fecha incluida, sin repetir por ID). El backlog
-  antiguo (140 webinars de 2023-2025) **no es nuevo** y no se toca en la pasada semanal; si el dueño
-  quiere cerrarlo, es un encargo aparte.
+- **Solo lo nuevo.** Se ingiere lo que devuelve `python3 tools/nuevos.py`: en La Pizarra, los
+  vídeos del feed RSS (unas 15 publicaciones recientes) que no estén ingeridos, aunque sean
+  anteriores a la última ingesta; en MyInvestor, los publicados **desde** la última transcripción
+  ingerida (misma fecha incluida, sin repetir por ID). El backlog antiguo (140 webinars de
+  2023-2025) **no es nuevo** y no se toca en la pasada semanal; si el dueño quiere cerrarlo, es un
+  encargo aparte.
 - **Máximo 3 piezas por ejecución.** En serie: YouTube responde 429 en paralelo.
 - Nada de `--force`. Un `transcript.json` existente no se toca.
 - **Referencia de cartera en solo lectura:** usa únicamente
@@ -45,7 +47,7 @@ Si falla, para: hay trabajo local sin subir y el rebase lo pisaría.
 python3 tools/nuevos.py            # --help: --dias N (ventana si no hay ingesta previa), --json, --backlog
 ```
 
-Devuelve las piezas de cada fuente publicadas **desde la fecha de su última ingesta**, con fecha,
+Devuelve las piezas de cada fuente que faltan por ingerir, con fecha,
 ID y enlace. Compara por ID. Si una fuente falla, usa los resultados de la otra y anota el fallo
 en el informe y en el resumen de cinco líneas. Si ninguna devuelve piezas y hay un fallo,
 reporta la consulta incompleta en el resumen de cinco líneas.

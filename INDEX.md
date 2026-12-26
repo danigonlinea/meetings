@@ -7,12 +7,15 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | --- | --- | --- | --- | --- | --- |
 | `investment/reports/informe-semanal-2026-12-26.md` | synthesis | finance | 2026-12-26 | Informe semanal del 26 de diciembre de 2026 | [informe-semanal, candidatos, cartera] |
 | `finance/videos/myinvestor-webinars/catalogo.md` | reference | finance | 2026-12-26 | Catálogo de webinars de MyInvestor | [myinvestor, webinars, catalogo, youtube] |
+| `docs/PLAN-ACCION-2026-12-26.md` | revision | finance | 2026-12-26 | Plan de acción — 26 de diciembre de 2026 | [plan, accion, cobertura, cartera, informe-semanal, ingesta] |
 | `investment/portfolio/cartera-myinvestor-propuesta/propuesta-actual.md` | portfolio-proposal | finance | 2026-12-25 | Opción A — MyInvestor en 7 fondos (100.000 € invertibles, 15.000 € objetivo en Cobas Renta FI) | [cartera, propuesta, opcion-a, myinvestor, 100k, 110k, 40-anos, 15-anos, 7-fondos, indexado-regional, small-caps, value, cobas-renta, cero-exito, traspasos, cartera-ai-80-20-7-fondos] |
 | `finance/videos/la-pizarra-de-andres/2026-12-24-entrevista-ceo-nextil/summary.md` | meeting-summary | finance | 2026-12-24 | Mi compromiso es TOTAL para hacer crecer NEXTIL (Entrevista al CEO) | [nextil, adquisiciones, convertibles, dilucion, textil, small-caps] |
 | `investment/reports/auditoria-conocimiento-financiero-2026-12-23.md` | synthesis | finance | 2026-12-23 | Auditoría del conocimiento financiero y su aplicación a la cartera | [auditoría, aprendizaje, cartera, divisa, cobertura, myinvestor] |
 | `finance/conocimiento/cobertura-divisa.md` | reference | finance | 2026-12-23 | Cobertura de divisa en fondos: cuándo comparar clases cubiertas a euros | [divisa, euro-dolar, cobertura, indexados, carteras] |
 | `finance/videos/la-pizarra-de-andres/2026-12-22-tipos-altos-renta-fija-variable/summary.md` | meeting-summary | finance | 2026-12-22 | ¿Cómo afectan los TIPOS DE INTERÉS ALTOS a la renta fija y variable? | [tipos-de-interes, renta-fija, duracion, renta-variable, valoracion, divisa] |
 | `finance/videos/myinvestor-webinars/2026-12-21-balance-inversion-2027/summary.md` | meeting-summary | finance | 2026-12-21 | Balance del año y claves para invertir en 2027 | [myinvestor, flab, gestion-cuantitativa, mixtos, amplitud, renta-fija] |
+| `finance/videos/la-pizarra-de-andres/2026-12-20-loteria-que-hacer/summary.md` | meeting-summary | finance | 2026-12-20 | ¿Qué Hacer si te Toca la Lotería? (Pero mejor NO Juegues) | [loteria, deuda, hipoteca, inmuebles, apalancamiento, carteras, ahorro, monetarios] |
+| `finance/videos/la-pizarra-de-andres/2026-12-18-volatilidad-mercados/summary.md` | meeting-summary | finance | 2026-12-18 | Un año de Mucha Volatilidad: nadie sabe nada (Actualización de mercados) | [mercados, volatilidad, divisa, cobertura, bce, tipos, previsiones, nvidia] |
 | `finance/conocimiento/seguimiento-videos.md` | reference | finance | 2026-12-17 | Seguimiento de vídeos de la base de conocimiento del inversor | [aprendizaje, inversión, fuentes, seguimiento] |
 | `finance/videos/la-pizarra-de-andres/2026-12-15-si-eres-joven-debes-conocer-estos-conceptos-financieros/summary.md` | meeting-summary | finance | 2026-12-15 | Si eres JOVEN, debes conocer estos Conceptos Financieros | [finanzas-personales, interes-compuesto, ahorro, deuda, fondos-indexados, inmobiliario, apalancamiento, horizontes, myinvestor, azvalor] |
 | `investment/reports/sintesis-videos-2026-12-07-a-13.md` | synthesis | finance | 2026-12-14 | Qué aportaron los vídeos del 7 al 13 de diciembre de 2026 | [fuentes, auditoría, fondos, mercados, agentes-de-codigo] |
@@ -219,6 +222,6 @@ Orden de lectura: `AGENTS.md` → este índice → el artefacto concreto.
 | `finance/videos/myinvestor-webinars/2024-12-18-entrevista-carlos-val-carreres-myinvestor-value/summary.md` | meeting-summary | finance | 2024-12-18 | Entrevista a Carlos Val-Carreres (MyInvestor Value): value en small caps europeas, clases del fondo y planes de pensiones | [myinvestor, webinar, value, small-caps, fondo, plan-de-pensiones, comisiones, clase-c, transicion-energetica, largo-plazo] |
 | `finance/videos/others/2012-11-27-ackman-finance-basics/summary.md` | meeting-summary | finance | 2012-11-27 | William Ackman: todo lo que necesitas saber de finanzas e inversión en una hora (Big Think) | [finanzas-basicas, contabilidad, valoracion, interes-compuesto, riesgo, value-investing, ackman, big-think, educacion-financiera] |
 
-**Total de artefactos indexados:** 213
+**Total de artefactos indexados:** 216
 
 Enrutado por pregunta y reglas de precisión: `AGENTS.md`. Convenciones de nombres y comandos: `README.md`.

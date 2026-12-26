@@ -133,6 +133,19 @@ los ISIN y las fechas exactas abiertos. [Comprobación de vehículos comparables
 
 </details>
 
+### Amortizar deuda cara o invertir el dinero
+
+Andrés (20/12) propone quitar primero toda deuda por encima del 5 %, umbral que presenta como opinión personal. Con 20.000 € al 7,54 % y una cuota de 400 €/mes, liquidarla evita unos 4.000 € de intereses y libera esa cuota. [Resumen](../videos/la-pizarra-de-andres/2026-12-20-loteria-que-hacer/summary.md) · [Vídeo, 04:43–05:19](https://www.youtube.com/watch?v=gjxlKW68Lqk&t=283s)
+
+**Ejercicio.** Tienes un préstamo de 20.000 € al 7,54 % y una cartera de fondos con una rentabilidad esperada del 6 % anual. ¿Qué comparas antes de decidir si amortizas?
+
+<details>
+<summary>Ver respuesta</summary>
+
+Compara el tipo del préstamo con el retorno neto esperado de la cartera y con el riesgo que asumes (aplicación inferida). La amortización da un ahorro seguro de intereses y comisiones; la inversión no está garantizada y puede caer justo cuando necesitas el dinero. Revisa si quedan gastos de cancelación, si pierdes ventajas fiscales o de liquidez y si mantienes un colchón. Si el préstamo es barato (por debajo de lo que esperas ganar neto) y tienes margen, invertir puede compensar; si el tipo es alto o no tienes colchón, amortizar primero. El umbral del 5 % es una referencia del ponente, no una regla universal. [Alternativas con dinero después de impuestos](fiscalidad-y-jubilacion.md#comparar-alternativas-con-el-dinero-disponible-después-de-impuestos)
+
+</details>
+
 ### Crecer y crear valor por acción
 
 Revenga, CEO de Nextil (atribución inferida), plantea que la financiación convertible de las adquisiciones puede compensar su efecto sobre la participación del accionista. Usa un múltiplo ilustrativo e ingresos operativos antes de intereses, impuestos, depreciación y amortización. [Resumen](../videos/la-pizarra-de-andres/2026-12-24-entrevista-ceo-nextil/summary.md) · [Vídeo, 01:14:47–01:18:36](https://www.youtube.com/watch?v=Wgu-ioGP6_s&t=4487s).

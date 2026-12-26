@@ -10,6 +10,11 @@ Definición de «nuevo»: el vídeo se publicó **desde** la fecha del más reci
 repositorio (por fuente) y no está ingerido. Se compara por ID, así que un vídeo de esa misma fecha
 que aún falte entra. No es «lo que falta»: el backlog de 140 webinars de 2023-2025 no es nuevo.
 
+En La Pizarra de Andrés el feed RSS es la ventana (unas 15 publicaciones recientes): se listan
+todas las que no estén ingeridas, sin filtro de fecha, para que un vídeo saltado en una pasada
+no desaparezca cuando se ingiere uno posterior. MyInvestor mantiene el corte de fecha porque su
+backlog antiguo no se ingiere en la pasada semanal.
+
 Fuentes:
   - La Pizarra de Andrés: RSS del canal `UCEXbEm8RUvRkKUEo2RjKd9w` (fechas reales, títulos en
     español). `@LaPizarradeAndrésLive` es otro canal y no se ingiere.
@@ -18,9 +23,6 @@ Fuentes:
   - AI Engineer: charlas de `AIE NYC 2026` y `AIE CODE 2026`, leídas de sus playlists
     (`tools/aie_talks.py`). Es backlog, no goteo: se informa del total pendiente y de las tres
     más recientes, no se listan las 131.
-
-Sin estado: la marca de agua es la fecha de la última transcripción ingerida, así que si el
-cron falla dos semanas, la siguiente recupera lo que faltó.
 """
 
 from __future__ import annotations
@@ -105,11 +107,7 @@ def pending_aie(done: dict[str, dict] | None = None) -> list[dict]:
 
 
 def _fetch_channel(done: dict[str, dict], cutoff: date) -> list[dict]:
-    return [
-        item
-        for item in feed(CANAL["id"])
-        if item["id"] not in done and item["fecha"] >= cutoff
-    ]
+    return [item for item in feed(CANAL["id"]) if item["id"] not in done]
 
 
 def _fetch_webinars(done: dict[str, dict], cutoff: date) -> tuple[list[dict], int]:
@@ -189,7 +187,7 @@ def main() -> int:
     if CANAL["nombre"] in failures:
         print(f"{CANAL['nombre']}: consulta fallida ({failures[CANAL['nombre']]})")
     else:
-        print(f"{CANAL['nombre']}: {len(channel_new)} nuevos desde {channel_cut or 'sin ingesta previa'}")
+        print(f"{CANAL['nombre']}: {len(channel_new)} pendientes en el feed (última ingesta: {channel_cut or 'ninguna'})")
     for item in channel_new:
         print(f"  {item['fecha']}  {item['id']}  {item['titulo'][:70]}")
         print(f"              https://www.youtube.com/watch?v={item['id']}")
@@ -213,7 +211,7 @@ def main() -> int:
         backlog = "no verificado" if backlog_webinars is None else f"{backlog_webinars} webinars"
         print(f"\nBacklog antiguo (no es nuevo, no se ingiere solo): {backlog}")
     if not channel_new and not webinars_new and not aie and not failures:
-        print("\nSin novedades: nada publicado después de la última ingesta.")
+        print("\nSin novedades: nada pendiente en el feed ni en el catálogo reciente.")
     return 0
 
 

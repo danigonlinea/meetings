@@ -11,7 +11,7 @@ status: living
 
 ## Sorpresas, tipos y ciclo
 
-Anota la fecha, el dato anterior revisado, la expectativa y el dato publicado. Distingue inflación general y subyacente, empleo, actividad y señal de política monetaria. Separa tipos oficiales, curva de mercado, tipos reales y diferenciales. Escribe qué precio o flujo del activo cambiaría y por qué. Una lectura de mercado solo cambia la ficha si altera una hipótesis concreta.
+Anota la fecha, el dato anterior revisado, la expectativa y el dato publicado. Distingue inflación general y subyacente, empleo, actividad y señal de política monetaria. Separa tipos oficiales, curva de mercado, tipos reales y diferenciales. Escribe qué precio o flujo del activo cambiaría y por qué. Una lectura de mercado solo cambia la ficha si altera una hipótesis concreta. Si un dato coincide con lo esperado y el activo apenas se mueve, la sorpresa puede estar en la trayectoria que el mercado ya descontaba. Trata los objetivos de índice de los bancos como previsiones fechadas: anota fecha y nivel y compáralos con el resultado antes de darles peso.
 
 ## Concentración, rotación y burbujas
 
@@ -30,4 +30,4 @@ Formula qué protege contra cada shock y qué podría hacer fallar la protecció
 | Circula una explicación convincente de la caída | Reconstruye escenarios rivales con documentos, flujos y financiación. Si el riesgo es de contabilidad, examina cobros, concentración y garantías. | Espera o amplía la investigación si el hecho decisivo sigue sin confirmación. |
 | El activo funcionó como refugio en una crisis | Compara el mismo horizonte en un shock de crecimiento y otro inflacionario, incorporando divisa y liquidez. | Especifica qué daño puede amortiguar y en qué escenario dejaría de hacerlo. |
 
-[Andrés, tipos y expectativas](../videos/la-pizarra-de-andres/2026-07-05-mercados-en-alerta-por-la-subida-de-tipos-de-interes/summary.md) · [Lectura macroeconómica](../videos/la-pizarra-de-andres/2026-09-25-que-hara-el-mercado-aprende-a-leer-los-datos-macroeconomicos/summary.md) · [Andrés, escenarios en un episodio de pánico](../videos/la-pizarra-de-andres/2026-11-22-panico-mercados-comprar-vender-o-esperar/summary.md)
+[Andrés, tipos y expectativas](../videos/la-pizarra-de-andres/2026-07-05-mercados-en-alerta-por-la-subida-de-tipos-de-interes/summary.md) · [Lectura macroeconómica](../videos/la-pizarra-de-andres/2026-09-25-que-hara-el-mercado-aprende-a-leer-los-datos-macroeconomicos/summary.md) · [Andrés, escenarios en un episodio de pánico](../videos/la-pizarra-de-andres/2026-11-22-panico-mercados-comprar-vender-o-esperar/summary.md) · [Andrés, previsiones fallidas y BCE](../videos/la-pizarra-de-andres/2026-12-18-volatilidad-mercados/summary.md)

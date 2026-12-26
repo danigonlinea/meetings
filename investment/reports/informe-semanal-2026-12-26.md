@@ -19,6 +19,8 @@ status: final
 
 Entraron las tres publicaciones más recientes de las cinco detectadas en las fuentes financieras. Quedaron pendientes los vídeos de Andrés sobre [lotería, 20/12](https://www.youtube.com/watch?v=gjxlKW68Lqk), y [volatilidad de mercados, 18/12](https://www.youtube.com/watch?v=SLLr1eP2aLo). La consulta de las listas de AI Engineer fue parcial y su catálogo queda fuera de esta pasada financiera.
 
+**Actualización del 26/12.** Se ingirieron los dos vídeos que quedaban pendientes: [Un año de mucha volatilidad, 18/12](../../finance/videos/la-pizarra-de-andres/2026-12-18-volatilidad-mercados/summary.md) y [¿Qué hacer si te toca la lotería?, 20/12](../../finance/videos/la-pizarra-de-andres/2026-12-20-loteria-que-hacer/summary.md). El de volatilidad aporta un dato de divisa para la cartera (unos 10 puntos de retorno anual atribuidos al euro, con el EUR/USD en 1,068–1,072) y el de lotería repite criterios de deuda cara y apalancamiento ya recogidos en el vídeo del 15/12.
+
 ## Lo importante de la semana
 
 - Andrés separa el retroceso inicial de un bono cuando suben los rendimientos de lo que puede cobrar el inversor desde el nuevo precio. La duración, el plazo de inversión y el crédito determinan cuánto pesa cada efecto. [05:38–09:26](https://www.youtube.com/watch?v=czDd5XJW1_w&t=338s).
