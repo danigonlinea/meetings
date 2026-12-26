@@ -1,0 +1,4517 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
+    "video_id": "cYcYfM9Mvwo",
+    "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+    "description": "Cloudflare bet early that AI models would get smaller and network latency would matter. Instead models grew to trillions of parameters, so Cloudflare pivoted to serving them. Then System 1 decision models arrived, and Cloudflare trained its own over a weekend and shipped four models in three weeks. Michelle Chen, group PM for Workers AI, tells that story and demos Clef and Cleric alongside an LLM on a CI triage task: about 2x faster, 72% cheaper and 94% fewer tokens, with the same answer.\n\nSpeaker info:\n- https://www.cloudflare.com\n\nTimestamps:\n0:00 - Why Cloudflare became a neolab\n1:42 - From CDN to edge infrastructure\n2:27 - Workers and compute primitives\n3:12 - Storage for full-stack apps\n3:57 - Workers AI bets on small models\n4:42 - Models got bigger instead\n6:12 - Serving trillion-parameter models\n7:42 - Waiting for the east wind\n8:27 - System 1 models arrive\n9:57 - Training Clef in 48 hours\n11:27 - Cleric, the extraction model\n13:46 - Demo: triaging a CI failure\n16:46 - 2x faster, 72% cheaper, 94% fewer tokens\n17:31 - What people are building\n18:16 - Go onwards\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript on the official AI Engineer talk page:\nhttps://ai.engineer/talks/cYcYfM9Mvwo-why-cloudflare-became-neolab\n\n---",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-27",
+    "duration_seconds": 1205,
+    "language_code": "es",
+    "language_name": "Spanish",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:46:28+00:00"
+  },
+  "stats": {
+    "segment_count": 600,
+    "chunk_count": 18,
+    "speaker_count": 0,
+    "word_count": 3574,
+    "character_count": 21075,
+    "time_span_seconds": 1189
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1168,
+      "time_start_iso": "00:00:12",
+      "time_end_iso": "00:01:16",
+      "speakers": [],
+      "text": "Hola a todos. Mi nombre es Michelle Chen . Estoy muy emocionada de estar hoy aquí en la AI Engineer Code Summit, hablando un poco más sobre por qué Cloudflare se convirtió en un laboratorio de IA. En Cloudflare, soy gerente de grupo de producto. Dirijo el equipo de productos trabajando en soluciones como Workers AI , AI Search y también AI Gateway. Así que hoy vamos a recorrer este pequeño viaje de cómo surgió Cloudflare. Quizás hayan escuchado que lanzamos y entrenamos algunos modelos recientemente . Les contaré un poco más sobre por qué y qué pueden hacer con ellos. Y para ello, vamos a emprender un pequeño viaje filosófico. Cuando preparaba esta charla, quería usar esta cita, pero Anthropic publicó un artículo el fin de semana pasado y usó mi cita, pero aun así la voy a usar. La cita dice en un segundo. La cita es de Kierkegaard y dice que la vida solo puede entenderse mirando hacia atrás, pero debe vivirse mirando hacia adelante. Y creo que esta es una cita muy apropiada para nosotros porque en Cloudflare, somos una empresa de 16 años y hemos hecho muchas cosas a lo largo de los años, pero de alguna manera acertamos en algunas piezas y terminamos"
+    },
+    {
+      "index": 1,
+      "text_start": 1169,
+      "text_end": 2346,
+      "time_start_iso": "00:01:14",
+      "time_end_iso": "00:02:28",
+      "speakers": [],
+      "text": "convirtiéndonos en un laboratorio de IA . Así que vamos a emprender un pequeño viaje. Lo primero que haremos es mirar hacia atrás y hablar de por qué Cloudflare tuvo que convertirse en un laboratorio de IA. Denme un segundo aquí. Perfecto. Vamos a mirar hacia atrás y hablar de por qué Cloudflare se convirtió en un laboratorio de IA. Cloudflare es una empresa de CDN de 16 años. Acabamos de celebrar nuestro 16º cumpleaños durante la semana de aniversario este año, en septiembre. Y comenzamos originalmente como una CDN . Como empresa de CDN, lo que tienes que hacer es servir contenido a tus usuarios lo más rápido posible. Te sitúas entre la solicitud del usuario y el origen, ayudando en el medio y realizando tareas como caché, protección, seguridad y cosas así. Así es como comenzó Cloudflare. Pero la infraestructura de Cloudflare tenía que ser adaptable para convertirse en la CDN. Así que lo que hicimos hace 16 años, en 2010, fue lanzar nuestra propia infraestructura. Nuestra rápida CDN tenía que estar en todas partes. Y esto se ve muy diferente a un hiperescalador tradicional donde la computación está centralizada en US East 1 o US West 1. La infraestructura de"
+    },
+    {
+      "index": 2,
+      "text_start": 2347,
+      "text_end": 3521,
+      "time_start_iso": "00:02:26",
+      "time_end_iso": "00:03:25",
+      "speakers": [],
+      "text": "Cloudflare es un paradigma completamente diferente. Tenemos centros de datos en todo el mundo, lo más cerca posible del usuario. Y esto es realmente importante para convertirse en una CDN. Pero ahora tenemos estas computadoras ejecutándose básicamente lo más cerca posible del usuario. Así que pensamos: ¿qué más podemos hacer con estas computadoras que la gente quiera desarrollar? Y así surgió la computación. Comenzamos a lanzar también estos componentes básicos de computación. En 2017 lanzamos un producto llamado Workers, que es básicamente como funciones sin servidor que puedes ejecutar. Contrastaba con las máquinas virtuales de entonces, donde debías alquilar una máquina completa y pagar por ella, la usaras o no. Con Workers, simplemente ejecutas algo de código y luego el trabajador desaparece . No tienes que pagar por ello. Tarda milisegundos en iniciarse, no segundos. Luego seguimos con otros componentes de computación como Durable Objects, que tienen más estado. En 2025 lanzamos también contenedores, porque hay cargas de trabajo que sí necesitan algo como una máquina virtual. Y queremos que todas esas cargas de trabajo puedan ejecutarse en Cloudflare."
+    },
+    {
+      "index": 3,
+      "text_start": 3522,
+      "text_end": 4695,
+      "time_start_iso": "00:03:23",
+      "time_end_iso": "00:04:32",
+      "speakers": [],
+      "text": "Entonces, desde 2017, con el inicio de nuestra plataforma para desarrolladores , tenemos estos componentes de computación. La gente empezó a utilizarlos. La gente empezó a crear más sitios web estáticos y cosas por el estilo. Así que pensamos: ¿cómo podemos elevar esto y llevarlo al siguiente nivel? Así que introdujimos también el almacenamiento. Contamos con estos componentes de almacenamiento en la plataforma de desarrolladores de Cloudflare. Tenemos KV, almacenamiento de objetos R2 y también bases de datos como D1. La idea aquí es que la gente pueda construir aplicaciones de pila completa en Cloudflare. Aplicaciones con estado donde la gente pueda entrar y empezar a construir aplicaciones completas, web apps y plataformas en la plataforma de desarrolladores de Cloudflare. Tenemos esta infraestructura, le añadimos componentes de computación y componentes de almacenamiento. Y luego llegó 2023. Y si recuerdan lo que pasó en 2023, ChatGPT explotó un poco y cambió nuestra forma de pensar sobre la IA, ¿verdad? Recuerdo que era la semana de cumpleaños , y tres semanas antes, muchos nos reunimos y dijimos: ¿qué debemos hacer ahora que ChatGPT está en auge?¿Qué"
+    },
+    {
+      "index": 4,
+      "text_start": 4696,
+      "text_end": 5878,
+      "time_start_iso": "00:04:30",
+      "time_end_iso": "00:05:35",
+      "speakers": [],
+      "text": "papel puede jugar Cloudflare aquí con nuestra infraestructura y componentes para estar en este juego de la IA? Así que en 2023, lanzamos un producto llamado Workers AI, donde añadimos GPUs a nuestra red. Y, de nuevo, esto está muy distribuido, donde las GPUs se ejecutan lo más cerca posible del usuario. No es centralizado como un híperescalador de US East One, por ejemplo, sino que se ejecuta lo más cerca posible del borde. Y teníamos una hipótesis cuando empezamos con Workers AI. Nuestra hipótesis era que los modelos se volverían más pequeños, por lo que la latencia de red se volvería cada vez más importante. Lanzamos modelos pequeños que cabían en nuestro hardware pequeño en todo el mundo, los cuales estaban súper distribuidos, y pensamos que la gente tendría modelos mejores, más rápidos e inteligentes, y que la latencia de red tendría un impacto mucho mayor aquí. Bueno, uh, en realidad sucedió lo contrario, y los modelos se hicieron cada vez más grandes. Así que pasamos de algo como 7 mil millones de parámetros, que era la escala de vanguardia en ese momento, a los modelos de 3 billones de parámetros que se estaban lanzando. Y creo que esto no es tan impactante"
+    },
+    {
+      "index": 5,
+      "text_start": 5879,
+      "text_end": 7054,
+      "time_start_iso": "00:05:33",
+      "time_end_iso": "00:06:33",
+      "speakers": [],
+      "text": "cuando miras hacia atrás en el tiempo, porque ya sabes, mientras estamos en camino a la AGI, um, uh, si sigues la ley de escala, a medida que entrenas con más datos y los modelos se hacen más grandes, son más generalizables. Y así, en el camino hacia la AGI, tiene sentido que estemos impulsando la frontera de la investigación aquí para obtener modelos cada vez más grandes e inteligentes. Así que esto va en contra de nuestra hipótesis, ¿verdad? Que los modelos se volverían más pequeños. Los modelos en realidad terminaron siendo más grandes, y la latencia de red importaba cada vez menos. Entonces, ¿qué hicimos? Terminamos pivotando. Así que Cloudflare también se volvió muy bueno sirviendo estos modelos gigantes. Entonces, en marzo de 2026, lanzamos Kimi, y luego continuamos con GLM y DeepSeek y estos grandes modelos de billones de parámetros uh alojados en nuestra infraestructura. Y esto es sin servidor (serverless). La gente hace una llamada a la API y obtiene un token de vuelta. De hecho, nos tomó un tiempo decidir hacer esto, ¿verdad? Nosotros, marzo de 2026 es en realidad bastante tarde en el juego para servir este modelo, pero estábamos tratando de tomar"
+    },
+    {
+      "index": 6,
+      "text_start": 7055,
+      "text_end": 8253,
+      "time_start_iso": "00:06:31",
+      "time_end_iso": "00:07:31",
+      "speakers": [],
+      "text": "una decisión consciente aquí sobre si realmente tiene sentido para nosotros servirlo. Realmente no encajaba con nuestra historia de infraestructura, pero encajaba muy bien con la plataforma de desarrolladores. Así que en 2026, teníamos todos estos primitivos uh en su lugar. Teníamos la infraestructura, que es única de Cloudflare, ejecutándose cerca de los usuarios. Teníamos primitivos de computación sobre los cuales la gente construía agentes. Así que Workers y Durable Objects, ¿verdad? A medida que tu agente necesita completar una tarea, se activa, realiza la tarea y luego duerme cuando no la necesita. Teníamos primitivos de almacenamiento, para que tus agentes puedan interactuar con los datos y el almacenamiento. Y luego teníamos modelos, estos grandes modelos que impulsaban a los agentes. Y así, todo esto encajó en la historia de la nube de agentes de Cloudflare. Así que empezamos a contar esta narrativa de que queremos ser la nube de agentes. Queremos que los agentes se desplieguen con nosotros, impulsados por nuestros modelos, usando nuestro cómputo y datos , todo sobre nuestra infraestructura y red. Pero nunca se sintió del todo bien. Sentíamos que siempre faltaba una pieza"
+    },
+    {
+      "index": 7,
+      "text_start": 8254,
+      "text_end": 9431,
+      "time_start_iso": "00:07:29",
+      "time_end_iso": "00:08:52",
+      "speakers": [],
+      "text": "porque el patrón de infraestructura no encajaba necesariamente con el diseño de Workers AI. Así que voy a darles mi segunda cita filosófica, lo cual es un riesgo considerando que soy una chica en China e IA, pero igual la compartiré. Um, y básicamente dice lo que significa que todo está listo aquí. Solo falta el viento del este. Y algo sobre esto es que no puedes predecir de dónde vendrá el viento o cómo llegará, pero debes ser muy reactivo cuando ocurra. Y así, en septiembre de 2026, llegó el viento del este. TypeSafe lanzó un modelo llamado Jev e introdujo la idea de los modelos de sistema uno. Contrastaba con lo que sabíamos de los LLM, que eran autorregresivos, tardaban mucho en generar tokens y escalaban cuadráticamente. Un modelo de sistema uno es un paradigma distinto: hace una sola pasada por las entradas y genera una salida para tomar decisiones. Realmente creo que esto fue cuestión de un tiempo perfecto. Creo que la gente empezaba a cansarse de los LLM porque son muy costosos. Cuestan demasiados tokens. Consumen muchísimo tiempo. Y no sé ustedes, pero cuando leo una cadena de razonamiento, a veces me sube la presión si el LLM no hace las cosas bien."
+    },
+    {
+      "index": 8,
+      "text_start": 9432,
+      "text_end": 10607,
+      "time_start_iso": "00:08:50",
+      "time_end_iso": "00:09:58",
+      "speakers": [],
+      "text": "Así que creo que enviábamos todo a los LLM y empezamos a frustrarnos. Cuando surgió el paradigma del sistema uno y Jev, pensamos: tiene mucho sentido que lo adoptemos, ¿verdad? No tenemos que enviar cada solicitud a un LLM. Podemos enviar parte de eso a un modelo de sistema uno. Los modelos de sistema uno terminan quitándole carga a los LLM gigantes y se la pasan a los modelos pequeños y rápidos. Ambos deben trabajar en conjunto. Se supone que deben complementarse y alcanzar el objetivo final más rápido. Así que si miran bien, estamos de vuelta en estos modelos pequeños y rápidos, ¿ cierto? Esta era la hipótesis original de Workers AI. Por lo tanto, Cloudflare no estaba equivocado aquí. En realidad, solo nos adelantamos. Con estos modelos pequeños y rápidos, la latencia de la red volvió a ser importante. Queremos que el modelo responda rápido, pero también que la latencia de red sea aún más veloz. Así que decidimos hacer algo al respecto . Pero Jev era de código cerrado. Cloudflare no podía alojar los modelos Jev ni aprovechar nuestra infraestructura. ¿Entonces qué decidimos hacer? Construimos nuestra propia versión de Jev. Jev se lanzó el 15 de septiembre."
+    },
+    {
+      "index": 9,
+      "text_start": 10608,
+      "text_end": 11789,
+      "time_start_iso": "00:09:56",
+      "time_end_iso": "00:11:03",
+      "speakers": [],
+      "text": "El 18 de septiembre, solo tres días después, comenzamos a experimentar y lanzamos nuestra versión de Jev, nuestro primer experimento con él. Luego nos tomó una semana de deliberación decidir si realmente queríamos entrar en este territorio de Neo Lab. Es completamente nuevo para nosotros. No sabemos lo que necesitamos saber. ¿Vamos a establecer la expectativa de que queremos ser un Neo Lab?¿Y vamos a estar a la altura de esas expectativas? Pero decidimos hacerlo. Recuerdo que un viernes por la tarde dijimos: vamos a intentarlo, y lo hicimos. Terminamos entrenando el modelo durante 48 horas el fin de semana y lo lanzamos la semana siguiente. Y así terminamos con un modelo llamado Clef. Clef devolvió a los agentes el poder de tomar decisiones por sí mismos. Así que los agentes podían actuar de forma más autónoma. No hacía falta que un LLM razonara durante minutos sobre si debía tomar esta decisión o no. Tampoco hacía falta poner a un humano en el proceso y ser interrumpido por su horario de sueño cuando quieres que tus agentes funcionen 24/7. Ahora puedes codificar, decidir y tomar decisiones de forma programática para que tu agente actúe. Estos modelos de decisión"
+    },
+    {
+      "index": 10,
+      "text_start": 11790,
+      "text_end": 12984,
+      "time_start_iso": "00:11:01",
+      "time_end_iso": "00:12:14",
+      "speakers": [],
+      "text": "contrarrestaron a los modelos LLM porque eran mucho más rápidos y también mucho más baratos. Como proveedor de inferencia, esto quita mucha presión a los LLM, ya que estos se reservan para tareas significativas, mientras que Clef y los modelos de decisión se usan para trabajo rápido e intuitivo. También nos preguntamos: ¿qué más usan las personas y los agentes para lo cual los LLM son excesivos? Así que se nos ocurrieron las decisiones ; debe haber otras cargas de trabajo inadecuadas para un LLM, ya sea porque son muy caras, tardan mucho o porque darían una respuesta incorrecta debido a que la naturaleza autorregresiva de un LLM provoca alucinaciones. Tres semanas después lanzamos un modelo llamado Cleric. De hecho, terminamos lanzando cuatro modelos en el lapso de tres semanas, así que creo que hicimos un muy buen trabajo como Neo Lab. Pero Cleric es un nuevo paradigma de modelo. Así que es completamente nuevo. Lo llamamos un modelo de extracción, pero es un modelo de sistema uno en el sentido de que es igual de rápido y barato, pero también hace una sola pasada hacia adelante a través del usuario. Y el propósito de Cleric es que, cuando interactúas con el mundo, no lo haces"
+    },
+    {
+      "index": 11,
+      "text_start": 12985,
+      "text_end": 14179,
+      "time_start_iso": "00:12:12",
+      "time_end_iso": "00:13:18",
+      "speakers": [],
+      "text": "con objetos JSON perfectamente escritos , ¿verdad? A veces recibes un correo, un tuit o un mensaje de Slack, pero esas personas no están llenando formularios perfectos para que extraigas información. Así que lo que hace Cleric es tomar entradas no estructuradas y puede extraer, calcular, estimar y predecir valores a partir de ellas. Y te devuelve objetos JSON perfectamente escritos, lo que significa que los agentes pueden hacer cosas con ellos. Así que, en cierto modo, estamos dando a los agentes la capacidad de leer aquí y tomar medidas con Clef también. Y nuevamente en el código, le das a Cleric valores definidos a partir de datos no estructurados. Puedes pasarle cualquier tipo de dato no estructurado. También puede aceptar imágenes como entrada. Así que puedes decirle básicamente que lea lo que hay en el texto, pasarlo a Clef, decidir qué hacer con ese texto y luego pasarlo a un LLM para decidir qué hacer con el agente. Y Cloudflare tuvo que convertirse en un neolab aquí. Esta era la pieza que nos faltaba. Teníamos la infraestructura, las primitivas de cómputo, las primitivas de datos y los grandes modelos que impulsan a los agentes. Pero para aprovechar todo eso y nuestra"
+    },
+    {
+      "index": 12,
+      "text_start": 14180,
+      "text_end": 15355,
+      "time_start_iso": "00:13:16",
+      "time_end_iso": "00:14:24",
+      "speakers": [],
+      "text": "infraestructura, tuvimos que ser un neolab y lanzar estos modelos de sistema uno que encajan perfectamente con ella. Y creo que una de las cosas más importantes es que no estamos limitados a esto. Ser un neolab significa que podemos crear lo que nos falta, ¿cierto? Significa que si nos falta un modelo de sistema uno por riesgo de que las cosas sean de código cerrado o por riesgos regulatorios, podemos crear e inventar soluciones. Así que creo que ser un neolab realmente le ha abierto muchas puertas a Cloudflare para hacer más en el mundo de la IA. Hicimos un repaso hacia atrás, una pequeña lección de historia. Ahora quiero mirar hacia adelante también. Quiero enseñarles lo que ustedes pueden hacer con Clef y Cleric. Y soy consciente de que estoy en la AI Engineer Code Summit. Así que, en una sala llena de desarrolladores e ingenieros, ¿cómo pueden aprovechar Clef, Cleric y los modelos del Sistema 1 para mejorar sus flujos de trabajo? Vamos a hacer una demostración rápida. Supongamos que tienen un agente y están analizando una compilación de CI que falló, ¿verdad? Digamos que tienen 40 herramientas disponibles para este agente. Tienen su PR que falló y luego"
+    },
+    {
+      "index": 13,
+      "text_start": 15356,
+      "text_end": 16553,
+      "time_start_iso": "00:14:21",
+      "time_end_iso": "00:15:29",
+      "speakers": [],
+      "text": "tienen su agente. Tal vez se esté ejecutando Pi Durable en un Durable Object, así que todo esto está construido sobre Cloudflare. Esta es la configuración. Normalmente, lo que harían sería tomar un LLM y el LLM realizaría una llamada a una herramienta. La llamada a la herramienta regresaría al LLM. El LLM haría otra llamada a una herramienta, etcétera, hasta que el problema se resuelva. Esto implica como cinco idas y vueltas con GLM 5.3. Envías 40 herramientas cada vez y quizás estés saturando el contexto , ¿cierto? Porque envías el mismo tipo de entradas de ida y vuelta al LLM. ¿Qué tal si aumentamos esto con modelos del Sistema 1? Con los modelos del Sistema 1, esto podría verse muy diferente. Supongamos que queremos velocidad, así que elegimos Clef Flash. Clef Flash puede ayudarte a depurar tu lista de herramientas. Quizás solo necesite 10 de las 40 herramientas disponibles, así que solo necesitas elegir 10 de ellas. Luego, digamos que tomas Cleric y lo usas para extraer los valores de la entrada, para obtener el número de PR sin razonar ni pensar demasiado en ello . Y luego, simplemente orquestas algo de código aquí para ejecutar estas llamadas a la API y puedes obtener esas"
+    },
+    {
+      "index": 14,
+      "text_start": 16554,
+      "text_end": 17715,
+      "time_start_iso": "00:15:26",
+      "time_end_iso": "00:16:34",
+      "speakers": [],
+      "text": "respuestas. Después le pides a Cleric de nuevo que extraiga los datos de los registros. Normalmente, al trabajar con un LLM, probablemente solo pegarías todos los registros, ¿verdad? Como todas las 300 o 600 líneas de registros. Pero Cleric puede revisarlos, leerlos y decir : aquí está el error exacto, este es el mensaje de error, estas son las líneas de código afectadas, y básicamente reduces mucho tu contexto. Y finalmente, usas un LLM para actuar, tomar decisiones, emprender acciones y extraer valores todo a la vez. Este mismo agente puede ejecutarse con el Sistema 1. Hagamos una pequeña demostración en vivo . Veamos cómo sale. Tendremos que hacer clic en ejecutar ambos aquí. Esta es una demostración en vivo y, eh, debo decir que Cloudflare, nuestra Workers AI, tiene un patrón de uso muy diurno, así que estamos en plena jornada laboral; veremos cómo sale, pero les dará un ejemplo ilustrativo de cómo funciona. Y también estamos lidiando con el Wi-Fi de la conferencia, así que ténganme un poco de paciencia. Muy bien. El lado del modelo del sistema uno ya terminó, y el LLM uno sigue en marcha. Así que creo que, incluso de forma ilustrativa, se"
+    },
+    {
+      "index": 15,
+      "text_start": 17716,
+      "text_end": 18906,
+      "time_start_iso": "00:16:32",
+      "time_end_iso": "00:17:47",
+      "speakers": [],
+      "text": "puede ver que el conjunto de modelos del sistema uno es mucho más rápido. Incluso con este sencillo gráfico de cascada, se puede ver que la parte del sistema uno toma mucho menos tiempo que la generación real, que son las barras moradas de aquí. Y creo que ambos terminaron llegando a la respuesta al final, así que la calidad no se vio afectada, pero tomó mucho menos tiempo. Fue mucho más barato . Seis llamadas a LLM frente a una, 40,000 tokens de LLM frente a 1,800. Y así pueden ver cómo pueden usar este tipo de modelos de sistema uno y sistema dos incluso en flujos de trabajo de desarrolladores para obtener sus respuestas más rápido. La misma respuesta, pero tomó una fracción del tiempo y costo del LLM, ¿ verdad? Ejecuté esto cuando no estábamos usando el Wi-Fi de la conferencia, pero tuvimos cerca de 9.2 segundos y 17.2 segundos en el LLM. Fue casi dos veces más rápido. Fue un 72%menos costoso. Redujimos nuestras llamadas al LLM de cinco a una, y fue cerca de un 94%menos de tokens. Y este es un ejemplo ilustrativo de cómo podrían estar usando los modelos de sistema uno y sistema dos en conjunto. No pretende reemplazar completamente su uso de LLM, pero puede aumentarlo y"
+    },
+    {
+      "index": 16,
+      "text_start": 18907,
+      "text_end": 20077,
+      "time_start_iso": "00:17:44",
+      "time_end_iso": "00:18:51",
+      "speakers": [],
+      "text": "mejorarlo al permitirles liberar tiempo y cómputo para sus otras tareas más importantes aquí. Y ahora pueden realizar, ya saben, tareas de mayor concurrencia porque estos modelos son capaces de hacer mucho más. Y ese fue un ejemplo ilustrativo. Solo quería mostrar en pantalla rápidamente también. ¿Qué más está construyendo la gente con Clef y Cleric, verdad? Hay muchos enrutadores que se pueden construir y tomar decisiones ahí. Hay fraudes que hemos estado viendo mucho, como spam o phishing. Puede tomar decisiones al respecto. Con Cleric pueden usarlo para extraer datos de páginas web, tickets de soporte y cosas por el estilo. Estoy emocionado por ver . De hecho, tenemos un nuevo lanzamiento para Cleric. Lanzamos una vista previa, pero ya viene en camino. Así que creo que estos casos de uso crecerán a medida que la gente lo pruebe más y más. Pero la idea es que hay tanto en el mundo que no nos limitamos solo a los LLM. Ahora se han introducido estos nuevos paradigmas y creo que todos deberíamos aprovecharlo e intentar construir con ellos. Así que retrocedimos, avanzamos, pero creo que lo más importante aquí es que sigamos adelante, ¿verdad? Tenemos que"
+    },
+    {
+      "index": 17,
+      "text_start": 20078,
+      "text_end": 21075,
+      "time_start_iso": "00:18:49",
+      "time_end_iso": "00:19:48",
+      "speakers": [],
+      "text": "ser muy reactivos en esta industria, nos guste o no. Las cosas simplemente cambian por capricho. Ya saben, si nosotros en Cloudflare en su día dijimos que nuestra hipótesis era errónea, tenemos que ir y pivotar realmente y empezar a servir a estos gigantescos LLM para aprovechar el hecho de que queremos ser una nube de agentes y que tiene sentido para nuestra historia. Cuando llega un viento del este y necesitamos tener modelos de decisión porque encajaba perfectamente con nuestra historia de infraestructura, tuvimos que pivotar y ser también un neolab. Así que una cosa es sentarse aquí y mirar hacia atrás, pero lo más importante es que tomamos lo que teníamos con calma y seguimos adelante. Así que los dejaré con una última cita aquí, que es una historia de Tolstói. Recuerden entonces que solo hay un momento que es importante: ahora. Es el momento más importante porque es el único en el que tenemos algún poder. Así que los dejo con esta cita y una pregunta: ¿qué van a construir hoy?"
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 12.35,
+      "end": 15.908999999999999,
+      "text": "Hola a todos. Mi nombre es Michelle Chen"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 14.054,
+      "end": 17.509,
+      "text": ". Estoy muy emocionada de estar hoy aquí"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 15.909,
+      "end": 19.189,
+      "text": "en la AI Engineer Code Summit, hablando"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 17.509,
+      "end": 21.116,
+      "text": "un poco más sobre por qué Cloudflare se"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 19.189,
+      "end": 22.732,
+      "text": "convirtió en un laboratorio de IA. En"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 21.116,
+      "end": 24.825,
+      "text": "Cloudflare, soy gerente de grupo de"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 22.732,
+      "end": 26.944,
+      "text": "producto. Dirijo el equipo de productos"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 24.825,
+      "end": 29.115,
+      "text": "trabajando en soluciones como Workers AI"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 26.944,
+      "end": 30.674999999999997,
+      "text": ", AI Search y también AI Gateway. Así"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 29.115,
+      "end": 32.422,
+      "text": "que hoy vamos a recorrer este pequeño"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 30.675,
+      "end": 33.537,
+      "text": "viaje de cómo surgió Cloudflare. Quizás"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 32.422,
+      "end": 34.976,
+      "text": "hayan escuchado que lanzamos y"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 33.537,
+      "end": 35.62,
+      "text": "entrenamos algunos modelos recientemente"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 34.976,
+      "end": 37.533,
+      "text": "."
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 35.62,
+      "end": 39.64,
+      "text": "Les contaré un poco más sobre por qué y"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 37.533,
+      "end": 40.932,
+      "text": "qué pueden hacer con ellos."
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 39.64,
+      "end": 42.709,
+      "text": "Y para ello, vamos a emprender un"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 40.932,
+      "end": 44.937000000000005,
+      "text": "pequeño viaje filosófico. Cuando"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 42.709,
+      "end": 47.274,
+      "text": "preparaba esta charla, quería usar esta"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 44.937,
+      "end": 49.448,
+      "text": "cita, pero Anthropic publicó un artículo"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 47.274,
+      "end": 51.77,
+      "text": "el fin de semana pasado y usó mi cita,"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 49.448,
+      "end": 55.33,
+      "text": "pero aun así la voy a usar."
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 51.77,
+      "end": 55.330000000000005,
+      "text": "La cita dice"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 56.839,
+      "end": 59.879999999999995,
+      "text": "en un segundo."
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 58.33,
+      "end": 61.469,
+      "text": "La cita es de Kierkegaard y dice que la"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 59.88,
+      "end": 63.02,
+      "text": "vida solo puede entenderse mirando hacia"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 61.469,
+      "end": 65.144,
+      "text": "atrás, pero debe vivirse mirando hacia"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 63.02,
+      "end": 66.919,
+      "text": "adelante. Y creo que esta es una cita"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 65.144,
+      "end": 68.879,
+      "text": "muy apropiada para nosotros porque en"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 66.919,
+      "end": 70.792,
+      "text": "Cloudflare, somos una empresa de 16 años"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 68.879,
+      "end": 72.33200000000001,
+      "text": "y hemos hecho muchas cosas a lo largo de"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 70.792,
+      "end": 74.245,
+      "text": "los años, pero de alguna manera"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 72.332,
+      "end": 76.112,
+      "text": "acertamos en algunas piezas y terminamos"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 74.245,
+      "end": 77.36800000000001,
+      "text": "convirtiéndonos en un laboratorio de IA"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 76.112,
+      "end": 80.1,
+      "text": ". Así que vamos a emprender un pequeño"
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 77.368,
+      "end": 82.38499999999999,
+      "text": "viaje. Lo primero que haremos es mirar"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 80.1,
+      "end": 84.939,
+      "text": "hacia atrás y hablar de por qué"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 82.385,
+      "end": 88.149,
+      "text": "Cloudflare tuvo que convertirse en un"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 84.939,
+      "end": 88.14899999999999,
+      "text": "laboratorio de IA."
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 88.92,
+      "end": 91.88,
+      "text": "Denme un segundo aquí."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 92.501,
+      "end": 95.69200000000001,
+      "text": "Perfecto. Vamos a mirar hacia atrás y"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 94.364,
+      "end": 97.699,
+      "text": "hablar de por qué Cloudflare se"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 95.692,
+      "end": 100.99199999999999,
+      "text": "convirtió en un laboratorio de IA."
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 97.699,
+      "end": 103.5,
+      "text": "Cloudflare es una empresa de CDN de 16"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 100.992,
+      "end": 105.24000000000001,
+      "text": "años. Acabamos de celebrar nuestro 16º"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 103.5,
+      "end": 109.09,
+      "text": "cumpleaños durante la semana de"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 105.24,
+      "end": 110.961,
+      "text": "aniversario este año, en septiembre."
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 109.09,
+      "end": 113.134,
+      "text": "Y comenzamos originalmente como una CDN"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 110.961,
+      "end": 115.074,
+      "text": ". Como empresa de CDN, lo que tienes que"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 113.134,
+      "end": 117.576,
+      "text": "hacer es servir contenido a tus usuarios"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 115.074,
+      "end": 119.725,
+      "text": "lo más rápido posible. Te sitúas entre"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 117.576,
+      "end": 122.04299999999999,
+      "text": "la solicitud del usuario y el origen,"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 119.725,
+      "end": 124.192,
+      "text": "ayudando en el medio y realizando tareas"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 122.043,
+      "end": 125.92500000000001,
+      "text": "como caché, protección, seguridad y"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 124.192,
+      "end": 127.18199999999999,
+      "text": "cosas así. Así es como comenzó"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 125.925,
+      "end": 129.511,
+      "text": "Cloudflare."
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 127.182,
+      "end": 132.088,
+      "text": "Pero la infraestructura de Cloudflare"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 129.511,
+      "end": 134.252,
+      "text": "tenía que ser adaptable para convertirse"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 132.088,
+      "end": 136.00799999999998,
+      "text": "en la CDN. Así que lo que hicimos hace"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 134.252,
+      "end": 137.995,
+      "text": "16 años, en 2010, fue lanzar nuestra"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 136.008,
+      "end": 139.68800000000002,
+      "text": "propia infraestructura. Nuestra rápida"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 137.995,
+      "end": 141.12800000000001,
+      "text": "CDN tenía que estar en todas partes. Y"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 139.688,
+      "end": 142.856,
+      "text": "esto se ve muy diferente a un"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 141.128,
+      "end": 144.92,
+      "text": "hiperescalador tradicional donde la"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 142.856,
+      "end": 146.73499999999999,
+      "text": "computación está centralizada en US East"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 144.92,
+      "end": 148.308,
+      "text": "1 o US West 1. La infraestructura de"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 146.735,
+      "end": 150.502,
+      "text": "Cloudflare es un paradigma completamente"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 148.308,
+      "end": 152.60999999999999,
+      "text": "diferente. Tenemos centros de datos en"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 150.502,
+      "end": 153.537,
+      "text": "todo el mundo, lo más cerca posible del"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 152.61,
+      "end": 154.824,
+      "text": "usuario."
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 153.537,
+      "end": 156.469,
+      "text": "Y esto es realmente importante para"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 154.824,
+      "end": 157.955,
+      "text": "convertirse en una CDN. Pero ahora"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 156.469,
+      "end": 159.369,
+      "text": "tenemos estas computadoras ejecutándose"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 157.955,
+      "end": 161.222,
+      "text": "básicamente lo más cerca posible del"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 159.369,
+      "end": 163.157,
+      "text": "usuario. Así que pensamos: ¿qué más"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 161.222,
+      "end": 165.733,
+      "text": "podemos hacer con estas computadoras que"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 163.157,
+      "end": 167.848,
+      "text": "la gente quiera desarrollar?"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 165.733,
+      "end": 168.947,
+      "text": "Y así surgió la computación. Comenzamos"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 167.848,
+      "end": 170.905,
+      "text": "a lanzar también estos componentes"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 168.947,
+      "end": 172.648,
+      "text": "básicos de computación. En 2017 lanzamos"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 170.905,
+      "end": 174.633,
+      "text": "un producto llamado Workers, que es"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 172.648,
+      "end": 177.16899999999998,
+      "text": "básicamente como funciones sin servidor"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 174.633,
+      "end": 179.288,
+      "text": "que puedes ejecutar. Contrastaba con las"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 177.169,
+      "end": 181.51700000000002,
+      "text": "máquinas virtuales de entonces, donde"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 179.288,
+      "end": 183.613,
+      "text": "debías alquilar una máquina completa y"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 181.517,
+      "end": 185.279,
+      "text": "pagar por ella, la usaras o no. Con"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 183.613,
+      "end": 187.034,
+      "text": "Workers, simplemente ejecutas algo de"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 185.279,
+      "end": 188.826,
+      "text": "código y luego el trabajador desaparece"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 187.034,
+      "end": 191.268,
+      "text": ". No tienes que pagar por ello. Tarda"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 188.826,
+      "end": 192.797,
+      "text": "milisegundos en iniciarse, no segundos."
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 191.268,
+      "end": 194.289,
+      "text": "Luego seguimos con otros componentes de"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 192.797,
+      "end": 195.969,
+      "text": "computación como Durable Objects, que"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 194.289,
+      "end": 197.64999999999998,
+      "text": "tienen más estado. En 2025 lanzamos"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 195.969,
+      "end": 199.25,
+      "text": "también contenedores, porque hay cargas"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 197.65,
+      "end": 200.858,
+      "text": "de trabajo que sí necesitan algo como"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 199.25,
+      "end": 202.085,
+      "text": "una máquina virtual. Y queremos que"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 200.858,
+      "end": 203.586,
+      "text": "todas esas cargas de trabajo puedan"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 202.085,
+      "end": 205.092,
+      "text": "ejecutarse en Cloudflare."
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 203.586,
+      "end": 206.598,
+      "text": "Entonces, desde 2017, con el inicio de"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 205.092,
+      "end": 207.79500000000002,
+      "text": "nuestra plataforma para desarrolladores"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 206.598,
+      "end": 209.15900000000002,
+      "text": ", tenemos estos componentes de"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 207.795,
+      "end": 211.45899999999997,
+      "text": "computación. La gente empezó a"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 209.159,
+      "end": 213.47899999999998,
+      "text": "utilizarlos. La gente empezó a crear más"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 211.459,
+      "end": 215.798,
+      "text": "sitios web estáticos y cosas por el"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 213.479,
+      "end": 217.275,
+      "text": "estilo. Así que pensamos: ¿cómo podemos"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 215.798,
+      "end": 218.562,
+      "text": "elevar esto y llevarlo al siguiente"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 217.275,
+      "end": 220.199,
+      "text": "nivel?"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 218.562,
+      "end": 221.657,
+      "text": "Así que introdujimos también el"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 220.199,
+      "end": 222.76000000000002,
+      "text": "almacenamiento. Contamos con estos"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 221.657,
+      "end": 223.77100000000002,
+      "text": "componentes de almacenamiento en la"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 222.76,
+      "end": 225.944,
+      "text": "plataforma de desarrolladores de"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 223.771,
+      "end": 228.41199999999998,
+      "text": "Cloudflare. Tenemos KV, almacenamiento"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 225.944,
+      "end": 230.91799999999998,
+      "text": "de objetos R2 y también bases de datos"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 228.412,
+      "end": 233.072,
+      "text": "como D1. La idea aquí es que la gente"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 230.918,
+      "end": 235.669,
+      "text": "pueda construir aplicaciones de pila"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 233.072,
+      "end": 237.599,
+      "text": "completa en Cloudflare. Aplicaciones con"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 235.669,
+      "end": 239.321,
+      "text": "estado donde la gente pueda entrar y"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 237.599,
+      "end": 241.40699999999998,
+      "text": "empezar a construir aplicaciones"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 239.321,
+      "end": 243.129,
+      "text": "completas, web apps y plataformas en la"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 241.407,
+      "end": 244.78400000000002,
+      "text": "plataforma de desarrolladores de"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 243.129,
+      "end": 246.35999999999999,
+      "text": "Cloudflare."
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 244.784,
+      "end": 248.26999999999998,
+      "text": "Tenemos esta infraestructura, le"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 246.36,
+      "end": 250.622,
+      "text": "añadimos componentes de computación y"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 248.27,
+      "end": 253.63400000000001,
+      "text": "componentes de almacenamiento. Y luego"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 250.622,
+      "end": 255.794,
+      "text": "llegó 2023. Y si recuerdan lo que pasó"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 253.634,
+      "end": 258.25399999999996,
+      "text": "en 2023, ChatGPT explotó un poco y"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 255.794,
+      "end": 259.754,
+      "text": "cambió nuestra forma de pensar sobre la"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 258.254,
+      "end": 262.41700000000003,
+      "text": "IA, ¿verdad?"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 259.754,
+      "end": 264.69100000000003,
+      "text": "Recuerdo que era la semana de cumpleaños"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 262.417,
+      "end": 267.35499999999996,
+      "text": ", y tres semanas antes, muchos nos"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 264.691,
+      "end": 270.08799999999997,
+      "text": "reunimos y dijimos: ¿qué debemos hacer"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 267.355,
+      "end": 272.005,
+      "text": "ahora que ChatGPT está en auge?¿Qué"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 270.088,
+      "end": 273.872,
+      "text": "papel puede jugar Cloudflare aquí con"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 272.005,
+      "end": 276.88,
+      "text": "nuestra infraestructura y componentes"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 273.872,
+      "end": 279.04900000000004,
+      "text": "para estar en este juego de la IA?"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 276.88,
+      "end": 281.329,
+      "text": "Así que en 2023, lanzamos un producto"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 279.049,
+      "end": 283.508,
+      "text": "llamado Workers AI, donde añadimos GPUs"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 281.329,
+      "end": 285.045,
+      "text": "a nuestra red. Y, de nuevo, esto está"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 283.508,
+      "end": 286.582,
+      "text": "muy distribuido, donde las GPUs se"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 285.045,
+      "end": 287.624,
+      "text": "ejecutan lo más cerca posible del"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 286.582,
+      "end": 288.721,
+      "text": "usuario."
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 287.624,
+      "end": 290.184,
+      "text": "No es centralizado como un"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 288.721,
+      "end": 291.688,
+      "text": "híperescalador de US East One, por"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 290.184,
+      "end": 293.36400000000003,
+      "text": "ejemplo, sino que se ejecuta lo más"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 291.688,
+      "end": 294.839,
+      "text": "cerca posible del borde."
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 293.364,
+      "end": 296.81399999999996,
+      "text": "Y teníamos una hipótesis cuando"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 294.839,
+      "end": 298.702,
+      "text": "empezamos con Workers AI."
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 296.814,
+      "end": 300.545,
+      "text": "Nuestra hipótesis era que los modelos se"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 298.702,
+      "end": 302.479,
+      "text": "volverían más pequeños, por lo que la"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 300.545,
+      "end": 304.584,
+      "text": "latencia de red se volvería cada vez más"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 302.479,
+      "end": 306.445,
+      "text": "importante."
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 304.584,
+      "end": 308.084,
+      "text": "Lanzamos modelos pequeños que cabían en"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 306.445,
+      "end": 309.546,
+      "text": "nuestro hardware pequeño en todo el"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 308.084,
+      "end": 311.23,
+      "text": "mundo, los cuales estaban súper"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 309.546,
+      "end": 313.091,
+      "text": "distribuidos, y pensamos que la gente"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 311.23,
+      "end": 314.82,
+      "text": "tendría modelos mejores, más rápidos e"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 313.091,
+      "end": 318.504,
+      "text": "inteligentes, y que la latencia de red"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 314.82,
+      "end": 318.504,
+      "text": "tendría un impacto mucho mayor aquí."
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 318.704,
+      "end": 321.675,
+      "text": "Bueno, uh, en realidad sucedió lo"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 320.148,
+      "end": 323.79200000000003,
+      "text": "contrario, y los modelos se hicieron"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 321.675,
+      "end": 325.571,
+      "text": "cada vez más grandes. Así que pasamos de"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 323.792,
+      "end": 327.26399999999995,
+      "text": "algo como 7 mil millones de parámetros,"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 325.571,
+      "end": 329.00100000000003,
+      "text": "que era la escala de vanguardia en ese"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 327.264,
+      "end": 331.154,
+      "text": "momento, a los modelos de 3 billones de"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 329.001,
+      "end": 333.008,
+      "text": "parámetros que se estaban lanzando."
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 331.154,
+      "end": 335.012,
+      "text": "Y creo que esto no es tan impactante"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 333.008,
+      "end": 336.866,
+      "text": "cuando miras hacia atrás en el tiempo,"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 335.012,
+      "end": 338.771,
+      "text": "porque ya sabes, mientras estamos en"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 336.866,
+      "end": 340.825,
+      "text": "camino a la AGI, um, uh, si sigues la"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 338.771,
+      "end": 342.78000000000003,
+      "text": "ley de escala, a medida que entrenas con"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 340.825,
+      "end": 344.952,
+      "text": "más datos y los modelos se hacen más"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 342.78,
+      "end": 346.582,
+      "text": "grandes, son más generalizables. Y así,"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 344.952,
+      "end": 348.212,
+      "text": "en el camino hacia la AGI, tiene sentido"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 346.582,
+      "end": 349.882,
+      "text": "que estemos impulsando la frontera de la"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 348.212,
+      "end": 352.479,
+      "text": "investigación aquí para obtener modelos"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 349.882,
+      "end": 354.047,
+      "text": "cada vez más grandes e inteligentes."
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 352.479,
+      "end": 355.66999999999996,
+      "text": "Así que esto va en contra de nuestra"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 354.047,
+      "end": 357.266,
+      "text": "hipótesis, ¿verdad? Que los modelos se"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 355.67,
+      "end": 358.778,
+      "text": "volverían más pequeños. Los modelos en"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 357.266,
+      "end": 360.252,
+      "text": "realidad terminaron siendo más grandes,"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 358.778,
+      "end": 361.074,
+      "text": "y la latencia de red importaba cada vez"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 360.252,
+      "end": 363.884,
+      "text": "menos."
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 361.074,
+      "end": 366.235,
+      "text": "Entonces, ¿qué hicimos?"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 363.884,
+      "end": 368.288,
+      "text": "Terminamos"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 366.235,
+      "end": 369.865,
+      "text": "pivotando. Así que Cloudflare también se"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 368.288,
+      "end": 371.735,
+      "text": "volvió muy bueno sirviendo estos modelos"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 369.865,
+      "end": 373.658,
+      "text": "gigantes. Entonces, en marzo de 2026,"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 371.735,
+      "end": 375.581,
+      "text": "lanzamos Kimi, y luego continuamos con"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 373.658,
+      "end": 377.651,
+      "text": "GLM y DeepSeek y estos grandes modelos"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 375.581,
+      "end": 379.42,
+      "text": "de billones de parámetros uh alojados en"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 377.651,
+      "end": 380.82,
+      "text": "nuestra infraestructura. Y esto es sin"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 379.42,
+      "end": 382.319,
+      "text": "servidor (serverless). La gente hace una"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 380.82,
+      "end": 384.673,
+      "text": "llamada a la API y obtiene un token de"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 382.319,
+      "end": 386.96500000000003,
+      "text": "vuelta. De hecho, nos tomó un tiempo"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 384.673,
+      "end": 388.599,
+      "text": "decidir hacer esto, ¿verdad? Nosotros,"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 386.965,
+      "end": 390.10499999999996,
+      "text": "marzo de 2026 es en realidad bastante"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 388.599,
+      "end": 391.912,
+      "text": "tarde en el juego para servir este"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 390.105,
+      "end": 393.63300000000004,
+      "text": "modelo, pero estábamos tratando de tomar"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 391.912,
+      "end": 395.267,
+      "text": "una decisión consciente aquí sobre si"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 393.633,
+      "end": 396.736,
+      "text": "realmente tiene sentido para nosotros"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 395.267,
+      "end": 398.048,
+      "text": "servirlo. Realmente no encajaba con"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 396.736,
+      "end": 399.501,
+      "text": "nuestra historia de infraestructura,"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 398.048,
+      "end": 402.175,
+      "text": "pero encajaba muy bien con la plataforma"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 399.501,
+      "end": 402.17499999999995,
+      "text": "de desarrolladores."
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 402.265,
+      "end": 406.506,
+      "text": "Así que en 2026, teníamos todos estos"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 404.437,
+      "end": 407.961,
+      "text": "primitivos uh en su lugar. Teníamos la"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 406.506,
+      "end": 409.62899999999996,
+      "text": "infraestructura, que es única de"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 407.961,
+      "end": 411.099,
+      "text": "Cloudflare, ejecutándose cerca de los"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 409.629,
+      "end": 412.581,
+      "text": "usuarios. Teníamos primitivos de"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 411.099,
+      "end": 414.19599999999997,
+      "text": "computación sobre los cuales la gente"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 412.581,
+      "end": 415.985,
+      "text": "construía agentes. Así que Workers y"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 414.196,
+      "end": 417.911,
+      "text": "Durable Objects, ¿verdad? A medida que"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 415.985,
+      "end": 419.644,
+      "text": "tu agente necesita completar una tarea,"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 417.911,
+      "end": 421.677,
+      "text": "se activa, realiza la tarea y luego"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 419.644,
+      "end": 423.31,
+      "text": "duerme cuando no la necesita. Teníamos"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 421.677,
+      "end": 424.942,
+      "text": "primitivos de almacenamiento, para que"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 423.31,
+      "end": 426.516,
+      "text": "tus agentes puedan interactuar con los"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 424.942,
+      "end": 428.009,
+      "text": "datos y el almacenamiento. Y luego"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 426.516,
+      "end": 429.87100000000004,
+      "text": "teníamos modelos, estos grandes modelos"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 428.009,
+      "end": 431.755,
+      "text": "que impulsaban a los agentes. Y así,"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 429.871,
+      "end": 433.693,
+      "text": "todo esto encajó en la historia de la"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 431.755,
+      "end": 435.233,
+      "text": "nube de agentes de Cloudflare. Así que"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 433.693,
+      "end": 436.675,
+      "text": "empezamos a contar esta narrativa de que"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 435.233,
+      "end": 438.374,
+      "text": "queremos ser la nube de agentes."
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 436.675,
+      "end": 439.988,
+      "text": "Queremos que los agentes se desplieguen"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 438.374,
+      "end": 441.68800000000005,
+      "text": "con nosotros, impulsados por nuestros"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 439.988,
+      "end": 443.345,
+      "text": "modelos, usando nuestro cómputo y datos"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 441.688,
+      "end": 444.47499999999997,
+      "text": ", todo sobre nuestra infraestructura y"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 443.345,
+      "end": 447.39500000000004,
+      "text": "red."
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 444.475,
+      "end": 449.41400000000004,
+      "text": "Pero nunca se sintió del todo bien."
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 447.395,
+      "end": 451.38399999999996,
+      "text": "Sentíamos que siempre faltaba una pieza"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 449.414,
+      "end": 453.453,
+      "text": "porque el patrón de infraestructura no"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 451.384,
+      "end": 455.995,
+      "text": "encajaba necesariamente con el diseño de"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 453.453,
+      "end": 455.99499999999995,
+      "text": "Workers AI."
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 457.135,
+      "end": 460.795,
+      "text": "Así que voy a darles mi segunda cita"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 459.066,
+      "end": 462.828,
+      "text": "filosófica, lo cual es un riesgo"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 460.795,
+      "end": 465.885,
+      "text": "considerando que soy una chica en China"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 462.828,
+      "end": 470.80499999999995,
+      "text": "e IA, pero igual la compartiré."
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 465.885,
+      "end": 470.805,
+      "text": "Um, y básicamente dice"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 471.705,
+      "end": 473.715,
+      "text": "lo que significa que todo está listo"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 472.983,
+      "end": 476.725,
+      "text": "aquí."
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 473.715,
+      "end": 478.64399999999995,
+      "text": "Solo falta el viento del este."
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 476.725,
+      "end": 480.783,
+      "text": "Y algo sobre esto es que no puedes"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 478.644,
+      "end": 482.70300000000003,
+      "text": "predecir de dónde vendrá el viento o"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 480.783,
+      "end": 484.87800000000004,
+      "text": "cómo llegará, pero debes ser muy"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 482.703,
+      "end": 486.917,
+      "text": "reactivo cuando ocurra."
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 484.878,
+      "end": 488.387,
+      "text": "Y así, en septiembre de 2026, llegó el"
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 486.917,
+      "end": 490.532,
+      "text": "viento del este."
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 488.387,
+      "end": 492.463,
+      "text": "TypeSafe lanzó un modelo llamado Jev e"
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 490.532,
+      "end": 493.984,
+      "text": "introdujo la idea de los modelos de"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 492.463,
+      "end": 496.317,
+      "text": "sistema uno."
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 493.984,
+      "end": 498.65099999999995,
+      "text": "Contrastaba con lo que sabíamos de los"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 496.317,
+      "end": 500.75100000000003,
+      "text": "LLM, que eran autorregresivos, tardaban"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 498.651,
+      "end": 503.15700000000004,
+      "text": "mucho en generar tokens y escalaban"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 500.751,
+      "end": 505.435,
+      "text": "cuadráticamente."
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 503.157,
+      "end": 507.602,
+      "text": "Un modelo de sistema uno es un paradigma"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 505.435,
+      "end": 509.825,
+      "text": "distinto: hace una sola pasada por las"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 507.602,
+      "end": 512.437,
+      "text": "entradas y genera una salida para tomar"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 509.825,
+      "end": 512.437,
+      "text": "decisiones."
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 513.297,
+      "end": 517.323,
+      "text": "Realmente creo que esto fue cuestión de"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 515.073,
+      "end": 519.4259999999999,
+      "text": "un tiempo perfecto. Creo que la gente"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 517.323,
+      "end": 521.577,
+      "text": "empezaba a cansarse de los LLM porque"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 519.426,
+      "end": 524.657,
+      "text": "son muy costosos. Cuestan demasiados"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 521.577,
+      "end": 526.041,
+      "text": "tokens. Consumen muchísimo tiempo."
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 524.657,
+      "end": 527.4970000000001,
+      "text": "Y no sé ustedes, pero cuando leo una"
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 526.041,
+      "end": 528.9540000000001,
+      "text": "cadena de razonamiento, a veces me sube"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 527.497,
+      "end": 530.127,
+      "text": "la presión si el LLM no hace las cosas"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 528.954,
+      "end": 532.1129999999999,
+      "text": "bien."
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 530.127,
+      "end": 534.405,
+      "text": "Así que creo que enviábamos todo a los"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 532.113,
+      "end": 536.514,
+      "text": "LLM y empezamos a frustrarnos. Cuando"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 534.405,
+      "end": 538.6229999999999,
+      "text": "surgió el paradigma del sistema uno y"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 536.514,
+      "end": 540.957,
+      "text": "Jev, pensamos: tiene mucho sentido que"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 538.623,
+      "end": 542.8960000000001,
+      "text": "lo adoptemos, ¿verdad? No tenemos que"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 540.957,
+      "end": 544.2429999999999,
+      "text": "enviar cada solicitud a un LLM. Podemos"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 542.896,
+      "end": 545.891,
+      "text": "enviar parte de eso a un modelo de"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 544.243,
+      "end": 547.552,
+      "text": "sistema uno."
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 545.891,
+      "end": 549.49,
+      "text": "Los modelos de sistema uno terminan"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 547.552,
+      "end": 551.105,
+      "text": "quitándole carga a los LLM gigantes y se"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 549.49,
+      "end": 552.9540000000001,
+      "text": "la pasan a los modelos pequeños y"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 551.105,
+      "end": 554.597,
+      "text": "rápidos. Ambos deben trabajar en"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 552.954,
+      "end": 556.137,
+      "text": "conjunto. Se supone que deben"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 554.597,
+      "end": 557.6469999999999,
+      "text": "complementarse y alcanzar el objetivo"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 556.137,
+      "end": 559.607,
+      "text": "final más rápido."
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 557.647,
+      "end": 561.5200000000001,
+      "text": "Así que si miran bien, estamos de vuelta"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 559.607,
+      "end": 563.932,
+      "text": "en estos modelos pequeños y rápidos, ¿"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 561.52,
+      "end": 566.687,
+      "text": "cierto? Esta era la hipótesis original"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 563.932,
+      "end": 566.687,
+      "text": "de Workers AI."
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 566.737,
+      "end": 569.8969999999999,
+      "text": "Por lo tanto, Cloudflare no estaba"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 568.029,
+      "end": 571.898,
+      "text": "equivocado aquí. En realidad, solo nos"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 569.897,
+      "end": 573.6550000000001,
+      "text": "adelantamos. Con estos modelos pequeños"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 571.898,
+      "end": 575.725,
+      "text": "y rápidos, la latencia de la red volvió"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 573.655,
+      "end": 577.332,
+      "text": "a ser importante. Queremos que el modelo"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 575.725,
+      "end": 579.427,
+      "text": "responda rápido, pero también que la"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 577.332,
+      "end": 581.6129999999999,
+      "text": "latencia de red sea aún más veloz."
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 579.427,
+      "end": 582.667,
+      "text": "Así que decidimos hacer algo al respecto"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 581.613,
+      "end": 585.567,
+      "text": "."
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 582.667,
+      "end": 587.4010000000001,
+      "text": "Pero Jev era de código cerrado."
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 585.567,
+      "end": 588.593,
+      "text": "Cloudflare no podía alojar los modelos"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 587.401,
+      "end": 590.117,
+      "text": "Jev ni aprovechar nuestra"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 588.593,
+      "end": 592.2779999999999,
+      "text": "infraestructura."
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 590.117,
+      "end": 593.7629999999999,
+      "text": "¿Entonces qué decidimos hacer?"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 592.278,
+      "end": 596.537,
+      "text": "Construimos nuestra propia versión de"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 593.763,
+      "end": 598.366,
+      "text": "Jev. Jev se lanzó el 15 de septiembre."
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 596.537,
+      "end": 600.245,
+      "text": "El 18 de septiembre, solo tres días"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 598.366,
+      "end": 602.322,
+      "text": "después, comenzamos a experimentar y"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 600.245,
+      "end": 604.627,
+      "text": "lanzamos nuestra versión de Jev, nuestro"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 602.322,
+      "end": 606.812,
+      "text": "primer experimento con él. Luego nos"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 604.627,
+      "end": 608.842,
+      "text": "tomó una semana de deliberación decidir"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 606.812,
+      "end": 610.839,
+      "text": "si realmente queríamos entrar en este"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 608.842,
+      "end": 612.548,
+      "text": "territorio de Neo Lab. Es completamente"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 610.839,
+      "end": 614.658,
+      "text": "nuevo para nosotros. No sabemos lo que"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 612.548,
+      "end": 616.45,
+      "text": "necesitamos saber. ¿Vamos a establecer"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 614.658,
+      "end": 618.509,
+      "text": "la expectativa de que queremos ser un"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 616.45,
+      "end": 619.778,
+      "text": "Neo Lab?¿Y vamos a estar a la altura de"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 618.509,
+      "end": 621.679,
+      "text": "esas expectativas?"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 619.778,
+      "end": 623.488,
+      "text": "Pero decidimos hacerlo. Recuerdo que un"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 621.679,
+      "end": 625.5,
+      "text": "viernes por la tarde dijimos: vamos a"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 623.488,
+      "end": 627.3370000000001,
+      "text": "intentarlo, y lo hicimos. Terminamos"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 625.5,
+      "end": 629.04,
+      "text": "entrenando el modelo durante 48 horas el"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 627.337,
+      "end": 630.684,
+      "text": "fin de semana y lo lanzamos la semana"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 629.04,
+      "end": 633.328,
+      "text": "siguiente. Y así terminamos con un"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 630.684,
+      "end": 635.597,
+      "text": "modelo llamado Clef."
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 633.328,
+      "end": 638.036,
+      "text": "Clef devolvió a los agentes el poder de"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 635.597,
+      "end": 639.621,
+      "text": "tomar decisiones por sí mismos. Así que"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 638.036,
+      "end": 641.7929999999999,
+      "text": "los agentes podían actuar de forma más"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 639.621,
+      "end": 643.852,
+      "text": "autónoma. No hacía falta que un LLM"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 641.793,
+      "end": 646.166,
+      "text": "razonara durante minutos sobre si debía"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 643.852,
+      "end": 647.923,
+      "text": "tomar esta decisión o no. Tampoco hacía"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 646.166,
+      "end": 649.767,
+      "text": "falta poner a un humano en el proceso y"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 647.923,
+      "end": 651.568,
+      "text": "ser interrumpido por su horario de sueño"
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 649.767,
+      "end": 652.5680000000001,
+      "text": "cuando quieres que tus agentes funcionen"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 651.568,
+      "end": 654.552,
+      "text": "24/7."
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 652.568,
+      "end": 656.486,
+      "text": "Ahora puedes codificar, decidir y tomar"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 654.552,
+      "end": 659.528,
+      "text": "decisiones de forma programática para"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 656.486,
+      "end": 659.528,
+      "text": "que tu agente actúe."
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 660.328,
+      "end": 663.446,
+      "text": "Estos modelos de decisión"
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 661.566,
+      "end": 665.371,
+      "text": "contrarrestaron a los modelos LLM porque"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 663.446,
+      "end": 667.467,
+      "text": "eran mucho más rápidos y también mucho"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 665.371,
+      "end": 669.999,
+      "text": "más baratos. Como proveedor de"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 667.467,
+      "end": 672.468,
+      "text": "inferencia, esto quita mucha presión a"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 669.999,
+      "end": 675.063,
+      "text": "los LLM, ya que estos se reservan para"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 672.468,
+      "end": 677.5949999999999,
+      "text": "tareas significativas, mientras que Clef"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 675.063,
+      "end": 681.3679999999999,
+      "text": "y los modelos de decisión se usan para"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 677.595,
+      "end": 681.368,
+      "text": "trabajo rápido e intuitivo."
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 682.268,
+      "end": 687.611,
+      "text": "También nos preguntamos: ¿qué más usan"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 685.036,
+      "end": 690.178,
+      "text": "las personas y los agentes para lo cual"
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 687.611,
+      "end": 692.54,
+      "text": "los LLM son excesivos?"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 690.178,
+      "end": 694.672,
+      "text": "Así que se nos ocurrieron las decisiones"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 692.54,
+      "end": 696.92,
+      "text": "; debe haber otras cargas de trabajo"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 694.672,
+      "end": 699.052,
+      "text": "inadecuadas para un LLM, ya sea porque"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 696.92,
+      "end": 701.472,
+      "text": "son muy caras, tardan mucho o porque"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 699.052,
+      "end": 703.719,
+      "text": "darían una respuesta incorrecta debido a"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 701.472,
+      "end": 706.794,
+      "text": "que la naturaleza autorregresiva de un"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 703.719,
+      "end": 709.106,
+      "text": "LLM provoca alucinaciones."
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 706.794,
+      "end": 710.88,
+      "text": "Tres semanas después lanzamos un modelo"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 709.106,
+      "end": 712.4159999999999,
+      "text": "llamado Cleric. De hecho, terminamos"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 710.88,
+      "end": 713.992,
+      "text": "lanzando cuatro modelos en el lapso de"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 712.416,
+      "end": 715.827,
+      "text": "tres semanas, así que creo que hicimos"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 713.992,
+      "end": 717.6529999999999,
+      "text": "un muy buen trabajo como Neo Lab. Pero"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 715.827,
+      "end": 719.328,
+      "text": "Cleric es un nuevo paradigma de modelo."
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 717.653,
+      "end": 721.25,
+      "text": "Así que es completamente nuevo. Lo"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 719.328,
+      "end": 722.884,
+      "text": "llamamos un modelo de extracción, pero"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 721.25,
+      "end": 724.663,
+      "text": "es un modelo de sistema uno en el"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 722.884,
+      "end": 726.393,
+      "text": "sentido de que es igual de rápido y"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 724.663,
+      "end": 728.123,
+      "text": "barato, pero también hace una sola"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 726.393,
+      "end": 729.049,
+      "text": "pasada hacia adelante a través del"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 728.123,
+      "end": 730.8770000000001,
+      "text": "usuario."
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 729.049,
+      "end": 732.617,
+      "text": "Y el propósito de Cleric es que, cuando"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 730.877,
+      "end": 734.357,
+      "text": "interactúas con el mundo, no lo haces"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 732.617,
+      "end": 735.559,
+      "text": "con objetos JSON perfectamente escritos"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 734.357,
+      "end": 737.233,
+      "text": ", ¿verdad?"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 735.559,
+      "end": 738.908,
+      "text": "A veces recibes un correo, un tuit o un"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 737.233,
+      "end": 740.4989999999999,
+      "text": "mensaje de Slack, pero esas personas no"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 738.908,
+      "end": 742.439,
+      "text": "están llenando formularios perfectos"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 740.499,
+      "end": 744.554,
+      "text": "para que extraigas información."
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 742.439,
+      "end": 746.4989999999999,
+      "text": "Así que lo que hace Cleric es tomar"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 744.554,
+      "end": 748.672,
+      "text": "entradas no estructuradas y puede"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 746.499,
+      "end": 751.202,
+      "text": "extraer, calcular, estimar y predecir"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 748.672,
+      "end": 753.128,
+      "text": "valores a partir de ellas. Y te devuelve"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 751.202,
+      "end": 754.909,
+      "text": "objetos JSON perfectamente escritos, lo"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 753.128,
+      "end": 756.7420000000001,
+      "text": "que significa que los agentes pueden"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 754.909,
+      "end": 758.452,
+      "text": "hacer cosas con ellos. Así que, en"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 756.742,
+      "end": 759.913,
+      "text": "cierto modo, estamos dando a los agentes"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 758.452,
+      "end": 762.998,
+      "text": "la capacidad de leer aquí y tomar"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 759.913,
+      "end": 762.998,
+      "text": "medidas con Clef también."
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 763.404,
+      "end": 766.721,
+      "text": "Y nuevamente en el código, le das a"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 765.062,
+      "end": 768.5600000000001,
+      "text": "Cleric valores definidos a partir de"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 766.721,
+      "end": 770.501,
+      "text": "datos no estructurados. Puedes pasarle"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 768.56,
+      "end": 771.8919999999999,
+      "text": "cualquier tipo de dato no estructurado."
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 770.501,
+      "end": 773.535,
+      "text": "También puede aceptar imágenes como"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 771.892,
+      "end": 775.513,
+      "text": "entrada. Así que puedes decirle"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 773.535,
+      "end": 777.699,
+      "text": "básicamente que lea lo que hay en el"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 775.513,
+      "end": 779.729,
+      "text": "texto, pasarlo a Clef, decidir qué hacer"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 777.699,
+      "end": 783.708,
+      "text": "con ese texto y luego pasarlo a un LLM"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 779.729,
+      "end": 783.7080000000001,
+      "text": "para decidir qué hacer con el agente."
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 784.432,
+      "end": 787.673,
+      "text": "Y Cloudflare tuvo que convertirse en un"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 786.092,
+      "end": 789.37,
+      "text": "neolab aquí. Esta era la pieza que nos"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 787.673,
+      "end": 790.765,
+      "text": "faltaba. Teníamos la infraestructura,"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 789.37,
+      "end": 792.247,
+      "text": "las primitivas de cómputo, las"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 790.765,
+      "end": 794.559,
+      "text": "primitivas de datos y los grandes"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 792.247,
+      "end": 796.476,
+      "text": "modelos que impulsan a los agentes."
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 794.559,
+      "end": 798.203,
+      "text": "Pero para aprovechar todo eso y nuestra"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 796.476,
+      "end": 800.169,
+      "text": "infraestructura, tuvimos que ser un"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 798.203,
+      "end": 803.149,
+      "text": "neolab y lanzar estos modelos de sistema"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 800.169,
+      "end": 804.4689999999999,
+      "text": "uno que encajan perfectamente con ella."
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 803.149,
+      "end": 806.069,
+      "text": "Y creo que una de las cosas más"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 804.469,
+      "end": 806.889,
+      "text": "importantes es que no estamos limitados"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 806.069,
+      "end": 808.7249999999999,
+      "text": "a esto."
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 806.889,
+      "end": 810.679,
+      "text": "Ser un neolab significa que podemos"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 808.725,
+      "end": 813.1170000000001,
+      "text": "crear lo que nos falta, ¿cierto?"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 810.679,
+      "end": 815.555,
+      "text": "Significa que si nos falta un modelo de"
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 813.117,
+      "end": 817.871,
+      "text": "sistema uno por riesgo de que las cosas"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 815.555,
+      "end": 820.2479999999999,
+      "text": "sean de código cerrado o por riesgos"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 817.871,
+      "end": 822.014,
+      "text": "regulatorios, podemos crear e inventar"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 820.248,
+      "end": 823.4960000000001,
+      "text": "soluciones. Así que creo que ser un"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 822.014,
+      "end": 825.056,
+      "text": "neolab realmente le ha abierto muchas"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 823.496,
+      "end": 827.759,
+      "text": "puertas a Cloudflare para hacer más en"
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 825.056,
+      "end": 827.759,
+      "text": "el mundo de la IA."
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 828.079,
+      "end": 831.0169999999999,
+      "text": "Hicimos un repaso hacia atrás, una"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 829.519,
+      "end": 832.284,
+      "text": "pequeña lección de historia. Ahora"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 831.017,
+      "end": 834.3760000000001,
+      "text": "quiero mirar hacia adelante también."
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 832.284,
+      "end": 836.063,
+      "text": "Quiero enseñarles lo que ustedes pueden"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 834.376,
+      "end": 837.625,
+      "text": "hacer con Clef y Cleric. Y soy"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 836.063,
+      "end": 839.189,
+      "text": "consciente de que estoy en la AI"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 837.625,
+      "end": 840.581,
+      "text": "Engineer Code Summit."
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 839.189,
+      "end": 842.2869999999999,
+      "text": "Así que, en una sala llena de"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 840.581,
+      "end": 843.9490000000001,
+      "text": "desarrolladores e ingenieros, ¿cómo"
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 842.287,
+      "end": 845.7,
+      "text": "pueden aprovechar Clef, Cleric y los"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 843.949,
+      "end": 848.4799999999999,
+      "text": "modelos del Sistema 1 para mejorar sus"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 845.7,
+      "end": 850.35,
+      "text": "flujos de trabajo?"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 848.48,
+      "end": 852.6560000000001,
+      "text": "Vamos a hacer una demostración rápida."
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 850.35,
+      "end": 854.793,
+      "text": "Supongamos que tienen un agente y están"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 852.656,
+      "end": 857.4319999999999,
+      "text": "analizando una compilación de CI que"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 854.793,
+      "end": 859.422,
+      "text": "falló, ¿verdad? Digamos que tienen 40"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 857.432,
+      "end": 861.9970000000001,
+      "text": "herramientas disponibles para este"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 859.422,
+      "end": 864.019,
+      "text": "agente. Tienen su PR que falló y luego"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 861.997,
+      "end": 865.3069999999999,
+      "text": "tienen su agente. Tal vez se esté"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 864.019,
+      "end": 866.488,
+      "text": "ejecutando Pi Durable en un Durable"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 865.307,
+      "end": 868.1510000000001,
+      "text": "Object, así que todo esto está"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 866.488,
+      "end": 869.8710000000001,
+      "text": "construido sobre Cloudflare."
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 868.151,
+      "end": 871.795,
+      "text": "Esta es la configuración."
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 869.871,
+      "end": 873.7669999999999,
+      "text": "Normalmente, lo que harían sería tomar"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 871.795,
+      "end": 875.223,
+      "text": "un LLM y el LLM realizaría una llamada a"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 873.767,
+      "end": 876.796,
+      "text": "una herramienta. La llamada a la"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 875.223,
+      "end": 878.2189999999999,
+      "text": "herramienta regresaría al LLM. El LLM"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 876.796,
+      "end": 879.532,
+      "text": "haría otra llamada a una herramienta,"
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 878.219,
+      "end": 880.3710000000001,
+      "text": "etcétera, hasta que el problema se"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 879.532,
+      "end": 882.94,
+      "text": "resuelva."
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 880.371,
+      "end": 885.723,
+      "text": "Esto implica como cinco idas y vueltas"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 882.94,
+      "end": 888.0780000000001,
+      "text": "con GLM 5.3. Envías 40 herramientas cada"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 885.723,
+      "end": 890.208,
+      "text": "vez y quizás estés saturando el contexto"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 888.078,
+      "end": 892.611,
+      "text": ", ¿cierto? Porque envías el mismo tipo"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 890.208,
+      "end": 894.471,
+      "text": "de entradas de ida y vuelta al LLM."
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 892.611,
+      "end": 897.091,
+      "text": "¿Qué tal si aumentamos esto con modelos"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 894.471,
+      "end": 897.091,
+      "text": "del Sistema 1?"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 897.371,
+      "end": 901.308,
+      "text": "Con los modelos del Sistema 1, esto"
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 899.148,
+      "end": 903.0930000000001,
+      "text": "podría verse muy diferente. Supongamos"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 901.308,
+      "end": 904.905,
+      "text": "que queremos velocidad, así que elegimos"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 903.093,
+      "end": 906.5899999999999,
+      "text": "Clef Flash. Clef Flash puede ayudarte a"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 904.905,
+      "end": 908.236,
+      "text": "depurar tu lista de herramientas. Quizás"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 906.59,
+      "end": 909.759,
+      "text": "solo necesite 10 de las 40 herramientas"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 908.236,
+      "end": 911.141,
+      "text": "disponibles, así que solo necesitas"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 909.759,
+      "end": 913.068,
+      "text": "elegir 10 de ellas."
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 911.141,
+      "end": 914.944,
+      "text": "Luego, digamos que tomas Cleric y lo"
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 913.068,
+      "end": 916.976,
+      "text": "usas para extraer los valores de la"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 914.944,
+      "end": 919.0079999999999,
+      "text": "entrada, para obtener el número de PR"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 916.976,
+      "end": 919.851,
+      "text": "sin razonar ni pensar demasiado en ello"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 919.008,
+      "end": 922.178,
+      "text": "."
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 919.851,
+      "end": 924.744,
+      "text": "Y luego, simplemente orquestas algo de"
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 922.178,
+      "end": 926.594,
+      "text": "código aquí para ejecutar estas llamadas"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 924.744,
+      "end": 929.109,
+      "text": "a la API y puedes obtener esas"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 926.594,
+      "end": 930.8710000000001,
+      "text": "respuestas. Después le pides a Cleric de"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 929.109,
+      "end": 932.745,
+      "text": "nuevo que extraiga los datos de los"
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 930.871,
+      "end": 934.359,
+      "text": "registros. Normalmente, al trabajar con"
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 932.745,
+      "end": 936.322,
+      "text": "un LLM, probablemente solo pegarías"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 934.359,
+      "end": 938.634,
+      "text": "todos los registros, ¿verdad? Como todas"
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 936.322,
+      "end": 940.664,
+      "text": "las 300 o 600 líneas de registros. Pero"
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 938.634,
+      "end": 942.795,
+      "text": "Cleric puede revisarlos, leerlos y decir"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 940.664,
+      "end": 944.824,
+      "text": ": aquí está el error exacto, este es el"
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 942.795,
+      "end": 946.7009999999999,
+      "text": "mensaje de error, estas son las líneas"
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 944.824,
+      "end": 948.9409999999999,
+      "text": "de código afectadas, y básicamente"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 946.701,
+      "end": 951.5120000000001,
+      "text": "reduces mucho tu contexto."
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 948.941,
+      "end": 954.0830000000001,
+      "text": "Y finalmente, usas un LLM para actuar,"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 951.512,
+      "end": 956.7539999999999,
+      "text": "tomar decisiones, emprender acciones y"
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 954.083,
+      "end": 958.0989999999999,
+      "text": "extraer valores todo a la vez."
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 956.754,
+      "end": 959.192,
+      "text": "Este mismo agente puede ejecutarse con"
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 958.099,
+      "end": 960.479,
+      "text": "el Sistema 1."
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 959.192,
+      "end": 961.339,
+      "text": "Hagamos una pequeña demostración en vivo"
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 960.479,
+      "end": 962.889,
+      "text": "."
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 961.339,
+      "end": 964.581,
+      "text": "Veamos cómo sale. Tendremos que hacer"
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 962.889,
+      "end": 967.085,
+      "text": "clic en ejecutar ambos aquí."
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 964.581,
+      "end": 969.222,
+      "text": "Esta es una demostración en vivo y, eh,"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 967.085,
+      "end": 971.6650000000001,
+      "text": "debo decir que Cloudflare, nuestra"
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 969.222,
+      "end": 974.23,
+      "text": "Workers AI, tiene un patrón de uso muy"
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 971.665,
+      "end": 976.5509999999999,
+      "text": "diurno, así que estamos en plena jornada"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 974.23,
+      "end": 978.8720000000001,
+      "text": "laboral; veremos cómo sale, pero les"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 976.551,
+      "end": 980.542,
+      "text": "dará un ejemplo ilustrativo de cómo"
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 978.872,
+      "end": 981.8209999999999,
+      "text": "funciona."
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 980.542,
+      "end": 983.1,
+      "text": "Y también estamos lidiando con el Wi-Fi"
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 981.821,
+      "end": 985.217,
+      "text": "de la conferencia, así que ténganme un"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 983.1,
+      "end": 987.9010000000001,
+      "text": "poco de paciencia. Muy bien. El lado del"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 985.217,
+      "end": 990.329,
+      "text": "modelo del sistema uno ya terminó, y el"
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 987.901,
+      "end": 992.112,
+      "text": "LLM uno sigue en marcha. Así que creo"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 990.329,
+      "end": 994.036,
+      "text": "que, incluso de forma ilustrativa, se"
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 992.112,
+      "end": 996.482,
+      "text": "puede ver que el conjunto de modelos del"
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 994.036,
+      "end": 998.237,
+      "text": "sistema uno es mucho más rápido."
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 996.482,
+      "end": 1000.039,
+      "text": "Incluso con este sencillo gráfico de"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 998.237,
+      "end": 1001.8879999999999,
+      "text": "cascada, se puede ver que la parte del"
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 1000.039,
+      "end": 1003.736,
+      "text": "sistema uno toma mucho menos tiempo que"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 1001.888,
+      "end": 1005.2420000000001,
+      "text": "la generación real, que son las barras"
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 1003.736,
+      "end": 1007.345,
+      "text": "moradas de aquí."
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 1005.242,
+      "end": 1009.233,
+      "text": "Y creo que ambos terminaron llegando a"
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 1007.345,
+      "end": 1011.337,
+      "text": "la respuesta al final, así que la"
+    },
+    {
+      "index": 513,
+      "speaker": null,
+      "start": 1009.233,
+      "end": 1013.3879999999999,
+      "text": "calidad no se vio afectada, pero tomó"
+    },
+    {
+      "index": 514,
+      "speaker": null,
+      "start": 1011.337,
+      "end": 1016.131,
+      "text": "mucho menos tiempo. Fue mucho más barato"
+    },
+    {
+      "index": 515,
+      "speaker": null,
+      "start": 1013.388,
+      "end": 1019.222,
+      "text": ". Seis llamadas a LLM frente a una,"
+    },
+    {
+      "index": 516,
+      "speaker": null,
+      "start": 1016.131,
+      "end": 1020.899,
+      "text": "40,000 tokens de LLM frente a 1,800."
+    },
+    {
+      "index": 517,
+      "speaker": null,
+      "start": 1019.222,
+      "end": 1022.576,
+      "text": "Y así pueden ver cómo pueden usar este"
+    },
+    {
+      "index": 518,
+      "speaker": null,
+      "start": 1020.899,
+      "end": 1024.048,
+      "text": "tipo de modelos de sistema uno y sistema"
+    },
+    {
+      "index": 519,
+      "speaker": null,
+      "start": 1022.576,
+      "end": 1025.4,
+      "text": "dos incluso en flujos de trabajo de"
+    },
+    {
+      "index": 520,
+      "speaker": null,
+      "start": 1024.048,
+      "end": 1028.381,
+      "text": "desarrolladores para obtener sus"
+    },
+    {
+      "index": 521,
+      "speaker": null,
+      "start": 1025.4,
+      "end": 1028.381,
+      "text": "respuestas más rápido."
+    },
+    {
+      "index": 522,
+      "speaker": null,
+      "start": 1029.293,
+      "end": 1033.2399999999998,
+      "text": "La misma respuesta, pero tomó una"
+    },
+    {
+      "index": 523,
+      "speaker": null,
+      "start": 1031.136,
+      "end": 1035.918,
+      "text": "fracción del tiempo y costo del LLM, ¿"
+    },
+    {
+      "index": 524,
+      "speaker": null,
+      "start": 1033.24,
+      "end": 1038.191,
+      "text": "verdad? Ejecuté esto cuando no estábamos"
+    },
+    {
+      "index": 525,
+      "speaker": null,
+      "start": 1035.918,
+      "end": 1040.292,
+      "text": "usando el Wi-Fi de la conferencia, pero"
+    },
+    {
+      "index": 526,
+      "speaker": null,
+      "start": 1038.191,
+      "end": 1042.785,
+      "text": "tuvimos cerca de 9.2 segundos y 17.2"
+    },
+    {
+      "index": 527,
+      "speaker": null,
+      "start": 1040.292,
+      "end": 1044.1409999999998,
+      "text": "segundos en el LLM. Fue casi dos veces"
+    },
+    {
+      "index": 528,
+      "speaker": null,
+      "start": 1042.785,
+      "end": 1047.172,
+      "text": "más rápido."
+    },
+    {
+      "index": 529,
+      "speaker": null,
+      "start": 1044.141,
+      "end": 1049.4,
+      "text": "Fue un 72%menos costoso."
+    },
+    {
+      "index": 530,
+      "speaker": null,
+      "start": 1047.172,
+      "end": 1051.7450000000001,
+      "text": "Redujimos nuestras llamadas al LLM de"
+    },
+    {
+      "index": 531,
+      "speaker": null,
+      "start": 1049.4,
+      "end": 1053.4820000000002,
+      "text": "cinco a una, y fue cerca de un 94%menos"
+    },
+    {
+      "index": 532,
+      "speaker": null,
+      "start": 1051.745,
+      "end": 1055.6499999999999,
+      "text": "de tokens."
+    },
+    {
+      "index": 533,
+      "speaker": null,
+      "start": 1053.482,
+      "end": 1057.56,
+      "text": "Y este es un ejemplo ilustrativo de cómo"
+    },
+    {
+      "index": 534,
+      "speaker": null,
+      "start": 1055.65,
+      "end": 1059.962,
+      "text": "podrían estar usando los modelos de"
+    },
+    {
+      "index": 535,
+      "speaker": null,
+      "start": 1057.56,
+      "end": 1062.585,
+      "text": "sistema uno y sistema dos en conjunto."
+    },
+    {
+      "index": 536,
+      "speaker": null,
+      "start": 1059.962,
+      "end": 1064.946,
+      "text": "No pretende reemplazar completamente su"
+    },
+    {
+      "index": 537,
+      "speaker": null,
+      "start": 1062.585,
+      "end": 1067.569,
+      "text": "uso de LLM, pero puede aumentarlo y"
+    },
+    {
+      "index": 538,
+      "speaker": null,
+      "start": 1064.946,
+      "end": 1070.061,
+      "text": "mejorarlo al permitirles liberar tiempo"
+    },
+    {
+      "index": 539,
+      "speaker": null,
+      "start": 1067.569,
+      "end": 1072.2259999999999,
+      "text": "y cómputo para sus otras tareas más"
+    },
+    {
+      "index": 540,
+      "speaker": null,
+      "start": 1070.061,
+      "end": 1074.109,
+      "text": "importantes aquí. Y ahora pueden"
+    },
+    {
+      "index": 541,
+      "speaker": null,
+      "start": 1072.226,
+      "end": 1076.0970000000002,
+      "text": "realizar, ya saben, tareas de mayor"
+    },
+    {
+      "index": 542,
+      "speaker": null,
+      "start": 1074.109,
+      "end": 1079.311,
+      "text": "concurrencia porque estos modelos son"
+    },
+    {
+      "index": 543,
+      "speaker": null,
+      "start": 1076.097,
+      "end": 1081.209,
+      "text": "capaces de hacer mucho más."
+    },
+    {
+      "index": 544,
+      "speaker": null,
+      "start": 1079.311,
+      "end": 1082.6329999999998,
+      "text": "Y ese fue un ejemplo ilustrativo. Solo"
+    },
+    {
+      "index": 545,
+      "speaker": null,
+      "start": 1081.209,
+      "end": 1084.299,
+      "text": "quería mostrar en pantalla rápidamente"
+    },
+    {
+      "index": 546,
+      "speaker": null,
+      "start": 1082.633,
+      "end": 1085.823,
+      "text": "también. ¿Qué más está construyendo la"
+    },
+    {
+      "index": 547,
+      "speaker": null,
+      "start": 1084.299,
+      "end": 1087.8319999999999,
+      "text": "gente con Clef y Cleric, verdad? Hay"
+    },
+    {
+      "index": 548,
+      "speaker": null,
+      "start": 1085.823,
+      "end": 1090.2510000000002,
+      "text": "muchos enrutadores que se pueden"
+    },
+    {
+      "index": 549,
+      "speaker": null,
+      "start": 1087.832,
+      "end": 1092.6740000000002,
+      "text": "construir y tomar decisiones ahí. Hay"
+    },
+    {
+      "index": 550,
+      "speaker": null,
+      "start": 1090.251,
+      "end": 1094.565,
+      "text": "fraudes que hemos estado viendo mucho,"
+    },
+    {
+      "index": 551,
+      "speaker": null,
+      "start": 1092.674,
+      "end": 1096.183,
+      "text": "como spam o phishing. Puede tomar"
+    },
+    {
+      "index": 552,
+      "speaker": null,
+      "start": 1094.565,
+      "end": 1098.1000000000001,
+      "text": "decisiones al respecto. Con Cleric"
+    },
+    {
+      "index": 553,
+      "speaker": null,
+      "start": 1096.183,
+      "end": 1100.282,
+      "text": "pueden usarlo para extraer datos de"
+    },
+    {
+      "index": 554,
+      "speaker": null,
+      "start": 1098.1,
+      "end": 1102.0449999999998,
+      "text": "páginas web, tickets de soporte y cosas"
+    },
+    {
+      "index": 555,
+      "speaker": null,
+      "start": 1100.282,
+      "end": 1103.936,
+      "text": "por el estilo. Estoy emocionado por ver"
+    },
+    {
+      "index": 556,
+      "speaker": null,
+      "start": 1102.045,
+      "end": 1105.5140000000001,
+      "text": ". De hecho, tenemos un nuevo lanzamiento"
+    },
+    {
+      "index": 557,
+      "speaker": null,
+      "start": 1103.936,
+      "end": 1107.273,
+      "text": "para Cleric. Lanzamos una vista previa,"
+    },
+    {
+      "index": 558,
+      "speaker": null,
+      "start": 1105.514,
+      "end": 1109.0459999999998,
+      "text": "pero ya viene en camino. Así que creo"
+    },
+    {
+      "index": 559,
+      "speaker": null,
+      "start": 1107.273,
+      "end": 1111.2969999999998,
+      "text": "que estos casos de uso crecerán a medida"
+    },
+    {
+      "index": 560,
+      "speaker": null,
+      "start": 1109.046,
+      "end": 1113.7150000000001,
+      "text": "que la gente lo pruebe más y más. Pero"
+    },
+    {
+      "index": 561,
+      "speaker": null,
+      "start": 1111.297,
+      "end": 1116.171,
+      "text": "la idea es que hay tanto en el mundo que"
+    },
+    {
+      "index": 562,
+      "speaker": null,
+      "start": 1113.715,
+      "end": 1117.4399999999998,
+      "text": "no nos limitamos solo a los LLM. Ahora"
+    },
+    {
+      "index": 563,
+      "speaker": null,
+      "start": 1116.171,
+      "end": 1119.027,
+      "text": "se han introducido estos nuevos"
+    },
+    {
+      "index": 564,
+      "speaker": null,
+      "start": 1117.44,
+      "end": 1120.534,
+      "text": "paradigmas y creo que todos deberíamos"
+    },
+    {
+      "index": 565,
+      "speaker": null,
+      "start": 1119.027,
+      "end": 1122.397,
+      "text": "aprovecharlo e intentar construir con"
+    },
+    {
+      "index": 566,
+      "speaker": null,
+      "start": 1120.534,
+      "end": 1124.5510000000002,
+      "text": "ellos."
+    },
+    {
+      "index": 567,
+      "speaker": null,
+      "start": 1122.397,
+      "end": 1126.817,
+      "text": "Así que retrocedimos, avanzamos, pero"
+    },
+    {
+      "index": 568,
+      "speaker": null,
+      "start": 1124.551,
+      "end": 1129.243,
+      "text": "creo que lo más importante aquí es que"
+    },
+    {
+      "index": 569,
+      "speaker": null,
+      "start": 1126.817,
+      "end": 1131.825,
+      "text": "sigamos adelante, ¿verdad? Tenemos que"
+    },
+    {
+      "index": 570,
+      "speaker": null,
+      "start": 1129.243,
+      "end": 1133.571,
+      "text": "ser muy reactivos en esta industria, nos"
+    },
+    {
+      "index": 571,
+      "speaker": null,
+      "start": 1131.825,
+      "end": 1135.813,
+      "text": "guste o no. Las cosas simplemente"
+    },
+    {
+      "index": 572,
+      "speaker": null,
+      "start": 1133.571,
+      "end": 1137.682,
+      "text": "cambian por capricho."
+    },
+    {
+      "index": 573,
+      "speaker": null,
+      "start": 1135.813,
+      "end": 1139.7440000000001,
+      "text": "Ya saben, si nosotros en Cloudflare en"
+    },
+    {
+      "index": 574,
+      "speaker": null,
+      "start": 1137.682,
+      "end": 1141.422,
+      "text": "su día dijimos que nuestra hipótesis era"
+    },
+    {
+      "index": 575,
+      "speaker": null,
+      "start": 1139.744,
+      "end": 1143.196,
+      "text": "errónea, tenemos que ir y pivotar"
+    },
+    {
+      "index": 576,
+      "speaker": null,
+      "start": 1141.422,
+      "end": 1145.161,
+      "text": "realmente y empezar a servir a estos"
+    },
+    {
+      "index": 577,
+      "speaker": null,
+      "start": 1143.196,
+      "end": 1147.079,
+      "text": "gigantescos LLM para aprovechar el hecho"
+    },
+    {
+      "index": 578,
+      "speaker": null,
+      "start": 1145.161,
+      "end": 1148.661,
+      "text": "de que queremos ser una nube de agentes"
+    },
+    {
+      "index": 579,
+      "speaker": null,
+      "start": 1147.079,
+      "end": 1150.923,
+      "text": "y que tiene sentido para nuestra"
+    },
+    {
+      "index": 580,
+      "speaker": null,
+      "start": 1148.661,
+      "end": 1152.498,
+      "text": "historia."
+    },
+    {
+      "index": 581,
+      "speaker": null,
+      "start": 1150.923,
+      "end": 1154.306,
+      "text": "Cuando llega un viento del este y"
+    },
+    {
+      "index": 582,
+      "speaker": null,
+      "start": 1152.498,
+      "end": 1155.882,
+      "text": "necesitamos tener modelos de decisión"
+    },
+    {
+      "index": 583,
+      "speaker": null,
+      "start": 1154.306,
+      "end": 1157.597,
+      "text": "porque encajaba perfectamente con"
+    },
+    {
+      "index": 584,
+      "speaker": null,
+      "start": 1155.882,
+      "end": 1159.3580000000002,
+      "text": "nuestra historia de infraestructura,"
+    },
+    {
+      "index": 585,
+      "speaker": null,
+      "start": 1157.597,
+      "end": 1160.843,
+      "text": "tuvimos que pivotar y ser también un"
+    },
+    {
+      "index": 586,
+      "speaker": null,
+      "start": 1159.358,
+      "end": 1162.774,
+      "text": "neolab."
+    },
+    {
+      "index": 587,
+      "speaker": null,
+      "start": 1160.843,
+      "end": 1164.452,
+      "text": "Así que una cosa es sentarse aquí y"
+    },
+    {
+      "index": 588,
+      "speaker": null,
+      "start": 1162.774,
+      "end": 1166.129,
+      "text": "mirar hacia atrás, pero lo más"
+    },
+    {
+      "index": 589,
+      "speaker": null,
+      "start": 1164.452,
+      "end": 1169.584,
+      "text": "importante es que tomamos lo que"
+    },
+    {
+      "index": 590,
+      "speaker": null,
+      "start": 1166.129,
+      "end": 1170.8419999999999,
+      "text": "teníamos con calma y seguimos adelante."
+    },
+    {
+      "index": 591,
+      "speaker": null,
+      "start": 1169.584,
+      "end": 1173.0220000000002,
+      "text": "Así que los dejaré con una última cita"
+    },
+    {
+      "index": 592,
+      "speaker": null,
+      "start": 1170.842,
+      "end": 1173.0220000000002,
+      "text": "aquí,"
+    },
+    {
+      "index": 593,
+      "speaker": null,
+      "start": 1173.333,
+      "end": 1177.096,
+      "text": "que es una historia de Tolstói."
+    },
+    {
+      "index": 594,
+      "speaker": null,
+      "start": 1175.573,
+      "end": 1179.1740000000002,
+      "text": "Recuerden entonces que solo hay un"
+    },
+    {
+      "index": 595,
+      "speaker": null,
+      "start": 1177.096,
+      "end": 1180.599,
+      "text": "momento que es importante: ahora. Es el"
+    },
+    {
+      "index": 596,
+      "speaker": null,
+      "start": 1179.174,
+      "end": 1182.683,
+      "text": "momento más importante porque es el"
+    },
+    {
+      "index": 597,
+      "speaker": null,
+      "start": 1180.599,
+      "end": 1184.729,
+      "text": "único en el que tenemos algún poder."
+    },
+    {
+      "index": 598,
+      "speaker": null,
+      "start": 1182.683,
+      "end": 1188.723,
+      "text": "Así que los dejo con esta cita y una"
+    },
+    {
+      "index": 599,
+      "speaker": null,
+      "start": 1184.729,
+      "end": 1188.723,
+      "text": "pregunta: ¿qué van a construir hoy?"
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 102.0,
+      "end_iso": "00:01:42",
+      "title": "Why Cloudflare became a neolab"
+    },
+    {
+      "index": 1,
+      "start": 102.0,
+      "start_iso": "00:01:42",
+      "end": 147.0,
+      "end_iso": "00:02:27",
+      "title": "From CDN to edge infrastructure"
+    },
+    {
+      "index": 2,
+      "start": 147.0,
+      "start_iso": "00:02:27",
+      "end": 192.0,
+      "end_iso": "00:03:12",
+      "title": "Workers and compute primitives"
+    },
+    {
+      "index": 3,
+      "start": 192.0,
+      "start_iso": "00:03:12",
+      "end": 237.0,
+      "end_iso": "00:03:57",
+      "title": "Storage for full-stack apps"
+    },
+    {
+      "index": 4,
+      "start": 237.0,
+      "start_iso": "00:03:57",
+      "end": 282.0,
+      "end_iso": "00:04:42",
+      "title": "Workers AI bets on small models"
+    },
+    {
+      "index": 5,
+      "start": 282.0,
+      "start_iso": "00:04:42",
+      "end": 372.0,
+      "end_iso": "00:06:12",
+      "title": "Models got bigger instead"
+    },
+    {
+      "index": 6,
+      "start": 372.0,
+      "start_iso": "00:06:12",
+      "end": 462.0,
+      "end_iso": "00:07:42",
+      "title": "Serving trillion-parameter models"
+    },
+    {
+      "index": 7,
+      "start": 462.0,
+      "start_iso": "00:07:42",
+      "end": 507.0,
+      "end_iso": "00:08:27",
+      "title": "Waiting for the east wind"
+    },
+    {
+      "index": 8,
+      "start": 507.0,
+      "start_iso": "00:08:27",
+      "end": 597.0,
+      "end_iso": "00:09:57",
+      "title": "System 1 models arrive"
+    },
+    {
+      "index": 9,
+      "start": 597.0,
+      "start_iso": "00:09:57",
+      "end": 687.0,
+      "end_iso": "00:11:27",
+      "title": "Training Clef in 48 hours"
+    },
+    {
+      "index": 10,
+      "start": 687.0,
+      "start_iso": "00:11:27",
+      "end": 826.0,
+      "end_iso": "00:13:46",
+      "title": "Cleric, the extraction model"
+    },
+    {
+      "index": 11,
+      "start": 826.0,
+      "start_iso": "00:13:46",
+      "end": 1006.0,
+      "end_iso": "00:16:46",
+      "title": "Demo: triaging a CI failure"
+    },
+    {
+      "index": 12,
+      "start": 1006.0,
+      "start_iso": "00:16:46",
+      "end": 1051.0,
+      "end_iso": "00:17:31",
+      "title": "2x faster, 72% cheaper, 94% fewer tokens"
+    },
+    {
+      "index": 13,
+      "start": 1051.0,
+      "start_iso": "00:17:31",
+      "end": 1096.0,
+      "end_iso": "00:18:16",
+      "title": "What people are building"
+    },
+    {
+      "index": 14,
+      "start": 1096.0,
+      "start_iso": "00:18:16",
+      "end": 1205.0,
+      "end_iso": "00:20:05",
+      "title": "Go onwards"
+    }
+  ]
+}

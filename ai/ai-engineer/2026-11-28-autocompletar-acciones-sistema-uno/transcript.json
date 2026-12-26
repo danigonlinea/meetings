@@ -1,0 +1,2484 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+    "video_id": "5hhlNHRVxB4",
+    "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+    "description": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter.\n\nSpeaker info:\n- https://www.workday.com\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript and browse related resources on the official AI Engineer talk page:\nhttps://ai.engineer/talks/5hhlNHRVxB4-autocomplete-actions-system-one-from-ui-db\n\n---",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-28",
+    "duration_seconds": 746,
+    "language_code": "en",
+    "language_name": "English",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:45:36+00:00"
+  },
+  "stats": {
+    "segment_count": 329,
+    "chunk_count": 10,
+    "speaker_count": 0,
+    "word_count": 2191,
+    "character_count": 11023,
+    "time_span_seconds": 731
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1176,
+      "time_start_iso": "00:00:12",
+      "time_end_iso": "00:01:34",
+      "speakers": [],
+      "text": "Hey everyone. I promise I'm the last person on the hype train for Jev. I'm Scott. I'm from I'm from Workday and I'm going to go through how we're experimenting with Jev to drive new innovations in HR and finance tasks. Exciting stuff. So at Workday, we have over 11,000 different organizations that use our tools. And a lot of the problems that we deal with break down into kind of two different categories. So one is very quick actions they have to take. I want to see my pay. I want to ask for a day off. The other ones are I have to dive into a ton of data, weed through it, try to figure out what's going on. And like many of your companies as well, we're trying to, you know, put agentic workflows around this. And so if you look at just a a very simple agentic loop, you know, we have a user request. We try to decide what to do. We're running tools. We're judging did we do a good job? And then over and over again until we finally get a result. Now one of the problems here is that on each one of those we're doing LLM calls. And there's two major problems with that. So one is there's too much intelligence. So if we look at the system one versus system two thinking,"
+    },
+    {
+      "index": 1,
+      "text_start": 1177,
+      "text_end": 2337,
+      "time_start_iso": "00:01:32",
+      "time_end_iso": "00:02:55",
+      "speakers": [],
+      "text": "we're doing a lot of slow, deliberate, very expensive thought processes at each one of those steps. Another problem is it's just the wrong tool for the job. So, you know, LLMs a lot of times are just a hammer looking for a nail. And you know, we want to figure out like what do we actually need because clearly LLMs are not doing it. So we want something that is fast, uh, smart, easy to use, uh, it's generalized and it's very, very cheap. So when we look at like from a code perspective, you know, what are we really looking at from a from a Jev-like model? It's really just a conditional. If this happens, this should happen. Which one of these cases are the ones that I want to explore? And you know, you've seen it among many of these presentations already, uh, but Jev has the primitives to allow us to do this. Uh, there's the probability. Is it, you know, this or that and what's the probability? Uh, what are the different categories that this particular thing could fall into? And then you have the uh, the scoring mechanism, which is basically probability and sort it. So you know, this has been brought up as well. You know, my first thought when I"
+    },
+    {
+      "index": 2,
+      "text_start": 2338,
+      "text_end": 3524,
+      "time_start_iso": "00:02:53",
+      "time_end_iso": "00:04:10",
+      "speakers": [],
+      "text": "saw, you know, the Jev models was, well, we already have classifiers. I've been doing this for a long time. How's it actually different? And as many of the speakers have talked about already, you know, with classifiers, I need to figure out, you know, what's my golden data set? I have to train it. New data comes out. I have to iterate over it over. With Jev, just out of the box, it just worked. We plugged in our question, we classified it. We didn't really have to do anything. It generalized to our question. Uh, and so we started using it for a lot of the use cases that you've seen from some of the presenters already. Uh, so we use it for routing. That's kind of the canonical example. Um, you know, figuring out this step work, you know, as a judge, uh, we looked at uh, you know, resumes, you know, is this person qualified for ML work? Uh, and I want to do kind of an overly simplified example as well. Um, so no one taught Jev like what a fish is. And so this is actually a question we asked, like is a fish a pet? Well, 50/50 might be a pet sometimes, might not be. Um, and so, you know, if I ran into this, then I have to figure out um, what do I do next? Maybe I can give"
+    },
+    {
+      "index": 3,
+      "text_start": 3525,
+      "text_end": 4720,
+      "time_start_iso": "00:04:08",
+      "time_end_iso": "00:05:22",
+      "speakers": [],
+      "text": "it some more context. Oh, is a fish in a bowl a pet? You know, and after 20 milliseconds I can ask this again. All right, that's great. Oh, is a fish on my plate a pet? Clearly not. Uh, so this is something that wasn't trained out of the box in seconds. It just worked. All right, so now I want to do some of the demos that we're that um, you know, we've done at Workday. So just a caveat on some of these, um, it's not real data, so we're not using any of your, you know, resumes or payroll data. Uh, these are also not in production now and may or may not be in the future. So that's something your legal asked me to say. So let's get into, you know, some of the the demos. All right, so starting with autocomplete. So autocomplete starts to predict what you're trying to ask. It's just predicting the question. It's not helping you get to the answer. So as you start to type more, it's kind of guess like, oh, I want to figure out if this person wants to take a day off work. Great, you've guessed the question, but you really haven't you know, helped me get to the answer. So what we want to do is move from just predicting the word or the next block of code and actually help you finish the"
+    },
+    {
+      "index": 4,
+      "text_start": 4721,
+      "text_end": 5896,
+      "time_start_iso": "00:05:20",
+      "time_end_iso": "00:06:47",
+      "speakers": [],
+      "text": "task. And so this is best shown with a a demo that we have where we go from predicting what you want to say to predicting what you want to do. So hopefully the video play. There we go. All right, so I need to take time off of off of next week. And as I start to ask this, Jev is actually figuring out under the hood, okay, what what more context do I have? How can I adjust this UI based on the information that I'm that I'm getting? This is not something that we could have done with an LLM. We're getting you know, we're we're doing this you know, in a loop while someone's asking. Um, the payslip. You know, you shouldn't have to go in and ask an agent, hey, can you go find out how much I was paid? Uh, what you can do is just in the search say, what was my pay last period? Pops up an interface, allows you to unhide it, you know, see what your pay was in the last period. Very simple. Gets you to the action. Book a meeting. So I know that I want to book a meeting and uh I get to want to do it for next Friday. Let me do it at 2:00 p.m. Oh, I want to do it with my boss. Make sure that I get my you know, my boss on this uh Logan McNeal. There we go. Meeting's booked."
+    },
+    {
+      "index": 5,
+      "text_start": 5897,
+      "text_end": 7061,
+      "time_start_iso": "00:06:46",
+      "time_end_iso": "00:08:03",
+      "speakers": [],
+      "text": "And then the final one that we have just for this example, but there's many more uh is finding a person. So in this one, I may have some semantic knowledge like find the person who owns this part of the organization or just like who's Ashanti? I want to contact her. Uh, pop it up, click on email, good to go. All right, so what's happening under the hood? So because Jev is fast and cheap, uh just like a type ahead, we could start to render a UI on this on that same cadence. We can look at as the words are coming, do a prediction of intent and start to render an an interface. And you know, we could do this at you know, about 20 bucks for a million judgments. Uh, and the way that we're doing it is kind of twofold. Um, or two parts, I should say. So first Jev is picking the card of saying, what's the intent? All right, there's a card that's going to help you out. And then the team that's responsible in that domain then could decide what are the questions to progressively fill out that card. And so there's sort of this two-step process. Uh, the first step is getting people in the front door, getting the right card up, and then the second one is making"
+    },
+    {
+      "index": 6,
+      "text_start": 7062,
+      "text_end": 8253,
+      "time_start_iso": "00:08:01",
+      "time_end_iso": "00:09:17",
+      "speakers": [],
+      "text": "sure that you fill in that card to help them accomplish the tasks that they're after. Now we have an eval on here. Before we merge any card, we want to make sure that it doesn't collide with any other one. And at least in our initial experiments, you know, we've we've done seven cards or a just chat because it should if there's no card to actually solve it, it should allow you to just continue chatting. Uh we were able to get, you know, 96% accuracy on that. All right. So now onto the recruiter. So let's talk about the recruiter problem. All right. So this is not like a fast uh a task. It's something where recruiter has a pile of hundreds of resumes and has to figure out who has the best resume to accomplish the uh or fill the wreck that they're trying to fill. Now, I first want to look at like how we would have done this before. Uh we would have done, you know, an embedding, put the vectors in a vector DB, then had a retrieval layer, then have a reranker, and then figure out based on the reranker which ones that we want to put in front of uh the recruiter. Uh one interesting call out is the Quinn reranker uh looks surprisingly similar to uh the uh the Jev process as well."
+    },
+    {
+      "index": 7,
+      "text_start": 8254,
+      "text_end": 9445,
+      "time_start_iso": "00:09:15",
+      "time_end_iso": "00:10:33",
+      "speakers": [],
+      "text": "Uh and so that that's kind of an interesting corollary if you've used that one before. Uh but with Jev, we basically take out all the embedding steps. I don't have to train anything up. I don't have to do embedding. I don't have to put things in a vector database. Um what I can do is just do a function on my database. So put all the resumes into a database, uh use natural language to query it, iterate over every single one of them, and then just figure out which ones match my criteria. So uh I'll go into an uh you know, an actual demo of this exact same one. So here we have a select statement and so this is against a DuckDB where we have a function that is going to call Jev to figure out what's the probability that someone matches this criteria. We're going going it a score and then we're going to order by that score. Now, I'm going to do about 20. And as I said, these are all fakes and none of your resumes are in here, I promise. And then here we see uh these are very uh ML focused uh synthetic data as well. So, it's not a surprise that we would have uh very high hit rates against someone who's worked in fraud, trust, safety problems. Um but let's look at it. Let's change"
+    },
+    {
+      "index": 8,
+      "text_start": 9446,
+      "text_end": 10612,
+      "time_start_iso": "00:10:31",
+      "time_end_iso": "00:11:48",
+      "speakers": [],
+      "text": "this question. Let's uh be a little bit more adversarial on this one. So, a lot of these resumes have the word pipeline in them. So, whether it's a data pipeline or an AI pipeline, uh pipe's going to come out. So, let's just ask like is this person qualified to do plumbing? If you were going to just do a lexical search, it might pick up some of these. So, we put it into Jev and asked, you know, of all these ML resumes, let's, you know, trim the limit down to five here. Uh go ahead and run it. And we could see, you know, that um very, very low probability on these. So, these are ones that we would almost definitely throw out. And you can see the speed. So, we went over 117 records. Uh we had 2.3 seconds of wall time and spent almost nothing on this query to just iterate over everything. Uh so, Jev really kind of changed the game for us because every every place where we're thinking either this is too expensive or it's too slow, we thought of new places to inject Jev into our pipeline. And so, just to summarize, you know, the two areas that I went through are one, where can we decide very quickly and get to the intent and get the person on their way?"
+    },
+    {
+      "index": 9,
+      "text_start": 10613,
+      "text_end": 11023,
+      "time_start_iso": "00:11:46",
+      "time_end_iso": "00:12:10",
+      "speakers": [],
+      "text": "And then the second one is to cut down on some of the, you know, really deep work. How do we filter those out for, you know, our customers? And so, I hope this that this gave you a little bit of insight into the things that you can take back to, you know, your own companies and how in, you know, imagine the things that you can do with Jev and decision models as well. And that's my time. Thank you very much."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 12.399,
+      "end": 16.599999999999998,
+      "text": "Hey everyone."
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 14.399,
+      "end": 18.799,
+      "text": "I promise I'm the last person on the"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 16.6,
+      "end": 20.200000000000003,
+      "text": "hype train for Jev."
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 18.799,
+      "end": 23.0,
+      "text": "I'm Scott."
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 20.2,
+      "end": 24.899,
+      "text": "I'm from I'm from Workday and I'm going"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 23.0,
+      "end": 29.5,
+      "text": "to go through how we're experimenting"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 24.899,
+      "end": 31.899,
+      "text": "with Jev to drive new innovations in HR"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 29.5,
+      "end": 34.299,
+      "text": "and finance tasks."
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 31.899,
+      "end": 36.799,
+      "text": "Exciting stuff. So"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 34.299,
+      "end": 38.4,
+      "text": "at Workday, we have over 11,000"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 36.799,
+      "end": 39.599,
+      "text": "different organizations that use our"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 38.4,
+      "end": 41.599,
+      "text": "tools."
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 39.599,
+      "end": 43.4,
+      "text": "And a lot of the problems that we deal"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 41.599,
+      "end": 45.5,
+      "text": "with break down into kind of two"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 43.4,
+      "end": 47.799,
+      "text": "different categories. So one is very"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 45.5,
+      "end": 49.5,
+      "text": "quick actions they have to take. I want"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 47.799,
+      "end": 52.5,
+      "text": "to see my pay. I want to ask for a day"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 49.5,
+      "end": 55.2,
+      "text": "off. The other ones are I have to dive"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 52.5,
+      "end": 57.4,
+      "text": "into a ton of data, weed through it, try"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 55.2,
+      "end": 59.0,
+      "text": "to figure out what's going on."
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 57.4,
+      "end": 60.799,
+      "text": "And like many of your companies as well,"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 59.0,
+      "end": 62.799,
+      "text": "we're trying to, you know, put agentic"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 60.799,
+      "end": 64.5,
+      "text": "workflows around this."
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 62.799,
+      "end": 68.0,
+      "text": "And so if you look at just a a very"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 64.5,
+      "end": 70.0,
+      "text": "simple agentic loop, you know, we have a"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 68.0,
+      "end": 71.9,
+      "text": "user request. We try to decide what to"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 70.0,
+      "end": 74.0,
+      "text": "do. We're running tools. We're judging"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 71.9,
+      "end": 75.599,
+      "text": "did we do a good job?"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 74.0,
+      "end": 78.199,
+      "text": "And then over and over again until we"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 75.599,
+      "end": 79.9,
+      "text": "finally get a result."
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 78.199,
+      "end": 83.0,
+      "text": "Now one of the problems here is that on"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 79.9,
+      "end": 84.5,
+      "text": "each one of those we're doing LLM calls."
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 83.0,
+      "end": 85.5,
+      "text": "And there's two major problems with"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 84.5,
+      "end": 88.199,
+      "text": "that."
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 85.5,
+      "end": 90.3,
+      "text": "So one is there's too much intelligence."
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 88.199,
+      "end": 92.5,
+      "text": "So if we look at the system one versus"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 90.3,
+      "end": 94.5,
+      "text": "system two thinking,"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 92.5,
+      "end": 97.5,
+      "text": "we're doing a lot of slow, deliberate,"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 94.5,
+      "end": 100.5,
+      "text": "very expensive thought processes at each"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 97.5,
+      "end": 100.5,
+      "text": "one of those steps."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 100.599,
+      "end": 104.3,
+      "text": "Another problem is it's just the wrong"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 102.699,
+      "end": 106.599,
+      "text": "tool for the job."
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 104.3,
+      "end": 109.5,
+      "text": "So, you know, LLMs a lot of times are"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 106.599,
+      "end": 111.599,
+      "text": "just a hammer looking for a nail."
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 109.5,
+      "end": 114.5,
+      "text": "And you know, we want to figure out like"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 111.599,
+      "end": 116.599,
+      "text": "what do we actually need because clearly"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 114.5,
+      "end": 119.592,
+      "text": "LLMs are not doing it."
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 116.599,
+      "end": 123.39200000000001,
+      "text": "So we want something that is fast,"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 119.592,
+      "end": 126.092,
+      "text": "uh, smart, easy to use,"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 123.392,
+      "end": 128.492,
+      "text": "uh, it's generalized and it's very, very"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 126.092,
+      "end": 128.492,
+      "text": "cheap."
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 128.792,
+      "end": 132.092,
+      "text": "So when we look at like from a code"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 130.591,
+      "end": 134.49200000000002,
+      "text": "perspective, you know, what are we"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 132.092,
+      "end": 136.692,
+      "text": "really looking at from a from a Jev-like"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 134.492,
+      "end": 139.792,
+      "text": "model? It's really just a conditional."
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 136.692,
+      "end": 142.192,
+      "text": "If this happens, this should happen."
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 139.792,
+      "end": 144.692,
+      "text": "Which one of these cases are the ones"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 142.192,
+      "end": 145.792,
+      "text": "that I want to explore?"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 144.692,
+      "end": 147.292,
+      "text": "And"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 145.792,
+      "end": 149.692,
+      "text": "you know, you've seen it among many of"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 147.292,
+      "end": 151.292,
+      "text": "these presentations already, uh, but Jev"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 149.692,
+      "end": 152.192,
+      "text": "has the primitives to allow us to do"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 151.292,
+      "end": 154.192,
+      "text": "this."
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 152.192,
+      "end": 155.692,
+      "text": "Uh, there's the probability. Is it, you"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 154.192,
+      "end": 156.99200000000002,
+      "text": "know, this or that and what's the"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 155.692,
+      "end": 158.49200000000002,
+      "text": "probability?"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 156.992,
+      "end": 160.392,
+      "text": "Uh, what are the different categories"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 158.492,
+      "end": 162.992,
+      "text": "that this particular thing could fall"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 160.392,
+      "end": 164.692,
+      "text": "into? And then you have the uh, the"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 162.992,
+      "end": 167.892,
+      "text": "scoring mechanism, which is basically"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 164.692,
+      "end": 167.892,
+      "text": "probability and sort it."
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 168.792,
+      "end": 171.492,
+      "text": "So"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 170.192,
+      "end": 173.092,
+      "text": "you know, this has been brought up as"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 171.492,
+      "end": 175.69199999999998,
+      "text": "well. You know, my first thought when I"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 173.092,
+      "end": 177.39200000000002,
+      "text": "saw, you know, the Jev models was, well,"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 175.692,
+      "end": 179.192,
+      "text": "we already have classifiers. I've been"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 177.392,
+      "end": 181.59199999999998,
+      "text": "doing this for a long time."
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 179.192,
+      "end": 183.192,
+      "text": "How's it actually different?"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 181.592,
+      "end": 184.39200000000002,
+      "text": "And as many of the speakers have talked"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 183.192,
+      "end": 187.592,
+      "text": "about already, you know, with"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 184.392,
+      "end": 190.09199999999998,
+      "text": "classifiers, I need to figure out, you"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 187.592,
+      "end": 192.99200000000002,
+      "text": "know, what's my golden data set? I have"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 190.092,
+      "end": 194.89200000000002,
+      "text": "to train it. New data comes out. I have"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 192.992,
+      "end": 197.09199999999998,
+      "text": "to iterate over it over."
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 194.892,
+      "end": 199.392,
+      "text": "With Jev, just out of the box, it just"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 197.092,
+      "end": 201.292,
+      "text": "worked. We plugged in our question, we"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 199.392,
+      "end": 202.892,
+      "text": "classified it. We didn't really have to"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 201.292,
+      "end": 204.892,
+      "text": "do anything. It generalized to our"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 202.892,
+      "end": 206.59199999999998,
+      "text": "question."
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 204.892,
+      "end": 208.492,
+      "text": "Uh, and so we started using it for a lot"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 206.592,
+      "end": 210.292,
+      "text": "of the use cases that you've seen from"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 208.492,
+      "end": 211.59199999999998,
+      "text": "some of the presenters already. Uh, so"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 210.292,
+      "end": 213.592,
+      "text": "we use it for routing. That's kind of"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 211.592,
+      "end": 215.592,
+      "text": "the canonical example."
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 213.592,
+      "end": 218.592,
+      "text": "Um, you know, figuring out this step"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 215.592,
+      "end": 221.99200000000002,
+      "text": "work, you know, as a judge, uh, we"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 218.592,
+      "end": 225.092,
+      "text": "looked at uh, you know, resumes, you"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 221.992,
+      "end": 226.392,
+      "text": "know, is this person qualified for ML"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 225.092,
+      "end": 228.792,
+      "text": "work?"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 226.392,
+      "end": 231.692,
+      "text": "Uh, and I want to do kind of an overly"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 228.792,
+      "end": 234.292,
+      "text": "simplified example as well. Um, so no"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 231.692,
+      "end": 235.692,
+      "text": "one taught Jev like what a fish is. And"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 234.292,
+      "end": 238.792,
+      "text": "so this is actually a question we asked,"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 235.692,
+      "end": 241.99200000000002,
+      "text": "like is a fish a pet? Well, 50/50 might"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 238.792,
+      "end": 243.092,
+      "text": "be a pet sometimes, might not be. Um,"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 241.992,
+      "end": 244.694,
+      "text": "and so,"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 243.092,
+      "end": 246.19400000000002,
+      "text": "you know, if I ran into this, then I"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 244.694,
+      "end": 248.29399999999998,
+      "text": "have to figure out"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 246.194,
+      "end": 250.094,
+      "text": "um, what do I do next? Maybe I can give"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 248.294,
+      "end": 252.394,
+      "text": "it some more context. Oh, is a fish in a"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 250.094,
+      "end": 254.29399999999998,
+      "text": "bowl a pet? You know, and after 20"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 252.394,
+      "end": 256.993,
+      "text": "milliseconds I can ask this again. All"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 254.294,
+      "end": 259.694,
+      "text": "right, that's great. Oh, is a fish on my"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 256.993,
+      "end": 261.194,
+      "text": "plate a pet? Clearly not."
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 259.694,
+      "end": 263.594,
+      "text": "Uh, so this is something that wasn't"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 261.194,
+      "end": 266.29400000000004,
+      "text": "trained out of the box in seconds. It"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 263.594,
+      "end": 267.49399999999997,
+      "text": "just worked."
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 266.294,
+      "end": 270.094,
+      "text": "All right, so now I want to do some of"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 267.494,
+      "end": 273.29400000000004,
+      "text": "the demos that we're that um,"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 270.094,
+      "end": 276.194,
+      "text": "you know, we've done at Workday. So just"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 273.294,
+      "end": 277.69399999999996,
+      "text": "a caveat on some of these, um, it's not"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 276.194,
+      "end": 280.29400000000004,
+      "text": "real data, so we're not using any of"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 277.694,
+      "end": 282.394,
+      "text": "your, you know, resumes or payroll data."
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 280.294,
+      "end": 284.49399999999997,
+      "text": "Uh, these are also not in production now"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 282.394,
+      "end": 286.594,
+      "text": "and may or may not be in the future. So"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 284.494,
+      "end": 288.29400000000004,
+      "text": "that's something your legal asked me to"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 286.594,
+      "end": 289.49399999999997,
+      "text": "say. So let's get into, you know, some"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 288.294,
+      "end": 291.19399999999996,
+      "text": "of the"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 289.494,
+      "end": 292.79400000000004,
+      "text": "the demos."
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 291.194,
+      "end": 295.394,
+      "text": "All right, so starting with"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 292.794,
+      "end": 298.094,
+      "text": "autocomplete. So autocomplete starts to"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 295.394,
+      "end": 299.894,
+      "text": "predict what you're trying to ask. It's"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 298.094,
+      "end": 302.394,
+      "text": "just predicting the question. It's not"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 299.894,
+      "end": 304.294,
+      "text": "helping you get to the answer. So as you"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 302.394,
+      "end": 307.394,
+      "text": "start to type more, it's kind of guess"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 304.294,
+      "end": 308.99399999999997,
+      "text": "like, oh, I want to figure out if this"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 307.394,
+      "end": 310.394,
+      "text": "person wants to take a day off work."
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 308.994,
+      "end": 311.894,
+      "text": "Great, you've guessed the question, but"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 310.394,
+      "end": 314.294,
+      "text": "you really haven't"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 311.894,
+      "end": 316.394,
+      "text": "you know, helped me get to the answer."
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 314.294,
+      "end": 318.794,
+      "text": "So what we want to do is move from just"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 316.394,
+      "end": 320.894,
+      "text": "predicting the word or the next block of"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 318.794,
+      "end": 322.294,
+      "text": "code and actually help you finish the"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 320.894,
+      "end": 324.694,
+      "text": "task."
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 322.294,
+      "end": 327.49399999999997,
+      "text": "And so this is best shown with a a demo"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 324.694,
+      "end": 329.394,
+      "text": "that we have where we go from predicting"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 327.494,
+      "end": 331.894,
+      "text": "what you want to say"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 329.394,
+      "end": 333.694,
+      "text": "to predicting what you want to do."
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 331.894,
+      "end": 336.794,
+      "text": "So hopefully the video play. There we"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 333.694,
+      "end": 341.194,
+      "text": "go. All right, so I need to take time"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 336.794,
+      "end": 343.49399999999997,
+      "text": "off of off of next week. And as I start"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 341.194,
+      "end": 346.194,
+      "text": "to ask this, Jev is actually figuring"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 343.494,
+      "end": 349.194,
+      "text": "out under the hood, okay, what what more"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 346.194,
+      "end": 352.394,
+      "text": "context do I have? How can I adjust this"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 349.194,
+      "end": 354.194,
+      "text": "UI based on the information that I'm"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 352.394,
+      "end": 355.894,
+      "text": "that I'm getting? This is not something"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 354.194,
+      "end": 357.494,
+      "text": "that we could have done with an LLM."
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 355.894,
+      "end": 359.694,
+      "text": "We're getting you know, we're we're"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 357.494,
+      "end": 361.29400000000004,
+      "text": "doing this you know, in a loop while"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 359.694,
+      "end": 363.894,
+      "text": "someone's asking."
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 361.294,
+      "end": 365.895,
+      "text": "Um, the payslip. You know, you shouldn't"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 363.894,
+      "end": 368.795,
+      "text": "have to go in and ask an agent, hey, can"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 365.895,
+      "end": 370.995,
+      "text": "you go find out how much I was paid? Uh,"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 368.795,
+      "end": 374.295,
+      "text": "what you can do is just in the search"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 370.995,
+      "end": 377.395,
+      "text": "say, what was my pay last period?"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 374.295,
+      "end": 379.795,
+      "text": "Pops up an interface, allows you to"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 377.395,
+      "end": 381.79499999999996,
+      "text": "unhide it, you know, see what your pay"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 379.795,
+      "end": 384.795,
+      "text": "was in the last period."
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 381.795,
+      "end": 387.095,
+      "text": "Very simple. Gets you to the action."
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 384.795,
+      "end": 389.495,
+      "text": "Book a meeting."
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 387.095,
+      "end": 392.89500000000004,
+      "text": "So I know that I want to book a meeting"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 389.495,
+      "end": 397.095,
+      "text": "and uh I get to want to do it for next"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 392.895,
+      "end": 398.695,
+      "text": "Friday. Let me do it at 2:00 p.m. Oh, I"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 397.095,
+      "end": 401.795,
+      "text": "want to do it with my boss. Make sure"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 398.695,
+      "end": 404.495,
+      "text": "that I get my you know, my boss on this"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 401.795,
+      "end": 406.295,
+      "text": "uh Logan McNeal. There we go. Meeting's"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 404.495,
+      "end": 407.695,
+      "text": "booked."
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 406.295,
+      "end": 410.095,
+      "text": "And then the final one that we have just"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 407.695,
+      "end": 411.395,
+      "text": "for this example, but there's many more"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 410.095,
+      "end": 413.295,
+      "text": "uh"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 411.395,
+      "end": 415.495,
+      "text": "is finding a person."
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 413.295,
+      "end": 417.595,
+      "text": "So in this one, I may have some semantic"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 415.495,
+      "end": 420.695,
+      "text": "knowledge like find the person who owns"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 417.595,
+      "end": 422.595,
+      "text": "this part of the organization or just"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 420.695,
+      "end": 426.995,
+      "text": "like who's Ashanti? I want to contact"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 422.595,
+      "end": 429.495,
+      "text": "her. Uh, pop it up, click on email,"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 426.995,
+      "end": 429.495,
+      "text": "good to go."
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 430.295,
+      "end": 432.595,
+      "text": "All right, so what's happening under the"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 431.495,
+      "end": 436.095,
+      "text": "hood?"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 432.595,
+      "end": 438.39500000000004,
+      "text": "So because Jev is fast and cheap,"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 436.095,
+      "end": 441.095,
+      "text": "uh just like a type ahead, we could"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 438.395,
+      "end": 443.59499999999997,
+      "text": "start to render a UI on this on that"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 441.095,
+      "end": 445.89500000000004,
+      "text": "same cadence. We can look at as the"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 443.595,
+      "end": 447.995,
+      "text": "words are coming, do a prediction of"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 445.895,
+      "end": 449.29499999999996,
+      "text": "intent and start to render an an"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 447.995,
+      "end": 451.295,
+      "text": "interface."
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 449.295,
+      "end": 452.695,
+      "text": "And you know, we could do this at you"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 451.295,
+      "end": 454.095,
+      "text": "know, about 20 bucks for a million"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 452.695,
+      "end": 456.09499999999997,
+      "text": "judgments."
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 454.095,
+      "end": 458.69500000000005,
+      "text": "Uh, and the way that we're doing it is"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 456.095,
+      "end": 459.89500000000004,
+      "text": "kind of twofold. Um, or two parts, I"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 458.695,
+      "end": 462.295,
+      "text": "should say."
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 459.895,
+      "end": 463.895,
+      "text": "So first Jev is picking the card of"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 462.295,
+      "end": 465.195,
+      "text": "saying, what's the intent? All right,"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 463.895,
+      "end": 466.195,
+      "text": "there's a card that's going to help you"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 465.195,
+      "end": 467.895,
+      "text": "out."
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 466.195,
+      "end": 469.995,
+      "text": "And then the team that's responsible in"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 467.895,
+      "end": 472.09499999999997,
+      "text": "that domain then could decide what are"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 469.995,
+      "end": 473.895,
+      "text": "the questions to progressively fill out"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 472.095,
+      "end": 475.995,
+      "text": "that card. And so there's sort of this"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 473.895,
+      "end": 477.695,
+      "text": "two-step process."
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 475.995,
+      "end": 479.595,
+      "text": "Uh, the first step is getting people in"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 477.695,
+      "end": 481.59499999999997,
+      "text": "the front door, getting the right card"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 479.595,
+      "end": 483.995,
+      "text": "up, and then the second one is making"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 481.595,
+      "end": 485.795,
+      "text": "sure that you fill in that card to help"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 483.995,
+      "end": 486.995,
+      "text": "them accomplish the tasks that they're"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 485.795,
+      "end": 489.197,
+      "text": "after."
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 486.995,
+      "end": 490.797,
+      "text": "Now we have an eval on here. Before we"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 489.197,
+      "end": 492.497,
+      "text": "merge any card, we want to make sure"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 490.797,
+      "end": 494.697,
+      "text": "that it doesn't collide with any other"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 492.497,
+      "end": 496.697,
+      "text": "one. And at least in our initial"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 494.697,
+      "end": 499.597,
+      "text": "experiments, you know, we've we've done"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 496.697,
+      "end": 501.197,
+      "text": "seven cards or a just chat because it"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 499.597,
+      "end": 502.597,
+      "text": "should if there's no card to actually"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 501.197,
+      "end": 504.097,
+      "text": "solve it, it should allow you to just"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 502.597,
+      "end": 506.197,
+      "text": "continue chatting."
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 504.097,
+      "end": 509.097,
+      "text": "Uh we were able to get, you know, 96%"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 506.197,
+      "end": 509.097,
+      "text": "accuracy on that."
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 509.597,
+      "end": 513.197,
+      "text": "All right. So now onto the recruiter. So"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 511.297,
+      "end": 515.8960000000001,
+      "text": "let's talk about the recruiter problem."
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 513.197,
+      "end": 518.197,
+      "text": "All right. So this is not like a fast uh"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 515.896,
+      "end": 520.896,
+      "text": "a task. It's something where recruiter"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 518.197,
+      "end": 522.597,
+      "text": "has a pile of hundreds of resumes and"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 520.896,
+      "end": 524.997,
+      "text": "has to figure out who has the best"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 522.597,
+      "end": 526.297,
+      "text": "resume to accomplish the"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 524.997,
+      "end": 527.7969999999999,
+      "text": "uh or fill the wreck that they're trying"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 526.297,
+      "end": 529.597,
+      "text": "to fill."
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 527.797,
+      "end": 531.897,
+      "text": "Now, I first want to look at like how we"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 529.597,
+      "end": 534.197,
+      "text": "would have done this before. Uh we would"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 531.897,
+      "end": 537.297,
+      "text": "have done, you know, an embedding, put"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 534.197,
+      "end": 540.097,
+      "text": "the vectors in a vector DB, then had a"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 537.297,
+      "end": 541.597,
+      "text": "retrieval layer, then have a reranker,"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 540.097,
+      "end": 543.297,
+      "text": "and then figure out based on the"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 541.597,
+      "end": 546.097,
+      "text": "reranker which ones that we want to put"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 543.297,
+      "end": 548.897,
+      "text": "in front of uh the recruiter."
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 546.097,
+      "end": 551.597,
+      "text": "Uh one interesting call out is the Quinn"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 548.897,
+      "end": 553.197,
+      "text": "reranker uh looks surprisingly similar"
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 551.597,
+      "end": 555.997,
+      "text": "to uh"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 553.197,
+      "end": 557.297,
+      "text": "the uh the Jev process as well."
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 555.997,
+      "end": 558.997,
+      "text": "Uh and so that that's kind of an"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 557.297,
+      "end": 560.4970000000001,
+      "text": "interesting corollary if you've used"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 558.997,
+      "end": 563.3969999999999,
+      "text": "that one before."
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 560.497,
+      "end": 564.997,
+      "text": "Uh but with Jev, we basically take out"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 563.397,
+      "end": 566.5970000000001,
+      "text": "all the embedding steps."
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 564.997,
+      "end": 568.2969999999999,
+      "text": "I don't have to train anything up. I"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 566.597,
+      "end": 570.497,
+      "text": "don't have to do embedding. I don't have"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 568.297,
+      "end": 571.597,
+      "text": "to put things in a vector database."
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 570.497,
+      "end": 575.2969999999999,
+      "text": "Um"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 571.597,
+      "end": 578.797,
+      "text": "what I can do is just do a function on"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 575.297,
+      "end": 580.397,
+      "text": "my database. So put all the resumes"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 578.797,
+      "end": 583.097,
+      "text": "into a database,"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 580.397,
+      "end": 585.897,
+      "text": "uh use natural language to query it,"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 583.097,
+      "end": 587.697,
+      "text": "iterate over every single one of them,"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 585.897,
+      "end": 590.0970000000001,
+      "text": "and then just figure out which ones"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 587.697,
+      "end": 592.397,
+      "text": "match my criteria."
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 590.097,
+      "end": 595.197,
+      "text": "So uh I'll go into an uh you know, an"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 592.397,
+      "end": 596.9970000000001,
+      "text": "actual demo of this exact same one."
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 595.197,
+      "end": 599.297,
+      "text": "So here we have a select statement and"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 596.997,
+      "end": 602.097,
+      "text": "so this is against a DuckDB where we"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 599.297,
+      "end": 604.4970000000001,
+      "text": "have a function"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 602.097,
+      "end": 605.697,
+      "text": "that is going to call Jev to figure out"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 604.497,
+      "end": 607.697,
+      "text": "what's the probability that someone"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 605.697,
+      "end": 609.097,
+      "text": "matches this criteria."
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 607.697,
+      "end": 610.698,
+      "text": "We're going going it a score and then"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 609.097,
+      "end": 612.898,
+      "text": "we're going to order by that score. Now,"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 610.698,
+      "end": 614.698,
+      "text": "I'm going to do about 20. And as I said,"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 612.898,
+      "end": 616.798,
+      "text": "these are all fakes and none of your"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 614.698,
+      "end": 619.4979999999999,
+      "text": "resumes are in here, I promise."
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 616.798,
+      "end": 622.698,
+      "text": "And then here we see uh these are very"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 619.498,
+      "end": 624.298,
+      "text": "uh ML focused uh synthetic data as well."
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 622.698,
+      "end": 626.598,
+      "text": "So, it's not a surprise that we would"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 624.298,
+      "end": 628.298,
+      "text": "have uh very high hit rates against"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 626.598,
+      "end": 630.298,
+      "text": "someone who's worked in fraud, trust,"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 628.298,
+      "end": 631.698,
+      "text": "safety problems."
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 630.298,
+      "end": 633.698,
+      "text": "Um but let's look at it. Let's change"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 631.698,
+      "end": 635.9979999999999,
+      "text": "this question. Let's uh be a little bit"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 633.698,
+      "end": 637.898,
+      "text": "more adversarial on this one."
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 635.998,
+      "end": 639.298,
+      "text": "So, a lot of these resumes have the word"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 637.898,
+      "end": 641.898,
+      "text": "pipeline in them."
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 639.298,
+      "end": 644.698,
+      "text": "So, whether it's a data pipeline or an"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 641.898,
+      "end": 646.398,
+      "text": "AI pipeline, uh pipe's going to come"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 644.698,
+      "end": 648.098,
+      "text": "out. So, let's just ask like is this"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 646.398,
+      "end": 649.998,
+      "text": "person qualified to do plumbing? If you"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 648.098,
+      "end": 651.9979999999999,
+      "text": "were going to just do a lexical search,"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 649.998,
+      "end": 653.498,
+      "text": "it might pick up some of these."
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 651.998,
+      "end": 656.398,
+      "text": "So, we put it into Jev and asked, you"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 653.498,
+      "end": 659.1980000000001,
+      "text": "know, of all these ML resumes, let's,"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 656.398,
+      "end": 663.198,
+      "text": "you know, trim the limit down to"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 659.198,
+      "end": 667.298,
+      "text": "five here. Uh go ahead and run it."
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 663.198,
+      "end": 669.698,
+      "text": "And we could see, you know, that um"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 667.298,
+      "end": 670.998,
+      "text": "very, very low probability on these. So,"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 669.698,
+      "end": 672.898,
+      "text": "these are ones that we would almost"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 670.998,
+      "end": 675.898,
+      "text": "definitely throw out. And you can see"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 672.898,
+      "end": 679.198,
+      "text": "the speed. So, we went over 117 records."
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 675.898,
+      "end": 680.998,
+      "text": "Uh we had 2.3 seconds of wall time and"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 679.198,
+      "end": 683.098,
+      "text": "spent almost nothing on this query to"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 680.998,
+      "end": 685.498,
+      "text": "just iterate over everything."
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 683.098,
+      "end": 687.798,
+      "text": "Uh so, Jev really kind of changed the"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 685.498,
+      "end": 689.498,
+      "text": "game for us because every every place"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 687.798,
+      "end": 691.698,
+      "text": "where we're thinking either this is too"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 689.498,
+      "end": 693.798,
+      "text": "expensive or it's too slow, we thought"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 691.698,
+      "end": 695.598,
+      "text": "of new places to inject Jev into our"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 693.798,
+      "end": 697.398,
+      "text": "pipeline."
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 695.598,
+      "end": 700.8979999999999,
+      "text": "And so, just to summarize, you know, the"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 697.398,
+      "end": 703.498,
+      "text": "two areas that I went through are one,"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 700.898,
+      "end": 705.698,
+      "text": "where can we decide very quickly and get"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 703.498,
+      "end": 706.898,
+      "text": "to the intent and get the person on"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 705.698,
+      "end": 708.898,
+      "text": "their way?"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 706.898,
+      "end": 711.398,
+      "text": "And then the second one is to cut down"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 708.898,
+      "end": 713.898,
+      "text": "on some of the, you know, really deep"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 711.398,
+      "end": 715.5980000000001,
+      "text": "work. How do we filter those out for,"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 713.898,
+      "end": 718.0980000000001,
+      "text": "you know, our customers?"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 715.598,
+      "end": 719.298,
+      "text": "And so, I hope this that this gave you a"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 718.098,
+      "end": 721.098,
+      "text": "little bit of insight into the things"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 719.298,
+      "end": 722.898,
+      "text": "that you can take back to, you know,"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 721.098,
+      "end": 724.698,
+      "text": "your own companies and how in, you know,"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 722.898,
+      "end": 727.398,
+      "text": "imagine the things that you can do with"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 724.698,
+      "end": 730.898,
+      "text": "Jev and decision models as well."
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 727.398,
+      "end": 730.898,
+      "text": "And that's my time. Thank you very much."
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 62.0,
+      "end_iso": "00:01:02",
+      "title": "Introduction to Jev"
+    },
+    {
+      "index": 1,
+      "start": 62.0,
+      "start_iso": "00:01:02",
+      "end": 128.0,
+      "end_iso": "00:02:08",
+      "title": "Limitations of LLMs"
+    },
+    {
+      "index": 2,
+      "start": 128.0,
+      "start_iso": "00:02:08",
+      "end": 266.0,
+      "end_iso": "00:04:26",
+      "title": "Understanding Jev primitives"
+    },
+    {
+      "index": 3,
+      "start": 266.0,
+      "start_iso": "00:04:26",
+      "end": 430.0,
+      "end_iso": "00:07:10",
+      "title": "Autocomplete for actions"
+    },
+    {
+      "index": 4,
+      "start": 430.0,
+      "start_iso": "00:07:10",
+      "end": 509.0,
+      "end_iso": "00:08:29",
+      "title": "Under the hood of Jev"
+    },
+    {
+      "index": 5,
+      "start": 509.0,
+      "start_iso": "00:08:29",
+      "end": 692.0,
+      "end_iso": "00:11:32",
+      "title": "Recruiter resume screening"
+    },
+    {
+      "index": 6,
+      "start": 692.0,
+      "start_iso": "00:11:32",
+      "end": 746.0,
+      "end_iso": "00:12:26",
+      "title": "Conclusion and summary"
+    }
+  ]
+}

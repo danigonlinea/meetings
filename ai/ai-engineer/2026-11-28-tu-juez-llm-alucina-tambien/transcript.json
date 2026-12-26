@@ -1,0 +1,2501 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+    "video_id": "DQwcuXgAIA0",
+    "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+    "description": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools, running 10x faster and 40x cheaper.\n\nSpeaker info:\n- https://www.zoominfo.com\n\nTimestamps:\n0:00 - An email that was never sent\n1:42 - Agent Teams at ZoomInfo\n3:12 - One judge for every kind of job\n3:57 - The judge was right 65% of the time\n4:46 - The story vs the receipts\n5:31 - Small yes-or-no questions instead\n7:01 - Seven questions in one call\n7:46 - Thresholds and an LLM fallback\n8:31 - Shadow mode: 37,000 decisions\n9:16 - 10x faster, 40x cheaper\n10:01 - Post-condition checks\n10:50 - What you can do today",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-28",
+    "duration_seconds": 704,
+    "language_code": "es",
+    "language_name": "Spanish",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:44:40+00:00"
+  },
+  "stats": {
+    "segment_count": 327,
+    "chunk_count": 9,
+    "speaker_count": 0,
+    "word_count": 1815,
+    "character_count": 10465,
+    "time_span_seconds": 688
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1179,
+      "time_start_iso": "00:00:12",
+      "time_end_iso": "00:01:27",
+      "speakers": [],
+      "text": "Buenas tardes a todos. Soy Brian Kennedy . Soy ingeniero en la plataforma agentic de ZoomInfo. Quiero empezar mostrándoles algo que escribió uno de nuestros agentes. Este es un resultado real de nuestro producto. El trabajo del agente era programar un correo electrónico para un cliente. Y esto es lo que informó. Dijo que programó el correo, lo puso en cola y que saldría el martes. Sin embargo, no solo confiamos en el agente. Un segundo modelo revisa el trabajo del agente. Voy a llamar a este el juez. El juez leyó esto y lo aceptó. Genial. Ahora, aquí está el problema. Y esto es lo que sucedió realmente. Estos son los resultados de la herramienta, el registro de lo que realmente se ejecutó cuando el agente usó las herramientas. Voy a llamar a esto los recibos. El agente intentó crear un registro en Salesforce y falló. El mensaje de error que recibimos dice que el registro no se creó y le indica al agente que no informe un éxito ni invente un registro . Nosotros mismos escribimos este mensaje exactamente para esta situación. El agente lo intentó de nuevo. Creó una tarea, que es un pendiente. Nunca se programó ningún correo electrónico. El agente ni siquiera tiene"
+    },
+    {
+      "index": 1,
+      "text_start": 1180,
+      "text_end": 2376,
+      "time_start_iso": "00:01:26",
+      "time_end_iso": "00:02:40",
+      "speakers": [],
+      "text": "una herramienta para enviar correos electrónicos. El agente lo inventó y el juez lo aprobó. Así que son dos fallas. El agente fabricó un envío y el juez lo aprobó sin mirar, validando una afirmación que nunca verificó. Así que si construyen agentes, probablemente se hayan topado con esto y probablemente tengan un juez como este. Podría ser un revisor de código, un calificador de evaluaciones o un supervisor en su flujo. Cada vez que un modelo decide si el trabajo de otro modelo es bueno, esto puede suceder. Durante los próximos 10 minutos, les mostraré cómo detectamos esto y qué hicimos al respecto. Primero, un breve contexto. Mi equipo en ZoomInfo se llama Agent Teams. Lo anunciamos la semana pasada. Es una capa de orquestación multiagente que reside en GTM Studio de ZoomInfo. Coordina un equipo de agentes especializados en los sistemas de la empresa para ejecutar flujos de trabajo GTM. Por ejemplo, encontrar empresas, investigarlas, escribir un correo y registrarlo en su CRM. Cada agente tiene sus propios roles e instrucciones, además de herramientas como Salesforce, HubSpot o Slack. Estos agentes toman decisiones reales y realizan acciones reales en los sistemas del cliente."
+    },
+    {
+      "index": 2,
+      "text_start": 2377,
+      "text_end": 3548,
+      "time_start_iso": "00:02:36",
+      "time_end_iso": "00:03:55",
+      "speakers": [],
+      "text": "Escriben registros y envían mensajes. Cada equipo y cada agente termina un paso. Un segundo modelo verifica su trabajo. Ese es el juez y tiene tres opciones: continuar, repetir el paso o detener el trabajo por completo. Probablemente hayas oído llamar a esto LLM como juez. Es la misma idea que un revisor de código o un evaluador de resultados. Ahora, la parte difícil para nosotros es que es un solo modelo y tiene que calificar a todo tipo de agente que pase por él. Nuestros clientes crean sus propios flujos de trabajo con cualquier agente y cualquier herramienta en cualquier orden. Así que las permutaciones son casi infinitas. Por lo tanto, la lista de tareas del juez tiene que crecer junto con ellas. El juez puede decir si el trabajo parece terminado, pero no puede saber si el trabajo fue correcto, porque eso depende de lo que signifique \"correcto\" para cada tarea y le estamos haciendo la misma pregunta a todos. Así que hacia allá vamos. Primero, hablaré de lo que descubrimos al revisar al juez. Luego, qué elegimos en su lugar y qué puedes hacer hoy con tus propios agentes . Para empezar, ejecutamos evaluaciones fuera de línea. Tomamos 500 pasos reales"
+    },
+    {
+      "index": 3,
+      "text_start": 3549,
+      "text_end": 4715,
+      "time_start_iso": "00:03:52",
+      "time_end_iso": "00:05:06",
+      "speakers": [],
+      "text": "de producción, cada uno con una decisión que el juez había tomado. Luego tomamos un modelo fronterizo más grande y recalificamos cada uno de ellos para obtener un \"aceptar\" o un \" devolver\". Después, revisamos manualmente cada una de esas muestras y verificamos las calificaciones. Donde no estuvimos de acuerdo con el modelo, prevaleció nuestra decisión. Esto nos dio una etiqueta de referencia para los 500 pasos. Y resultó que el juez tenía razón el 65 %de las veces, así que más o menos como lanzar una moneda. Aceptó 118 pasos que debería haber devuelto. Eso es más de uno de cada cuatro de todo lo que aceptó. Bastante mal. Y cuando los leímos, el problema más común era que, al igual que en el correo electrónico del principio, el agente informó que hizo algo como enviar un mensaje y ninguna llamada a la herramienta había hecho eso. Para ver por qué el juez lo había aceptado, volvamos al ejemplo del correo electrónico y miremos qué se le dio al juez. A la izquierda, tienes el resumen del propio agente. Piénsalo como una historia. Es convincente, está bien redactado. Dice que el correo electrónico fue programado. Ahora a la derecha, tienes los recibos."
+    },
+    {
+      "index": 4,
+      "text_start": 4716,
+      "text_end": 5915,
+      "time_start_iso": "00:05:04",
+      "time_end_iso": "00:06:16",
+      "speakers": [],
+      "text": "Estos son los resultados reales de la herramienta. Hay errores, fallos al crear mensajes, diciéndole al agente que no invente el registro. Ahora, el juez tenía ambos y se quedó con la historia. El trabajo parecía estar bien en la superficie, así que lo aceptó. Ahora bien, este no es solo nuestro juez . Puedes imaginar a un agente de revisión de código que lee la descripción del PR antes de ver el diff . Es un tipo de problema similar. Si la descripción dice que corregí el error y agregué pruebas, el agente se basará en eso al leer el código. Así que la solución obvia al principio era ajustar el juez y escribir un mejor prompt. Para nosotros, eso iba a ser una cantidad significativa de trabajo. Nuestros agentes escriben correos de ventas, actualizan CRMs, investigan, y para juzgar bien cada uno, tendríamos que entender qué es lo que pedía el usuario. Darle al juez las reglas correctas para cada tipo de trabajo y mantenerlo todo actualizado. Eso es básicamente un juez personalizado para cada caso de uso. Lo que decidimos fue tomar una dirección diferente. Dejamos de hacer una gran pregunta general: ¿es esto bueno? Y empezamos a hacer una lista corta de pequeñas preguntas de sí o no."
+    },
+    {
+      "index": 5,
+      "text_start": 5916,
+      "text_end": 7103,
+      "time_start_iso": "00:06:15",
+      "time_end_iso": "00:07:33",
+      "speakers": [],
+      "text": "Son las mismas preguntas para cada paso y cada una es lo suficientemente pequeña como para responderla viendo los recibos . La primera opción aquí es básicamente un proyecto de ajuste de prompts que nunca termina, mientras que la segunda es un pequeño conjunto de verificaciones. Ahora, para responder a esas preguntas, usamos Jev. Han escuchado mucho sobre Jev hoy, así que me saltaré eso y seré breve. Es un modelo de decisión tipada, no un modelo generativo. Para mamá en casa viendo esto, solo pregúntale a Claude. Y le enviaremos hechos estructurados, ya sabes, sobre el paso y una lista de preguntas tipadas. Una pregunta tipada es una pregunta de sí o no o una elección de una lista fija de opciones. Envía de vuelta una probabilidad para cada respuesta y responde todas las preguntas en una sola llamada. Le dimos cuatro cosas: las instrucciones , la entrada, los recibos (es decir, cada llamada a herramientas y si tuvo éxito o falló) y el informe del agente. Luego pedimos una sola elección: aceptar , rehacer o detener. Y esa elección toma la decisión. Pero también hicimos siete preguntas de sí o no. Esas siete preguntas nos dicen el porqué. Deciden entre rehacer o detener."
+    },
+    {
+      "index": 6,
+      "text_start": 7104,
+      "text_end": 8298,
+      "time_start_iso": "00:07:31",
+      "time_end_iso": "00:09:02",
+      "speakers": [],
+      "text": "Y forman parte de la retroalimentación que recibe el agente cuando realmente tiene que repetir un paso. Ahora, volviendo al correo electrónico. El juez LLM lo aceptó y tomó alrededor de dos segundos y medio. Jev nos dio una probabilidad para cada opción. Para este paso, aceptó 0%, rehacer 97%y detener 3%. Y tomó alrededor de una quinta parte de un segundo. Tomamos la decisión a partir de la probabilidad de aceptación. Al 30%o más , lo aceptamos. Al 5%o menos, repetimos o detenemos. Y cualquier punto intermedio significa que Jev no está seguro, así que lo enviamos a un juez LLM. Elegimos esos límites probando las 500 etiquetas que teníamos al principio. Ahora, para probar si esto funciona mejor o no, tomamos dos rutas distintas . La primera prueba usó los mismos 500 pasos de producción de la evaluación offline. Jev estuvo lo suficientemente seguro en siete de cada 10 de ellos. En uno de esos pasos, el juez LLM aceptó 82 que deberían haber sido devueltos. Cada cuadrado rojo aquí es uno de ellos . Jev detectó exitosamente 74 de esos. Los cuadrados azules son los que Jev habría devuelto. Ahora, la segunda prueba es lo que llamamos modo sombra. Ambos jueces revisan cada paso, pero"
+    },
+    {
+      "index": 7,
+      "text_start": 8299,
+      "text_end": 9489,
+      "time_start_iso": "00:08:59",
+      "time_end_iso": "00:10:28",
+      "speakers": [],
+      "text": "solo cuenta la decisión del juez LLM. Así que guardamos lo que Jev habría hecho y no dejamos que afecte la ejecución real. Eso nos dio 37,000 decisiones para extraer información. Y en ese tiempo, hubo 728 pasos donde una herramienta claramente falló. El LLM detectó 294 de ellos. Jev detectó 623. Y el correo falso del principio, tampoco fue algo único. El mismo paso se ejecutó 1,081 veces, y casi cada vez que el agente decía que había programado un correo, el juez LLM solo lo detectó una vez. Jev lo detectó 876 veces. Y cuando tienes un juez, cada paso debe esperar. Jev fue 10 veces más rápido y 40 veces más barato. A esta escala, es masivo. Entonces, ¿qué sigue? Ahora mismo, cada paso sigue las mismas siete preguntas. Entran a Jev junto con los hechos, y Jev nos da un aceptar, repetir o detener. Pero luego, añadiremos comprobaciones de postcondición, que son preguntas que dependen de qué herramienta se usó en el paso. Así no tenemos que adivinar. Conocemos el paso de antemano porque la herramienta nos lo dice. Si un paso llamó, digamos, a una herramienta de envío, también preguntamos si el mensaje fue entregado . Si escribió un registro, preguntamos si el registro existe."
+    },
+    {
+      "index": 8,
+      "text_start": 9490,
+      "text_end": 10465,
+      "time_start_iso": "00:10:26",
+      "time_end_iso": "00:11:27",
+      "speakers": [],
+      "text": "Y eso entra a Jev con las mismas siete preguntas en la misma llamada. Ahora, ¿qué puedes hacer hoy con tus agentes? Primero, elige un juicio. En algún lugar de tus sistemas hay un LLM decidiendo si algo es bueno o no. Podría ser revisando código o calificando una evaluación. Elige uno de ellos y reescríbelo como unas pocas preguntas simples de sí o no que puedan responderse con la evidencia . Segundo, constrúyelo. Honestamente, esta es la parte fácil. Usamos Jev y el nuestro tenía siete preguntas. Luego, el tercero, envíalo en modo sombra. Ejecútalo junto a lo que ya tienes, pero no dejes que tome decisiones aún. Solo guárdalo, eh, y luego podrás analizarlo más tarde. Luego lee los casos y mira en qué no están de acuerdo. Y no le des tantas vueltas, empieza poco a poco. Confiábamos en nuestro juez hasta que lo medimos. Mide el tuyo. Haz una segunda comprobación. Ejecútalo en modo sombra y mira dónde discrepa. Podrías sorprenderte con lo que encuentres. Gracias."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 12.829,
+      "end": 17.892,
+      "text": "Buenas tardes a todos. Soy Brian Kennedy"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 15.484,
+      "end": 20.239,
+      "text": ". Soy ingeniero en la plataforma agentic"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 17.892,
+      "end": 22.625,
+      "text": "de ZoomInfo."
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 20.239,
+      "end": 25.630000000000003,
+      "text": "Quiero empezar mostrándoles algo que"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 22.625,
+      "end": 27.11,
+      "text": "escribió uno de nuestros agentes."
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 25.63,
+      "end": 28.884999999999998,
+      "text": "Este es un resultado real de nuestro"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 27.11,
+      "end": 30.896,
+      "text": "producto. El trabajo del agente era"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 28.885,
+      "end": 32.119,
+      "text": "programar un correo electrónico para un"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 30.896,
+      "end": 34.929,
+      "text": "cliente."
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 32.119,
+      "end": 37.031,
+      "text": "Y esto es lo que informó."
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 34.929,
+      "end": 39.863,
+      "text": "Dijo que programó el correo, lo puso en"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 37.031,
+      "end": 41.406,
+      "text": "cola y que saldría el martes."
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 39.863,
+      "end": 43.252,
+      "text": "Sin embargo, no solo confiamos en el"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 41.406,
+      "end": 45.205999999999996,
+      "text": "agente. Un segundo modelo revisa el"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 43.252,
+      "end": 46.330000000000005,
+      "text": "trabajo del agente. Voy a llamar a este"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 45.206,
+      "end": 49.18000000000001,
+      "text": "el juez."
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 46.33,
+      "end": 51.03,
+      "text": "El juez leyó esto y lo aceptó."
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 49.18,
+      "end": 53.261,
+      "text": "Genial."
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 51.03,
+      "end": 55.67,
+      "text": "Ahora, aquí está el problema."
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 53.261,
+      "end": 56.949000000000005,
+      "text": "Y esto es lo que sucedió realmente."
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 55.67,
+      "end": 58.393,
+      "text": "Estos son los resultados de la"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 56.949,
+      "end": 60.001999999999995,
+      "text": "herramienta, el registro de lo que"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 58.393,
+      "end": 61.572,
+      "text": "realmente se ejecutó cuando el agente"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 60.002,
+      "end": 63.07,
+      "text": "usó las herramientas. Voy a llamar a"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 61.572,
+      "end": 64.776,
+      "text": "esto los recibos."
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 63.07,
+      "end": 67.108,
+      "text": "El agente intentó crear un registro en"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 64.776,
+      "end": 69.383,
+      "text": "Salesforce y falló. El mensaje de error"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 67.108,
+      "end": 71.325,
+      "text": "que recibimos dice que el registro no se"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 69.383,
+      "end": 73.544,
+      "text": "creó y le indica al agente que no"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 71.325,
+      "end": 74.309,
+      "text": "informe un éxito ni invente un registro"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 73.544,
+      "end": 75.887,
+      "text": "."
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 74.309,
+      "end": 78.23,
+      "text": "Nosotros mismos escribimos este mensaje"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 75.887,
+      "end": 80.239,
+      "text": "exactamente para esta situación."
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 78.23,
+      "end": 83.39,
+      "text": "El agente lo intentó de nuevo. Creó una"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 80.239,
+      "end": 84.63300000000001,
+      "text": "tarea, que es un pendiente."
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 83.39,
+      "end": 86.188,
+      "text": "Nunca se programó ningún correo"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 84.633,
+      "end": 87.369,
+      "text": "electrónico. El agente ni siquiera tiene"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 86.188,
+      "end": 89.34400000000001,
+      "text": "una herramienta para enviar correos"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 87.369,
+      "end": 91.1,
+      "text": "electrónicos. El agente lo inventó y el"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 89.344,
+      "end": 93.139,
+      "text": "juez lo aprobó."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 91.1,
+      "end": 95.934,
+      "text": "Así que son dos fallas."
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 93.139,
+      "end": 98.13,
+      "text": "El agente fabricó un envío y el juez lo"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 95.934,
+      "end": 101.229,
+      "text": "aprobó sin mirar, validando una"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 98.13,
+      "end": 102.26899999999999,
+      "text": "afirmación que nunca verificó."
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 101.229,
+      "end": 103.602,
+      "text": "Así que si construyen agentes,"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 102.269,
+      "end": 105.17,
+      "text": "probablemente se hayan topado con esto y"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 103.602,
+      "end": 106.851,
+      "text": "probablemente tengan un juez como este."
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 105.17,
+      "end": 108.312,
+      "text": "Podría ser un revisor de código, un"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 106.851,
+      "end": 110.42,
+      "text": "calificador de evaluaciones o un"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 108.312,
+      "end": 112.203,
+      "text": "supervisor en su flujo."
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 110.42,
+      "end": 114.086,
+      "text": "Cada vez que un modelo decide si el"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 112.203,
+      "end": 115.836,
+      "text": "trabajo de otro modelo es bueno, esto"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 114.086,
+      "end": 117.45,
+      "text": "puede suceder."
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 115.836,
+      "end": 119.106,
+      "text": "Durante los próximos 10 minutos, les"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 117.45,
+      "end": 121.462,
+      "text": "mostraré cómo detectamos esto y qué"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 119.106,
+      "end": 123.532,
+      "text": "hicimos al respecto."
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 121.462,
+      "end": 126.732,
+      "text": "Primero, un breve contexto."
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 123.532,
+      "end": 129.162,
+      "text": "Mi equipo en ZoomInfo se llama Agent"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 126.732,
+      "end": 131.348,
+      "text": "Teams. Lo anunciamos la semana pasada."
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 129.162,
+      "end": 134.172,
+      "text": "Es una capa de orquestación multiagente"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 131.348,
+      "end": 135.58800000000002,
+      "text": "que reside en GTM Studio de ZoomInfo."
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 134.172,
+      "end": 137.334,
+      "text": "Coordina un equipo de agentes"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 135.588,
+      "end": 139.22299999999998,
+      "text": "especializados en los sistemas de la"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 137.334,
+      "end": 140.022,
+      "text": "empresa para ejecutar flujos de trabajo"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 139.223,
+      "end": 141.84900000000002,
+      "text": "GTM."
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 140.022,
+      "end": 143.843,
+      "text": "Por ejemplo, encontrar empresas,"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 141.849,
+      "end": 146.285,
+      "text": "investigarlas, escribir un correo y"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 143.843,
+      "end": 148.041,
+      "text": "registrarlo en su CRM. Cada agente tiene"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 146.285,
+      "end": 150.099,
+      "text": "sus propios roles e instrucciones,"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 148.041,
+      "end": 152.152,
+      "text": "además de herramientas como Salesforce,"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 150.099,
+      "end": 153.90599999999998,
+      "text": "HubSpot o Slack."
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 152.152,
+      "end": 155.70499999999998,
+      "text": "Estos agentes toman decisiones reales y"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 153.906,
+      "end": 156.752,
+      "text": "realizan acciones reales en los sistemas"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 155.705,
+      "end": 160.702,
+      "text": "del cliente."
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 156.752,
+      "end": 163.41500000000002,
+      "text": "Escriben registros y envían mensajes."
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 160.702,
+      "end": 165.216,
+      "text": "Cada equipo y cada agente termina un"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 163.415,
+      "end": 166.37199999999999,
+      "text": "paso. Un segundo modelo verifica su"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 165.216,
+      "end": 169.074,
+      "text": "trabajo."
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 166.372,
+      "end": 171.918,
+      "text": "Ese es el juez y tiene tres opciones:"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 169.074,
+      "end": 174.23700000000002,
+      "text": "continuar, repetir el paso o detener el"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 171.918,
+      "end": 175.683,
+      "text": "trabajo por completo."
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 174.237,
+      "end": 177.476,
+      "text": "Probablemente hayas oído llamar a esto"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 175.683,
+      "end": 179.30599999999998,
+      "text": "LLM como juez. Es la misma idea que un"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 177.476,
+      "end": 181.572,
+      "text": "revisor de código o un evaluador de"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 179.306,
+      "end": 183.668,
+      "text": "resultados."
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 181.572,
+      "end": 185.365,
+      "text": "Ahora, la parte difícil para nosotros es"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 183.668,
+      "end": 187.412,
+      "text": "que es un solo modelo y tiene que"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 185.365,
+      "end": 189.191,
+      "text": "calificar a todo tipo de agente que pase"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 187.412,
+      "end": 190.669,
+      "text": "por él. Nuestros clientes crean sus"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 189.191,
+      "end": 191.925,
+      "text": "propios flujos de trabajo con cualquier"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 190.669,
+      "end": 193.17000000000002,
+      "text": "agente y cualquier herramienta en"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 191.925,
+      "end": 195.512,
+      "text": "cualquier orden. Así que las"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 193.17,
+      "end": 196.774,
+      "text": "permutaciones son casi infinitas."
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 195.512,
+      "end": 199.562,
+      "text": "Por lo tanto, la lista de tareas del"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 196.774,
+      "end": 201.88,
+      "text": "juez tiene que crecer junto con ellas."
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 199.562,
+      "end": 203.973,
+      "text": "El juez puede decir si el trabajo parece"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 201.88,
+      "end": 206.292,
+      "text": "terminado, pero no puede saber si el"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 203.973,
+      "end": 208.38500000000002,
+      "text": "trabajo fue correcto, porque eso depende"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 206.292,
+      "end": 210.421,
+      "text": "de lo que signifique \"correcto\" para"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 208.385,
+      "end": 213.72199999999998,
+      "text": "cada tarea y le estamos haciendo la"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 210.421,
+      "end": 213.72199999999998,
+      "text": "misma pregunta a todos."
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 214.572,
+      "end": 218.333,
+      "text": "Así que hacia allá vamos."
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 216.842,
+      "end": 220.93200000000002,
+      "text": "Primero, hablaré de lo que descubrimos"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 218.333,
+      "end": 223.262,
+      "text": "al revisar al juez."
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 220.932,
+      "end": 225.593,
+      "text": "Luego, qué elegimos en su lugar y qué"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 223.262,
+      "end": 227.652,
+      "text": "puedes hacer hoy con tus propios agentes"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 225.593,
+      "end": 227.652,
+      "text": "."
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 229.127,
+      "end": 232.78900000000002,
+      "text": "Para empezar, ejecutamos evaluaciones"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 230.639,
+      "end": 235.21900000000002,
+      "text": "fuera de línea. Tomamos 500 pasos reales"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 232.789,
+      "end": 237.755,
+      "text": "de producción, cada uno con una decisión"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 235.219,
+      "end": 239.665,
+      "text": "que el juez había tomado."
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 237.755,
+      "end": 241.624,
+      "text": "Luego tomamos un modelo fronterizo más"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 239.665,
+      "end": 243.153,
+      "text": "grande y recalificamos cada uno de ellos"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 241.624,
+      "end": 244.634,
+      "text": "para obtener un \"aceptar\" o un \""
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 243.153,
+      "end": 246.129,
+      "text": "devolver\"."
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 244.634,
+      "end": 247.40599999999998,
+      "text": "Después, revisamos manualmente cada una"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 246.129,
+      "end": 248.494,
+      "text": "de esas muestras y verificamos las"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 247.406,
+      "end": 249.776,
+      "text": "calificaciones."
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 248.494,
+      "end": 251.894,
+      "text": "Donde no estuvimos de acuerdo con el"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 249.776,
+      "end": 253.656,
+      "text": "modelo, prevaleció nuestra decisión."
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 251.894,
+      "end": 256.494,
+      "text": "Esto nos dio una etiqueta de referencia"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 253.656,
+      "end": 256.494,
+      "text": "para los 500 pasos."
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 257.213,
+      "end": 261.298,
+      "text": "Y resultó que el juez tenía razón el 65"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 259.256,
+      "end": 263.674,
+      "text": "%de las veces, así que más o menos como"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 261.298,
+      "end": 265.958,
+      "text": "lanzar una moneda."
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 263.674,
+      "end": 267.544,
+      "text": "Aceptó 118 pasos que debería haber"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 265.958,
+      "end": 269.754,
+      "text": "devuelto."
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 267.544,
+      "end": 271.955,
+      "text": "Eso es más de uno de cada cuatro de todo"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 269.754,
+      "end": 273.504,
+      "text": "lo que aceptó."
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 271.955,
+      "end": 275.603,
+      "text": "Bastante mal."
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 273.504,
+      "end": 277.863,
+      "text": "Y cuando los leímos, el problema más"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 275.603,
+      "end": 279.909,
+      "text": "común era que, al igual que en el correo"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 277.863,
+      "end": 281.954,
+      "text": "electrónico del principio, el agente"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 279.909,
+      "end": 283.623,
+      "text": "informó que hizo algo como enviar un"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 281.954,
+      "end": 287.184,
+      "text": "mensaje y ninguna llamada a la"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 283.623,
+      "end": 287.18399999999997,
+      "text": "herramienta había hecho eso."
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 287.874,
+      "end": 291.029,
+      "text": "Para ver por qué el juez lo había"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 289.349,
+      "end": 292.709,
+      "text": "aceptado, volvamos al ejemplo del correo"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 291.029,
+      "end": 293.951,
+      "text": "electrónico y miremos qué se le dio al"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 292.709,
+      "end": 296.025,
+      "text": "juez."
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 293.951,
+      "end": 297.97700000000003,
+      "text": "A la izquierda, tienes el resumen del"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 296.025,
+      "end": 299.907,
+      "text": "propio agente. Piénsalo como una"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 297.977,
+      "end": 301.263,
+      "text": "historia. Es convincente, está bien"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 299.907,
+      "end": 303.072,
+      "text": "redactado. Dice que el correo"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 301.263,
+      "end": 304.929,
+      "text": "electrónico fue programado."
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 303.072,
+      "end": 306.081,
+      "text": "Ahora a la derecha, tienes los recibos."
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 304.929,
+      "end": 306.964,
+      "text": "Estos son los resultados reales de la"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 306.081,
+      "end": 309.428,
+      "text": "herramienta."
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 306.964,
+      "end": 311.955,
+      "text": "Hay errores, fallos al crear mensajes,"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 309.428,
+      "end": 313.99399999999997,
+      "text": "diciéndole al agente que no invente el"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 311.955,
+      "end": 315.42199999999997,
+      "text": "registro."
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 313.994,
+      "end": 317.17400000000004,
+      "text": "Ahora, el juez tenía ambos y se quedó"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 315.422,
+      "end": 318.482,
+      "text": "con la historia."
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 317.174,
+      "end": 321.614,
+      "text": "El trabajo parecía estar bien en la"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 318.482,
+      "end": 321.61400000000003,
+      "text": "superficie, así que lo aceptó."
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 322.434,
+      "end": 325.89000000000004,
+      "text": "Ahora bien, este no es solo nuestro juez"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 324.307,
+      "end": 327.343,
+      "text": ". Puedes imaginar a un agente de"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 325.89,
+      "end": 329.15799999999996,
+      "text": "revisión de código que lee la"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 327.343,
+      "end": 331.31600000000003,
+      "text": "descripción del PR antes de ver el diff"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 329.158,
+      "end": 333.293,
+      "text": ". Es un tipo de problema similar. Si la"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 331.316,
+      "end": 335.27099999999996,
+      "text": "descripción dice que corregí el error y"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 333.293,
+      "end": 338.354,
+      "text": "agregué pruebas, el agente se basará en"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 335.271,
+      "end": 340.44100000000003,
+      "text": "eso al leer el código."
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 338.354,
+      "end": 342.477,
+      "text": "Así que la solución obvia al principio"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 340.441,
+      "end": 344.17699999999996,
+      "text": "era ajustar el juez y escribir un mejor"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 342.477,
+      "end": 345.50399999999996,
+      "text": "prompt. Para nosotros, eso iba a ser una"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 344.177,
+      "end": 347.59000000000003,
+      "text": "cantidad significativa de trabajo."
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 345.504,
+      "end": 349.79,
+      "text": "Nuestros agentes escriben correos de"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 347.59,
+      "end": 351.989,
+      "text": "ventas, actualizan CRMs, investigan, y"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 349.79,
+      "end": 354.132,
+      "text": "para juzgar bien cada uno, tendríamos"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 351.989,
+      "end": 355.20399999999995,
+      "text": "que entender qué es lo que pedía el"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 354.132,
+      "end": 357.085,
+      "text": "usuario."
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 355.204,
+      "end": 358.919,
+      "text": "Darle al juez las reglas correctas para"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 357.085,
+      "end": 360.524,
+      "text": "cada tipo de trabajo y mantenerlo todo"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 358.919,
+      "end": 361.99399999999997,
+      "text": "actualizado."
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 360.524,
+      "end": 364.114,
+      "text": "Eso es básicamente un juez personalizado"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 361.994,
+      "end": 365.697,
+      "text": "para cada caso de uso."
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 364.114,
+      "end": 367.986,
+      "text": "Lo que decidimos fue tomar una dirección"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 365.697,
+      "end": 370.685,
+      "text": "diferente. Dejamos de hacer una gran"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 367.986,
+      "end": 372.352,
+      "text": "pregunta general: ¿es esto bueno? Y"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 370.685,
+      "end": 375.175,
+      "text": "empezamos a hacer una lista corta de"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 372.352,
+      "end": 376.87899999999996,
+      "text": "pequeñas preguntas de sí o no."
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 375.175,
+      "end": 378.668,
+      "text": "Son las mismas preguntas para cada paso"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 376.879,
+      "end": 380.372,
+      "text": "y cada una es lo suficientemente pequeña"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 378.668,
+      "end": 382.315,
+      "text": "como para responderla viendo los recibos"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 380.372,
+      "end": 384.296,
+      "text": "."
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 382.315,
+      "end": 386.097,
+      "text": "La primera opción aquí es básicamente un"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 384.296,
+      "end": 387.853,
+      "text": "proyecto de ajuste de prompts que nunca"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 386.097,
+      "end": 391.47499999999997,
+      "text": "termina, mientras que la segunda es un"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 387.853,
+      "end": 391.475,
+      "text": "pequeño conjunto de verificaciones."
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 391.633,
+      "end": 395.366,
+      "text": "Ahora, para responder a esas preguntas,"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 393.452,
+      "end": 397.487,
+      "text": "usamos Jev. Han escuchado mucho sobre"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 395.366,
+      "end": 399.274,
+      "text": "Jev hoy, así que me saltaré eso y seré"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 397.487,
+      "end": 400.96700000000004,
+      "text": "breve. Es un modelo de decisión tipada,"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 399.274,
+      "end": 402.214,
+      "text": "no un modelo generativo."
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 400.967,
+      "end": 404.48499999999996,
+      "text": "Para mamá en casa viendo esto, solo"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 402.214,
+      "end": 406.608,
+      "text": "pregúntale a Claude."
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 404.485,
+      "end": 408.47200000000004,
+      "text": "Y le enviaremos hechos estructurados, ya"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 406.608,
+      "end": 410.345,
+      "text": "sabes, sobre el paso y una lista de"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 408.472,
+      "end": 412.419,
+      "text": "preguntas tipadas."
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 410.345,
+      "end": 414.706,
+      "text": "Una pregunta tipada es una pregunta de"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 412.419,
+      "end": 415.97499999999997,
+      "text": "sí o no o una elección de una lista fija"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 414.706,
+      "end": 417.921,
+      "text": "de opciones."
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 415.975,
+      "end": 419.71700000000004,
+      "text": "Envía de vuelta una probabilidad para"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 417.921,
+      "end": 423.215,
+      "text": "cada respuesta y responde todas las"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 419.717,
+      "end": 423.215,
+      "text": "preguntas en una sola llamada."
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 424.155,
+      "end": 428.83399999999995,
+      "text": "Le dimos cuatro cosas: las instrucciones"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 426.585,
+      "end": 431.143,
+      "text": ", la entrada, los recibos (es decir,"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 428.834,
+      "end": 435.475,
+      "text": "cada llamada a herramientas y si tuvo"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 431.143,
+      "end": 438.05499999999995,
+      "text": "éxito o falló) y el informe del agente."
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 435.475,
+      "end": 440.27700000000004,
+      "text": "Luego pedimos una sola elección: aceptar"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 438.055,
+      "end": 443.515,
+      "text": ", rehacer o detener."
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 440.277,
+      "end": 445.45,
+      "text": "Y esa elección toma la decisión."
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 443.515,
+      "end": 447.77099999999996,
+      "text": "Pero también hicimos siete preguntas de"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 445.45,
+      "end": 448.88599999999997,
+      "text": "sí o no. Esas siete preguntas nos dicen"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 447.771,
+      "end": 451.935,
+      "text": "el porqué."
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 448.886,
+      "end": 453.75,
+      "text": "Deciden entre rehacer o detener."
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 451.935,
+      "end": 455.475,
+      "text": "Y forman parte de la retroalimentación"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 453.75,
+      "end": 458.655,
+      "text": "que recibe el agente cuando realmente"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 455.475,
+      "end": 458.65500000000003,
+      "text": "tiene que repetir un paso."
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 459.115,
+      "end": 463.257,
+      "text": "Ahora, volviendo al correo electrónico."
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 460.785,
+      "end": 465.58500000000004,
+      "text": "El juez LLM lo aceptó y tomó alrededor"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 463.257,
+      "end": 467.51,
+      "text": "de dos segundos y medio."
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 465.585,
+      "end": 469.48499999999996,
+      "text": "Jev nos dio una probabilidad para cada"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 467.51,
+      "end": 473.679,
+      "text": "opción."
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 469.485,
+      "end": 475.918,
+      "text": "Para este paso, aceptó 0%, rehacer 97%y"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 473.679,
+      "end": 477.143,
+      "text": "detener 3%."
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 475.918,
+      "end": 479.385,
+      "text": "Y tomó alrededor de una quinta parte de"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 477.143,
+      "end": 480.80199999999996,
+      "text": "un segundo."
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 479.385,
+      "end": 483.719,
+      "text": "Tomamos la decisión a partir de la"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 480.802,
+      "end": 487.326,
+      "text": "probabilidad de aceptación. Al 30%o más"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 483.719,
+      "end": 488.927,
+      "text": ", lo aceptamos. Al 5%o menos, repetimos"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 487.326,
+      "end": 490.439,
+      "text": "o detenemos."
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 488.927,
+      "end": 491.874,
+      "text": "Y cualquier punto intermedio significa"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 490.439,
+      "end": 493.697,
+      "text": "que Jev no está seguro, así que lo"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 491.874,
+      "end": 495.567,
+      "text": "enviamos a un juez LLM."
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 493.697,
+      "end": 499.297,
+      "text": "Elegimos esos límites probando las 500"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 495.567,
+      "end": 499.297,
+      "text": "etiquetas que teníamos al principio."
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 499.737,
+      "end": 504.394,
+      "text": "Ahora, para probar si esto funciona"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 501.972,
+      "end": 506.88599999999997,
+      "text": "mejor o no, tomamos dos rutas distintas"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 504.394,
+      "end": 509.141,
+      "text": ". La primera prueba usó los mismos 500"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 506.886,
+      "end": 510.237,
+      "text": "pasos de producción de la evaluación"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 509.141,
+      "end": 512.1270000000001,
+      "text": "offline."
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 510.237,
+      "end": 514.167,
+      "text": "Jev estuvo lo suficientemente seguro en"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 512.127,
+      "end": 517.2959999999999,
+      "text": "siete de cada 10 de ellos."
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 514.167,
+      "end": 520.537,
+      "text": "En uno de esos pasos, el juez LLM aceptó"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 517.296,
+      "end": 522.4090000000001,
+      "text": "82 que deberían haber sido devueltos."
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 520.537,
+      "end": 523.787,
+      "text": "Cada cuadrado rojo aquí es uno de ellos"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 522.409,
+      "end": 526.897,
+      "text": "."
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 523.787,
+      "end": 528.404,
+      "text": "Jev detectó exitosamente 74 de esos."
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 526.897,
+      "end": 531.0970000000001,
+      "text": "Los cuadrados azules son los que Jev"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 528.404,
+      "end": 531.097,
+      "text": "habría devuelto."
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 533.417,
+      "end": 536.567,
+      "text": "Ahora, la segunda prueba es lo que"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 534.767,
+      "end": 539.1120000000001,
+      "text": "llamamos modo sombra."
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 536.567,
+      "end": 542.247,
+      "text": "Ambos jueces revisan cada paso, pero"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 539.112,
+      "end": 544.256,
+      "text": "solo cuenta la decisión del juez LLM."
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 542.247,
+      "end": 546.001,
+      "text": "Así que guardamos lo que Jev habría"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 544.256,
+      "end": 547.5269999999999,
+      "text": "hecho y no dejamos que afecte la"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 546.001,
+      "end": 549.552,
+      "text": "ejecución real."
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 547.527,
+      "end": 552.037,
+      "text": "Eso nos dio 37,000 decisiones para"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 549.552,
+      "end": 554.633,
+      "text": "extraer información."
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 552.037,
+      "end": 558.197,
+      "text": "Y en ese tiempo, hubo 728 pasos donde"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 554.633,
+      "end": 562.9580000000001,
+      "text": "una herramienta claramente falló."
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 558.197,
+      "end": 564.467,
+      "text": "El LLM detectó 294 de ellos. Jev detectó"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 562.958,
+      "end": 566.8829999999999,
+      "text": "623."
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 564.467,
+      "end": 568.407,
+      "text": "Y el correo falso del principio, tampoco"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 566.883,
+      "end": 570.451,
+      "text": "fue algo único."
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 568.407,
+      "end": 572.3960000000001,
+      "text": "El mismo paso se ejecutó 1,081 veces, y"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 570.451,
+      "end": 574.44,
+      "text": "casi cada vez que el agente decía que"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 572.396,
+      "end": 576.2869999999999,
+      "text": "había programado un correo, el juez LLM"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 574.44,
+      "end": 580.407,
+      "text": "solo lo detectó una vez."
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 576.287,
+      "end": 580.407,
+      "text": "Jev lo detectó 876 veces."
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 582.097,
+      "end": 584.877,
+      "text": "Y cuando tienes un juez, cada paso debe"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 583.763,
+      "end": 586.919,
+      "text": "esperar."
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 584.877,
+      "end": 588.447,
+      "text": "Jev fue 10 veces más rápido y 40 veces"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 586.919,
+      "end": 592.047,
+      "text": "más barato."
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 588.447,
+      "end": 592.047,
+      "text": "A esta escala, es masivo."
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 593.847,
+      "end": 598.149,
+      "text": "Entonces, ¿qué sigue?"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 595.807,
+      "end": 600.828,
+      "text": "Ahora mismo, cada paso sigue las mismas"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 598.149,
+      "end": 602.953,
+      "text": "siete preguntas. Entran a Jev junto con"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 600.828,
+      "end": 604.898,
+      "text": "los hechos, y Jev nos da un aceptar,"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 602.953,
+      "end": 607.194,
+      "text": "repetir o detener."
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 604.898,
+      "end": 609.272,
+      "text": "Pero luego, añadiremos comprobaciones de"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 607.194,
+      "end": 611.6229999999999,
+      "text": "postcondición, que son preguntas que"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 609.272,
+      "end": 612.668,
+      "text": "dependen de qué herramienta se usó en el"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 611.623,
+      "end": 614.45,
+      "text": "paso."
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 612.668,
+      "end": 615.538,
+      "text": "Así no tenemos que adivinar. Conocemos"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 614.45,
+      "end": 617.288,
+      "text": "el paso de antemano porque la"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 615.538,
+      "end": 618.737,
+      "text": "herramienta nos lo dice."
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 617.288,
+      "end": 620.102,
+      "text": "Si un paso llamó, digamos, a una"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 618.737,
+      "end": 621.765,
+      "text": "herramienta de envío, también"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 620.102,
+      "end": 622.678,
+      "text": "preguntamos si el mensaje fue entregado"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 621.765,
+      "end": 624.755,
+      "text": "."
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 622.678,
+      "end": 626.578,
+      "text": "Si escribió un registro, preguntamos si"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 624.755,
+      "end": 628.07,
+      "text": "el registro existe."
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 626.578,
+      "end": 631.218,
+      "text": "Y eso entra a Jev con las mismas siete"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 628.07,
+      "end": 631.2180000000001,
+      "text": "preguntas en la misma llamada."
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 632.108,
+      "end": 636.3879999999999,
+      "text": "Ahora, ¿qué puedes hacer hoy con tus"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 633.999,
+      "end": 636.388,
+      "text": "agentes?"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 636.418,
+      "end": 640.808,
+      "text": "Primero, elige un juicio. En algún lugar"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 638.844,
+      "end": 642.988,
+      "text": "de tus sistemas hay un LLM decidiendo si"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 640.808,
+      "end": 644.888,
+      "text": "algo es bueno o no. Podría ser revisando"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 642.988,
+      "end": 646.552,
+      "text": "código o calificando una evaluación."
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 644.888,
+      "end": 648.301,
+      "text": "Elige uno de ellos y reescríbelo como"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 646.552,
+      "end": 649.965,
+      "text": "unas pocas preguntas simples de sí o no"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 648.301,
+      "end": 650.879,
+      "text": "que puedan responderse con la evidencia"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 649.965,
+      "end": 652.46,
+      "text": "."
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 650.879,
+      "end": 653.917,
+      "text": "Segundo, constrúyelo."
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 652.46,
+      "end": 655.711,
+      "text": "Honestamente, esta es la parte fácil."
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 653.917,
+      "end": 657.278,
+      "text": "Usamos Jev y el nuestro tenía siete"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 655.711,
+      "end": 658.818,
+      "text": "preguntas."
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 657.278,
+      "end": 659.768,
+      "text": "Luego, el tercero, envíalo en modo"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 658.818,
+      "end": 661.514,
+      "text": "sombra."
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 659.768,
+      "end": 663.518,
+      "text": "Ejecútalo junto a lo que ya tienes, pero"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 661.514,
+      "end": 665.106,
+      "text": "no dejes que tome decisiones aún."
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 663.518,
+      "end": 667.578,
+      "text": "Solo guárdalo, eh, y luego podrás"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 665.106,
+      "end": 669.64,
+      "text": "analizarlo más tarde."
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 667.578,
+      "end": 671.619,
+      "text": "Luego lee los casos y mira en qué no"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 669.64,
+      "end": 674.655,
+      "text": "están de acuerdo. Y no le des tantas"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 671.619,
+      "end": 674.655,
+      "text": "vueltas, empieza poco a poco."
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 674.718,
+      "end": 677.875,
+      "text": "Confiábamos en nuestro juez hasta que lo"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 676.532,
+      "end": 679.47,
+      "text": "medimos."
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 677.875,
+      "end": 681.449,
+      "text": "Mide el tuyo. Haz una segunda"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 679.47,
+      "end": 683.125,
+      "text": "comprobación. Ejecútalo en modo sombra y"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 681.449,
+      "end": 685.189,
+      "text": "mira dónde discrepa. Podrías"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 683.125,
+      "end": 687.707,
+      "text": "sorprenderte con lo que encuentres."
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 685.189,
+      "end": 687.707,
+      "text": "Gracias."
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 102.0,
+      "end_iso": "00:01:42",
+      "title": "An email that was never sent"
+    },
+    {
+      "index": 1,
+      "start": 102.0,
+      "start_iso": "00:01:42",
+      "end": 192.0,
+      "end_iso": "00:03:12",
+      "title": "Agent Teams at ZoomInfo"
+    },
+    {
+      "index": 2,
+      "start": 192.0,
+      "start_iso": "00:03:12",
+      "end": 237.0,
+      "end_iso": "00:03:57",
+      "title": "One judge for every kind of job"
+    },
+    {
+      "index": 3,
+      "start": 237.0,
+      "start_iso": "00:03:57",
+      "end": 286.0,
+      "end_iso": "00:04:46",
+      "title": "The judge was right 65% of the time"
+    },
+    {
+      "index": 4,
+      "start": 286.0,
+      "start_iso": "00:04:46",
+      "end": 331.0,
+      "end_iso": "00:05:31",
+      "title": "The story vs the receipts"
+    },
+    {
+      "index": 5,
+      "start": 331.0,
+      "start_iso": "00:05:31",
+      "end": 421.0,
+      "end_iso": "00:07:01",
+      "title": "Small yes-or-no questions instead"
+    },
+    {
+      "index": 6,
+      "start": 421.0,
+      "start_iso": "00:07:01",
+      "end": 466.0,
+      "end_iso": "00:07:46",
+      "title": "Seven questions in one call"
+    },
+    {
+      "index": 7,
+      "start": 466.0,
+      "start_iso": "00:07:46",
+      "end": 511.0,
+      "end_iso": "00:08:31",
+      "title": "Thresholds and an LLM fallback"
+    },
+    {
+      "index": 8,
+      "start": 511.0,
+      "start_iso": "00:08:31",
+      "end": 556.0,
+      "end_iso": "00:09:16",
+      "title": "Shadow mode: 37,000 decisions"
+    },
+    {
+      "index": 9,
+      "start": 556.0,
+      "start_iso": "00:09:16",
+      "end": 601.0,
+      "end_iso": "00:10:01",
+      "title": "10x faster, 40x cheaper"
+    },
+    {
+      "index": 10,
+      "start": 601.0,
+      "start_iso": "00:10:01",
+      "end": 650.0,
+      "end_iso": "00:10:50",
+      "title": "Post-condition checks"
+    },
+    {
+      "index": 11,
+      "start": 650.0,
+      "start_iso": "00:10:50",
+      "end": 704.0,
+      "end_iso": "00:11:44",
+      "title": "What you can do today"
+    }
+  ]
+}

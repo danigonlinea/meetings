@@ -1,6 +1,6 @@
 ---
 title: "Catálogo de charlas de AI Engineer: NYC 2026 y Code Summit 2026"
-date: 2026-12-11
+date: 2026-12-26
 type: reference
 category: ai
 tags: [ai-engineer, youtube, charlas, catalogo, agentes, ia]
@@ -12,9 +12,9 @@ status: living
 Canal: [AI Engineer](https://www.youtube.com/@aiDotEngineer) (`UCLKPca3kwwd-B59HNr-_lvA`).
 Lo genera `python3 tools/aie_talks.py catalogo`; no editar a mano.
 
-**Charlas con vídeo publicado:** 187 · **ingeridas:** 1 · **pendientes:** 186
+**Charlas con vídeo publicado:** 187 · **ingeridas:** 11 · **pendientes:** 176
 
-**Pendientes por evento:** AIE NYC 2026: 130 · AIE CODE 2026: 56
+**Pendientes por evento:** AIE NYC 2026: 130 · AIE CODE 2026: 46
 
 > **Aviso de lectura:** La playlist `PLLKkCXQeuCis` declara 160 vídeos y YouTube solo entrega 100 sin sesión: faltan 60 por enumerar.
 > **Aviso de lectura:** La playlist `PLVanfCmVOgIg` declara 22 vídeos y YouTube solo entrega 21 sin sesión: faltan 1 por enumerar.
@@ -24,16 +24,16 @@ Sin descargar nada: para ingerir una charla, `uv run --project ytpipe ytpipe fet
 | Fecha | Evento | Charla | Vídeo | Estado | Carpeta |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-11 | AIE CODE 2026 | [Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro](https://www.youtube.com/watch?v=dhlpFrzDyoU) | [dhlpFrzDyoU](https://www.youtube.com/watch?v=dhlpFrzDyoU) | ingerida | `ai/ai-engineer/2026-12-11-kiro-crew-equipo-una-persona` |
-| 2026-12-05 | AIE CODE 2026 | [Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | [QMtY2ZVLyUY](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | pendiente | `—` |
-| 2026-12-04 | AIE CODE 2026 | [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](https://www.youtube.com/watch?v=jluFLznjXSo) | [jluFLznjXSo](https://www.youtube.com/watch?v=jluFLznjXSo) | pendiente | `—` |
-| 2026-12-02 | AIE CODE 2026 | [Closing the Agentic Loop — Kent C. Dodds](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | [Zo4hSRXD1Ww](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | pendiente | `—` |
-| 2026-11-29 | AIE CODE 2026 | [Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley](https://www.youtube.com/watch?v=438fSpJ-FjE) | [438fSpJ-FjE](https://www.youtube.com/watch?v=438fSpJ-FjE) | pendiente | `—` |
-| 2026-11-29 | AIE CODE 2026 | ["I'm more productive, but I've never felt so tired." — Scott Tolinski, @syntaxfm](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | [6zJIyE-Wy_8](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | pendiente | `—` |
-| 2026-11-28 | AIE CODE 2026 | [Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo](https://www.youtube.com/watch?v=DQwcuXgAIA0) | [DQwcuXgAIA0](https://www.youtube.com/watch?v=DQwcuXgAIA0) | pendiente | `—` |
-| 2026-11-28 | AIE CODE 2026 | [Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday](https://www.youtube.com/watch?v=5hhlNHRVxB4) | [5hhlNHRVxB4](https://www.youtube.com/watch?v=5hhlNHRVxB4) | pendiente | `—` |
-| 2026-11-27 | AIE CODE 2026 | [Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | [cYcYfM9Mvwo](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | pendiente | `—` |
-| 2026-11-27 | AIE CODE 2026 | [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean](https://www.youtube.com/watch?v=K5_ST-kMrvY) | [K5_ST-kMrvY](https://www.youtube.com/watch?v=K5_ST-kMrvY) | pendiente | `—` |
-| 2026-11-26 | AIE CODE 2026 | [Stop Building Software Factories — Justin McCarthy, Diffusion](https://www.youtube.com/watch?v=1S4hx3wgvBE) | [1S4hx3wgvBE](https://www.youtube.com/watch?v=1S4hx3wgvBE) | pendiente | `—` |
+| 2026-12-05 | AIE CODE 2026 | [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](https://www.youtube.com/watch?v=jluFLznjXSo) | [jluFLznjXSo](https://www.youtube.com/watch?v=jluFLznjXSo) | ingerida | `ai/ai-engineer/2026-12-05-equipo-de-datos-contexto-para-ia` |
+| 2026-12-05 | AIE CODE 2026 | [Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | [QMtY2ZVLyUY](https://www.youtube.com/watch?v=QMtY2ZVLyUY) | ingerida | `ai/ai-engineer/2026-12-05-formas-de-agentes-largo-horizonte-abierto` |
+| 2026-12-02 | AIE CODE 2026 | [Closing the Agentic Loop — Kent C. Dodds](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | [Zo4hSRXD1Ww](https://www.youtube.com/watch?v=Zo4hSRXD1Ww) | ingerida | `ai/ai-engineer/2026-12-02-cerrar-el-bucle-agentico` |
+| 2026-11-29 | AIE CODE 2026 | [Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley](https://www.youtube.com/watch?v=438fSpJ-FjE) | [438fSpJ-FjE](https://www.youtube.com/watch?v=438fSpJ-FjE) | ingerida | `ai/ai-engineer/2026-11-29-ontologias-como-guardarrailes` |
+| 2026-11-29 | AIE CODE 2026 | ["I'm more productive, but I've never felt so tired." — Scott Tolinski, @syntaxfm](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | [6zJIyE-Wy_8](https://www.youtube.com/watch?v=6zJIyE-Wy_8) | ingerida | `ai/ai-engineer/2026-11-29-mas-productivo-pero-agotado` |
+| 2026-11-28 | AIE CODE 2026 | [Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo](https://www.youtube.com/watch?v=DQwcuXgAIA0) | [DQwcuXgAIA0](https://www.youtube.com/watch?v=DQwcuXgAIA0) | ingerida | `ai/ai-engineer/2026-11-28-tu-juez-llm-alucina-tambien` |
+| 2026-11-28 | AIE CODE 2026 | [Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday](https://www.youtube.com/watch?v=5hhlNHRVxB4) | [5hhlNHRVxB4](https://www.youtube.com/watch?v=5hhlNHRVxB4) | ingerida | `ai/ai-engineer/2026-11-28-autocompletar-acciones-sistema-uno` |
+| 2026-11-27 | AIE CODE 2026 | [Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | [cYcYfM9Mvwo](https://www.youtube.com/watch?v=cYcYfM9Mvwo) | ingerida | `ai/ai-engineer/2026-11-27-por-que-cloudflare-es-un-neolab` |
+| 2026-11-27 | AIE CODE 2026 | [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean](https://www.youtube.com/watch?v=K5_ST-kMrvY) | [K5_ST-kMrvY](https://www.youtube.com/watch?v=K5_ST-kMrvY) | ingerida | `ai/ai-engineer/2026-11-27-deja-de-pagar-precios-llm-si-no` |
+| 2026-11-26 | AIE CODE 2026 | [Stop Building Software Factories — Justin McCarthy, Diffusion](https://www.youtube.com/watch?v=1S4hx3wgvBE) | [1S4hx3wgvBE](https://www.youtube.com/watch?v=1S4hx3wgvBE) | ingerida | `ai/ai-engineer/2026-11-26-deja-de-construir-fabricas-de-software` |
 | 2026-11-26 | AIE CODE 2026 | [Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI](https://www.youtube.com/watch?v=bFcob2p6u3A) | [bFcob2p6u3A](https://www.youtube.com/watch?v=bFcob2p6u3A) | pendiente | `—` |
 | 2026-11-25 | AIE CODE 2026 | [How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp](https://www.youtube.com/watch?v=Xyb1Bn_L2U4) | [Xyb1Bn_L2U4](https://www.youtube.com/watch?v=Xyb1Bn_L2U4) | pendiente | `—` |
 | 2026-11-25 | AIE CODE 2026 | [1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic](https://www.youtube.com/watch?v=wrfbI5eyLAI) | [wrfbI5eyLAI](https://www.youtube.com/watch?v=wrfbI5eyLAI) | pendiente | `—` |

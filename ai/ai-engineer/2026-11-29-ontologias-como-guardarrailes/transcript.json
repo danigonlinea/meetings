@@ -1,0 +1,5044 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+    "video_id": "438fSpJ-FjE",
+    "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+    "description": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL.\n\nSpeaker info:\n- https://www.frank-coyle.ai/\n- https://dev.to/frank_coyle_969c2658e185c\n- https://www.codesupreme.ai/\n\nTimestamps:\n0:00 - Introduction\n1:45 - Agentic AI meets ontologies\n3:23 - Why language models need guardrails\n5:41 - Loops and computability\n7:27 - Inside an agent tool loop\n9:09 - Where guardrails fit\n11:31 - Claude Code hooks\n13:27 - Defining terms before building an ontology\n16:21 - Reusing existing ontologies\n18:33 - OntoExplorer\n20:28 - RDFS and OWL reasoning\n24:16 - Validation, policy and provenance\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript and browse related resources on the official AI Engineer talk page:\nhttps://ai.engineer/talks/438fSpJ-FjE-ontologies-as-guardrails-agents\n\n---",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-29",
+    "duration_seconds": 1596,
+    "language_code": "en",
+    "language_name": "English",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:43:00+00:00"
+  },
+  "stats": {
+    "segment_count": 680,
+    "chunk_count": 17,
+    "speaker_count": 0,
+    "word_count": 3754,
+    "character_count": 19935,
+    "time_span_seconds": 1591
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1198,
+      "time_start_iso": "00:00:13",
+      "time_end_iso": "00:02:02",
+      "speakers": [],
+      "text": "Uh thank you everybody. Uh good to see you all. Happy to be here in in San Francisco. Great hotbed of technology. You know you know I thought like last night I was thinking about this conference and about how we're all here and the focus is on AI, right? That's what we're all up to. And it was back in 1983 and I came here to San Francisco because an exciting technology was just exploding just like it is here. And the event that brought me there was the uh the West Coast Computer Fair. And the West Coast Computer Fair was this fair with tables and the big thing was the chip. So it was the beginning it was when Intel released this 8080 chip. Motorola put out the 6502 and all the young hackers were putting their boards together and that's where Steve Wozniak came with Steve Jobs showing how they put the board into the Apple II and a great flood of excitement was around that. And I 'm seeing the same thing here now except we're not focused on the chip. We're focused on what the chip has given us. AI and large language models. So that's what my talk is about. So we are in a world where AI has given us what I call two lineages. On one side you have agentic AI. And this goes back to the"
+    },
+    {
+      "index": 1,
+      "text_start": 1199,
+      "text_end": 2398,
+      "time_start_iso": "00:01:59",
+      "time_end_iso": "00:03:46",
+      "speakers": [],
+      "text": "days of AI. John McCarthy defined the term artificial intelligence. Marvin Minsky had something called the Society of Mind, and people were beginning to explore these ideas. On the other side was ontologies. Now, ontologies is is a term that scares a lot of people. It comes it it goes back to the early days of the Greeks, Aristotle, the theory of being, right? And there were some changes over time, how people thought about it. Quine, the value of a bound variable. But Gruber's definition, a formal specification of a shared conceptualization. And that's what we need now given the fact that we are in the world of a probabilistic AI. So what we're seeing now is a is a new term that's arising, neurosymbolic AI. So neurosymbolic AI combines the large language model universe of agents with [clears throat] more formal logical systems related to ontologies. So one way to think of it is probabilistic reasoning on the inside, logical constraints on the outside. So why do we need this? Why do we need knowledge to clarify things when interacting with the large language models? Aren't these guys super intelligent? Is everybody talking about AGI, super intelligence going to take over the world?"
+    },
+    {
+      "index": 2,
+      "text_start": 2399,
+      "text_end": 3585,
+      "time_start_iso": "00:03:44",
+      "time_end_iso": "00:05:30",
+      "speakers": [],
+      "text": "Why are we concerned about it? These things are so smart. Why do they need why do they need guard rails? Well, the bottom line is LLMs, as you know, don't store facts. It's not a database. LLMs have consumed all this knowledge that's out there, the web, documents, books, websites, everything is brought into its little universe. And it turns out that it you may thinking, I'm not quite sure I want to go down that that that road, but it lives in a multi-dimensional space, a latent space defined by the embeddings. Your embeddings are 4,096 numbers. What do these numbers represent? They represent points in space. And that's where the LLM is trying to make its decisions, trying to figure out what you want. Okay? It's not looking up facts. Hallucinations are not a flaw. They're part of the system because they're probabilistic. We are not little fact machines. We dream of the future. We think about things that are outside the realm of where we are. And so this is what LLMs are doing, whether we like it or not. So what one way I like to think about it is LLMs are just brains in a box. Tokens in, tokens out. That's who they are. That's what they are. So the question now arises,"
+    },
+    {
+      "index": 3,
+      "text_start": 3586,
+      "text_end": 4773,
+      "time_start_iso": "00:05:26",
+      "time_end_iso": "00:07:08",
+      "speakers": [],
+      "text": "why are people so freaked out about large language models? It's going to take over the world. This little guy is going to going to dominate us. Why are we now thinking that way? The answer is these little guys can loop. We all talk about loops and stuff. Why what is loop what is the loop bring to the table? What does it bring to the equation? Let's go back a few years. The early days of programming languages, people were having great battles. My programming language, COBOL, is the best programming language for data. No, Fortran is the best language for science. Lisp, oh, Lisp, the parentheses language of John McCarthy. This is the language for AI. Which is best? Two guys, Beam and Jacopini, did a proof. They said any language that has sequence, do this, do that, do that, conditionals, if then, and loops are Turing computable, meaning they are capable of computing anything that is possible that can be computed. So what we have done with these LLMs is we've given them the power to control loops. And that's why since they can do anything that can be computed, people are a little concerned because you've got people using them, which are which is the issue. But if you think"
+    },
+    {
+      "index": 4,
+      "text_start": 4774,
+      "text_end": 5951,
+      "time_start_iso": "00:07:06",
+      "time_end_iso": "00:08:33",
+      "speakers": [],
+      "text": "about the loop as the paradigm, you have Boris Cherny saying, my job is to write loops. And Peter Steinberger of you know, the Open Law, design loops that prompt your agents. So I wanted to drill down a little bit on this concept just to give you a context for where we're going to go. Behind the scenes, what does the loop look like? I'm going to show you what a loop really looks like inside. So if you think about it, there's our brain in the box sitting there on a table, surrounded by these little characters. That's our Python code. That's the code that does things. And what's the job of this little guy on the left? His job is to take your prompt, turn it into tokens, and feed it into the brain in the box. Now, in addition to feeding in your prompt to the brain in the box, what's also being fed in is the fact that tools are available. So we say hey, LLM, here's what the user wants. Here are the tools I have available. What should I do? Because these little guys don't have any clue what the user is asking. They're just turning it into tokens, feeding it in. LLM says, okay, here's what you want to do. You give me 10 tools. Use tool B and here are the parameters"
+    },
+    {
+      "index": 5,
+      "text_start": 5952,
+      "text_end": 7148,
+      "time_start_iso": "00:08:31",
+      "time_end_iso": "00:10:13",
+      "speakers": [],
+      "text": "that I want you to use. I can't do anything. I'm just the brain in the box, but you guys can. So it passes that information. Then they go off. They they run the code, come back and say here's the result. Feed it back into the LLM who takes that result and turns it into a very nice nicely worded. Oh, you're such a nice person. You're such a genius. Uh here's the here's your answer. Okay? So this is really how things work. So how does this help us with control and organization? Think of the agent loop as a data flow. Just take that structure of a while loop and if you split it out, you come you come to what historically has been a very effective way to model systems, a data flow diagram. Been around since the '60s. But if you think of the loop as a data flow, then you now have the opportunity to put your guard rails between the steps of the loop. And that's where you can control what may be happening with the LLM. Okay? So that's your guard rail opportunity. So if you look at a little code, here's just the while loop that calls uh that calls an LLM. This little uh what you'd be be doing when you have an API. So you're basically making a call. You're passing the the user's request"
+    },
+    {
+      "index": 6,
+      "text_start": 7149,
+      "text_end": 8349,
+      "time_start_iso": "00:10:11",
+      "time_end_iso": "00:11:36",
+      "speakers": [],
+      "text": "in, response comes out. And and the way the LLMs work, when they stop, they tell you why they stopped. So there's a stop reason. A number of stop reasons and this is a very very foundational example, but there are a number of reasons why the LLM stops. One is I've done what you want to what you asked me to do or you know, you've run out of tokens. So I'm stopping because I'm you're not paying for more, okay? Or you asked me to run a tool and here's what you should do. So there are a number of reasons why it stops. So you look at the reason and you say, okay, if the stop is not equal the tool use, something else I can get out of here. But if it is, then okay, go make the tool call. Go make the tool call. So it you can make the tool call and then this gives you an opportunity to check. You can check, you validate the shape of the input going into the tool and then when the tool does its work, you can examine the output and see if it matches the semantics of what you're doing and validate the result. And so there are some some some tools I'm going to show you about Sparkle and Shackle and so forth that can help you do this. Now what's interesting is this has not been lost on the major"
+    },
+    {
+      "index": 7,
+      "text_start": 8350,
+      "text_end": 9528,
+      "time_start_iso": "00:11:34",
+      "time_end_iso": "00:13:23",
+      "speakers": [],
+      "text": "frontier models who give us a very significant feature called hooks. So hooks, think of the hook as the guard rail opportunity. So Claude and Claude you know, Claude Anthropic changes these over over time. So you have to be careful, but right now it's it's a very interesting model. They launch events when you do any one of these things. So there are session events. The session starts. The session ends. But over when you're prompts, user prompt submit, you are be- you can set up a hook so you're notified the user is submitting their prompt. Okay, opportunity to do some processing. There's a permission request. So all these things are available to you now without having to insert stuff into the code itself. You can just define hooks. Um if so there's pre-tool use. Every time a tool is getting ready to call a pre-tool event is fired and you can catch that event and you can do something with it. Post-tool use. You can grab that event and do something with it. So just be aware of the uh the fact that these services are available with with Claude and with a number of the other the other models. Okay, so that's that's part A of of this talk just kind of set things up"
+    },
+    {
+      "index": 8,
+      "text_start": 9529,
+      "text_end": 10719,
+      "time_start_iso": "00:13:20",
+      "time_end_iso": "00:14:59",
+      "speakers": [],
+      "text": "what the LLM is and how it works. On to ontologies. Okay, ontologies is the big word. Aristotle. All men by nature desire to know. What is the nature of being? Okay, these are pretty heavy-duty philosophical questions. But I wanted to take a second here and I want you guys to answer a very important ontological question that will set the stage for anything you want to do with ontologies. So put on your your philosopher hat and I'd like you to think about the answer to this question. Is a hot dog a sandwich? Okay. Now I gave this talk in Chicago. I I gave part of it in Chicago. And after the talk, a woman came up to me and said, you know, I was having a barbecue last weekend, and I my husband was in charge of the barbecue, and he was going to cook hamburgers and hot dogs. And when I got out there, I noticed that he forgot to buy the hot dog buns. And I said to him, honey, there are no hot dog buns here. And he said, don't worry. We'll just put the hot dog between two slices of bread, and that'll be fine. And that was almost the end of their marriage, discussing what defines a hot dog, okay? So the reason this is this is significant is because when you're trying to build an"
+    },
+    {
+      "index": 9,
+      "text_start": 10720,
+      "text_end": 11899,
+      "time_start_iso": "00:14:56",
+      "time_end_iso": "00:16:22",
+      "speakers": [],
+      "text": "ontology, a knowledge base, get the definitions in place and have everybody agree on the definitions. Cuz does anybody think hot dog is a sandwich? How about not a sandwich? I mean if if you go into a sandwich shop and order a ham order a beef sandwich, you're not going to If you the guy gives you a hot dog, or if you go to a hot dog stand and they're going to give you a sandwich, you're going to be upset. Okay, so I've created I haven't created it, but I thought about approaching the the problem with a ladder, sort of a hierarchy. At the bottom is technology. So uh taxonomy. So is a hot dog a sandwich? Agree on your glossary. What is your What are the terms that your organization uses for something? A lot of times there are different terms. Okay, that's fine. Define Define the synonyms, okay? See, once you have your techno your your taxonomy, then we're going to move to the ontology, which is where we're going to define classes and attributes that enables reasoning. Then from there, you can build a knowledge graph, the actual facts, the actual details of your domain. And once that's done, you can think about adding guard rails, enforcing constraints and rules."
+    },
+    {
+      "index": 10,
+      "text_start": 11900,
+      "text_end": 13088,
+      "time_start_iso": "00:16:21",
+      "time_end_iso": "00:17:47",
+      "speakers": [],
+      "text": "So, how do you go about jump starting this process, which is one of the problems that I'm kind of working on cuz a lot of people have a hard time getting started with this whole process. What I want you to be aware of is that there are a number of existing ontologies out there, schema.org, FOAF for friend of a friend. So so the idea is take advantage of what is out there, what has been developed over time and use use that use those terms. Um and in a way this this this models expert systems. This may be this is a way you know expert systems. I was involved in expert systems early on and uh they kind of faded away because they didn't scale. But we're not having to scale the expertise. The expertise is you in your organization to finding the to finding the rules that are going to be used for your processes. Okay? And you can get it from a top down, get an expert to come up with the the details or you can do bottom up. Look at what are your what are your customers asking you? What are the terms they're using? That should be in in your ontology. So I like kind of crazy analogies. So I've created this. I used to play a lot of basketball. I call it the ontology pick and roll."
+    },
+    {
+      "index": 11,
+      "text_start": 13089,
+      "text_end": 14254,
+      "time_start_iso": "00:17:45",
+      "time_end_iso": "00:19:16",
+      "speakers": [],
+      "text": "Any basketball players in here? Anybody? So you know the pick and roll. Somebody picks and then you roll. So the idea here is you pick from pick from established terms and you roll to the hoop and get a slam dunk. The analogy is not perfect, but it's hopefully you'll it'll it'll help you. So um start by borrowing terms from existing ontologies. There's something called FOAF, friend of a friend, and it was modeled to it's to uh represent knowledge in social networks. schema.org has a lot of stuff. They define orders, customers, all the kind of standard stuff. And there's something called SCOs, which has uh conceptual how to define concepts and arrange them. So take advantage of this. So I recently put this little program together, which is available. You can go there now on TO Explorer on my uh website Code Supreme AI, which is actually an homage to John Coltrane, who wrote uh Love Supreme. I don't know if you have any JS people out there, but uh but this this little program lets you uh lets you enter a description of your domain and also has a couple of sample domains that you can uh you can select and it'll put some information up there. And then"
+    },
+    {
+      "index": 12,
+      "text_start": 14255,
+      "text_end": 15432,
+      "time_start_iso": "00:19:13",
+      "time_end_iso": "00:20:38",
+      "speakers": [],
+      "text": "uh what you'll get is this little screen and you can scroll down and it'll give you the relevant existing ontologies that pertain to the description that you put in that text box. You can put documents in there, too. It just give you an idea of of sources of naming, cuz that is often the difficult part, attaching the the the key names to your ontology. So you can see how in this little example uh looks like FOAF is had 12 terms that are are related in SCOs and and you can uh uh I find it useful or people find it useful cuz you can scroll down and when you hit each of these ontologies, it gives you a little description on the right what they're what they're designed to do and what some of the terms are you know, that are associated with it. So here's another one. There's one for provenance, which is a big deal uh where things came from. And it has three core ideas which are the have that how in provenance you have entities and you have activities that generate the entities and then you have agents, either human or computer-based that will that validate that. So that can be quite useful. So that's your taxonomy. What about the ontology part? Ontology part means"
+    },
+    {
+      "index": 13,
+      "text_start": 15433,
+      "text_end": 16625,
+      "time_start_iso": "00:20:35",
+      "time_end_iso": "00:22:05",
+      "speakers": [],
+      "text": "take these terms and define hierarchies. Hierarchies are huge. Human human beings, we love hierarchies. We're always establishing hierarchies. Companies have hierarchies. Uh services have hierarchies. So a person customer think think object-oriented. This is object-oriented kind of stuff with hierarchies, subclasses. So a customer is a kind of person and an elite customer is a kind of customer and also a kind of person. So these are some of the things. And then you then you define your properties. So there are some tools available. Something called RDFS. So let's say uh somebody you're trying to define the relationship between a customer and a product. So a customer orders a product. So you define this relationship orders. Then with RDFS, you can say and whenever I see an order I can infer that the create that the entity on the left side is a customer and the entity on the right side is a product. With this RDFS, the domain is customer the range is going to be a product. And now you're inferencing. You're creating new sets of of triples, which is what the basis of uh you know, the knowledge graph is. And this now gives you additional information that lets you then establish"
+    },
+    {
+      "index": 14,
+      "text_start": 16626,
+      "text_end": 17821,
+      "time_start_iso": "00:22:02",
+      "time_end_iso": "00:23:40",
+      "speakers": [],
+      "text": "queries about that. With a technology called OWL, the the Web Ontology Language with your properties, you can say this is a transitive property which means if uh if the if Colorado is in the USA and Denver is in Colorado, then I can infer that Denver is in the USA. The property transfers down. You can set up inverse property. So, often we define our relations in in one way, like Anna orders a mug, but then you can specify if you flip it, then the property changes to ordered by. And this lets you have established queries. Who's everyone who ordered my where ordered by you can you can change your phrasing. But your facts flip both ways. Then you can have functional properties, which means there's really only one. And if you have two terms, then owl:sameAs will merge them together and two names will refer to one entity. And there are a number of things like that that you can do. Now, what's what's interesting to me about this is that that a lot of people don't realize is that the properties you go back to you know, the entity relationship diagrams of of the of the relational database world, basically the relation just connected two things. In knowledge graphs, the relation or the"
+    },
+    {
+      "index": 15,
+      "text_start": 17822,
+      "text_end": 19015,
+      "time_start_iso": "00:23:37",
+      "time_end_iso": "00:25:10",
+      "speakers": [],
+      "text": "relation is itself an entity which can have its own properties. So, if I define a property called orders, then I can attach to that the creator. When was this created? What's the source of this information? You can get provenance for all your relations in there. So, this is a feature that you get when you set things up in this in this in this format. And then the the next part is is the knowledge graph, which is the facts that are in the system. Okay. So, I just want to go over the tools real quickly. So, these are some of the supporting tools that are available. Pydantic that can help you if the the data is well formed. Shackle, does the the data fit the shape? Sparkle helps you ask, does the claim true? Swirl allows you to put rules in there allowing defining the policy. So I've got a couple of slides a little more detail, but basically these are some of the guardrails that you can put in. So pedantic will catch will let you catch validation errors. You say my uh my refund must have a field that is defined by a regular expression. So if the LLM gives you something that doesn't match, you can catch that. Shackle is a guardrail of the shape of your JSON. Can check the shape."
+    },
+    {
+      "index": 16,
+      "text_start": 19016,
+      "text_end": 19935,
+      "time_start_iso": "00:25:06",
+      "time_end_iso": "00:26:30",
+      "speakers": [],
+      "text": "Have min counts, max counts. These enforce your enforce your fields. Sparkle is the query language for these these relationships. And you can frame questions, ask about ask about the knowledge base. And then you can have rules, logical rules set up, this rule language. So all these things surround the ontology. So take advantage of this uh universe of of terms. Okay, about running out of time, but what about policy and governance? There are other tools. Take a look at ODRL. Take a look at PROV-O for provenance. Do a search. You'll get it all. So I'm going to conclude here with my teaching philosophy, carry it forth. Nothing nothing is a mistake. There's no win and no fail, only make. This comes from Sister Corita Kent. Was made popular by John Cage, avant-garde musician. So if you want the Anto Explorer and my site there you go. Okay. Thanks a lot. Go forth and when you have a hot dog think ontology. >> We"
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 13.899,
+      "end": 16.2,
+      "text": "Uh thank you everybody."
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 15.5,
+      "end": 17.799,
+      "text": "Uh"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 16.2,
+      "end": 21.1,
+      "text": "good to see you all."
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 17.799,
+      "end": 24.5,
+      "text": "Happy to be here in in San Francisco."
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 21.1,
+      "end": 26.799,
+      "text": "Great hotbed of technology."
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 24.5,
+      "end": 29.1,
+      "text": "You know you know I thought"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 26.799,
+      "end": 31.399,
+      "text": "like last night I was thinking about"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 29.1,
+      "end": 34.7,
+      "text": "this conference and about how we're all"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 31.399,
+      "end": 36.4,
+      "text": "here and the focus is on AI, right?"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 34.7,
+      "end": 38.5,
+      "text": "That's what we're all up to."
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 36.4,
+      "end": 40.599,
+      "text": "And it was"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 38.5,
+      "end": 43.5,
+      "text": "back in 1983"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 40.599,
+      "end": 45.4,
+      "text": "and I came here to San Francisco because"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 43.5,
+      "end": 47.7,
+      "text": "an exciting technology was just"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 45.4,
+      "end": 51.799,
+      "text": "exploding just like it is here."
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 47.7,
+      "end": 53.2,
+      "text": "And the event that brought me there was"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 51.799,
+      "end": 56.0,
+      "text": "the"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 53.2,
+      "end": 59.900000000000006,
+      "text": "uh the West Coast Computer Fair."
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 56.0,
+      "end": 64.599,
+      "text": "And the West Coast Computer Fair was"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 59.9,
+      "end": 67.4,
+      "text": "this fair with tables and the big thing"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 64.599,
+      "end": 71.199,
+      "text": "was the chip. So it was the beginning it"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 67.4,
+      "end": 74.099,
+      "text": "was when Intel released this 8080 chip."
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 71.199,
+      "end": 76.5,
+      "text": "Motorola put out the 6502"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 74.099,
+      "end": 79.0,
+      "text": "and all the"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 76.5,
+      "end": 81.599,
+      "text": "young hackers were putting their boards"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 79.0,
+      "end": 84.9,
+      "text": "together and that's where Steve Wozniak"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 81.599,
+      "end": 87.5,
+      "text": "came with Steve Jobs showing how they"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 84.9,
+      "end": 89.599,
+      "text": "put the board into the Apple II and a"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 87.5,
+      "end": 92.099,
+      "text": "great"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 89.599,
+      "end": 93.699,
+      "text": "flood of excitement was around that. And"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 92.099,
+      "end": 95.9,
+      "text": "I 'm seeing the same thing here now"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 93.699,
+      "end": 98.0,
+      "text": "except we're not focused on the chip."
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 95.9,
+      "end": 99.30000000000001,
+      "text": "We're focused on what the chip has given"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 98.0,
+      "end": 102.099,
+      "text": "us."
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 99.3,
+      "end": 105.5,
+      "text": "AI and large language models."
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 102.099,
+      "end": 105.5,
+      "text": "So that's what my talk is about."
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 105.699,
+      "end": 111.699,
+      "text": "So we are in a world where AI has given"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 110.5,
+      "end": 114.4,
+      "text": "us"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 111.699,
+      "end": 117.599,
+      "text": "what I call two lineages."
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 114.4,
+      "end": 119.89200000000001,
+      "text": "On one side you have agentic AI."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 117.599,
+      "end": 122.69200000000001,
+      "text": "And this goes back to the"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 119.892,
+      "end": 124.292,
+      "text": "days of AI. John McCarthy"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 122.692,
+      "end": 126.49199999999999,
+      "text": "defined the term artificial"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 124.292,
+      "end": 128.792,
+      "text": "intelligence. Marvin Minsky had"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 126.492,
+      "end": 130.49200000000002,
+      "text": "something called the Society of Mind,"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 128.792,
+      "end": 131.992,
+      "text": "and people were beginning to explore"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 130.492,
+      "end": 133.792,
+      "text": "these ideas."
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 131.992,
+      "end": 134.892,
+      "text": "On the other side"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 133.792,
+      "end": 137.792,
+      "text": "was"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 134.892,
+      "end": 139.59199999999998,
+      "text": "ontologies. Now, ontologies is is a term"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 137.792,
+      "end": 141.992,
+      "text": "that scares a lot of people."
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 139.592,
+      "end": 145.692,
+      "text": "It comes it it goes back to the early"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 141.992,
+      "end": 148.292,
+      "text": "days of the Greeks, Aristotle,"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 145.692,
+      "end": 149.892,
+      "text": "the theory of being, right? And there"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 148.292,
+      "end": 151.692,
+      "text": "were some"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 149.892,
+      "end": 154.392,
+      "text": "changes over time, how people thought"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 151.692,
+      "end": 156.192,
+      "text": "about it. Quine, the value of a bound"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 154.392,
+      "end": 158.792,
+      "text": "variable. But Gruber's definition, a"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 156.192,
+      "end": 160.692,
+      "text": "formal specification of a shared"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 158.792,
+      "end": 163.492,
+      "text": "conceptualization."
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 160.692,
+      "end": 166.892,
+      "text": "And that's what"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 163.492,
+      "end": 170.492,
+      "text": "we need now given the fact that we are"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 166.892,
+      "end": 171.492,
+      "text": "in the world of a probabilistic AI."
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 170.492,
+      "end": 174.292,
+      "text": "So"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 171.492,
+      "end": 175.59199999999998,
+      "text": "what we're seeing now is a is a new term"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 174.292,
+      "end": 178.992,
+      "text": "that's"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 175.592,
+      "end": 182.292,
+      "text": "arising, neurosymbolic AI."
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 178.992,
+      "end": 185.09199999999998,
+      "text": "So neurosymbolic AI combines"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 182.292,
+      "end": 187.792,
+      "text": "the large language model universe of"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 185.092,
+      "end": 190.792,
+      "text": "agents with [clears throat]"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 187.792,
+      "end": 193.092,
+      "text": "more formal logical systems"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 190.792,
+      "end": 194.992,
+      "text": "related to ontologies. So one way to"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 193.092,
+      "end": 197.89200000000002,
+      "text": "think of it is"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 194.992,
+      "end": 202.292,
+      "text": "probabilistic reasoning on the inside,"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 197.892,
+      "end": 202.292,
+      "text": "logical constraints on the outside."
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 203.292,
+      "end": 205.592,
+      "text": "So"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 207.792,
+      "end": 210.892,
+      "text": "why do we need this?"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 212.092,
+      "end": 215.49200000000002,
+      "text": "Why do we need knowledge to clarify"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 213.692,
+      "end": 216.792,
+      "text": "things when interacting with the large"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 215.492,
+      "end": 219.09199999999998,
+      "text": "language models?"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 216.792,
+      "end": 221.692,
+      "text": "Aren't these guys super intelligent? Is"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 219.092,
+      "end": 223.092,
+      "text": "everybody talking about AGI, super"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 221.692,
+      "end": 224.092,
+      "text": "intelligence going to take over the"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 223.092,
+      "end": 226.192,
+      "text": "world?"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 224.092,
+      "end": 229.092,
+      "text": "Why are we concerned about it? These"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 226.192,
+      "end": 231.49200000000002,
+      "text": "things are so smart."
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 229.092,
+      "end": 232.99200000000002,
+      "text": "Why do they need why do they need guard"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 231.492,
+      "end": 235.59199999999998,
+      "text": "rails?"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 232.992,
+      "end": 238.492,
+      "text": "Well, the bottom line is LLMs, as you"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 235.592,
+      "end": 240.39200000000002,
+      "text": "know, don't store facts. It's not a"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 238.492,
+      "end": 243.094,
+      "text": "database."
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 240.392,
+      "end": 245.194,
+      "text": "LLMs have consumed all this knowledge"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 243.094,
+      "end": 246.594,
+      "text": "that's out there, the web, documents,"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 245.194,
+      "end": 249.494,
+      "text": "books,"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 246.594,
+      "end": 251.094,
+      "text": "websites, everything is brought into its"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 249.494,
+      "end": 253.194,
+      "text": "little universe."
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 251.094,
+      "end": 255.29399999999998,
+      "text": "And it turns out that it"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 253.194,
+      "end": 257.894,
+      "text": "you may thinking, I'm not quite sure I"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 255.294,
+      "end": 260.894,
+      "text": "want to go down that that that road, but"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 257.894,
+      "end": 263.694,
+      "text": "it lives in a multi-dimensional space, a"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 260.894,
+      "end": 266.794,
+      "text": "latent space defined by the embeddings."
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 263.694,
+      "end": 268.094,
+      "text": "Your embeddings are 4,096 numbers. What"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 266.794,
+      "end": 271.094,
+      "text": "do these numbers represent? They"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 268.094,
+      "end": 274.394,
+      "text": "represent points in space."
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 271.094,
+      "end": 276.99399999999997,
+      "text": "And that's where the LLM is trying to"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 274.394,
+      "end": 278.894,
+      "text": "make its decisions, trying to figure out"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 276.994,
+      "end": 281.694,
+      "text": "what you want."
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 278.894,
+      "end": 285.194,
+      "text": "Okay? It's not looking up facts."
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 281.694,
+      "end": 285.194,
+      "text": "Hallucinations are not"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 285.294,
+      "end": 291.99399999999997,
+      "text": "a flaw. They're part of the system"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 289.394,
+      "end": 294.494,
+      "text": "because they're probabilistic. We are"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 291.994,
+      "end": 297.09400000000005,
+      "text": "not little fact machines. We dream of"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 294.494,
+      "end": 299.494,
+      "text": "the future. We think about things that"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 297.094,
+      "end": 302.194,
+      "text": "are outside the realm of where we are."
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 299.494,
+      "end": 304.494,
+      "text": "And so this is what LLMs are doing,"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 302.194,
+      "end": 306.194,
+      "text": "whether we like it or not."
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 304.494,
+      "end": 310.894,
+      "text": "So"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 306.194,
+      "end": 314.894,
+      "text": "what one way I like to think about it is"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 310.894,
+      "end": 316.894,
+      "text": "LLMs are just brains in a box."
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 314.894,
+      "end": 318.694,
+      "text": "Tokens in,"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 316.894,
+      "end": 321.094,
+      "text": "tokens out."
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 318.694,
+      "end": 322.894,
+      "text": "That's who they are. That's what they"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 321.094,
+      "end": 326.694,
+      "text": "are."
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 322.894,
+      "end": 330.294,
+      "text": "So the question now arises,"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 326.694,
+      "end": 331.79400000000004,
+      "text": "why are people so freaked out about"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 330.294,
+      "end": 334.294,
+      "text": "large language models? It's going to"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 331.794,
+      "end": 335.594,
+      "text": "take over the world. This little guy is"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 334.294,
+      "end": 338.094,
+      "text": "going to"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 335.594,
+      "end": 340.894,
+      "text": "going to dominate us. Why are we now"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 338.094,
+      "end": 340.894,
+      "text": "thinking that way?"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 341.094,
+      "end": 343.894,
+      "text": "The answer is"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 344.194,
+      "end": 349.594,
+      "text": "these little guys can loop."
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 347.094,
+      "end": 352.194,
+      "text": "We all talk about loops and stuff. Why"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 349.594,
+      "end": 353.594,
+      "text": "what is loop what is the loop bring to"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 352.194,
+      "end": 355.994,
+      "text": "the table? What does it bring to the"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 353.594,
+      "end": 355.99399999999997,
+      "text": "equation?"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 356.694,
+      "end": 361.994,
+      "text": "Let's go back a few years."
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 359.794,
+      "end": 363.594,
+      "text": "The early days of"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 361.994,
+      "end": 365.995,
+      "text": "programming languages, people were"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 363.594,
+      "end": 368.395,
+      "text": "having great battles."
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 365.995,
+      "end": 370.295,
+      "text": "My programming language, COBOL, is the"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 368.395,
+      "end": 372.895,
+      "text": "best programming language for data. No,"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 370.295,
+      "end": 376.595,
+      "text": "Fortran is the best language for"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 372.895,
+      "end": 379.495,
+      "text": "science. Lisp, oh, Lisp, the parentheses"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 376.595,
+      "end": 381.89500000000004,
+      "text": "language of John McCarthy. This is the"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 379.495,
+      "end": 384.195,
+      "text": "language for AI."
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 381.895,
+      "end": 387.09499999999997,
+      "text": "Which is best?"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 384.195,
+      "end": 388.495,
+      "text": "Two guys, Beam and Jacopini,"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 387.095,
+      "end": 390.595,
+      "text": "did a proof."
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 388.495,
+      "end": 392.895,
+      "text": "They said any language"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 390.595,
+      "end": 395.095,
+      "text": "that has sequence,"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 392.895,
+      "end": 396.395,
+      "text": "do this, do that, do that, conditionals,"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 395.095,
+      "end": 399.095,
+      "text": "if then,"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 396.395,
+      "end": 401.195,
+      "text": "and loops"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 399.095,
+      "end": 403.495,
+      "text": "are Turing computable,"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 401.195,
+      "end": 405.59499999999997,
+      "text": "meaning they are capable of computing"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 403.495,
+      "end": 407.195,
+      "text": "anything that is possible that can be"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 405.595,
+      "end": 409.995,
+      "text": "computed."
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 407.195,
+      "end": 412.395,
+      "text": "So what we have done with these LLMs is"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 409.995,
+      "end": 414.695,
+      "text": "we've given them the power"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 412.395,
+      "end": 416.495,
+      "text": "to control loops."
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 414.695,
+      "end": 418.495,
+      "text": "And that's why"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 416.495,
+      "end": 419.995,
+      "text": "since they can do anything that can be"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 418.495,
+      "end": 422.395,
+      "text": "computed,"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 419.995,
+      "end": 424.495,
+      "text": "people are a little concerned because"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 422.395,
+      "end": 426.09499999999997,
+      "text": "you've got people using them, which are"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 424.495,
+      "end": 428.795,
+      "text": "which is the issue. But if you think"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 426.095,
+      "end": 431.39500000000004,
+      "text": "about the loop as the paradigm, you have"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 428.795,
+      "end": 432.495,
+      "text": "Boris Cherny saying, my job is to write"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 431.395,
+      "end": 434.29499999999996,
+      "text": "loops."
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 432.495,
+      "end": 436.795,
+      "text": "And Peter Steinberger of you know, the"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 434.295,
+      "end": 438.595,
+      "text": "Open Law, design loops that prompt your"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 436.795,
+      "end": 440.795,
+      "text": "agents."
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 438.595,
+      "end": 442.89500000000004,
+      "text": "So I wanted to drill down a little bit"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 440.795,
+      "end": 446.795,
+      "text": "on this concept just to give you a"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 442.895,
+      "end": 446.79499999999996,
+      "text": "context for where we're going to go."
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 447.295,
+      "end": 452.295,
+      "text": "Behind the scenes,"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 449.195,
+      "end": 453.295,
+      "text": "what does the loop look like?"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 452.295,
+      "end": 456.195,
+      "text": "I'm going to show you what a loop really"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 453.295,
+      "end": 456.195,
+      "text": "looks like inside."
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 457.795,
+      "end": 462.095,
+      "text": "So if you think about it, there's our"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 459.695,
+      "end": 463.295,
+      "text": "brain in the box sitting there on a"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 462.095,
+      "end": 464.995,
+      "text": "table,"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 463.295,
+      "end": 466.595,
+      "text": "surrounded by these little characters."
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 464.995,
+      "end": 468.295,
+      "text": "That's our Python code. That's the code"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 466.595,
+      "end": 470.495,
+      "text": "that does things."
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 468.295,
+      "end": 471.995,
+      "text": "And what's the job of this little guy on"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 470.495,
+      "end": 474.595,
+      "text": "the left?"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 471.995,
+      "end": 477.295,
+      "text": "His job is to take your prompt,"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 474.595,
+      "end": 480.19500000000005,
+      "text": "turn it into tokens, and feed it into"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 477.295,
+      "end": 481.595,
+      "text": "the brain in the box."
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 480.195,
+      "end": 483.995,
+      "text": "Now, in addition to feeding in your"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 481.595,
+      "end": 487.297,
+      "text": "prompt to the brain in the box, what's"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 483.995,
+      "end": 489.597,
+      "text": "also being fed in is the fact that tools"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 487.297,
+      "end": 492.09700000000004,
+      "text": "are available."
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 489.597,
+      "end": 493.197,
+      "text": "So we say hey, LLM, here's what the user"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 492.097,
+      "end": 496.197,
+      "text": "wants."
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 493.197,
+      "end": 498.097,
+      "text": "Here are the tools I have available."
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 496.197,
+      "end": 499.697,
+      "text": "What should I do?"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 498.097,
+      "end": 501.897,
+      "text": "Because these little guys don't have any"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 499.697,
+      "end": 503.797,
+      "text": "clue what the user is asking. They're"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 501.897,
+      "end": 505.497,
+      "text": "just turning it into tokens, feeding it"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 503.797,
+      "end": 507.297,
+      "text": "in."
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 505.497,
+      "end": 509.797,
+      "text": "LLM says, okay, here's what you want to"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 507.297,
+      "end": 511.89700000000005,
+      "text": "do. You give me 10 tools."
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 509.797,
+      "end": 513.697,
+      "text": "Use tool B and here are the parameters"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 511.897,
+      "end": 516.097,
+      "text": "that I want you to use. I can't do"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 513.697,
+      "end": 517.896,
+      "text": "anything. I'm just the brain in the box,"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 516.097,
+      "end": 520.697,
+      "text": "but you guys can."
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 517.896,
+      "end": 522.497,
+      "text": "So it passes that information."
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 520.697,
+      "end": 523.697,
+      "text": "Then they go off. They they run the"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 522.497,
+      "end": 526.597,
+      "text": "code,"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 523.697,
+      "end": 528.797,
+      "text": "come back and say here's the result."
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 526.597,
+      "end": 531.797,
+      "text": "Feed it back into the LLM who takes that"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 528.797,
+      "end": 533.897,
+      "text": "result and turns it into a very nice"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 531.797,
+      "end": 536.897,
+      "text": "nicely worded. Oh, you're such a nice"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 533.897,
+      "end": 540.4970000000001,
+      "text": "person. You're such a genius. Uh here's"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 536.897,
+      "end": 541.797,
+      "text": "the here's your answer. Okay? So this is"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 540.497,
+      "end": 543.197,
+      "text": "really"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 541.797,
+      "end": 545.197,
+      "text": "how things work."
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 543.197,
+      "end": 546.497,
+      "text": "So how does this help us"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 545.197,
+      "end": 549.597,
+      "text": "with"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 546.497,
+      "end": 554.697,
+      "text": "control and organization?"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 549.597,
+      "end": 557.497,
+      "text": "Think of the agent loop as a data flow."
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 554.697,
+      "end": 559.797,
+      "text": "Just take that"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 557.497,
+      "end": 562.2969999999999,
+      "text": "structure of a while loop and if you"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 559.797,
+      "end": 565.597,
+      "text": "split it out,"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 562.297,
+      "end": 567.4970000000001,
+      "text": "you come you come to what historically"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 565.597,
+      "end": 569.797,
+      "text": "has been a very effective way to model"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 567.497,
+      "end": 572.097,
+      "text": "systems, a data flow diagram. Been"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 569.797,
+      "end": 574.4970000000001,
+      "text": "around since the '60s."
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 572.097,
+      "end": 575.8969999999999,
+      "text": "But if you think of the loop as a data"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 574.497,
+      "end": 578.3969999999999,
+      "text": "flow,"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 575.897,
+      "end": 580.897,
+      "text": "then you now have"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 578.397,
+      "end": 584.4970000000001,
+      "text": "the opportunity to put your guard rails"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 580.897,
+      "end": 587.897,
+      "text": "between the steps of the loop."
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 584.497,
+      "end": 590.8969999999999,
+      "text": "And that's where you can control what"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 587.897,
+      "end": 592.697,
+      "text": "may be happening with the LLM."
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 590.897,
+      "end": 594.697,
+      "text": "Okay? So that's your guard rail"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 592.697,
+      "end": 596.897,
+      "text": "opportunity. So if you look at"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 594.697,
+      "end": 597.797,
+      "text": "a little code, here's just the while"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 596.897,
+      "end": 599.9970000000001,
+      "text": "loop"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 597.797,
+      "end": 603.697,
+      "text": "that calls"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 599.997,
+      "end": 604.8969999999999,
+      "text": "uh that calls an LLM. This little"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 603.697,
+      "end": 606.897,
+      "text": "uh"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 604.897,
+      "end": 609.797,
+      "text": "what you'd be be doing when you have an"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 606.897,
+      "end": 611.5980000000001,
+      "text": "API. So you're basically making a call."
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 609.797,
+      "end": 613.898,
+      "text": "You're passing the the user's request"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 611.598,
+      "end": 616.4979999999999,
+      "text": "in, response comes out."
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 613.898,
+      "end": 618.998,
+      "text": "And and the way the LLMs work, when they"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 616.498,
+      "end": 621.498,
+      "text": "stop, they tell you why they stopped. So"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 618.998,
+      "end": 622.998,
+      "text": "there's a stop reason."
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 621.498,
+      "end": 624.998,
+      "text": "A number of stop reasons and this is a"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 622.998,
+      "end": 627.898,
+      "text": "very"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 624.998,
+      "end": 630.798,
+      "text": "very foundational example, but there are"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 627.898,
+      "end": 633.0980000000001,
+      "text": "a number of reasons why the LLM stops."
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 630.798,
+      "end": 635.398,
+      "text": "One is I've done what you want to"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 633.098,
+      "end": 637.598,
+      "text": "what you asked me to do or you know,"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 635.398,
+      "end": 639.398,
+      "text": "you've run out of tokens. So I'm"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 637.598,
+      "end": 643.698,
+      "text": "stopping because"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 639.398,
+      "end": 646.5980000000001,
+      "text": "I'm you're not paying for more, okay? Or"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 643.698,
+      "end": 647.9979999999999,
+      "text": "you asked me to run a tool and here's"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 646.598,
+      "end": 649.598,
+      "text": "what you should do. So there are a"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 647.998,
+      "end": 651.798,
+      "text": "number of reasons why it stops. So you"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 649.598,
+      "end": 654.298,
+      "text": "look at the reason and you say, okay, if"
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 651.798,
+      "end": 656.298,
+      "text": "the stop is not equal"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 654.298,
+      "end": 659.298,
+      "text": "the tool use, something else I can get"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 656.298,
+      "end": 661.198,
+      "text": "out of here. But if it is, then okay,"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 659.298,
+      "end": 662.898,
+      "text": "go make the tool call."
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 661.198,
+      "end": 665.198,
+      "text": "Go make the tool call."
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 662.898,
+      "end": 665.198,
+      "text": "So"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 665.398,
+      "end": 669.198,
+      "text": "it you can make the tool call and then"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 666.898,
+      "end": 671.698,
+      "text": "this gives you an opportunity to check."
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 669.198,
+      "end": 673.598,
+      "text": "You can check, you validate the shape of"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 671.698,
+      "end": 675.898,
+      "text": "the input going into the tool and then"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 673.598,
+      "end": 679.298,
+      "text": "when the tool does its work, you can"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 675.898,
+      "end": 681.0980000000001,
+      "text": "examine the output and see if it matches"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 679.298,
+      "end": 682.598,
+      "text": "the semantics of what you're doing and"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 681.098,
+      "end": 685.3979999999999,
+      "text": "validate the result."
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 682.598,
+      "end": 687.4979999999999,
+      "text": "And so there are some some"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 685.398,
+      "end": 689.5980000000001,
+      "text": "some tools I'm going to show you about"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 687.498,
+      "end": 691.398,
+      "text": "Sparkle and Shackle and so forth that"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 689.598,
+      "end": 692.8979999999999,
+      "text": "can help you do this. Now what's"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 691.398,
+      "end": 694.798,
+      "text": "interesting is"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 692.898,
+      "end": 696.298,
+      "text": "this has not been lost on the major"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 694.798,
+      "end": 699.598,
+      "text": "frontier models"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 696.298,
+      "end": 700.698,
+      "text": "who give us a very significant"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 699.598,
+      "end": 702.698,
+      "text": "feature"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 700.698,
+      "end": 705.598,
+      "text": "called hooks."
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 702.698,
+      "end": 708.598,
+      "text": "So hooks, think of the hook as the guard"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 705.598,
+      "end": 710.9979999999999,
+      "text": "rail opportunity."
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 708.598,
+      "end": 713.598,
+      "text": "So Claude and Claude you know, Claude"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 710.998,
+      "end": 715.798,
+      "text": "Anthropic changes these over over time."
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 713.598,
+      "end": 717.098,
+      "text": "So you have to be careful, but"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 715.798,
+      "end": 719.698,
+      "text": "right now"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 717.098,
+      "end": 722.3979999999999,
+      "text": "it's it's a very interesting model."
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 719.698,
+      "end": 726.398,
+      "text": "They launch events"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 722.398,
+      "end": 728.498,
+      "text": "when you do any one of these things."
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 726.398,
+      "end": 729.898,
+      "text": "So there are session events. The session"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 728.498,
+      "end": 732.6980000000001,
+      "text": "starts."
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 729.898,
+      "end": 734.299,
+      "text": "The session ends. But over"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 732.698,
+      "end": 736.199,
+      "text": "when you're prompts,"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 734.299,
+      "end": 737.799,
+      "text": "user prompt submit,"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 736.199,
+      "end": 741.0989999999999,
+      "text": "you are be- you can set up a hook so"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 737.799,
+      "end": 743.299,
+      "text": "you're notified the user is"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 741.099,
+      "end": 747.2990000000001,
+      "text": "submitting their prompt. Okay,"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 743.299,
+      "end": 749.5989999999999,
+      "text": "opportunity to do some processing."
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 747.299,
+      "end": 751.0989999999999,
+      "text": "There's a permission request. So all"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 749.599,
+      "end": 753.599,
+      "text": "these things"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 751.099,
+      "end": 756.599,
+      "text": "are available to you now without having"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 753.599,
+      "end": 759.1990000000001,
+      "text": "to insert stuff into the code itself."
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 756.599,
+      "end": 760.2990000000001,
+      "text": "You can just define hooks."
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 759.199,
+      "end": 763.799,
+      "text": "Um"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 760.299,
+      "end": 765.299,
+      "text": "if so there's pre-tool use."
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 763.799,
+      "end": 768.699,
+      "text": "Every time a tool is getting ready to"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 765.299,
+      "end": 771.499,
+      "text": "call a pre-tool event is fired and you"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 768.699,
+      "end": 773.0989999999999,
+      "text": "can catch that event and you can do"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 771.499,
+      "end": 775.999,
+      "text": "something with it."
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 773.099,
+      "end": 777.999,
+      "text": "Post-tool use. You can grab that event"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 775.999,
+      "end": 782.099,
+      "text": "and do something with it."
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 777.999,
+      "end": 784.899,
+      "text": "So just be aware of the uh"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 782.099,
+      "end": 789.099,
+      "text": "the fact that these"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 784.899,
+      "end": 790.899,
+      "text": "services are available with"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 789.099,
+      "end": 794.399,
+      "text": "with Claude and with a number of the"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 790.899,
+      "end": 796.699,
+      "text": "other the other models."
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 794.399,
+      "end": 799.099,
+      "text": "Okay, so that's"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 796.699,
+      "end": 800.5989999999999,
+      "text": "that's part A of of this talk just kind"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 799.099,
+      "end": 803.499,
+      "text": "of set things up"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 800.599,
+      "end": 807.2990000000001,
+      "text": "what the LLM is and how it works."
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 803.499,
+      "end": 811.099,
+      "text": "On to ontologies."
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 807.299,
+      "end": 813.299,
+      "text": "Okay, ontologies is the big word."
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 811.099,
+      "end": 816.899,
+      "text": "Aristotle."
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 813.299,
+      "end": 819.399,
+      "text": "All men by nature desire to know."
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 816.899,
+      "end": 821.399,
+      "text": "What is the nature of being?"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 819.399,
+      "end": 823.899,
+      "text": "Okay, these are pretty heavy-duty"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 821.399,
+      "end": 827.999,
+      "text": "philosophical questions."
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 823.899,
+      "end": 830.499,
+      "text": "But I wanted to take a second here and"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 827.999,
+      "end": 832.6990000000001,
+      "text": "I want you guys to answer a very"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 830.499,
+      "end": 834.499,
+      "text": "important ontological question that will"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 832.699,
+      "end": 835.899,
+      "text": "set the stage"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 834.499,
+      "end": 837.899,
+      "text": "for anything you want to do with"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 835.899,
+      "end": 838.699,
+      "text": "ontologies."
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 837.899,
+      "end": 841.699,
+      "text": "So"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 838.699,
+      "end": 843.299,
+      "text": "put on your your philosopher hat"
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 841.699,
+      "end": 846.299,
+      "text": "and I'd like you to think about the"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 843.299,
+      "end": 846.299,
+      "text": "answer to this question."
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 847.799,
+      "end": 852.399,
+      "text": "Is a hot dog a sandwich?"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 851.199,
+      "end": 854.299,
+      "text": "Okay."
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 852.399,
+      "end": 856.501,
+      "text": "Now I gave this talk in Chicago. I I"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 854.299,
+      "end": 858.601,
+      "text": "gave part of it in Chicago. And after"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 856.501,
+      "end": 859.701,
+      "text": "the talk, a woman came up to me and"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 858.601,
+      "end": 861.801,
+      "text": "said,"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 859.701,
+      "end": 862.9010000000001,
+      "text": "you know, I was having a barbecue last"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 861.801,
+      "end": 865.5010000000001,
+      "text": "weekend,"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 862.901,
+      "end": 867.3009999999999,
+      "text": "and I my husband was in charge of the"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 865.501,
+      "end": 869.201,
+      "text": "barbecue, and he was going to cook"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 867.301,
+      "end": 871.101,
+      "text": "hamburgers and hot dogs."
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 869.201,
+      "end": 875.001,
+      "text": "And when I got out there, I noticed that"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 871.101,
+      "end": 877.501,
+      "text": "he forgot to buy the hot dog buns."
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 875.001,
+      "end": 879.401,
+      "text": "And I said to him, honey,"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 877.501,
+      "end": 881.001,
+      "text": "there are no hot dog buns here. And he"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 879.401,
+      "end": 883.8009999999999,
+      "text": "said, don't worry. We'll just put the"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 881.001,
+      "end": 885.501,
+      "text": "hot dog between two slices of bread, and"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 883.801,
+      "end": 886.9010000000001,
+      "text": "that'll be fine."
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 885.501,
+      "end": 888.901,
+      "text": "And that was almost the end of their"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 886.901,
+      "end": 892.3009999999999,
+      "text": "marriage, discussing"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 888.901,
+      "end": 894.2009999999999,
+      "text": "what defines a hot dog, okay? So the"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 892.301,
+      "end": 896.701,
+      "text": "reason this is this is significant is"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 894.201,
+      "end": 899.301,
+      "text": "because when you're trying to build an"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 896.701,
+      "end": 902.101,
+      "text": "ontology, a knowledge base,"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 899.301,
+      "end": 905.5010000000001,
+      "text": "get the definitions in place and have"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 902.101,
+      "end": 906.901,
+      "text": "everybody agree on the definitions."
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 905.501,
+      "end": 908.101,
+      "text": "Cuz"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 906.901,
+      "end": 910.3009999999999,
+      "text": "does anybody think hot dog is a"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 908.101,
+      "end": 911.801,
+      "text": "sandwich?"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 910.301,
+      "end": 913.9010000000001,
+      "text": "How about not a sandwich? I mean if if"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 911.801,
+      "end": 915.9010000000001,
+      "text": "you go into a sandwich shop and order a"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 913.901,
+      "end": 917.101,
+      "text": "ham order a beef sandwich, you're not"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 915.901,
+      "end": 918.901,
+      "text": "going to If you the guy gives you a hot"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 917.101,
+      "end": 920.301,
+      "text": "dog, or if you go to a hot dog stand and"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 918.901,
+      "end": 922.101,
+      "text": "they're going to give you a sandwich,"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 920.301,
+      "end": 924.801,
+      "text": "you're going to be upset."
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 922.101,
+      "end": 926.201,
+      "text": "Okay, so I've created"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 924.801,
+      "end": 927.301,
+      "text": "I haven't created it, but"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 926.201,
+      "end": 928.9010000000001,
+      "text": "I thought about"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 927.301,
+      "end": 930.601,
+      "text": "approaching"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 928.901,
+      "end": 931.7009999999999,
+      "text": "the the problem"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 930.601,
+      "end": 933.301,
+      "text": "with a ladder,"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 931.701,
+      "end": 935.701,
+      "text": "sort of a hierarchy."
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 933.301,
+      "end": 939.5010000000001,
+      "text": "At the bottom is technology. So uh"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 935.701,
+      "end": 942.301,
+      "text": "taxonomy. So is a hot dog a sandwich?"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 939.501,
+      "end": 943.8009999999999,
+      "text": "Agree on your glossary. What is your"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 942.301,
+      "end": 946.801,
+      "text": "What are the terms that your"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 943.801,
+      "end": 947.9010000000001,
+      "text": "organization uses for something?"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 946.801,
+      "end": 950.301,
+      "text": "A lot of times there are different"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 947.901,
+      "end": 952.901,
+      "text": "terms. Okay, that's fine. Define"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 950.301,
+      "end": 955.0010000000001,
+      "text": "Define the synonyms, okay?"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 952.901,
+      "end": 957.601,
+      "text": "See, once you have your techno your your"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 955.001,
+      "end": 959.601,
+      "text": "taxonomy, then we're going to move to"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 957.601,
+      "end": 962.601,
+      "text": "the ontology, which is where we're going"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 959.601,
+      "end": 965.001,
+      "text": "to define classes and attributes"
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 962.601,
+      "end": 966.801,
+      "text": "that enables reasoning."
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 965.001,
+      "end": 968.701,
+      "text": "Then from there, you can build a"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 966.801,
+      "end": 971.4010000000001,
+      "text": "knowledge graph, the actual facts, the"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 968.701,
+      "end": 972.701,
+      "text": "actual details of"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 971.401,
+      "end": 974.601,
+      "text": "your domain."
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 972.701,
+      "end": 977.501,
+      "text": "And once that's done, you can think"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 974.601,
+      "end": 981.102,
+      "text": "about adding guard rails,"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 977.501,
+      "end": 982.702,
+      "text": "enforcing constraints and rules."
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 981.102,
+      "end": 985.302,
+      "text": "So, how do you go about"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 982.702,
+      "end": 986.802,
+      "text": "jump starting this process,"
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 985.302,
+      "end": 989.302,
+      "text": "which is one of the problems that I'm"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 986.802,
+      "end": 991.302,
+      "text": "kind of working on cuz a lot of people"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 989.302,
+      "end": 993.102,
+      "text": "have a hard time getting started with"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 991.302,
+      "end": 995.302,
+      "text": "this whole process. What I want you to"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 993.102,
+      "end": 998.002,
+      "text": "be aware of is that there are a number"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 995.302,
+      "end": 1001.602,
+      "text": "of existing ontologies out there,"
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 998.002,
+      "end": 1004.9019999999999,
+      "text": "schema.org, FOAF for friend of a friend."
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 1001.602,
+      "end": 1006.802,
+      "text": "So so the idea is take advantage of what"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 1004.902,
+      "end": 1010.0020000000001,
+      "text": "is out there, what has been developed"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 1006.802,
+      "end": 1011.202,
+      "text": "over time and use use that use those"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 1010.002,
+      "end": 1012.9019999999999,
+      "text": "terms."
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 1011.202,
+      "end": 1016.202,
+      "text": "Um"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 1012.902,
+      "end": 1018.202,
+      "text": "and in a way this this this models"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 1016.202,
+      "end": 1020.102,
+      "text": "expert systems. This may be this is a"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 1018.202,
+      "end": 1023.102,
+      "text": "way you know expert systems. I was"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 1020.102,
+      "end": 1024.001,
+      "text": "involved in expert systems early on and"
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 1023.102,
+      "end": 1025.6019999999999,
+      "text": "uh"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 1024.001,
+      "end": 1027.602,
+      "text": "they kind of faded away because they"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 1025.602,
+      "end": 1030.402,
+      "text": "didn't scale. But we're not having to"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 1027.602,
+      "end": 1032.902,
+      "text": "scale the expertise. The expertise is"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 1030.402,
+      "end": 1035.102,
+      "text": "you in your organization to finding the"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 1032.902,
+      "end": 1038.102,
+      "text": "to finding the rules that are going to"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 1035.102,
+      "end": 1040.202,
+      "text": "be used for your processes."
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 1038.102,
+      "end": 1043.102,
+      "text": "Okay? And you can get it from a top"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 1040.202,
+      "end": 1045.102,
+      "text": "down, get an expert to come up with the"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 1043.102,
+      "end": 1046.202,
+      "text": "the details or you can do bottom up."
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 1045.102,
+      "end": 1048.602,
+      "text": "Look at what are your what are your"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 1046.202,
+      "end": 1051.702,
+      "text": "customers asking you? What are the terms"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 1048.602,
+      "end": 1054.402,
+      "text": "they're using? That should be in in your"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 1051.702,
+      "end": 1056.602,
+      "text": "ontology."
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 1054.402,
+      "end": 1058.202,
+      "text": "So"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 1056.602,
+      "end": 1060.3020000000001,
+      "text": "I like"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 1058.202,
+      "end": 1061.402,
+      "text": "kind of crazy analogies. So I've created"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 1060.302,
+      "end": 1062.9019999999998,
+      "text": "this. I used to play a lot of"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 1061.402,
+      "end": 1065.202,
+      "text": "basketball."
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 1062.902,
+      "end": 1067.502,
+      "text": "I call it the ontology pick and roll."
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 1065.202,
+      "end": 1069.302,
+      "text": "Any basketball players in here? Anybody?"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 1067.502,
+      "end": 1071.002,
+      "text": "So you know the pick and roll."
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 1069.302,
+      "end": 1073.6019999999999,
+      "text": "Somebody picks and then you roll. So the"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 1071.002,
+      "end": 1075.6019999999999,
+      "text": "idea here is you pick from pick from"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 1073.602,
+      "end": 1078.402,
+      "text": "established terms and you roll to the"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 1075.602,
+      "end": 1079.8020000000001,
+      "text": "hoop and get a slam dunk. The analogy is"
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 1078.402,
+      "end": 1081.502,
+      "text": "not perfect,"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 1079.802,
+      "end": 1084.6019999999999,
+      "text": "but it's"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 1081.502,
+      "end": 1085.502,
+      "text": "hopefully you'll it'll it'll help you."
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 1084.602,
+      "end": 1086.3020000000001,
+      "text": "So"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 1085.502,
+      "end": 1089.802,
+      "text": "um"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 1086.302,
+      "end": 1091.502,
+      "text": "start by borrowing terms from existing"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 1089.802,
+      "end": 1093.702,
+      "text": "ontologies. There's something called"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 1091.502,
+      "end": 1096.902,
+      "text": "FOAF, friend of a friend, and it was"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 1093.702,
+      "end": 1099.902,
+      "text": "modeled to it's to uh represent"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 1096.902,
+      "end": 1103.5030000000002,
+      "text": "knowledge in social networks."
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 1099.902,
+      "end": 1105.303,
+      "text": "schema.org has a lot of stuff."
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 1103.503,
+      "end": 1107.1029999999998,
+      "text": "They define orders, customers, all the"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 1105.303,
+      "end": 1109.903,
+      "text": "kind of standard stuff. And there's"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 1107.103,
+      "end": 1112.5030000000002,
+      "text": "something called SCOs, which has uh"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 1109.903,
+      "end": 1115.403,
+      "text": "conceptual how to define concepts and"
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 1112.503,
+      "end": 1116.403,
+      "text": "arrange them. So take advantage of this."
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 1115.403,
+      "end": 1117.903,
+      "text": "So"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 1116.403,
+      "end": 1120.103,
+      "text": "I recently"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 1117.903,
+      "end": 1122.703,
+      "text": "put this little program together, which"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 1120.103,
+      "end": 1124.5030000000002,
+      "text": "is available. You can go there now on TO"
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 1122.703,
+      "end": 1127.103,
+      "text": "Explorer on my"
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 1124.503,
+      "end": 1128.403,
+      "text": "uh website Code Supreme AI, which is"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 1127.103,
+      "end": 1131.303,
+      "text": "actually"
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 1128.403,
+      "end": 1133.303,
+      "text": "an homage to John Coltrane, who wrote"
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 1131.303,
+      "end": 1134.603,
+      "text": "uh"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 1133.303,
+      "end": 1136.603,
+      "text": "Love Supreme. I don't know if you have"
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 1134.603,
+      "end": 1138.103,
+      "text": "any JS people out there, but"
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 1136.603,
+      "end": 1140.803,
+      "text": "uh"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 1138.103,
+      "end": 1142.403,
+      "text": "but this this little program"
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 1140.803,
+      "end": 1144.603,
+      "text": "lets you uh"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 1142.403,
+      "end": 1146.803,
+      "text": "lets you enter a description of your"
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 1144.603,
+      "end": 1149.703,
+      "text": "domain and also has a couple of sample"
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 1146.803,
+      "end": 1151.803,
+      "text": "domains that you can uh you can select"
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 1149.703,
+      "end": 1153.103,
+      "text": "and it'll put some information up there."
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 1151.803,
+      "end": 1156.2030000000002,
+      "text": "And then"
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 1153.103,
+      "end": 1157.903,
+      "text": "uh what you'll get is this little screen"
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 1156.203,
+      "end": 1159.603,
+      "text": "and you can scroll down and it'll give"
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 1157.903,
+      "end": 1162.303,
+      "text": "you"
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 1159.603,
+      "end": 1164.5030000000002,
+      "text": "the relevant existing ontologies that"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 1162.303,
+      "end": 1167.2030000000002,
+      "text": "pertain to the description that you put"
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 1164.503,
+      "end": 1169.403,
+      "text": "in that text box. You can put documents"
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 1167.203,
+      "end": 1173.103,
+      "text": "in there, too. It just give you an idea"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 1169.403,
+      "end": 1174.703,
+      "text": "of of sources of naming, cuz that is"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 1173.103,
+      "end": 1178.103,
+      "text": "often the difficult part,"
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 1174.703,
+      "end": 1181.103,
+      "text": "attaching the the the key names to your"
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 1178.103,
+      "end": 1183.0030000000002,
+      "text": "ontology. So you can see how in this"
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 1181.103,
+      "end": 1184.5030000000002,
+      "text": "little example uh"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 1183.003,
+      "end": 1187.403,
+      "text": "looks like FOAF"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 1184.503,
+      "end": 1190.003,
+      "text": "is had 12 terms that are are related in"
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 1187.403,
+      "end": 1192.103,
+      "text": "SCOs and and you can uh uh I find it"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 1190.003,
+      "end": 1194.703,
+      "text": "useful or people find it useful cuz you"
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 1192.103,
+      "end": 1196.5030000000002,
+      "text": "can scroll down and when you hit each of"
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 1194.703,
+      "end": 1198.103,
+      "text": "these ontologies, it gives you a little"
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 1196.503,
+      "end": 1200.1029999999998,
+      "text": "description on the right"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 1198.103,
+      "end": 1202.303,
+      "text": "what they're what they're designed to do"
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 1200.103,
+      "end": 1204.803,
+      "text": "and what some of the terms are"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 1202.303,
+      "end": 1206.5030000000002,
+      "text": "you know, that are associated with it."
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 1204.803,
+      "end": 1208.5030000000002,
+      "text": "So here's another one. There's one for"
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 1206.503,
+      "end": 1209.503,
+      "text": "provenance, which is a big deal"
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 1208.503,
+      "end": 1211.8029999999999,
+      "text": "uh"
+    },
+    {
+      "index": 513,
+      "speaker": null,
+      "start": 1209.503,
+      "end": 1214.203,
+      "text": "where things came from."
+    },
+    {
+      "index": 514,
+      "speaker": null,
+      "start": 1211.803,
+      "end": 1216.5030000000002,
+      "text": "And it has three core ideas which are"
+    },
+    {
+      "index": 515,
+      "speaker": null,
+      "start": 1214.203,
+      "end": 1218.903,
+      "text": "the have that how in provenance you have"
+    },
+    {
+      "index": 516,
+      "speaker": null,
+      "start": 1216.503,
+      "end": 1220.703,
+      "text": "entities and you have activities that"
+    },
+    {
+      "index": 517,
+      "speaker": null,
+      "start": 1218.903,
+      "end": 1223.705,
+      "text": "generate the entities and then you have"
+    },
+    {
+      "index": 518,
+      "speaker": null,
+      "start": 1220.703,
+      "end": 1226.0049999999999,
+      "text": "agents, either human or computer-based"
+    },
+    {
+      "index": 519,
+      "speaker": null,
+      "start": 1223.705,
+      "end": 1228.8049999999998,
+      "text": "that will that validate that."
+    },
+    {
+      "index": 520,
+      "speaker": null,
+      "start": 1226.005,
+      "end": 1230.4050000000002,
+      "text": "So that can be quite useful."
+    },
+    {
+      "index": 521,
+      "speaker": null,
+      "start": 1228.805,
+      "end": 1231.905,
+      "text": "So"
+    },
+    {
+      "index": 522,
+      "speaker": null,
+      "start": 1230.405,
+      "end": 1234.5049999999999,
+      "text": "that's your taxonomy."
+    },
+    {
+      "index": 523,
+      "speaker": null,
+      "start": 1231.905,
+      "end": 1235.905,
+      "text": "What about the ontology part? Ontology"
+    },
+    {
+      "index": 524,
+      "speaker": null,
+      "start": 1234.505,
+      "end": 1238.9050000000002,
+      "text": "part means"
+    },
+    {
+      "index": 525,
+      "speaker": null,
+      "start": 1235.905,
+      "end": 1241.905,
+      "text": "take these terms and define hierarchies."
+    },
+    {
+      "index": 526,
+      "speaker": null,
+      "start": 1238.905,
+      "end": 1243.705,
+      "text": "Hierarchies are huge. Human"
+    },
+    {
+      "index": 527,
+      "speaker": null,
+      "start": 1241.905,
+      "end": 1245.205,
+      "text": "human beings, we love hierarchies. We're"
+    },
+    {
+      "index": 528,
+      "speaker": null,
+      "start": 1243.705,
+      "end": 1247.205,
+      "text": "always establishing hierarchies."
+    },
+    {
+      "index": 529,
+      "speaker": null,
+      "start": 1245.205,
+      "end": 1248.105,
+      "text": "Companies have hierarchies."
+    },
+    {
+      "index": 530,
+      "speaker": null,
+      "start": 1247.205,
+      "end": 1251.0049999999999,
+      "text": "Uh"
+    },
+    {
+      "index": 531,
+      "speaker": null,
+      "start": 1248.105,
+      "end": 1252.205,
+      "text": "services have hierarchies. So a person"
+    },
+    {
+      "index": 532,
+      "speaker": null,
+      "start": 1251.005,
+      "end": 1254.305,
+      "text": "customer"
+    },
+    {
+      "index": 533,
+      "speaker": null,
+      "start": 1252.205,
+      "end": 1256.605,
+      "text": "think think object-oriented. This is"
+    },
+    {
+      "index": 534,
+      "speaker": null,
+      "start": 1254.305,
+      "end": 1259.005,
+      "text": "object-oriented kind of stuff with"
+    },
+    {
+      "index": 535,
+      "speaker": null,
+      "start": 1256.605,
+      "end": 1261.805,
+      "text": "hierarchies, subclasses."
+    },
+    {
+      "index": 536,
+      "speaker": null,
+      "start": 1259.005,
+      "end": 1263.9050000000002,
+      "text": "So a customer is a kind of person and an"
+    },
+    {
+      "index": 537,
+      "speaker": null,
+      "start": 1261.805,
+      "end": 1265.7050000000002,
+      "text": "elite customer is a kind of customer and"
+    },
+    {
+      "index": 538,
+      "speaker": null,
+      "start": 1263.905,
+      "end": 1267.905,
+      "text": "also a kind of person."
+    },
+    {
+      "index": 539,
+      "speaker": null,
+      "start": 1265.705,
+      "end": 1267.905,
+      "text": "So"
+    },
+    {
+      "index": 540,
+      "speaker": null,
+      "start": 1268.205,
+      "end": 1272.205,
+      "text": "these are some of the things. And then"
+    },
+    {
+      "index": 541,
+      "speaker": null,
+      "start": 1269.205,
+      "end": 1273.605,
+      "text": "you then you define your properties."
+    },
+    {
+      "index": 542,
+      "speaker": null,
+      "start": 1272.205,
+      "end": 1275.405,
+      "text": "So there are some tools available."
+    },
+    {
+      "index": 543,
+      "speaker": null,
+      "start": 1273.605,
+      "end": 1276.705,
+      "text": "Something called RDFS."
+    },
+    {
+      "index": 544,
+      "speaker": null,
+      "start": 1275.405,
+      "end": 1278.705,
+      "text": "So let's say"
+    },
+    {
+      "index": 545,
+      "speaker": null,
+      "start": 1276.705,
+      "end": 1280.405,
+      "text": "uh"
+    },
+    {
+      "index": 546,
+      "speaker": null,
+      "start": 1278.705,
+      "end": 1283.0049999999999,
+      "text": "somebody you're trying to define the"
+    },
+    {
+      "index": 547,
+      "speaker": null,
+      "start": 1280.405,
+      "end": 1284.705,
+      "text": "relationship between a customer"
+    },
+    {
+      "index": 548,
+      "speaker": null,
+      "start": 1283.005,
+      "end": 1286.605,
+      "text": "and a product. So a customer orders a"
+    },
+    {
+      "index": 549,
+      "speaker": null,
+      "start": 1284.705,
+      "end": 1289.5049999999999,
+      "text": "product. So you define this relationship"
+    },
+    {
+      "index": 550,
+      "speaker": null,
+      "start": 1286.605,
+      "end": 1291.705,
+      "text": "orders. Then with RDFS, you can say and"
+    },
+    {
+      "index": 551,
+      "speaker": null,
+      "start": 1289.505,
+      "end": 1293.505,
+      "text": "whenever I see an order"
+    },
+    {
+      "index": 552,
+      "speaker": null,
+      "start": 1291.705,
+      "end": 1296.3049999999998,
+      "text": "I can infer"
+    },
+    {
+      "index": 553,
+      "speaker": null,
+      "start": 1293.505,
+      "end": 1299.505,
+      "text": "that the create that the entity on the"
+    },
+    {
+      "index": 554,
+      "speaker": null,
+      "start": 1296.305,
+      "end": 1302.605,
+      "text": "left side is a customer and the entity"
+    },
+    {
+      "index": 555,
+      "speaker": null,
+      "start": 1299.505,
+      "end": 1305.605,
+      "text": "on the right side is a product."
+    },
+    {
+      "index": 556,
+      "speaker": null,
+      "start": 1302.605,
+      "end": 1307.405,
+      "text": "With this RDFS, the domain is customer"
+    },
+    {
+      "index": 557,
+      "speaker": null,
+      "start": 1305.605,
+      "end": 1309.705,
+      "text": "the range is going to be a product. And"
+    },
+    {
+      "index": 558,
+      "speaker": null,
+      "start": 1307.405,
+      "end": 1312.5049999999999,
+      "text": "now you're inferencing. You're creating"
+    },
+    {
+      "index": 559,
+      "speaker": null,
+      "start": 1309.705,
+      "end": 1314.905,
+      "text": "new sets of"
+    },
+    {
+      "index": 560,
+      "speaker": null,
+      "start": 1312.505,
+      "end": 1315.9050000000002,
+      "text": "of triples, which is what the basis of"
+    },
+    {
+      "index": 561,
+      "speaker": null,
+      "start": 1314.905,
+      "end": 1317.905,
+      "text": "uh"
+    },
+    {
+      "index": 562,
+      "speaker": null,
+      "start": 1315.905,
+      "end": 1319.805,
+      "text": "you know, the knowledge graph is. And"
+    },
+    {
+      "index": 563,
+      "speaker": null,
+      "start": 1317.905,
+      "end": 1322.305,
+      "text": "this now gives you additional"
+    },
+    {
+      "index": 564,
+      "speaker": null,
+      "start": 1319.805,
+      "end": 1325.905,
+      "text": "information that lets you then establish"
+    },
+    {
+      "index": 565,
+      "speaker": null,
+      "start": 1322.305,
+      "end": 1325.905,
+      "text": "queries about that."
+    },
+    {
+      "index": 566,
+      "speaker": null,
+      "start": 1326.205,
+      "end": 1331.405,
+      "text": "With a technology called OWL, the the"
+    },
+    {
+      "index": 567,
+      "speaker": null,
+      "start": 1329.505,
+      "end": 1333.005,
+      "text": "Web Ontology Language"
+    },
+    {
+      "index": 568,
+      "speaker": null,
+      "start": 1331.405,
+      "end": 1335.405,
+      "text": "with your properties, you can say this"
+    },
+    {
+      "index": 569,
+      "speaker": null,
+      "start": 1333.005,
+      "end": 1338.805,
+      "text": "is a transitive property"
+    },
+    {
+      "index": 570,
+      "speaker": null,
+      "start": 1335.405,
+      "end": 1338.805,
+      "text": "which means if uh"
+    },
+    {
+      "index": 571,
+      "speaker": null,
+      "start": 1339.605,
+      "end": 1345.806,
+      "text": "if the if Colorado is in the USA and"
+    },
+    {
+      "index": 572,
+      "speaker": null,
+      "start": 1343.305,
+      "end": 1348.2060000000001,
+      "text": "Denver is in Colorado, then I can infer"
+    },
+    {
+      "index": 573,
+      "speaker": null,
+      "start": 1345.806,
+      "end": 1350.606,
+      "text": "that Denver is in the USA."
+    },
+    {
+      "index": 574,
+      "speaker": null,
+      "start": 1348.206,
+      "end": 1352.406,
+      "text": "The property transfers down."
+    },
+    {
+      "index": 575,
+      "speaker": null,
+      "start": 1350.606,
+      "end": 1354.906,
+      "text": "You can set up inverse property. So,"
+    },
+    {
+      "index": 576,
+      "speaker": null,
+      "start": 1352.406,
+      "end": 1356.306,
+      "text": "often we define our relations in in one"
+    },
+    {
+      "index": 577,
+      "speaker": null,
+      "start": 1354.906,
+      "end": 1358.106,
+      "text": "way, like"
+    },
+    {
+      "index": 578,
+      "speaker": null,
+      "start": 1356.306,
+      "end": 1359.806,
+      "text": "Anna"
+    },
+    {
+      "index": 579,
+      "speaker": null,
+      "start": 1358.106,
+      "end": 1362.406,
+      "text": "orders a mug,"
+    },
+    {
+      "index": 580,
+      "speaker": null,
+      "start": 1359.806,
+      "end": 1365.406,
+      "text": "but then you can specify if you flip it,"
+    },
+    {
+      "index": 581,
+      "speaker": null,
+      "start": 1362.406,
+      "end": 1366.906,
+      "text": "then the property changes to ordered by."
+    },
+    {
+      "index": 582,
+      "speaker": null,
+      "start": 1365.406,
+      "end": 1370.706,
+      "text": "And this lets you have established"
+    },
+    {
+      "index": 583,
+      "speaker": null,
+      "start": 1366.906,
+      "end": 1372.706,
+      "text": "queries. Who's everyone"
+    },
+    {
+      "index": 584,
+      "speaker": null,
+      "start": 1370.706,
+      "end": 1374.5059999999999,
+      "text": "who ordered my"
+    },
+    {
+      "index": 585,
+      "speaker": null,
+      "start": 1372.706,
+      "end": 1376.706,
+      "text": "where"
+    },
+    {
+      "index": 586,
+      "speaker": null,
+      "start": 1374.506,
+      "end": 1377.9060000000002,
+      "text": "ordered by you can you can change your"
+    },
+    {
+      "index": 587,
+      "speaker": null,
+      "start": 1376.706,
+      "end": 1379.706,
+      "text": "phrasing."
+    },
+    {
+      "index": 588,
+      "speaker": null,
+      "start": 1377.906,
+      "end": 1381.406,
+      "text": "But your facts"
+    },
+    {
+      "index": 589,
+      "speaker": null,
+      "start": 1379.706,
+      "end": 1383.206,
+      "text": "flip both ways. Then you can have"
+    },
+    {
+      "index": 590,
+      "speaker": null,
+      "start": 1381.406,
+      "end": 1385.306,
+      "text": "functional properties, which means"
+    },
+    {
+      "index": 591,
+      "speaker": null,
+      "start": 1383.206,
+      "end": 1388.8059999999998,
+      "text": "there's really only one. And if you have"
+    },
+    {
+      "index": 592,
+      "speaker": null,
+      "start": 1385.306,
+      "end": 1392.006,
+      "text": "two terms, then owl:sameAs will merge"
+    },
+    {
+      "index": 593,
+      "speaker": null,
+      "start": 1388.806,
+      "end": 1393.406,
+      "text": "them together and two names will refer"
+    },
+    {
+      "index": 594,
+      "speaker": null,
+      "start": 1392.006,
+      "end": 1396.606,
+      "text": "to one entity. And there are a number of"
+    },
+    {
+      "index": 595,
+      "speaker": null,
+      "start": 1393.406,
+      "end": 1398.5059999999999,
+      "text": "things like that that you can do."
+    },
+    {
+      "index": 596,
+      "speaker": null,
+      "start": 1396.606,
+      "end": 1400.506,
+      "text": "Now, what's what's interesting to me"
+    },
+    {
+      "index": 597,
+      "speaker": null,
+      "start": 1398.506,
+      "end": 1402.9060000000002,
+      "text": "about this is that that a lot of people"
+    },
+    {
+      "index": 598,
+      "speaker": null,
+      "start": 1400.506,
+      "end": 1404.106,
+      "text": "don't realize is that the properties you"
+    },
+    {
+      "index": 599,
+      "speaker": null,
+      "start": 1402.906,
+      "end": 1405.5059999999999,
+      "text": "go back to"
+    },
+    {
+      "index": 600,
+      "speaker": null,
+      "start": 1404.106,
+      "end": 1408.906,
+      "text": "you know, the entity relationship"
+    },
+    {
+      "index": 601,
+      "speaker": null,
+      "start": 1405.506,
+      "end": 1410.606,
+      "text": "diagrams of of the of the relational"
+    },
+    {
+      "index": 602,
+      "speaker": null,
+      "start": 1408.906,
+      "end": 1413.206,
+      "text": "database world,"
+    },
+    {
+      "index": 603,
+      "speaker": null,
+      "start": 1410.606,
+      "end": 1414.506,
+      "text": "basically the relation just connected"
+    },
+    {
+      "index": 604,
+      "speaker": null,
+      "start": 1413.206,
+      "end": 1417.706,
+      "text": "two things."
+    },
+    {
+      "index": 605,
+      "speaker": null,
+      "start": 1414.506,
+      "end": 1420.306,
+      "text": "In knowledge graphs, the relation or the"
+    },
+    {
+      "index": 606,
+      "speaker": null,
+      "start": 1417.706,
+      "end": 1422.3059999999998,
+      "text": "relation is itself an entity which can"
+    },
+    {
+      "index": 607,
+      "speaker": null,
+      "start": 1420.306,
+      "end": 1424.7060000000001,
+      "text": "have its own properties."
+    },
+    {
+      "index": 608,
+      "speaker": null,
+      "start": 1422.306,
+      "end": 1426.106,
+      "text": "So, if I define a property called"
+    },
+    {
+      "index": 609,
+      "speaker": null,
+      "start": 1424.706,
+      "end": 1428.206,
+      "text": "orders,"
+    },
+    {
+      "index": 610,
+      "speaker": null,
+      "start": 1426.106,
+      "end": 1431.306,
+      "text": "then I can attach to that"
+    },
+    {
+      "index": 611,
+      "speaker": null,
+      "start": 1428.206,
+      "end": 1433.8059999999998,
+      "text": "the creator. When was this created?"
+    },
+    {
+      "index": 612,
+      "speaker": null,
+      "start": 1431.306,
+      "end": 1436.506,
+      "text": "What's the source of this information?"
+    },
+    {
+      "index": 613,
+      "speaker": null,
+      "start": 1433.806,
+      "end": 1438.7060000000001,
+      "text": "You can get provenance for all your"
+    },
+    {
+      "index": 614,
+      "speaker": null,
+      "start": 1436.506,
+      "end": 1441.006,
+      "text": "relations in there."
+    },
+    {
+      "index": 615,
+      "speaker": null,
+      "start": 1438.706,
+      "end": 1442.606,
+      "text": "So, this is"
+    },
+    {
+      "index": 616,
+      "speaker": null,
+      "start": 1441.006,
+      "end": 1444.506,
+      "text": "a feature"
+    },
+    {
+      "index": 617,
+      "speaker": null,
+      "start": 1442.606,
+      "end": 1448.106,
+      "text": "that you get when you set things up in"
+    },
+    {
+      "index": 618,
+      "speaker": null,
+      "start": 1444.506,
+      "end": 1449.306,
+      "text": "this in this in this format."
+    },
+    {
+      "index": 619,
+      "speaker": null,
+      "start": 1448.106,
+      "end": 1451.306,
+      "text": "And then the"
+    },
+    {
+      "index": 620,
+      "speaker": null,
+      "start": 1449.306,
+      "end": 1454.406,
+      "text": "the next part is is the knowledge graph,"
+    },
+    {
+      "index": 621,
+      "speaker": null,
+      "start": 1451.306,
+      "end": 1456.306,
+      "text": "which is the facts that are in"
+    },
+    {
+      "index": 622,
+      "speaker": null,
+      "start": 1454.406,
+      "end": 1457.706,
+      "text": "the system."
+    },
+    {
+      "index": 623,
+      "speaker": null,
+      "start": 1456.306,
+      "end": 1459.7060000000001,
+      "text": "Okay. So, I just want to go over the"
+    },
+    {
+      "index": 624,
+      "speaker": null,
+      "start": 1457.706,
+      "end": 1460.906,
+      "text": "tools real quickly. So, these are some"
+    },
+    {
+      "index": 625,
+      "speaker": null,
+      "start": 1459.706,
+      "end": 1462.0059999999999,
+      "text": "of the supporting tools that are"
+    },
+    {
+      "index": 626,
+      "speaker": null,
+      "start": 1460.906,
+      "end": 1463.606,
+      "text": "available."
+    },
+    {
+      "index": 627,
+      "speaker": null,
+      "start": 1462.006,
+      "end": 1465.506,
+      "text": "Pydantic"
+    },
+    {
+      "index": 628,
+      "speaker": null,
+      "start": 1463.606,
+      "end": 1468.307,
+      "text": "that can help you if the the data is"
+    },
+    {
+      "index": 629,
+      "speaker": null,
+      "start": 1465.506,
+      "end": 1469.807,
+      "text": "well formed. Shackle, does the the data"
+    },
+    {
+      "index": 630,
+      "speaker": null,
+      "start": 1468.307,
+      "end": 1472.407,
+      "text": "fit the shape?"
+    },
+    {
+      "index": 631,
+      "speaker": null,
+      "start": 1469.807,
+      "end": 1473.507,
+      "text": "Sparkle helps you ask, does the claim"
+    },
+    {
+      "index": 632,
+      "speaker": null,
+      "start": 1472.407,
+      "end": 1475.7069999999999,
+      "text": "true?"
+    },
+    {
+      "index": 633,
+      "speaker": null,
+      "start": 1473.507,
+      "end": 1478.4070000000002,
+      "text": "Swirl allows you to put rules in there"
+    },
+    {
+      "index": 634,
+      "speaker": null,
+      "start": 1475.707,
+      "end": 1479.707,
+      "text": "allowing defining the policy. So I've"
+    },
+    {
+      "index": 635,
+      "speaker": null,
+      "start": 1478.407,
+      "end": 1482.0069999999998,
+      "text": "got a couple of slides a little more"
+    },
+    {
+      "index": 636,
+      "speaker": null,
+      "start": 1479.707,
+      "end": 1483.707,
+      "text": "detail, but basically"
+    },
+    {
+      "index": 637,
+      "speaker": null,
+      "start": 1482.007,
+      "end": 1487.207,
+      "text": "these are some of the guardrails that"
+    },
+    {
+      "index": 638,
+      "speaker": null,
+      "start": 1483.707,
+      "end": 1489.207,
+      "text": "you can put in. So pedantic will catch"
+    },
+    {
+      "index": 639,
+      "speaker": null,
+      "start": 1487.207,
+      "end": 1492.9070000000002,
+      "text": "will let you catch validation errors."
+    },
+    {
+      "index": 640,
+      "speaker": null,
+      "start": 1489.207,
+      "end": 1495.1070000000002,
+      "text": "You say my uh my refund must have a"
+    },
+    {
+      "index": 641,
+      "speaker": null,
+      "start": 1492.907,
+      "end": 1496.5069999999998,
+      "text": "field that is defined by a regular"
+    },
+    {
+      "index": 642,
+      "speaker": null,
+      "start": 1495.107,
+      "end": 1499.007,
+      "text": "expression."
+    },
+    {
+      "index": 643,
+      "speaker": null,
+      "start": 1496.507,
+      "end": 1501.4070000000002,
+      "text": "So if the LLM gives you something that"
+    },
+    {
+      "index": 644,
+      "speaker": null,
+      "start": 1499.007,
+      "end": 1503.507,
+      "text": "doesn't match, you can catch that."
+    },
+    {
+      "index": 645,
+      "speaker": null,
+      "start": 1501.407,
+      "end": 1504.907,
+      "text": "Shackle is a guardrail of the shape of"
+    },
+    {
+      "index": 646,
+      "speaker": null,
+      "start": 1503.507,
+      "end": 1506.9070000000002,
+      "text": "your JSON."
+    },
+    {
+      "index": 647,
+      "speaker": null,
+      "start": 1504.907,
+      "end": 1510.0069999999998,
+      "text": "Can check the shape."
+    },
+    {
+      "index": 648,
+      "speaker": null,
+      "start": 1506.907,
+      "end": 1512.907,
+      "text": "Have min counts, max counts."
+    },
+    {
+      "index": 649,
+      "speaker": null,
+      "start": 1510.007,
+      "end": 1515.007,
+      "text": "These enforce your enforce your fields."
+    },
+    {
+      "index": 650,
+      "speaker": null,
+      "start": 1512.907,
+      "end": 1516.607,
+      "text": "Sparkle is the query language for these"
+    },
+    {
+      "index": 651,
+      "speaker": null,
+      "start": 1515.007,
+      "end": 1518.107,
+      "text": "these relationships."
+    },
+    {
+      "index": 652,
+      "speaker": null,
+      "start": 1516.607,
+      "end": 1520.2069999999999,
+      "text": "And you can"
+    },
+    {
+      "index": 653,
+      "speaker": null,
+      "start": 1518.107,
+      "end": 1521.7069999999999,
+      "text": "frame questions, ask about ask about the"
+    },
+    {
+      "index": 654,
+      "speaker": null,
+      "start": 1520.207,
+      "end": 1523.6070000000002,
+      "text": "knowledge base."
+    },
+    {
+      "index": 655,
+      "speaker": null,
+      "start": 1521.707,
+      "end": 1525.707,
+      "text": "And then you can have rules,"
+    },
+    {
+      "index": 656,
+      "speaker": null,
+      "start": 1523.607,
+      "end": 1528.807,
+      "text": "logical rules set up, this rule"
+    },
+    {
+      "index": 657,
+      "speaker": null,
+      "start": 1525.707,
+      "end": 1532.807,
+      "text": "language. So all these things surround"
+    },
+    {
+      "index": 658,
+      "speaker": null,
+      "start": 1528.807,
+      "end": 1536.307,
+      "text": "the ontology. So take advantage of"
+    },
+    {
+      "index": 659,
+      "speaker": null,
+      "start": 1532.807,
+      "end": 1539.607,
+      "text": "this uh universe of of terms."
+    },
+    {
+      "index": 660,
+      "speaker": null,
+      "start": 1536.307,
+      "end": 1541.207,
+      "text": "Okay, about running out of time, but"
+    },
+    {
+      "index": 661,
+      "speaker": null,
+      "start": 1539.607,
+      "end": 1545.7069999999999,
+      "text": "what about policy and governance? There"
+    },
+    {
+      "index": 662,
+      "speaker": null,
+      "start": 1541.207,
+      "end": 1549.1070000000002,
+      "text": "are other tools. Take a look at ODRL."
+    },
+    {
+      "index": 663,
+      "speaker": null,
+      "start": 1545.707,
+      "end": 1550.9070000000002,
+      "text": "Take a look at PROV-O for provenance."
+    },
+    {
+      "index": 664,
+      "speaker": null,
+      "start": 1549.107,
+      "end": 1552.107,
+      "text": "Do a search."
+    },
+    {
+      "index": 665,
+      "speaker": null,
+      "start": 1550.907,
+      "end": 1554.107,
+      "text": "You'll get it all. So I'm going to"
+    },
+    {
+      "index": 666,
+      "speaker": null,
+      "start": 1552.107,
+      "end": 1556.907,
+      "text": "conclude here with my teaching"
+    },
+    {
+      "index": 667,
+      "speaker": null,
+      "start": 1554.107,
+      "end": 1559.307,
+      "text": "philosophy, carry it forth. Nothing"
+    },
+    {
+      "index": 668,
+      "speaker": null,
+      "start": 1556.907,
+      "end": 1561.5069999999998,
+      "text": "nothing is a mistake. There's no win and"
+    },
+    {
+      "index": 669,
+      "speaker": null,
+      "start": 1559.307,
+      "end": 1563.107,
+      "text": "no fail, only make. This comes from"
+    },
+    {
+      "index": 670,
+      "speaker": null,
+      "start": 1561.507,
+      "end": 1565.107,
+      "text": "Sister Corita Kent."
+    },
+    {
+      "index": 671,
+      "speaker": null,
+      "start": 1563.107,
+      "end": 1567.607,
+      "text": "Was made popular by John Cage,"
+    },
+    {
+      "index": 672,
+      "speaker": null,
+      "start": 1565.107,
+      "end": 1570.307,
+      "text": "avant-garde musician. So if you want"
+    },
+    {
+      "index": 673,
+      "speaker": null,
+      "start": 1567.607,
+      "end": 1571.607,
+      "text": "the Anto Explorer and my site"
+    },
+    {
+      "index": 674,
+      "speaker": null,
+      "start": 1570.307,
+      "end": 1573.107,
+      "text": "there you go."
+    },
+    {
+      "index": 675,
+      "speaker": null,
+      "start": 1571.607,
+      "end": 1575.307,
+      "text": "Okay."
+    },
+    {
+      "index": 676,
+      "speaker": null,
+      "start": 1573.107,
+      "end": 1576.807,
+      "text": "Thanks a lot. Go forth and when you have"
+    },
+    {
+      "index": 677,
+      "speaker": null,
+      "start": 1575.307,
+      "end": 1579.707,
+      "text": "a hot dog"
+    },
+    {
+      "index": 678,
+      "speaker": null,
+      "start": 1576.807,
+      "end": 1579.707,
+      "text": "think ontology."
+    },
+    {
+      "index": 679,
+      "speaker": null,
+      "start": 1588.809,
+      "end": 1590.9089999999999,
+      "text": ">> We"
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 105.0,
+      "end_iso": "00:01:45",
+      "title": "Introduction"
+    },
+    {
+      "index": 1,
+      "start": 105.0,
+      "start_iso": "00:01:45",
+      "end": 203.0,
+      "end_iso": "00:03:23",
+      "title": "Agentic AI meets ontologies"
+    },
+    {
+      "index": 2,
+      "start": 203.0,
+      "start_iso": "00:03:23",
+      "end": 341.0,
+      "end_iso": "00:05:41",
+      "title": "Why language models need guardrails"
+    },
+    {
+      "index": 3,
+      "start": 341.0,
+      "start_iso": "00:05:41",
+      "end": 447.0,
+      "end_iso": "00:07:27",
+      "title": "Loops and computability"
+    },
+    {
+      "index": 4,
+      "start": 447.0,
+      "start_iso": "00:07:27",
+      "end": 549.0,
+      "end_iso": "00:09:09",
+      "title": "Inside an agent tool loop"
+    },
+    {
+      "index": 5,
+      "start": 549.0,
+      "start_iso": "00:09:09",
+      "end": 691.0,
+      "end_iso": "00:11:31",
+      "title": "Where guardrails fit"
+    },
+    {
+      "index": 6,
+      "start": 691.0,
+      "start_iso": "00:11:31",
+      "end": 807.0,
+      "end_iso": "00:13:27",
+      "title": "Claude Code hooks"
+    },
+    {
+      "index": 7,
+      "start": 807.0,
+      "start_iso": "00:13:27",
+      "end": 981.0,
+      "end_iso": "00:16:21",
+      "title": "Defining terms before building an ontology"
+    },
+    {
+      "index": 8,
+      "start": 981.0,
+      "start_iso": "00:16:21",
+      "end": 1113.0,
+      "end_iso": "00:18:33",
+      "title": "Reusing existing ontologies"
+    },
+    {
+      "index": 9,
+      "start": 1113.0,
+      "start_iso": "00:18:33",
+      "end": 1228.0,
+      "end_iso": "00:20:28",
+      "title": "OntoExplorer"
+    },
+    {
+      "index": 10,
+      "start": 1228.0,
+      "start_iso": "00:20:28",
+      "end": 1456.0,
+      "end_iso": "00:24:16",
+      "title": "RDFS and OWL reasoning"
+    },
+    {
+      "index": 11,
+      "start": 1456.0,
+      "start_iso": "00:24:16",
+      "end": 1596.0,
+      "end_iso": "00:26:36",
+      "title": "Validation, policy and provenance"
+    }
+  ]
+}

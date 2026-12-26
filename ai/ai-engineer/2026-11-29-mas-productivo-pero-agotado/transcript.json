@@ -1,0 +1,5523 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+    "video_id": "6zJIyE-Wy_8",
+    "title": "\"I'm more productive, but I've never felt so tired.\" — Scott Tolinski, @syntaxfm",
+    "description": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens.\n\nSpeaker info:\n- https://tolin.ski/\n- https://github.com/stolinski\n- https://syntax.fm/\n\nTimestamps:\n0:00 - Introduction\n1:29 - Personal experience with stress and AI coding\n3:58 - Survey results: difficulty stopping\n6:11 - The pull of variable rewards\n7:30 - Pressure to produce more\n9:16 - Parallel agents and decision fatigue\n11:51 - Changing enjoyment of coding\n13:36 - Coding skills and learning new habits\n17:25 - Building better habits\n19:30 - Reducing overload and stepping away\n21:21 - Phone agents and work boundaries\n23:33 - Q&A: status updates and context switching\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript and browse related resources on the official AI Engineer talk page:\nhttps://ai.engineer/talks/6zJIyE-Wy_8-im-more-productive-but-ive-never-felt\n\n---",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-29",
+    "duration_seconds": 1613,
+    "language_code": "en",
+    "language_name": "English",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:43:52+00:00"
+  },
+  "stats": {
+    "segment_count": 742,
+    "chunk_count": 22,
+    "speaker_count": 0,
+    "word_count": 4813,
+    "character_count": 25316,
+    "time_span_seconds": 1597
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1166,
+      "time_start_iso": "00:00:13",
+      "time_end_iso": "00:01:28",
+      "speakers": [],
+      "text": "Hey, what's up? My name is Scott Tolinski, co-host of Syntax. It was a great introduction, so I'll just get right into it. I have a lot of slides, so I'll be moving relatively quick here. So yes, AI coding, co-host of Syntax. Syntax, by the way, isn't just a podcast, we're a YouTube channel, and we do all kinds of stuff. We stream every single week covering either the latest stuff going on in the web ecosystem, but just programming in general. And we've been doing this for a long time. I'm also an executive producer over at Sentry, which is a great place to really understand what your agents are doing all the time. They have agent tracing, they have error handling, error tracing, all that stuff. Awesome service, sentry.io, check it out. Okay, so a quick disclaimer here. This is like a mental health topic, but I am not a mental health professional, and I'm not trying to claim that I have any kind of deep understanding of this stuff, but I am deeply connected into the developer ecosystem. We get thousands and thousands of comments on our YouTube channels every single week, and I would like to think that I have a good handle on how people are feeling,"
+    },
+    {
+      "index": 1,
+      "text_start": 1167,
+      "text_end": 2346,
+      "time_start_iso": "00:01:26",
+      "time_end_iso": "00:02:43",
+      "speakers": [],
+      "text": "and a lot of this stuff is stuff that a lot of people aren't talking about right now. So yeah, about like a almost two years ago, I got a really bad concussion. It really messed me up. In fact, I was getting complete insomnia. I was getting like two hours of sleep at night. I was getting full-body muscle twitches for wow, like maybe like 3,000 muscle twitches a day just kind of like all the time, like crazy symptoms, like physical symptoms, and it was driving me nuts. And it took a long time to recover, right? I I just got better habits and and worked through it, but just about the same time that I was like totally recovering from this, uh something crazy happened in the industry and the models got really good. Like I think we all know that like Opus four or five hit and everybody was kind of like, oh, you know, this isn't maybe just uh this isn't just slop anymore. These are things that maybe I can start to trust the code a little bit more. And as a lifelong engineer here like uh for me it was like a major point of like, wow, the possibilities are so open right now. Uh I started prompting a whole lot. And what I noticed is is that some of these post concussive"
+    },
+    {
+      "index": 2,
+      "text_start": 2347,
+      "text_end": 3526,
+      "time_start_iso": "00:02:42",
+      "time_end_iso": "00:04:03",
+      "speakers": [],
+      "text": "symptoms I was having started to creep back in, right? I started to really uh feel some these physical symptoms I was having, the muscle twitches, the insomnia, all that stuff was starting to come back and I was like really really confused by it. Um and I was seeing a lot of comments on YouTube, right? People talking about how it's affecting them. And then I saw this tweet which went viral from Rob Halam. Rob says uh that he ended up in the hospital because of stress related to AI coding. Basically when Fable was getting removed, he wanted to use up all of his tokens before they were gone forever. So because of that, he stressed himself out to the point of exhaustion and ended up in the hospital. And the comments, the quote tweets, all that stuff on this, a lot of people were laughing at it. They were uh clowning on it, you could say, but people were just kind of shocked that this could happen. And at first I even kind of had a very similar uh first look like, oh, really? You you you ended up in the hospital? But then I I started to like really put it in my own experience and the physical symptoms of anxiety or stress I was experiencing and I totally understood"
+    },
+    {
+      "index": 3,
+      "text_start": 3527,
+      "text_end": 4713,
+      "time_start_iso": "00:03:59",
+      "time_end_iso": "00:05:19",
+      "speakers": [],
+      "text": "and felt really bad that this happened. So I surveyed developers and this is well above 4,000 respondents so far. I'll have this link available. We did a whole video on syntax as well about this if you want to take the survey. We surveyed developers with five quick questions about their mental health in regards to AI coding and we got a ton of response, like a massive response. Because people they've been feeling [clears throat] this stuff but nobody's talking about it. So the first question we asked was if you prompted past your intended time of stopping and 52% of the respondents said that they prompted past when they intended to stop. So they had said okay, I'm done working at 5:00 and it's like 5:15, it's 5:30, whatever. They're continuing to prompt and this happened to me too a whole bunch where it would be getting late. It would be like 9:00, 10:00. Okay, no, did a bad job. Let me just one more. Let me just one more, right? Go on my phone or something or even like leave my computer cracked open. Bad stuff. And we also asked people to leave their thoughts here and I don't know about you but every time I've ever taken a survey I've never ever submitted anything in"
+    },
+    {
+      "index": 4,
+      "text_start": 4714,
+      "text_end": 5881,
+      "time_start_iso": "00:05:17",
+      "time_end_iso": "00:06:25",
+      "speakers": [],
+      "text": "the other thoughts part of things. But we got over 1,000 other thoughts. So I'm going to have some of these sprinkled into this talk. So anytime you see a quote, this is somebody's actual other thought that they thought of while they were taking the survey. So this person says months ago I made the AI prompt me to stop for lunch and dinner and I still ignore these pop-ups as well. It's addictive. So this person even put in reminders, whether that's the AI reminding them or notifications or whatever and they still push through it. We also looked at sleep change and self-reported sleep change and people who had a difficulty stopping also largely reported having difficulty sleeping. And I know this personally because when I would prompt and I would get really into a session really deep late at night, my sleep was either bad or I had a hard time falling asleep, which with my post-concussive recovery was like a nightmare. All right. Uh we also didn't have some more positive comments so so uh it feels like I'm buying lottery tickets with my time and attention, but it's so fun to build. And this is kind of half positive because lottery tickets and gambling"
+    },
+    {
+      "index": 5,
+      "text_start": 5882,
+      "text_end": 7056,
+      "time_start_iso": "00:06:24",
+      "time_end_iso": "00:07:43",
+      "speakers": [],
+      "text": "there's a lot of sentiment around gambling in here, which is not a whole big surprise to me because it this is maybe getting less relevant as the models get better, but over time, especially as you dial in your process, sometimes it can all feel like a variable reward system, like a loot box on a video game, right? Where you're just like, oh, it's not quite right. Oh, they goofed up the padding on this one. Oh, the the this thing that's now totally broken or they implemented some new weird layout that I didn't approve of. And it can really just that like pull of one more, right? Maybe this this prompt is going to get us there. And and some of this is absolutely a skill issue, but in the same regard, a lot of people are experiencing this variable reward system. And so what happens again late at night staring at your computer, you should be sleeping. Uh by the way, this whole talk is um 3D modeled, so um every single one of these. And you can uh any point recover. All right. So yes, AI, wild stuff. All right. So feeling like you should produce more because AI makes it possible, it should be no surprise that a lot of people are feeling major pressure in their"
+    },
+    {
+      "index": 6,
+      "text_start": 7057,
+      "text_end": 8244,
+      "time_start_iso": "00:07:39",
+      "time_end_iso": "00:08:55",
+      "speakers": [],
+      "text": "organization. So 71% of respondents said that they feel like they need to be producing more just because AI makes it possible. And only 195 people said never, uh which is pretty wild to me, but like it's it's it's shareholders, it's it's your boss, it's everybody. The You don't want to become part of the permanent underclass, right? You need to just keep driving and keep spending tokens. Uh this person says there's immense pressure to ship at my company. Previously, it was okay. You could go an entire week with one or two major tasks completed. Now they expect a major ship every day and are actively punishing people whose productivity did not rise. Punishing people. Yeah. Um in this respondent said the opposite or well not this one. This one is actually kind of bleak. All right. Writing code by hand feels like taking a break as in stealing company time and actual breaks feel borderline illegal. This is somebody's actual thoughts here. Now I don't know about the whole writing code by hand feels like a break. That doesn't feel like a break to me, but uh I do understand the sentiment about like actually taking breaks. Like I'm sitting at my my desk and I always had a hard"
+    },
+    {
+      "index": 7,
+      "text_start": 8245,
+      "text_end": 9436,
+      "time_start_iso": "00:08:53",
+      "time_end_iso": "00:10:10",
+      "speakers": [],
+      "text": "time, you know, taking a break for lunch. Um but now I'm like, oh I could just like prompt through lunch, right? And it just like these habits they just kind of happen over time. And so you also get this pressure from your organization, your teammates, everybody else producing crazy stuff, people on Twitter producing crazy stuff, and it just can feel really heavy. We asked people how many coding agents they typically run. Now I did this survey maybe about 6 months ago. I wonder what the differences would be today. I was actually kind of surprised that only 314 people said that they only they run more than five plus coding agents. Um it's a small room here, but how how many people are running more than five agents at a time? Yeah. Yeah. Hold on uh Yeah. Can you see Yep. I got I think I got five here running. I don't know if they're all running right now, but uh it's a problem. Well it maybe it's a problem. It's it's a problem in fact that you are diverting your attention here and there and here and there wherever, right? Um If folks are using the grow me skill, people know grow me, yeah? Yeah. So grow me is great. It gets you on the same page with your agents. It asks you a"
+    },
+    {
+      "index": 8,
+      "text_start": 9437,
+      "text_end": 10607,
+      "time_start_iso": "00:10:08",
+      "time_end_iso": "00:11:22",
+      "speakers": [],
+      "text": "billion questions and then when you have five agents running at one time and they're all asking you 20 questions, there's something really crazy that happens when you start to get really exhausted. Obviously, it's decision fatigue. You're not used to making these many decisions over and over and over again all day, but it can really hurt your brain. And well, it can hurt the way it it is like managing your stress. Uh this brain is supposed to be a brain on a grill. I think Opus didn't do a great job with this. I did tell it it did not do a great job. It didn't seem to care. Um so people also have references by saying, I feel like I'm more productive, but I've never felt so tired. And I get that too, man. I get so much more stressed out than I used to with coding. Now, there were times in the past where I would like stay really late to working on a bug or like be really invested in fixing this thing, but it it gets really tough to pull yourself away. So it's no surprise that people who often also ran four or more agents also had a hard time stopping in our data. It's only 569 people. It's not a crazy amount of people, but people also did report that. So"
+    },
+    {
+      "index": 9,
+      "text_start": 10608,
+      "text_end": 11778,
+      "time_start_iso": "00:11:20",
+      "time_end_iso": "00:12:39",
+      "speakers": [],
+      "text": "Mark Erikson, who who works on Redux, he's been a core member of like the React ecosystem for a long time. He said it really well. He said, if I can run one agent, then I can run two. If I can run two, I can run four. If I can run four, I can run eight. And I can run infinity. And especially if you're coming from a point of being an engineer, right? You're so used to like, oh now I can do so much now. You just get this flow where all of these things are working all at once. We asked people about their enjoyment in coding, their enjoyment from coding now versus before AI. And 57 people reported that they enjoy coding much less. I think this is one of these things that maybe we'll see a change here because right now a lot of developers and engineers are in a transition in their understanding of what their work is. And so a lot of people are having to mourn the loss of writing this code by hand or understanding their code or using the same problem-solving methods that they used in the past and they're having to learn and experience new things. Because you do get different sentiment here. So this person says I lost my spark, my passion. Now it's just money"
+    },
+    {
+      "index": 10,
+      "text_start": 11779,
+      "text_end": 12970,
+      "time_start_iso": "00:12:37",
+      "time_end_iso": "00:13:55",
+      "speakers": [],
+      "text": "for however long I'll be able to do it. Like that sounds like burnout to me if I'm reading that. This person says for me AI has not been the spark has not been an accelerant. It is the spark. I'm not just coding fast. I'm doing things now that a few years ago I would have never considered even doing like making slides out of 3JS. I would not have considered doing that before AI. Okay, this person says I reached a level of seniority in my job where it was hard to code daily, but dude, I'm so back now. It's really fun. And I've been seeing this a ton. So again, on syntax, we get a lot of people commenting all the time. And we see this with people who have moved up into higher management where they could not code at the capacity they could where they did not have the ability to focus because now they're doing all these other things are now able to continue to build things using their coding skills from before just because they have AI to do it with. We asked people to self-report how their coding skills are sharpening or diminishing. 63% of people said their coding skills are diminishing. And I think a lot of us feel this. I feel this. There's a ton of things that man [sighs]"
+    },
+    {
+      "index": 11,
+      "text_start": 12971,
+      "text_end": 14133,
+      "time_start_iso": "00:13:53",
+      "time_end_iso": "00:15:12",
+      "speakers": [],
+      "text": "I couldn't tell you like that I used to care a whole lot about especially in front-end code that maybe I care less about these days. And other people are feeling that too. Only 120 people said that their skills are sharpening since using AI. I think that's pretty wild. And uh who here has heard of the term neuroplasticity? Yeah, it's often used as like a marketing thing and like mobile games and stuff. Oh, build your brain with neuroplasticity. Uh my wife is a doctor of psychology and uh I was surprised when she told me that it was like legit. Oh, neuroplasticity is actually legit. Um not that those games are legit, but the concept. And so it's no surprise that we're losing and diminishing our skills by using AI, at least in the coding skills of things, specifically because your brain is going to find the optimal path to the answer, right? And if you use that path over and over again, that path becomes stronger, right? Um and with those stronger paths, your brain is finding the the best ways to get to that information. And when you stop using that information, those pathways can become diminished. Um this is also 3D too. This is pretty sick. Um"
+    },
+    {
+      "index": 12,
+      "text_start": 14134,
+      "text_end": 15332,
+      "time_start_iso": "00:15:11",
+      "time_end_iso": "00:16:18",
+      "speakers": [],
+      "text": "[laughter] Yeah, I it's like there's so many points on these slides I want to be like, well, check this out. Um and my wife did want to say she told me to tell everybody here that this is not an accurate representation of your brain and it's not supposed to be, folks. Okay. So these these pathways become diminished and suddenly these skills that we used to access uh you're not accessing them as much and therefore they are going to diminish. That's that's it. But I've kind of come around on this in a different way where I used to get really upset about that internally like, ah, but I spent so much time learning about how to structure my uh Svelte or React components a certain way that I like them, right? And then I began to think about like all of the the that I I used to do in my programming that I don't do anymore, not because of AI, because it's irrelevant. Like I used to be able to tell you like five different clear fixes. Oh, you need a clear fix? I got you. Which one you want? You want overflow hidden? You want this or that? You want a transparent GIF? I used to be able to do all that stuff. Uh sliding doors or all kinds of jQuery tricks. I used to write sites that worked in"
+    },
+    {
+      "index": 13,
+      "text_start": 15333,
+      "text_end": 16502,
+      "time_start_iso": "00:16:15",
+      "time_end_iso": "00:17:30",
+      "speakers": [],
+      "text": "Internet Explorer 5. Uh folks, who cares anymore, right? And and most of that stuff I've totally forgotten, right? I've completely forgotten it, and that's not so bad because I I don't it's not relevant to me anymore. I was just thinking about this actually this morning. Angular 1. I could not write an Angular 1 component. I used to be good at that. [laughter] I used that's not AI that did it. It's uh it's my the uh the things I like to code. So again, we start to form new pathways in learn new skills with these new ways that we've been doing things. Okay. So a lot of doom and gloom, yeah, a lot of positive here. I think the survey results were pretty down, right? People were feeling really worn out. They're feeling tired. They didn't feel like they have been talking about these things. They they wanted they held a lot in. And in fact, it was no surprise to me even though we have a very wide range of audience, whether that's pro AI or anti AI or any of that, we have a wide range of audience. And I I think that people really use the survey as an opportunity to express just how hard everything is feeling for them and they have no place to talk about it."
+    },
+    {
+      "index": 14,
+      "text_start": 16503,
+      "text_end": 17684,
+      "time_start_iso": "00:17:28",
+      "time_end_iso": "00:18:38",
+      "speakers": [],
+      "text": "So what do we do about it? Um I'm going to tell you right now that the end of the day, like the things that make an impact are building better habits and sticking to them. It should be it's obvious to a point where like, oh, I just need to not do these things, right? But it's easier said than done. Uh this person says, I'm not getting a kick off of the slot machine anymore. It's just a tool. And I've had to adjust this too where you're so used to building things in a certain way where we used to start from the ground up, foundation build up, and now we start with a block and we're chiseling away and then, oh, this part fell off and stick it back on or something like that. It feels different and it can be frustrating. Um and it can be really frustrating for me because I'm used to really building things in a nice uh really structured organized way, less than a here, make it work, make it work, you know? So this other person says, my hours worked per day have halved and my mental health has gotten better. I do half the work, 4x the output, and a lot of time for hobbies. Now, I don't think this is practical for everybody as long as because we saw that, you know, your"
+    },
+    {
+      "index": 15,
+      "text_start": 17685,
+      "text_end": 18872,
+      "time_start_iso": "00:18:36",
+      "time_end_iso": "00:19:54",
+      "speakers": [],
+      "text": "work organization might be expecting more of you and that pressure might be coming from outside. You're not just like, oh, I'm done for the day, okay? Your your boss might be like, do more. But the time for hobbies thing is something that I think that people often leave out. When we talk to a lot of people who work in the AI industry, I interviewed Dr. Sarah Bird at Microsoft and she told me that the number one thing that she's really investing time in right now is Japanese pottery. When we talked to somebody else, they also expressed taking pottery classes or going and hiking, right? Like the types of things that we used to to to have as being like experiences that were just nice to have, these real kind of grounded experiences are becoming more necessary to bring you back. This person says less paralyzation makes for a calmer mind. Just watching the agent rather doing another task in parallel is easy is easier on me. And this one is is true for me. You saw my my coding agent a little bit ago. I swiped to it and there was too many agents. That is a problem. It shouldn't look like that and it it doesn't typically look like that. But just yesterday on the plane, I had a"
+    },
+    {
+      "index": 16,
+      "text_start": 18873,
+      "text_end": 20064,
+      "time_start_iso": "00:19:53",
+      "time_end_iso": "00:21:04",
+      "speakers": [],
+      "text": "really good idea and I wanted to start working on it. [laughter] And then that's like the kind of thing that happens, right? You you like get into this mode of you're like, but what if I just did this? And the next thing you know, you got five more agents spun up, you're doing this or that. I I do think that like as the models get better, faster, whatever, some of this changes and the amount that we're being pulled in different directions is a problem to a degree and therefore like being able to less paralyze things, parallelize, parallelize? I think that's a word. Who knows? It's a good thing. All right. Go outside. Seriously. Feeling uh off? Go outside. Feeling cray? Okay. What year is this? Go outside. Feeling stuck? Go outside. Nature heals. AI psychosis. Go touch grass. My gosh. Yes. Uh and it's not just like going outside. It's getting away from computers and screens and whatever. Uh it's weird that like since my accident I have this weird barometer because my post concussive symptoms are definitely tied to stress. And I have like an alarm internally that goes off when I'm too stressed out. If I'm staring at my phone prompting or whatever, I've gone past the limit. I"
+    },
+    {
+      "index": 17,
+      "text_start": 20065,
+      "text_end": 21260,
+      "time_start_iso": "00:21:02",
+      "time_end_iso": "00:22:19",
+      "speakers": [],
+      "text": "have this built-in alarm now, which is probably not a great thing to have, but uh where it's telling your body this is too much. I know some people don't hit this until [clears throat] it's too late, but it's not just about being outside. In my mind, it's about being away from the stress and the overwhelm and the agents and the context and the questions and the answers, all that stuff. Um this is a big one. I could be checking Claude progress on my phone now and have um and and would have a month ago. Instead, I'm relaxing. Um anybody using coding agents on their phone? Yeah? Like away from your computer, away from work? Like I think this is fine when it's during work hours and you're working, but like when I start to feel like it's a problem is when I am like, oh, I'm watching a hockey game. Let me pull out my agent and then check in on this thing. Like that's my downtime. That's not my like that's not my productivity time. That's not my agent time. That's not my work time. Uh and that can be like a slippery slope because it's one of those things where like I I almost feel like I need to uninstall this stuff on my phone or put it behind the uh the parental control so that way"
+    },
+    {
+      "index": 18,
+      "text_start": 21261,
+      "text_end": 22460,
+      "time_start_iso": "00:22:17",
+      "time_end_iso": "00:23:37",
+      "speakers": [],
+      "text": "it blocks me. Although I'll just get around those like any any good kid who can get around their parental controls, right? Like those those kind of guard rails do not stop me. So I need to to figure this one out personally, because a lot of these things are just like self-control. And in fact, when I did my video on YouTube, which has like 200,000 views, so go check it out, a lot of the comments on there were like, just use self-control. But it's not that easy. You need to build in systems, right? Oh, let me just let me fire up the use self-control machine. So the survey's up here. If anybody wants to take it, I'll leave this QR code. It also links up to the YouTube video that we we have on this topic. And the YouTube video goes into a bit more depth where we have interviews with experts, psychologists, we interview industry leaders and about their experiences with AI's, people who work at AI companies, people who are coders, who have transitioned into building agentic engineers and all that stuff. And give Syntax a subscribe on YouTube. We do all kinds of stuff, teaching all kinds of stuff all the time. And so thank you so much. [applause] We got a couple minutes if we want to do"
+    },
+    {
+      "index": 19,
+      "text_start": 22461,
+      "text_end": 23628,
+      "time_start_iso": "00:23:35",
+      "time_end_iso": "00:24:58",
+      "speakers": [],
+      "text": "some questions. Is that cool? Does anybody have any questions? >> Mm. >> Something that you thought about that has helped you so far? >> Um yes and no. There there's times when it helps me. So the the question being around T3 code or any of these things like Hurter or any of these things that like report like what's it working on? I think it has helped in the sense that I'm not checking. I'm not going back to check. How are you doing? How are you doing? How are you doing? Sometimes T3 code gets out of sync with that. I I found that Hurter maybe did a better job of like reporting what the status was. So I do find myself getting back into checking a lot. But having those systems to report whatever definitely helps because yeah, you otherwise you're just context switching constantly, which can really get in trouble. >> Yeah, for sure. >> I want to dovetail into that context switching. So you talked about you know some of people running multiple agents at a time and doing you know multiple streams of work. This is like context switching on steroids. >> Yeah. >> So has anybody actually measured the effectiveness of that? Like, yeah, I'm doing five things"
+    },
+    {
+      "index": 20,
+      "text_start": 23629,
+      "text_end": 24808,
+      "time_start_iso": "00:24:55",
+      "time_end_iso": "00:26:06",
+      "speakers": [],
+      "text": "at a time, but am I doing them great, or am I just creating a mega slop 5X? Or, like, has anybody actually benchmarked the effectiveness of work of, like, \"Hey, I'm just working with one agent on this one problem to completion\" versus \"I'm working with five agents or 10 agents doing 10 things at a time and none of them ever end up being any good\"? >> Yeah. There was actually I think it was Stanford. Somebody did a report on that and it was that developers were actually slower than they reported when using multiple agent, but I I that report was pretty heavily criticized for a number of reasons. I also don't know, so I don't want to like state that as fact, but I mean I think you're not wrong about that because I have found personally when I'm working on one thing and I'm focused on it and I'm more direct about it, it's better. I get it done and I'm not like getting sidetracked on any things. I think my problem with coding even before AI was getting sidetracked down different pathways that are not relevant to what I'm working on. And the problem is is that AI coding has made that worse because now if I have any idea that just pops up at any given point, I can go"
+    },
+    {
+      "index": 21,
+      "text_start": 24809,
+      "text_end": 25316,
+      "time_start_iso": "00:26:04",
+      "time_end_iso": "00:26:37",
+      "speakers": [],
+      "text": "prompt and investigate that now I got two more threads open. So I I would I would suspect that honestly that that you're you're on to something there. Yeah, absolutely. Cool. Um >> Mention we're going to be live later. >> Oh yes. CJ and I are going to be live later in the hallway at 12:40. We're going to be talking all kinds of stuff. If you want to come and ask more questions, we can do it live too. I think that's all it for my time and you can check us out there 12:40 we'll be there. Cool, thank you."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 13.699,
+      "end": 18.299,
+      "text": "Hey, what's up? My name is Scott"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 15.699,
+      "end": 20.1,
+      "text": "Tolinski, co-host of Syntax."
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 18.299,
+      "end": 21.7,
+      "text": "It was a great introduction, so I'll"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 20.1,
+      "end": 24.0,
+      "text": "just get right into it. I have a lot of"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 21.7,
+      "end": 27.7,
+      "text": "slides, so"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 24.0,
+      "end": 29.0,
+      "text": "I'll be moving relatively quick here. So"
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 27.7,
+      "end": 30.5,
+      "text": "yes,"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 29.0,
+      "end": 32.0,
+      "text": "AI coding,"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 30.5,
+      "end": 33.599000000000004,
+      "text": "co-host of Syntax. Syntax, by the way,"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 32.0,
+      "end": 34.9,
+      "text": "isn't just a podcast, we're a YouTube"
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 33.599,
+      "end": 37.199999999999996,
+      "text": "channel,"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 34.9,
+      "end": 39.099,
+      "text": "and we do all kinds of stuff. We stream"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 37.2,
+      "end": 41.79900000000001,
+      "text": "every single week covering either the"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 39.099,
+      "end": 43.799,
+      "text": "latest stuff going on in the"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 41.799,
+      "end": 46.099,
+      "text": "web ecosystem, but just programming in"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 43.799,
+      "end": 48.0,
+      "text": "general. And we've been doing this for a"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 46.099,
+      "end": 49.9,
+      "text": "long time. I'm also an executive"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 48.0,
+      "end": 51.799,
+      "text": "producer over at Sentry, which is a"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 49.9,
+      "end": 53.299,
+      "text": "great place to"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 51.799,
+      "end": 54.7,
+      "text": "really understand what your agents are"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 53.299,
+      "end": 57.2,
+      "text": "doing all the time. They have agent"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 54.7,
+      "end": 59.0,
+      "text": "tracing, they have error handling, error"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 57.2,
+      "end": 62.099000000000004,
+      "text": "tracing, all that stuff. Awesome"
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 59.0,
+      "end": 64.5,
+      "text": "service, sentry.io, check it out."
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 62.099,
+      "end": 67.39999999999999,
+      "text": "Okay, so a quick disclaimer here. This"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 64.5,
+      "end": 69.8,
+      "text": "is like a mental health topic, but I am"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 67.4,
+      "end": 72.5,
+      "text": "not a mental health professional,"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 69.8,
+      "end": 74.199,
+      "text": "and I'm not trying to claim that I have"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 72.5,
+      "end": 76.699,
+      "text": "any kind of deep understanding of this"
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 74.199,
+      "end": 78.5,
+      "text": "stuff, but I am deeply connected into"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 76.699,
+      "end": 80.0,
+      "text": "the developer ecosystem. We get"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 78.5,
+      "end": 82.4,
+      "text": "thousands and thousands of comments on"
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 80.0,
+      "end": 84.5,
+      "text": "our YouTube channels every single week,"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 82.4,
+      "end": 86.80000000000001,
+      "text": "and I would like to think that I have a"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 84.5,
+      "end": 88.599,
+      "text": "good handle on how people are feeling,"
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 86.8,
+      "end": 90.199,
+      "text": "and a lot of this stuff is stuff that a"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 88.599,
+      "end": 91.9,
+      "text": "lot of people aren't talking about right"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 90.199,
+      "end": 93.599,
+      "text": "now."
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 91.9,
+      "end": 94.9,
+      "text": "So"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 93.599,
+      "end": 96.8,
+      "text": "yeah, about like a"
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 94.9,
+      "end": 98.0,
+      "text": "almost two years ago, I got a really bad"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 96.8,
+      "end": 99.8,
+      "text": "concussion."
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 98.0,
+      "end": 101.9,
+      "text": "It really messed me up. In fact, I was"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 99.8,
+      "end": 103.8,
+      "text": "getting complete insomnia. I was getting"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 101.9,
+      "end": 106.599,
+      "text": "like two hours of sleep at night. I was"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 103.8,
+      "end": 109.0,
+      "text": "getting full-body muscle twitches for"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 106.599,
+      "end": 110.5,
+      "text": "wow, like maybe like 3,000 muscle"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 109.0,
+      "end": 112.3,
+      "text": "twitches"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 110.5,
+      "end": 114.099,
+      "text": "a day just kind of like all the time,"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 112.3,
+      "end": 116.5,
+      "text": "like crazy symptoms, like physical"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 114.099,
+      "end": 118.4,
+      "text": "symptoms, and it was driving me nuts."
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 116.5,
+      "end": 119.3,
+      "text": "And it took a long time to recover,"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 118.4,
+      "end": 123.292,
+      "text": "right?"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 119.3,
+      "end": 125.49199999999999,
+      "text": "I I just got better habits and and"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 123.292,
+      "end": 127.492,
+      "text": "worked through it, but"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 125.492,
+      "end": 129.692,
+      "text": "just about the same time that I was like"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 127.492,
+      "end": 131.392,
+      "text": "totally recovering from this, uh"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 129.692,
+      "end": 134.292,
+      "text": "something crazy happened in the industry"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 131.392,
+      "end": 136.392,
+      "text": "and the models got really good."
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 134.292,
+      "end": 139.192,
+      "text": "Like I think we all know that like Opus"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 136.392,
+      "end": 141.192,
+      "text": "four or five hit and everybody was kind"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 139.192,
+      "end": 143.99200000000002,
+      "text": "of like, oh, you know, this isn't maybe"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 141.192,
+      "end": 145.49200000000002,
+      "text": "just uh this isn't just slop anymore."
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 143.992,
+      "end": 147.992,
+      "text": "These are things that maybe I can start"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 145.492,
+      "end": 151.292,
+      "text": "to trust the code a little bit more. And"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 147.992,
+      "end": 152.892,
+      "text": "as a lifelong engineer here like uh for"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 151.292,
+      "end": 155.292,
+      "text": "me it was like a major point of like,"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 152.892,
+      "end": 158.392,
+      "text": "wow, the possibilities are so open right"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 155.292,
+      "end": 160.492,
+      "text": "now. Uh I started prompting a whole lot."
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 158.392,
+      "end": 162.192,
+      "text": "And what I noticed is"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 160.492,
+      "end": 163.792,
+      "text": "is that some of these post concussive"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 162.192,
+      "end": 167.792,
+      "text": "symptoms I was having started to creep"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 163.792,
+      "end": 169.492,
+      "text": "back in, right? I started to really uh"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 167.792,
+      "end": 170.992,
+      "text": "feel some"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 169.492,
+      "end": 172.492,
+      "text": "these physical symptoms I was having,"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 170.992,
+      "end": 174.09199999999998,
+      "text": "the muscle twitches, the insomnia, all"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 172.492,
+      "end": 175.392,
+      "text": "that stuff was starting to come back and"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 174.092,
+      "end": 177.592,
+      "text": "I was like really"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 175.392,
+      "end": 179.192,
+      "text": "really confused by it."
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 177.592,
+      "end": 180.592,
+      "text": "Um"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 179.192,
+      "end": 182.892,
+      "text": "and I was seeing a lot of comments on"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 180.592,
+      "end": 184.39200000000002,
+      "text": "YouTube, right? People talking about how"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 182.892,
+      "end": 185.992,
+      "text": "it's affecting them."
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 184.392,
+      "end": 189.292,
+      "text": "And then I saw this tweet which went"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 185.992,
+      "end": 192.19199999999998,
+      "text": "viral from Rob Halam. Rob says uh that"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 189.292,
+      "end": 194.892,
+      "text": "he ended up in the hospital because of"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 192.192,
+      "end": 196.892,
+      "text": "stress related to AI coding. Basically"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 194.892,
+      "end": 199.492,
+      "text": "when Fable was getting removed, he"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 196.892,
+      "end": 201.492,
+      "text": "wanted to use up all of his tokens"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 199.492,
+      "end": 203.19199999999998,
+      "text": "before they were gone forever. So"
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 201.492,
+      "end": 205.59199999999998,
+      "text": "because of that,"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 203.192,
+      "end": 207.892,
+      "text": "he stressed himself out to the point of"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 205.592,
+      "end": 210.292,
+      "text": "exhaustion and ended up in the hospital."
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 207.892,
+      "end": 213.392,
+      "text": "And the comments, the quote tweets, all"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 210.292,
+      "end": 216.292,
+      "text": "that stuff on this, a lot of people were"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 213.392,
+      "end": 218.992,
+      "text": "laughing at it. They were uh clowning on"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 216.292,
+      "end": 221.192,
+      "text": "it, you could say, but people were just"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 218.992,
+      "end": 223.09199999999998,
+      "text": "kind of shocked that this could happen."
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 221.192,
+      "end": 225.892,
+      "text": "And at first I even kind of had a very"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 223.092,
+      "end": 228.49200000000002,
+      "text": "similar uh first look like, oh, really?"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 225.892,
+      "end": 230.09199999999998,
+      "text": "You you you ended up in the hospital?"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 228.492,
+      "end": 230.992,
+      "text": "But then I I started to like really put"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 230.092,
+      "end": 233.39200000000002,
+      "text": "it"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 230.992,
+      "end": 236.59199999999998,
+      "text": "in my own experience and the physical"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 233.392,
+      "end": 239.09199999999998,
+      "text": "symptoms of anxiety or stress I was"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 236.592,
+      "end": 243.19400000000002,
+      "text": "experiencing and I totally understood"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 239.092,
+      "end": 245.59400000000002,
+      "text": "and felt really bad that this happened."
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 243.194,
+      "end": 248.194,
+      "text": "So I surveyed developers and this is"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 245.594,
+      "end": 249.79399999999998,
+      "text": "well above 4,000 respondents so far."
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 248.194,
+      "end": 252.694,
+      "text": "I'll have this link available. We did a"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 249.794,
+      "end": 254.394,
+      "text": "whole video on syntax as well about this"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 252.694,
+      "end": 256.493,
+      "text": "if you want to take the survey. We"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 254.394,
+      "end": 258.194,
+      "text": "surveyed developers with five quick"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 256.493,
+      "end": 261.394,
+      "text": "questions about their mental health in"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 258.194,
+      "end": 264.29400000000004,
+      "text": "regards to AI coding and we got a ton of"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 261.394,
+      "end": 265.932,
+      "text": "response, like a massive response."
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 264.294,
+      "end": 266.99399999999997,
+      "text": "Because people they've been feeling"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 265.932,
+      "end": 269.694,
+      "text": "[clears throat] this stuff but nobody's"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 266.994,
+      "end": 271.894,
+      "text": "talking about it."
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 269.694,
+      "end": 274.494,
+      "text": "So the first question we asked was"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 271.894,
+      "end": 277.494,
+      "text": "if you prompted past your intended time"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 274.494,
+      "end": 279.09400000000005,
+      "text": "of stopping and 52% of the respondents"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 277.494,
+      "end": 281.09400000000005,
+      "text": "said that they prompted past when they"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 279.094,
+      "end": 282.99399999999997,
+      "text": "intended to stop. So they had said okay,"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 281.094,
+      "end": 286.294,
+      "text": "I'm done working at 5:00 and it's like"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 282.994,
+      "end": 288.194,
+      "text": "5:15, it's 5:30, whatever."
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 286.294,
+      "end": 290.394,
+      "text": "They're continuing to prompt and this"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 288.194,
+      "end": 292.394,
+      "text": "happened to me too a whole bunch where"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 290.394,
+      "end": 295.594,
+      "text": "it would be getting late. It would be"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 292.394,
+      "end": 297.994,
+      "text": "like 9:00, 10:00."
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 295.594,
+      "end": 300.094,
+      "text": "Okay, no, did a bad job. Let me just one"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 297.994,
+      "end": 301.894,
+      "text": "more. Let me just one more, right? Go on"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 300.094,
+      "end": 304.394,
+      "text": "my phone or something or even like leave"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 301.894,
+      "end": 307.094,
+      "text": "my computer cracked open."
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 304.394,
+      "end": 307.094,
+      "text": "Bad stuff."
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 308.294,
+      "end": 310.99399999999997,
+      "text": "And"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 309.594,
+      "end": 312.394,
+      "text": "we also asked people to leave their"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 310.994,
+      "end": 314.894,
+      "text": "thoughts here and I don't know about you"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 312.394,
+      "end": 317.094,
+      "text": "but every time I've ever taken a survey"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 314.894,
+      "end": 319.094,
+      "text": "I've never ever submitted anything in"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 317.094,
+      "end": 321.594,
+      "text": "the other thoughts part of things. But"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 319.094,
+      "end": 322.99399999999997,
+      "text": "we got over 1,000 other thoughts. So I'm"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 321.594,
+      "end": 324.294,
+      "text": "going to have some of these sprinkled"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 322.994,
+      "end": 326.494,
+      "text": "into this talk. So anytime you see a"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 324.294,
+      "end": 327.99399999999997,
+      "text": "quote, this is somebody's actual other"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 326.494,
+      "end": 329.394,
+      "text": "thought that they thought of while they"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 327.994,
+      "end": 332.394,
+      "text": "were taking the survey. So this person"
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 329.394,
+      "end": 334.494,
+      "text": "says months ago I made the AI prompt me"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 332.394,
+      "end": 335.994,
+      "text": "to stop for lunch and dinner and I still"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 334.494,
+      "end": 338.79400000000004,
+      "text": "ignore these pop-ups as well. It's"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 335.994,
+      "end": 340.394,
+      "text": "addictive. So this person even put in"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 338.794,
+      "end": 342.394,
+      "text": "reminders, whether that's the AI"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 340.394,
+      "end": 346.394,
+      "text": "reminding them or notifications or"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 342.394,
+      "end": 348.094,
+      "text": "whatever and they still push through it."
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 346.394,
+      "end": 349.994,
+      "text": "We also looked at sleep change and"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 348.094,
+      "end": 352.49399999999997,
+      "text": "self-reported sleep change and people"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 349.994,
+      "end": 354.494,
+      "text": "who had a difficulty stopping also"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 352.494,
+      "end": 356.194,
+      "text": "largely reported having difficulty"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 354.494,
+      "end": 358.29400000000004,
+      "text": "sleeping. And I know this personally"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 356.194,
+      "end": 360.694,
+      "text": "because when I would prompt and I would"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 358.294,
+      "end": 362.894,
+      "text": "get really into a session really deep"
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 360.694,
+      "end": 365.295,
+      "text": "late at night, my sleep was either bad"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 362.894,
+      "end": 367.695,
+      "text": "or I had a hard time falling asleep,"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 365.295,
+      "end": 371.095,
+      "text": "which with my post-concussive recovery"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 367.695,
+      "end": 371.09499999999997,
+      "text": "was like a nightmare."
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 371.195,
+      "end": 375.09499999999997,
+      "text": "All right. Uh we also didn't have some"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 372.795,
+      "end": 376.995,
+      "text": "more positive comments so so uh it feels"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 375.095,
+      "end": 379.39500000000004,
+      "text": "like I'm buying lottery tickets with my"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 376.995,
+      "end": 381.595,
+      "text": "time and attention, but it's so fun to"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 379.395,
+      "end": 384.29499999999996,
+      "text": "build. And this is kind of half positive"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 381.595,
+      "end": 385.995,
+      "text": "because lottery tickets and gambling"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 384.295,
+      "end": 388.995,
+      "text": "there's a lot of sentiment around"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 385.995,
+      "end": 392.295,
+      "text": "gambling in here, which is not a whole"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 388.995,
+      "end": 394.795,
+      "text": "big surprise to me because it this is"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 392.295,
+      "end": 397.39500000000004,
+      "text": "maybe getting less relevant as the"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 394.795,
+      "end": 400.595,
+      "text": "models get better, but over time,"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 397.395,
+      "end": 402.09499999999997,
+      "text": "especially as you dial in your process,"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 400.595,
+      "end": 405.495,
+      "text": "sometimes it can all feel like a"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 402.095,
+      "end": 407.19500000000005,
+      "text": "variable reward system, like a loot box"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 405.495,
+      "end": 409.395,
+      "text": "on a video game, right? Where you're"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 407.195,
+      "end": 411.09499999999997,
+      "text": "just like, oh, it's not quite right. Oh,"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 409.395,
+      "end": 413.09499999999997,
+      "text": "they goofed up the padding on this one."
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 411.095,
+      "end": 414.795,
+      "text": "Oh, the the this thing that's now"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 413.095,
+      "end": 416.69500000000005,
+      "text": "totally broken or they implemented some"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 414.795,
+      "end": 417.795,
+      "text": "new weird layout that I didn't approve"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 416.695,
+      "end": 421.09499999999997,
+      "text": "of."
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 417.795,
+      "end": 423.495,
+      "text": "And it can really just that like pull of"
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 421.095,
+      "end": 424.995,
+      "text": "one more, right? Maybe this this prompt"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 423.495,
+      "end": 426.895,
+      "text": "is going to get us there. And and some"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 424.995,
+      "end": 429.095,
+      "text": "of this is absolutely a skill issue, but"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 426.895,
+      "end": 431.29499999999996,
+      "text": "in the same regard, a lot of people are"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 429.095,
+      "end": 433.19500000000005,
+      "text": "experiencing this variable reward"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 431.295,
+      "end": 436.39500000000004,
+      "text": "system."
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 433.195,
+      "end": 438.09499999999997,
+      "text": "And so what happens again late at night"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 436.395,
+      "end": 439.395,
+      "text": "staring at your computer, you should be"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 438.095,
+      "end": 442.39500000000004,
+      "text": "sleeping."
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 439.395,
+      "end": 443.695,
+      "text": "Uh by the way, this whole talk is um 3D"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 442.395,
+      "end": 445.995,
+      "text": "modeled, so"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 443.695,
+      "end": 448.295,
+      "text": "um every single one of these."
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 445.995,
+      "end": 450.495,
+      "text": "And you can uh any point recover. All"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 448.295,
+      "end": 453.095,
+      "text": "right. So"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 450.495,
+      "end": 454.795,
+      "text": "yes, AI, wild stuff. All right. So"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 453.095,
+      "end": 456.595,
+      "text": "feeling like you should produce more"
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 454.795,
+      "end": 458.195,
+      "text": "because AI makes it possible, it should"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 456.595,
+      "end": 459.89500000000004,
+      "text": "be no surprise that a lot of people are"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 458.195,
+      "end": 463.09499999999997,
+      "text": "feeling major pressure in their"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 459.895,
+      "end": 464.495,
+      "text": "organization. So 71% of respondents said"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 463.095,
+      "end": 467.39500000000004,
+      "text": "that they feel like they need to be"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 464.495,
+      "end": 469.695,
+      "text": "producing more just because AI makes it"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 467.395,
+      "end": 472.09499999999997,
+      "text": "possible. And only 195 people said"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 469.695,
+      "end": 473.395,
+      "text": "never, uh which is pretty wild to me,"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 472.095,
+      "end": 475.89500000000004,
+      "text": "but like"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 473.395,
+      "end": 477.895,
+      "text": "it's it's it's shareholders, it's it's"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 475.895,
+      "end": 479.59499999999997,
+      "text": "your boss, it's everybody."
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 477.895,
+      "end": 481.395,
+      "text": "The You don't want to become part of the"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 479.595,
+      "end": 483.595,
+      "text": "permanent underclass, right? You need to"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 481.395,
+      "end": 485.695,
+      "text": "just keep driving and keep spending"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 483.595,
+      "end": 487.89500000000004,
+      "text": "tokens."
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 485.695,
+      "end": 489.597,
+      "text": "Uh this person says there's immense"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 487.895,
+      "end": 491.897,
+      "text": "pressure to ship at my company."
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 489.597,
+      "end": 495.197,
+      "text": "Previously, it was okay. You could go an"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 491.897,
+      "end": 498.197,
+      "text": "entire week with one or two major tasks"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 495.197,
+      "end": 500.697,
+      "text": "completed. Now they expect a major ship"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 498.197,
+      "end": 503.997,
+      "text": "every day and are actively punishing"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 500.697,
+      "end": 506.697,
+      "text": "people whose productivity did not rise."
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 503.997,
+      "end": 508.997,
+      "text": "Punishing people. Yeah."
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 506.697,
+      "end": 510.397,
+      "text": "Um in this respondent said the opposite"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 508.997,
+      "end": 511.897,
+      "text": "or well not this one. This one is"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 510.397,
+      "end": 513.697,
+      "text": "actually kind of bleak. All right."
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 511.897,
+      "end": 516.297,
+      "text": "Writing code by hand feels like taking a"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 513.697,
+      "end": 519.097,
+      "text": "break as in stealing company time and"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 516.297,
+      "end": 520.3960000000001,
+      "text": "actual breaks feel borderline illegal."
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 519.097,
+      "end": 522.396,
+      "text": "This is somebody's actual thoughts here."
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 520.396,
+      "end": 524.3969999999999,
+      "text": "Now I don't know about the whole writing"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 522.396,
+      "end": 526.997,
+      "text": "code by hand feels like a break. That"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 524.397,
+      "end": 529.9970000000001,
+      "text": "doesn't feel like a break to me, but uh"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 526.997,
+      "end": 531.697,
+      "text": "I do understand the sentiment about like"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 529.997,
+      "end": 533.7969999999999,
+      "text": "actually taking breaks. Like I'm sitting"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 531.697,
+      "end": 535.597,
+      "text": "at my my desk and I always had a hard"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 533.797,
+      "end": 537.897,
+      "text": "time, you know, taking a break for"
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 535.597,
+      "end": 539.497,
+      "text": "lunch. Um but now I'm like, oh I could"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 537.897,
+      "end": 541.0970000000001,
+      "text": "just like prompt through lunch, right?"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 539.497,
+      "end": 544.3969999999999,
+      "text": "And it just like these habits they just"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 541.097,
+      "end": 544.3969999999999,
+      "text": "kind of happen over time."
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 544.797,
+      "end": 548.697,
+      "text": "And so you also get this pressure from"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 546.897,
+      "end": 550.4970000000001,
+      "text": "your organization, your teammates,"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 548.697,
+      "end": 552.897,
+      "text": "everybody else producing crazy stuff,"
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 550.497,
+      "end": 555.997,
+      "text": "people on Twitter producing crazy stuff,"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 552.897,
+      "end": 558.0970000000001,
+      "text": "and it just can feel really heavy."
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 555.997,
+      "end": 560.197,
+      "text": "We asked people how many coding agents"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 558.097,
+      "end": 562.3969999999999,
+      "text": "they typically run. Now I did this"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 560.197,
+      "end": 564.297,
+      "text": "survey maybe about 6 months ago. I"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 562.397,
+      "end": 565.9970000000001,
+      "text": "wonder what the differences would be"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 564.297,
+      "end": 568.597,
+      "text": "today. I was actually kind of surprised"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 565.997,
+      "end": 570.2969999999999,
+      "text": "that only 314 people said that they only"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 568.597,
+      "end": 572.597,
+      "text": "they run more than five plus coding"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 570.297,
+      "end": 573.797,
+      "text": "agents. Um it's a small room here, but"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 572.597,
+      "end": 574.8969999999999,
+      "text": "how"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 573.797,
+      "end": 577.397,
+      "text": "how many people are running more than"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 574.897,
+      "end": 579.9970000000001,
+      "text": "five agents at a time?"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 577.397,
+      "end": 582.797,
+      "text": "Yeah. Yeah. Hold on uh"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 579.997,
+      "end": 584.2969999999999,
+      "text": "Yeah. Can you see Yep. I got I think I"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 582.797,
+      "end": 586.297,
+      "text": "got five here running. I don't know if"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 584.297,
+      "end": 587.597,
+      "text": "they're all running right now, but"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 586.297,
+      "end": 589.197,
+      "text": "uh it's a problem."
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 587.597,
+      "end": 592.297,
+      "text": "Well it maybe it's a problem. It's it's"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 589.197,
+      "end": 593.897,
+      "text": "a problem in fact that you are diverting"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 592.297,
+      "end": 595.697,
+      "text": "your attention here and there and here"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 593.897,
+      "end": 597.9970000000001,
+      "text": "and there wherever, right?"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 595.697,
+      "end": 597.997,
+      "text": "Um"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 600.397,
+      "end": 605.4970000000001,
+      "text": "If folks are using the grow me skill,"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 602.297,
+      "end": 607.097,
+      "text": "people know grow me, yeah? Yeah. So grow"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 605.497,
+      "end": 608.497,
+      "text": "me is great. It gets you on the same"
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 607.097,
+      "end": 610.798,
+      "text": "page with your agents. It asks you a"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 608.497,
+      "end": 612.3979999999999,
+      "text": "billion questions and then when you have"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 610.798,
+      "end": 614.498,
+      "text": "five agents running at one time and"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 612.398,
+      "end": 615.698,
+      "text": "they're all asking you 20 questions,"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 614.498,
+      "end": 617.0980000000001,
+      "text": "there's something really crazy that"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 615.698,
+      "end": 618.798,
+      "text": "happens when you start to get really"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 617.098,
+      "end": 620.698,
+      "text": "exhausted. Obviously, it's decision"
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 618.798,
+      "end": 622.698,
+      "text": "fatigue. You're not used to making these"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 620.698,
+      "end": 624.9979999999999,
+      "text": "many decisions over and over and over"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 622.698,
+      "end": 627.098,
+      "text": "again all day, but it can really hurt"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 624.998,
+      "end": 628.898,
+      "text": "your brain. And well, it can hurt the"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 627.098,
+      "end": 630.9979999999999,
+      "text": "way it it is"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 628.898,
+      "end": 632.698,
+      "text": "like managing your stress. Uh this brain"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 630.998,
+      "end": 634.298,
+      "text": "is supposed to be a brain on a grill. I"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 632.698,
+      "end": 636.298,
+      "text": "think Opus didn't do a great job with"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 634.298,
+      "end": 638.598,
+      "text": "this. I did tell it it did not do a"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 636.298,
+      "end": 639.898,
+      "text": "great job. It didn't seem to care."
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 638.598,
+      "end": 640.9979999999999,
+      "text": "Um"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 639.898,
+      "end": 644.0980000000001,
+      "text": "so"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 640.998,
+      "end": 645.798,
+      "text": "people also have references by saying, I"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 644.098,
+      "end": 649.198,
+      "text": "feel like I'm more productive, but I've"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 645.798,
+      "end": 651.798,
+      "text": "never felt so tired. And I get that too,"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 649.198,
+      "end": 653.4979999999999,
+      "text": "man. I get so much more stressed out"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 651.798,
+      "end": 654.898,
+      "text": "than I used to with coding. Now, there"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 653.498,
+      "end": 657.5980000000001,
+      "text": "were times in the past where I would"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 654.898,
+      "end": 659.798,
+      "text": "like stay really late to working on a"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 657.598,
+      "end": 661.8979999999999,
+      "text": "bug or like be really invested in fixing"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 659.798,
+      "end": 664.098,
+      "text": "this thing, but"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 661.898,
+      "end": 665.398,
+      "text": "it it gets really tough to pull yourself"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 664.098,
+      "end": 666.3979999999999,
+      "text": "away."
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 665.398,
+      "end": 669.0980000000001,
+      "text": "So"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 666.398,
+      "end": 671.998,
+      "text": "it's no surprise that people who often"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 669.098,
+      "end": 673.698,
+      "text": "also ran four or more agents also had a"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 671.998,
+      "end": 676.5980000000001,
+      "text": "hard time stopping in our data. It's"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 673.698,
+      "end": 678.398,
+      "text": "only 569 people. It's not a crazy amount"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 676.598,
+      "end": 680.3979999999999,
+      "text": "of people, but people also did report"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 678.398,
+      "end": 682.5980000000001,
+      "text": "that. So"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 680.398,
+      "end": 684.498,
+      "text": "Mark Erikson, who who works on Redux,"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 682.598,
+      "end": 686.3979999999999,
+      "text": "he's been a core member of like the"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 684.498,
+      "end": 688.5980000000001,
+      "text": "React ecosystem for a long time. He said"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 686.398,
+      "end": 690.698,
+      "text": "it really well. He said, if I can run"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 688.598,
+      "end": 692.4979999999999,
+      "text": "one agent, then I can run two. If I can"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 690.698,
+      "end": 694.398,
+      "text": "run two, I can run four. If I can run"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 692.498,
+      "end": 696.898,
+      "text": "four, I can run eight. And I can run"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 694.398,
+      "end": 698.898,
+      "text": "infinity. And"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 696.898,
+      "end": 700.998,
+      "text": "especially if you're coming from a point"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 698.898,
+      "end": 702.798,
+      "text": "of being an engineer, right? You're so"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 700.998,
+      "end": 703.6980000000001,
+      "text": "used to like, oh now I can do so much"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 702.798,
+      "end": 705.998,
+      "text": "now."
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 703.698,
+      "end": 710.698,
+      "text": "You just get this flow where all of"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 705.998,
+      "end": 710.6980000000001,
+      "text": "these things are working all at once."
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 711.398,
+      "end": 715.498,
+      "text": "We asked people"
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 713.198,
+      "end": 717.698,
+      "text": "about their enjoyment in coding, their"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 715.498,
+      "end": 720.5980000000001,
+      "text": "enjoyment from coding now versus before"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 717.698,
+      "end": 724.098,
+      "text": "AI. And 57 people reported that they"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 720.598,
+      "end": 726.198,
+      "text": "enjoy coding much less. I think this is"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 724.098,
+      "end": 728.298,
+      "text": "one of these things that maybe we'll see"
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 726.198,
+      "end": 731.098,
+      "text": "a change here because right now a lot of"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 728.298,
+      "end": 734.099,
+      "text": "developers and engineers are in a"
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 731.098,
+      "end": 735.9989999999999,
+      "text": "transition in their understanding of"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 734.099,
+      "end": 738.499,
+      "text": "what their work is. And so a lot of"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 735.999,
+      "end": 740.1990000000001,
+      "text": "people are having to mourn the loss of"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 738.499,
+      "end": 741.799,
+      "text": "writing this code by hand or"
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 740.199,
+      "end": 744.0989999999999,
+      "text": "understanding their code or using the"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 741.799,
+      "end": 746.199,
+      "text": "same problem-solving methods that they"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 744.099,
+      "end": 750.1990000000001,
+      "text": "used in the past and they're having to"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 746.199,
+      "end": 750.199,
+      "text": "learn and experience new things."
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 751.199,
+      "end": 754.4989999999999,
+      "text": "Because you do get different sentiment"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 752.899,
+      "end": 757.499,
+      "text": "here. So this person says I lost my"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 754.499,
+      "end": 759.899,
+      "text": "spark, my passion. Now it's just money"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 757.499,
+      "end": 761.899,
+      "text": "for however long I'll be able to do it."
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 759.899,
+      "end": 763.399,
+      "text": "Like that sounds like burnout to me if"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 761.899,
+      "end": 765.899,
+      "text": "I'm reading that."
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 763.399,
+      "end": 767.599,
+      "text": "This person says for me AI has not been"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 765.899,
+      "end": 769.699,
+      "text": "the spark"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 767.599,
+      "end": 772.499,
+      "text": "has not been an accelerant. It is the"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 769.699,
+      "end": 775.299,
+      "text": "spark. I'm not just coding fast. I'm"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 772.499,
+      "end": 777.399,
+      "text": "doing things now that a few years ago I"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 775.299,
+      "end": 780.5989999999999,
+      "text": "would have never considered even doing"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 777.399,
+      "end": 782.599,
+      "text": "like making slides out of 3JS. I would"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 780.599,
+      "end": 784.499,
+      "text": "not have considered doing that before"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 782.599,
+      "end": 786.2990000000001,
+      "text": "AI."
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 784.499,
+      "end": 788.1990000000001,
+      "text": "Okay, this person says I reached a level"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 786.299,
+      "end": 790.799,
+      "text": "of seniority in my job where it was hard"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 788.199,
+      "end": 792.5989999999999,
+      "text": "to code daily, but dude, I'm so back"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 790.799,
+      "end": 795.499,
+      "text": "now. It's really fun. And I've been"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 792.599,
+      "end": 797.6990000000001,
+      "text": "seeing this a ton. So again, on syntax,"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 795.499,
+      "end": 799.6990000000001,
+      "text": "we get a lot of people commenting all"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 797.699,
+      "end": 802.399,
+      "text": "the time. And we see this with people"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 799.699,
+      "end": 805.0989999999999,
+      "text": "who have moved up into higher management"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 802.399,
+      "end": 806.999,
+      "text": "where they could not code at the"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 805.099,
+      "end": 808.399,
+      "text": "capacity they could where they did not"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 806.999,
+      "end": 810.099,
+      "text": "have the ability to focus because now"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 808.399,
+      "end": 812.499,
+      "text": "they're doing all these other things are"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 810.099,
+      "end": 814.6990000000001,
+      "text": "now able to continue to build things"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 812.499,
+      "end": 819.099,
+      "text": "using their coding skills from before"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 814.699,
+      "end": 821.399,
+      "text": "just because they have AI to do it with."
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 819.099,
+      "end": 823.099,
+      "text": "We asked people to self-report how their"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 821.399,
+      "end": 824.599,
+      "text": "coding skills are sharpening or"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 823.099,
+      "end": 826.899,
+      "text": "diminishing."
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 824.599,
+      "end": 829.6990000000001,
+      "text": "63% of people said their coding skills"
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 826.899,
+      "end": 831.899,
+      "text": "are diminishing. And I think a lot of us"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 829.699,
+      "end": 833.9989999999999,
+      "text": "feel this. I feel this."
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 831.899,
+      "end": 835.499,
+      "text": "There's a ton of things that man [sighs]"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 833.999,
+      "end": 837.999,
+      "text": "I couldn't tell you"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 835.499,
+      "end": 839.6990000000001,
+      "text": "like that I used to care a whole lot"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 837.999,
+      "end": 842.099,
+      "text": "about especially"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 839.699,
+      "end": 844.4989999999999,
+      "text": "in front-end code that maybe I care less"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 842.099,
+      "end": 846.2990000000001,
+      "text": "about these days."
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 844.499,
+      "end": 848.399,
+      "text": "And other people are feeling that too."
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 846.299,
+      "end": 850.299,
+      "text": "Only 120 people said that their skills"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 848.399,
+      "end": 852.899,
+      "text": "are sharpening since using AI. I think"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 850.299,
+      "end": 854.199,
+      "text": "that's pretty wild."
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 852.899,
+      "end": 855.901,
+      "text": "And uh"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 854.199,
+      "end": 858.2009999999999,
+      "text": "who here has heard of the term"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 855.901,
+      "end": 859.401,
+      "text": "neuroplasticity?"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 858.201,
+      "end": 861.501,
+      "text": "Yeah, it's often used as like a"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 859.401,
+      "end": 862.8009999999999,
+      "text": "marketing thing and like mobile games"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 861.501,
+      "end": 864.901,
+      "text": "and stuff. Oh, build your brain with"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 862.801,
+      "end": 867.801,
+      "text": "neuroplasticity. Uh my wife is a doctor"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 864.901,
+      "end": 869.7009999999999,
+      "text": "of psychology and uh I was surprised"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 867.801,
+      "end": 872.201,
+      "text": "when she told me that it was like legit."
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 869.701,
+      "end": 873.9010000000001,
+      "text": "Oh, neuroplasticity is actually legit."
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 872.201,
+      "end": 876.101,
+      "text": "Um not that those games are legit, but"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 873.901,
+      "end": 878.001,
+      "text": "the concept. And so"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 876.101,
+      "end": 880.801,
+      "text": "it's no surprise that we're losing and"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 878.001,
+      "end": 883.201,
+      "text": "diminishing our skills by using AI, at"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 880.801,
+      "end": 885.301,
+      "text": "least in the coding skills of things,"
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 883.201,
+      "end": 887.4010000000001,
+      "text": "specifically because"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 885.301,
+      "end": 890.0010000000001,
+      "text": "your brain is going to find the optimal"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 887.401,
+      "end": 892.7009999999999,
+      "text": "path to the answer, right? And if you"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 890.001,
+      "end": 895.601,
+      "text": "use that path over and over again, that"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 892.701,
+      "end": 897.601,
+      "text": "path becomes stronger, right? Um and"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 895.601,
+      "end": 899.801,
+      "text": "with those stronger paths, your brain is"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 897.601,
+      "end": 902.701,
+      "text": "finding the the best ways to get to that"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 899.801,
+      "end": 905.4010000000001,
+      "text": "information. And when you stop using"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 902.701,
+      "end": 907.4010000000001,
+      "text": "that information, those pathways can"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 905.401,
+      "end": 909.3009999999999,
+      "text": "become diminished."
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 907.401,
+      "end": 911.115,
+      "text": "Um this is also 3D too. This is pretty"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 909.301,
+      "end": 912.701,
+      "text": "sick. Um"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 911.115,
+      "end": 913.801,
+      "text": "[laughter] Yeah, I it's like there's so"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 912.701,
+      "end": 915.801,
+      "text": "many points on these slides I want to be"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 913.801,
+      "end": 917.801,
+      "text": "like, well, check this out. Um and my"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 915.801,
+      "end": 919.601,
+      "text": "wife did want to say she told me to tell"
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 917.801,
+      "end": 921.9010000000001,
+      "text": "everybody here that this is not an"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 919.601,
+      "end": 923.301,
+      "text": "accurate representation of your brain"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 921.901,
+      "end": 924.101,
+      "text": "and it's not supposed to be, folks."
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 923.301,
+      "end": 926.4010000000001,
+      "text": "Okay."
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 924.101,
+      "end": 928.301,
+      "text": "So these"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 926.401,
+      "end": 930.2009999999999,
+      "text": "these pathways become diminished and"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 928.301,
+      "end": 932.4010000000001,
+      "text": "suddenly these skills that we used to"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 930.201,
+      "end": 934.001,
+      "text": "access uh you're not accessing them as"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 932.401,
+      "end": 937.101,
+      "text": "much and therefore they are going to"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 934.001,
+      "end": 938.401,
+      "text": "diminish. That's that's it."
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 937.101,
+      "end": 939.801,
+      "text": "But I've kind of come around on this in"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 938.401,
+      "end": 941.901,
+      "text": "a different way where I used to get"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 939.801,
+      "end": 944.701,
+      "text": "really upset about that internally like,"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 941.901,
+      "end": 947.2009999999999,
+      "text": "ah, but I spent so much time"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 944.701,
+      "end": 949.201,
+      "text": "learning about how to structure my uh"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 947.201,
+      "end": 951.201,
+      "text": "Svelte or React components a certain way"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 949.201,
+      "end": 952.9010000000001,
+      "text": "that I like them, right?"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 951.201,
+      "end": 955.201,
+      "text": "And then I began to think about like all"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 952.901,
+      "end": 957.401,
+      "text": "of the the that I I used to do in"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 955.201,
+      "end": 958.801,
+      "text": "my programming that I don't do anymore,"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 957.401,
+      "end": 961.3009999999999,
+      "text": "not because of AI, because it's"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 958.801,
+      "end": 963.201,
+      "text": "irrelevant. Like I used to be able to"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 961.301,
+      "end": 965.5010000000001,
+      "text": "tell you like five different clear"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 963.201,
+      "end": 966.601,
+      "text": "fixes. Oh, you need a clear fix? I got"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 965.501,
+      "end": 968.401,
+      "text": "you. Which one you want? You want"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 966.601,
+      "end": 969.901,
+      "text": "overflow hidden? You want this or that?"
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 968.401,
+      "end": 972.001,
+      "text": "You want a transparent GIF? I used to be"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 969.901,
+      "end": 974.601,
+      "text": "able to do all that stuff. Uh sliding"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 972.001,
+      "end": 975.8009999999999,
+      "text": "doors or all kinds of jQuery tricks. I"
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 974.601,
+      "end": 978.501,
+      "text": "used to write sites that worked in"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 975.801,
+      "end": 980.302,
+      "text": "Internet Explorer 5. Uh folks, who cares"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 978.501,
+      "end": 981.9019999999999,
+      "text": "anymore, right? And and most of that"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 980.302,
+      "end": 984.102,
+      "text": "stuff I've totally forgotten, right?"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 981.902,
+      "end": 986.402,
+      "text": "I've completely forgotten it, and that's"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 984.102,
+      "end": 988.202,
+      "text": "not so bad because I I don't it's not"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 986.402,
+      "end": 989.302,
+      "text": "relevant to me anymore."
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 988.202,
+      "end": 991.402,
+      "text": "I was just thinking about this actually"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 989.302,
+      "end": 993.302,
+      "text": "this morning. Angular 1. I could not"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 991.402,
+      "end": 995.302,
+      "text": "write an Angular 1 component. I used to"
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 993.302,
+      "end": 997.602,
+      "text": "be good at that. [laughter] I used"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 995.302,
+      "end": 1002.102,
+      "text": "that's not AI that did it. It's uh it's"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 997.602,
+      "end": 1002.102,
+      "text": "my the uh the things I like to code."
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 1002.202,
+      "end": 1007.502,
+      "text": "So again, we start to form new pathways"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 1005.202,
+      "end": 1010.302,
+      "text": "in learn new skills with these new ways"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 1007.502,
+      "end": 1013.502,
+      "text": "that we've been doing things. Okay. So a"
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 1010.302,
+      "end": 1015.5020000000001,
+      "text": "lot of doom and gloom, yeah, a lot of"
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 1013.502,
+      "end": 1017.4019999999999,
+      "text": "positive here. I think the survey"
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 1015.502,
+      "end": 1019.202,
+      "text": "results were pretty down, right? People"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 1017.402,
+      "end": 1021.1020000000001,
+      "text": "were feeling really worn out. They're"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 1019.202,
+      "end": 1022.602,
+      "text": "feeling tired. They didn't feel like"
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 1021.102,
+      "end": 1024.6019999999999,
+      "text": "they have been talking about these"
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 1022.602,
+      "end": 1027.302,
+      "text": "things. They they wanted they held a lot"
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 1024.602,
+      "end": 1029.8020000000001,
+      "text": "in. And in fact, it was no surprise to"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 1027.302,
+      "end": 1032.202,
+      "text": "me even though we have a very wide range"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 1029.802,
+      "end": 1034.802,
+      "text": "of audience, whether that's pro AI or"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 1032.202,
+      "end": 1037.501,
+      "text": "anti AI or any of that,"
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 1034.802,
+      "end": 1039.4019999999998,
+      "text": "we have a wide range of audience. And I"
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 1037.501,
+      "end": 1042.902,
+      "text": "I think that people really use the"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 1039.402,
+      "end": 1045.501,
+      "text": "survey as an opportunity to express"
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 1042.902,
+      "end": 1046.8020000000001,
+      "text": "just how hard everything is feeling for"
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 1045.501,
+      "end": 1048.202,
+      "text": "them and they have no place to talk"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 1046.802,
+      "end": 1050.1019999999999,
+      "text": "about it."
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 1048.202,
+      "end": 1052.302,
+      "text": "So what do we do about it? Um I'm going"
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 1050.102,
+      "end": 1054.3020000000001,
+      "text": "to tell you right now that"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 1052.302,
+      "end": 1056.302,
+      "text": "the end of the day, like the things that"
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 1054.302,
+      "end": 1057.702,
+      "text": "make an impact are building better"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 1056.302,
+      "end": 1058.502,
+      "text": "habits and sticking to them. It should"
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 1057.702,
+      "end": 1060.102,
+      "text": "be"
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 1058.502,
+      "end": 1062.502,
+      "text": "it's obvious to a point where like, oh,"
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 1060.102,
+      "end": 1065.102,
+      "text": "I just need to not do these things,"
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 1062.502,
+      "end": 1067.002,
+      "text": "right? But it's easier said than done."
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 1065.102,
+      "end": 1069.8020000000001,
+      "text": "Uh this person says, I'm not getting a"
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 1067.002,
+      "end": 1072.202,
+      "text": "kick off of the slot machine anymore."
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 1069.802,
+      "end": 1074.1019999999999,
+      "text": "It's just a tool. And I've had to adjust"
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 1072.202,
+      "end": 1075.902,
+      "text": "this too where you're so used to"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 1074.102,
+      "end": 1077.402,
+      "text": "building things in a certain way where"
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 1075.902,
+      "end": 1079.402,
+      "text": "we used to start from the ground up,"
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 1077.402,
+      "end": 1081.102,
+      "text": "foundation build up, and now we start"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 1079.402,
+      "end": 1082.702,
+      "text": "with a block and we're chiseling away"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 1081.102,
+      "end": 1084.3020000000001,
+      "text": "and then, oh, this part fell off and"
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 1082.702,
+      "end": 1086.202,
+      "text": "stick it back on or something like that."
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 1084.302,
+      "end": 1088.502,
+      "text": "It feels different and it can be"
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 1086.202,
+      "end": 1089.802,
+      "text": "frustrating. Um and it can be really"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 1088.502,
+      "end": 1092.202,
+      "text": "frustrating for me because I'm used to"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 1089.802,
+      "end": 1094.802,
+      "text": "really building things in a nice"
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 1092.202,
+      "end": 1097.102,
+      "text": "uh really structured organized way, less"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 1094.802,
+      "end": 1098.1019999999999,
+      "text": "than a here, make it work, make it work,"
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 1097.102,
+      "end": 1099.702,
+      "text": "you know?"
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 1098.102,
+      "end": 1101.903,
+      "text": "So"
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 1099.702,
+      "end": 1104.303,
+      "text": "this other person says, my hours worked"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 1101.903,
+      "end": 1106.503,
+      "text": "per day have halved and my mental health"
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 1104.303,
+      "end": 1108.7030000000002,
+      "text": "has gotten better. I do half the work,"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 1106.503,
+      "end": 1110.203,
+      "text": "4x the output, and a lot of time for"
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 1108.703,
+      "end": 1113.003,
+      "text": "hobbies. Now, I don't think this is"
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 1110.203,
+      "end": 1116.3029999999999,
+      "text": "practical for everybody as long as"
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 1113.003,
+      "end": 1118.3029999999999,
+      "text": "because we saw that, you know, your"
+    },
+    {
+      "index": 513,
+      "speaker": null,
+      "start": 1116.303,
+      "end": 1119.903,
+      "text": "work organization might be expecting"
+    },
+    {
+      "index": 514,
+      "speaker": null,
+      "start": 1118.303,
+      "end": 1122.103,
+      "text": "more of you and that pressure might be"
+    },
+    {
+      "index": 515,
+      "speaker": null,
+      "start": 1119.903,
+      "end": 1124.203,
+      "text": "coming from outside. You're not just"
+    },
+    {
+      "index": 516,
+      "speaker": null,
+      "start": 1122.103,
+      "end": 1127.603,
+      "text": "like, oh, I'm done for the day, okay?"
+    },
+    {
+      "index": 517,
+      "speaker": null,
+      "start": 1124.203,
+      "end": 1128.703,
+      "text": "Your your boss might be like, do more."
+    },
+    {
+      "index": 518,
+      "speaker": null,
+      "start": 1127.603,
+      "end": 1130.603,
+      "text": "But"
+    },
+    {
+      "index": 519,
+      "speaker": null,
+      "start": 1128.703,
+      "end": 1132.103,
+      "text": "the time for hobbies thing is something"
+    },
+    {
+      "index": 520,
+      "speaker": null,
+      "start": 1130.603,
+      "end": 1134.203,
+      "text": "that I think that people often leave"
+    },
+    {
+      "index": 521,
+      "speaker": null,
+      "start": 1132.103,
+      "end": 1136.403,
+      "text": "out. When we talk to a lot of people who"
+    },
+    {
+      "index": 522,
+      "speaker": null,
+      "start": 1134.203,
+      "end": 1138.903,
+      "text": "work in the AI industry, I interviewed"
+    },
+    {
+      "index": 523,
+      "speaker": null,
+      "start": 1136.403,
+      "end": 1140.603,
+      "text": "Dr. Sarah Bird at Microsoft and she told"
+    },
+    {
+      "index": 524,
+      "speaker": null,
+      "start": 1138.903,
+      "end": 1144.103,
+      "text": "me that the number one thing that she's"
+    },
+    {
+      "index": 525,
+      "speaker": null,
+      "start": 1140.603,
+      "end": 1146.303,
+      "text": "really investing time in right now is"
+    },
+    {
+      "index": 526,
+      "speaker": null,
+      "start": 1144.103,
+      "end": 1147.603,
+      "text": "Japanese pottery."
+    },
+    {
+      "index": 527,
+      "speaker": null,
+      "start": 1146.303,
+      "end": 1151.403,
+      "text": "When we talked to somebody else, they"
+    },
+    {
+      "index": 528,
+      "speaker": null,
+      "start": 1147.603,
+      "end": 1154.303,
+      "text": "also expressed taking pottery classes or"
+    },
+    {
+      "index": 529,
+      "speaker": null,
+      "start": 1151.403,
+      "end": 1157.303,
+      "text": "going and hiking, right? Like the types"
+    },
+    {
+      "index": 530,
+      "speaker": null,
+      "start": 1154.303,
+      "end": 1159.5030000000002,
+      "text": "of things that we used to to to have as"
+    },
+    {
+      "index": 531,
+      "speaker": null,
+      "start": 1157.303,
+      "end": 1162.0030000000002,
+      "text": "being"
+    },
+    {
+      "index": 532,
+      "speaker": null,
+      "start": 1159.503,
+      "end": 1164.203,
+      "text": "like experiences that were just nice to"
+    },
+    {
+      "index": 533,
+      "speaker": null,
+      "start": 1162.003,
+      "end": 1166.403,
+      "text": "have, these real kind of grounded"
+    },
+    {
+      "index": 534,
+      "speaker": null,
+      "start": 1164.203,
+      "end": 1169.3029999999999,
+      "text": "experiences are becoming more necessary"
+    },
+    {
+      "index": 535,
+      "speaker": null,
+      "start": 1166.403,
+      "end": 1169.303,
+      "text": "to bring you back."
+    },
+    {
+      "index": 536,
+      "speaker": null,
+      "start": 1170.603,
+      "end": 1174.803,
+      "text": "This person says less paralyzation makes"
+    },
+    {
+      "index": 537,
+      "speaker": null,
+      "start": 1172.503,
+      "end": 1176.6029999999998,
+      "text": "for a calmer mind. Just watching the"
+    },
+    {
+      "index": 538,
+      "speaker": null,
+      "start": 1174.803,
+      "end": 1179.403,
+      "text": "agent rather doing another task in"
+    },
+    {
+      "index": 539,
+      "speaker": null,
+      "start": 1176.603,
+      "end": 1182.903,
+      "text": "parallel is easy is easier on me. And"
+    },
+    {
+      "index": 540,
+      "speaker": null,
+      "start": 1179.403,
+      "end": 1184.903,
+      "text": "this one is is true for me. You saw my"
+    },
+    {
+      "index": 541,
+      "speaker": null,
+      "start": 1182.903,
+      "end": 1186.103,
+      "text": "my coding agent a little bit ago. I"
+    },
+    {
+      "index": 542,
+      "speaker": null,
+      "start": 1184.903,
+      "end": 1188.103,
+      "text": "swiped to it and there was too many"
+    },
+    {
+      "index": 543,
+      "speaker": null,
+      "start": 1186.103,
+      "end": 1189.603,
+      "text": "agents. That is a problem."
+    },
+    {
+      "index": 544,
+      "speaker": null,
+      "start": 1188.103,
+      "end": 1192.0030000000002,
+      "text": "It shouldn't look like that and it it"
+    },
+    {
+      "index": 545,
+      "speaker": null,
+      "start": 1189.603,
+      "end": 1193.303,
+      "text": "doesn't typically look like that. But"
+    },
+    {
+      "index": 546,
+      "speaker": null,
+      "start": 1192.003,
+      "end": 1194.903,
+      "text": "just yesterday on the plane, I had a"
+    },
+    {
+      "index": 547,
+      "speaker": null,
+      "start": 1193.303,
+      "end": 1196.103,
+      "text": "really good idea and I wanted to start"
+    },
+    {
+      "index": 548,
+      "speaker": null,
+      "start": 1194.903,
+      "end": 1197.203,
+      "text": "working on it. [laughter]"
+    },
+    {
+      "index": 549,
+      "speaker": null,
+      "start": 1196.103,
+      "end": 1198.703,
+      "text": "And then that's like the kind of thing"
+    },
+    {
+      "index": 550,
+      "speaker": null,
+      "start": 1197.203,
+      "end": 1200.3029999999999,
+      "text": "that happens, right? You you like get"
+    },
+    {
+      "index": 551,
+      "speaker": null,
+      "start": 1198.703,
+      "end": 1201.903,
+      "text": "into this mode of you're like, but what"
+    },
+    {
+      "index": 552,
+      "speaker": null,
+      "start": 1200.303,
+      "end": 1203.5030000000002,
+      "text": "if I just did this? And the next thing"
+    },
+    {
+      "index": 553,
+      "speaker": null,
+      "start": 1201.903,
+      "end": 1205.503,
+      "text": "you know, you got five more agents spun"
+    },
+    {
+      "index": 554,
+      "speaker": null,
+      "start": 1203.503,
+      "end": 1207.6029999999998,
+      "text": "up, you're doing this or that. I I do"
+    },
+    {
+      "index": 555,
+      "speaker": null,
+      "start": 1205.503,
+      "end": 1209.3029999999999,
+      "text": "think that like"
+    },
+    {
+      "index": 556,
+      "speaker": null,
+      "start": 1207.603,
+      "end": 1212.203,
+      "text": "as the models get better, faster,"
+    },
+    {
+      "index": 557,
+      "speaker": null,
+      "start": 1209.303,
+      "end": 1213.803,
+      "text": "whatever, some of this changes and"
+    },
+    {
+      "index": 558,
+      "speaker": null,
+      "start": 1212.203,
+      "end": 1216.203,
+      "text": "the amount that we're being pulled in"
+    },
+    {
+      "index": 559,
+      "speaker": null,
+      "start": 1213.803,
+      "end": 1219.2030000000002,
+      "text": "different directions is a problem to a"
+    },
+    {
+      "index": 560,
+      "speaker": null,
+      "start": 1216.203,
+      "end": 1222.3029999999999,
+      "text": "degree and therefore like being able to"
+    },
+    {
+      "index": 561,
+      "speaker": null,
+      "start": 1219.203,
+      "end": 1224.0049999999999,
+      "text": "less paralyze things, parallelize,"
+    },
+    {
+      "index": 562,
+      "speaker": null,
+      "start": 1222.303,
+      "end": 1225.7050000000002,
+      "text": "parallelize? I think that's a word. Who"
+    },
+    {
+      "index": 563,
+      "speaker": null,
+      "start": 1224.005,
+      "end": 1227.005,
+      "text": "knows?"
+    },
+    {
+      "index": 564,
+      "speaker": null,
+      "start": 1225.705,
+      "end": 1229.105,
+      "text": "It's a good thing. All right. Go"
+    },
+    {
+      "index": 565,
+      "speaker": null,
+      "start": 1227.005,
+      "end": 1232.105,
+      "text": "outside. Seriously. Feeling uh off? Go"
+    },
+    {
+      "index": 566,
+      "speaker": null,
+      "start": 1229.105,
+      "end": 1234.305,
+      "text": "outside. Feeling cray? Okay. What year"
+    },
+    {
+      "index": 567,
+      "speaker": null,
+      "start": 1232.105,
+      "end": 1236.905,
+      "text": "is this? Go outside. Feeling stuck? Go"
+    },
+    {
+      "index": 568,
+      "speaker": null,
+      "start": 1234.305,
+      "end": 1240.505,
+      "text": "outside. Nature heals. AI psychosis. Go"
+    },
+    {
+      "index": 569,
+      "speaker": null,
+      "start": 1236.905,
+      "end": 1241.805,
+      "text": "touch grass. My gosh. Yes. Uh and it's"
+    },
+    {
+      "index": 570,
+      "speaker": null,
+      "start": 1240.505,
+      "end": 1244.105,
+      "text": "not just like going outside. It's"
+    },
+    {
+      "index": 571,
+      "speaker": null,
+      "start": 1241.805,
+      "end": 1246.105,
+      "text": "getting away from computers and screens"
+    },
+    {
+      "index": 572,
+      "speaker": null,
+      "start": 1244.105,
+      "end": 1248.305,
+      "text": "and whatever. Uh it's weird that like"
+    },
+    {
+      "index": 573,
+      "speaker": null,
+      "start": 1246.105,
+      "end": 1250.005,
+      "text": "since my accident I have this weird"
+    },
+    {
+      "index": 574,
+      "speaker": null,
+      "start": 1248.305,
+      "end": 1252.605,
+      "text": "barometer because my post concussive"
+    },
+    {
+      "index": 575,
+      "speaker": null,
+      "start": 1250.005,
+      "end": 1255.505,
+      "text": "symptoms are definitely tied to stress."
+    },
+    {
+      "index": 576,
+      "speaker": null,
+      "start": 1252.605,
+      "end": 1258.205,
+      "text": "And I have like an alarm internally that"
+    },
+    {
+      "index": 577,
+      "speaker": null,
+      "start": 1255.505,
+      "end": 1260.305,
+      "text": "goes off when I'm too stressed out. If"
+    },
+    {
+      "index": 578,
+      "speaker": null,
+      "start": 1258.205,
+      "end": 1262.205,
+      "text": "I'm staring at my phone prompting or"
+    },
+    {
+      "index": 579,
+      "speaker": null,
+      "start": 1260.305,
+      "end": 1264.7050000000002,
+      "text": "whatever, I've gone past the limit. I"
+    },
+    {
+      "index": 580,
+      "speaker": null,
+      "start": 1262.205,
+      "end": 1266.8049999999998,
+      "text": "have this built-in alarm now, which is"
+    },
+    {
+      "index": 581,
+      "speaker": null,
+      "start": 1264.705,
+      "end": 1267.8049999999998,
+      "text": "probably not a great thing to have, but"
+    },
+    {
+      "index": 582,
+      "speaker": null,
+      "start": 1266.805,
+      "end": 1269.005,
+      "text": "uh"
+    },
+    {
+      "index": 583,
+      "speaker": null,
+      "start": 1267.805,
+      "end": 1271.2050000000002,
+      "text": "where"
+    },
+    {
+      "index": 584,
+      "speaker": null,
+      "start": 1269.005,
+      "end": 1273.334,
+      "text": "it's telling your body this is too much."
+    },
+    {
+      "index": 585,
+      "speaker": null,
+      "start": 1271.205,
+      "end": 1274.8049999999998,
+      "text": "I know some people don't hit this until"
+    },
+    {
+      "index": 586,
+      "speaker": null,
+      "start": 1273.334,
+      "end": 1276.905,
+      "text": "[clears throat] it's too late, but it's"
+    },
+    {
+      "index": 587,
+      "speaker": null,
+      "start": 1274.805,
+      "end": 1278.7050000000002,
+      "text": "not just about being outside. In my"
+    },
+    {
+      "index": 588,
+      "speaker": null,
+      "start": 1276.905,
+      "end": 1281.305,
+      "text": "mind, it's about being away from the"
+    },
+    {
+      "index": 589,
+      "speaker": null,
+      "start": 1278.705,
+      "end": 1284.105,
+      "text": "stress and the overwhelm and the agents"
+    },
+    {
+      "index": 590,
+      "speaker": null,
+      "start": 1281.305,
+      "end": 1286.905,
+      "text": "and the context and the questions and"
+    },
+    {
+      "index": 591,
+      "speaker": null,
+      "start": 1284.105,
+      "end": 1288.505,
+      "text": "the answers, all that stuff."
+    },
+    {
+      "index": 592,
+      "speaker": null,
+      "start": 1286.905,
+      "end": 1291.305,
+      "text": "Um this is a big one. I could be"
+    },
+    {
+      "index": 593,
+      "speaker": null,
+      "start": 1288.505,
+      "end": 1293.2050000000002,
+      "text": "checking Claude progress on my phone now"
+    },
+    {
+      "index": 594,
+      "speaker": null,
+      "start": 1291.305,
+      "end": 1296.005,
+      "text": "and have um and"
+    },
+    {
+      "index": 595,
+      "speaker": null,
+      "start": 1293.205,
+      "end": 1299.3049999999998,
+      "text": "and would have a month ago. Instead, I'm"
+    },
+    {
+      "index": 596,
+      "speaker": null,
+      "start": 1296.005,
+      "end": 1301.7050000000002,
+      "text": "relaxing. Um"
+    },
+    {
+      "index": 597,
+      "speaker": null,
+      "start": 1299.305,
+      "end": 1303.2050000000002,
+      "text": "anybody using coding agents on their"
+    },
+    {
+      "index": 598,
+      "speaker": null,
+      "start": 1301.705,
+      "end": 1305.5049999999999,
+      "text": "phone?"
+    },
+    {
+      "index": 599,
+      "speaker": null,
+      "start": 1303.205,
+      "end": 1306.605,
+      "text": "Yeah? Like away from your computer, away"
+    },
+    {
+      "index": 600,
+      "speaker": null,
+      "start": 1305.505,
+      "end": 1309.305,
+      "text": "from work?"
+    },
+    {
+      "index": 601,
+      "speaker": null,
+      "start": 1306.605,
+      "end": 1311.005,
+      "text": "Like I think this is fine when it's"
+    },
+    {
+      "index": 602,
+      "speaker": null,
+      "start": 1309.305,
+      "end": 1313.105,
+      "text": "during work hours and you're working,"
+    },
+    {
+      "index": 603,
+      "speaker": null,
+      "start": 1311.005,
+      "end": 1316.2050000000002,
+      "text": "but like when I start to feel like it's"
+    },
+    {
+      "index": 604,
+      "speaker": null,
+      "start": 1313.105,
+      "end": 1318.105,
+      "text": "a problem is when I am like, oh, I'm"
+    },
+    {
+      "index": 605,
+      "speaker": null,
+      "start": 1316.205,
+      "end": 1319.5049999999999,
+      "text": "watching a hockey game. Let me pull out"
+    },
+    {
+      "index": 606,
+      "speaker": null,
+      "start": 1318.105,
+      "end": 1321.305,
+      "text": "my agent and then check in on this"
+    },
+    {
+      "index": 607,
+      "speaker": null,
+      "start": 1319.505,
+      "end": 1323.4050000000002,
+      "text": "thing. Like that's my downtime. That's"
+    },
+    {
+      "index": 608,
+      "speaker": null,
+      "start": 1321.305,
+      "end": 1324.905,
+      "text": "not my like that's not my productivity"
+    },
+    {
+      "index": 609,
+      "speaker": null,
+      "start": 1323.405,
+      "end": 1326.905,
+      "text": "time. That's not my agent time. That's"
+    },
+    {
+      "index": 610,
+      "speaker": null,
+      "start": 1324.905,
+      "end": 1328.805,
+      "text": "not my work time. Uh"
+    },
+    {
+      "index": 611,
+      "speaker": null,
+      "start": 1326.905,
+      "end": 1330.0049999999999,
+      "text": "and that can be like a slippery slope"
+    },
+    {
+      "index": 612,
+      "speaker": null,
+      "start": 1328.805,
+      "end": 1331.305,
+      "text": "because"
+    },
+    {
+      "index": 613,
+      "speaker": null,
+      "start": 1330.005,
+      "end": 1332.7050000000002,
+      "text": "it's one of those things where like I I"
+    },
+    {
+      "index": 614,
+      "speaker": null,
+      "start": 1331.305,
+      "end": 1335.005,
+      "text": "almost feel like I need to uninstall"
+    },
+    {
+      "index": 615,
+      "speaker": null,
+      "start": 1332.705,
+      "end": 1337.5049999999999,
+      "text": "this stuff on my phone or put it behind"
+    },
+    {
+      "index": 616,
+      "speaker": null,
+      "start": 1335.005,
+      "end": 1339.305,
+      "text": "the uh the parental control so that way"
+    },
+    {
+      "index": 617,
+      "speaker": null,
+      "start": 1337.505,
+      "end": 1341.305,
+      "text": "it blocks me. Although I'll just get"
+    },
+    {
+      "index": 618,
+      "speaker": null,
+      "start": 1339.305,
+      "end": 1343.005,
+      "text": "around those like any"
+    },
+    {
+      "index": 619,
+      "speaker": null,
+      "start": 1341.305,
+      "end": 1344.805,
+      "text": "any good kid who can get around their"
+    },
+    {
+      "index": 620,
+      "speaker": null,
+      "start": 1343.005,
+      "end": 1346.4060000000002,
+      "text": "parental controls, right? Like"
+    },
+    {
+      "index": 621,
+      "speaker": null,
+      "start": 1344.805,
+      "end": 1348.2060000000001,
+      "text": "those those kind of guard rails do not"
+    },
+    {
+      "index": 622,
+      "speaker": null,
+      "start": 1346.406,
+      "end": 1349.906,
+      "text": "stop me. So I need to to figure this one"
+    },
+    {
+      "index": 623,
+      "speaker": null,
+      "start": 1348.206,
+      "end": 1351.106,
+      "text": "out personally, because"
+    },
+    {
+      "index": 624,
+      "speaker": null,
+      "start": 1349.906,
+      "end": 1353.106,
+      "text": "a lot of these things are just like"
+    },
+    {
+      "index": 625,
+      "speaker": null,
+      "start": 1351.106,
+      "end": 1355.706,
+      "text": "self-control. And in fact, when I did my"
+    },
+    {
+      "index": 626,
+      "speaker": null,
+      "start": 1353.106,
+      "end": 1357.606,
+      "text": "video on YouTube, which has like 200,000"
+    },
+    {
+      "index": 627,
+      "speaker": null,
+      "start": 1355.706,
+      "end": 1359.106,
+      "text": "views, so go check it out,"
+    },
+    {
+      "index": 628,
+      "speaker": null,
+      "start": 1357.606,
+      "end": 1361.706,
+      "text": "a lot of the comments on there were"
+    },
+    {
+      "index": 629,
+      "speaker": null,
+      "start": 1359.106,
+      "end": 1362.906,
+      "text": "like, just use self-control. But it's"
+    },
+    {
+      "index": 630,
+      "speaker": null,
+      "start": 1361.706,
+      "end": 1365.5059999999999,
+      "text": "not that easy. You need to build in"
+    },
+    {
+      "index": 631,
+      "speaker": null,
+      "start": 1362.906,
+      "end": 1368.306,
+      "text": "systems, right? Oh, let me just let me"
+    },
+    {
+      "index": 632,
+      "speaker": null,
+      "start": 1365.506,
+      "end": 1370.606,
+      "text": "fire up the use self-control machine."
+    },
+    {
+      "index": 633,
+      "speaker": null,
+      "start": 1368.306,
+      "end": 1370.606,
+      "text": "So"
+    },
+    {
+      "index": 634,
+      "speaker": null,
+      "start": 1370.706,
+      "end": 1373.8059999999998,
+      "text": "the survey's up here."
+    },
+    {
+      "index": 635,
+      "speaker": null,
+      "start": 1372.406,
+      "end": 1375.5059999999999,
+      "text": "If anybody wants to take it, I'll leave"
+    },
+    {
+      "index": 636,
+      "speaker": null,
+      "start": 1373.806,
+      "end": 1377.2060000000001,
+      "text": "this QR code."
+    },
+    {
+      "index": 637,
+      "speaker": null,
+      "start": 1375.506,
+      "end": 1379.106,
+      "text": "It also links up to the YouTube video"
+    },
+    {
+      "index": 638,
+      "speaker": null,
+      "start": 1377.206,
+      "end": 1381.106,
+      "text": "that we we have on this topic. And the"
+    },
+    {
+      "index": 639,
+      "speaker": null,
+      "start": 1379.106,
+      "end": 1383.906,
+      "text": "YouTube video goes into a bit more depth"
+    },
+    {
+      "index": 640,
+      "speaker": null,
+      "start": 1381.106,
+      "end": 1386.206,
+      "text": "where we have interviews with experts,"
+    },
+    {
+      "index": 641,
+      "speaker": null,
+      "start": 1383.906,
+      "end": 1388.206,
+      "text": "psychologists, we interview industry"
+    },
+    {
+      "index": 642,
+      "speaker": null,
+      "start": 1386.206,
+      "end": 1390.206,
+      "text": "leaders and about their experiences with"
+    },
+    {
+      "index": 643,
+      "speaker": null,
+      "start": 1388.206,
+      "end": 1392.606,
+      "text": "AI's, people who work at AI companies,"
+    },
+    {
+      "index": 644,
+      "speaker": null,
+      "start": 1390.206,
+      "end": 1394.5059999999999,
+      "text": "people who are coders, who have"
+    },
+    {
+      "index": 645,
+      "speaker": null,
+      "start": 1392.606,
+      "end": 1396.706,
+      "text": "transitioned into building agentic"
+    },
+    {
+      "index": 646,
+      "speaker": null,
+      "start": 1394.506,
+      "end": 1399.306,
+      "text": "engineers and all that stuff."
+    },
+    {
+      "index": 647,
+      "speaker": null,
+      "start": 1396.706,
+      "end": 1401.406,
+      "text": "And give Syntax a subscribe on YouTube."
+    },
+    {
+      "index": 648,
+      "speaker": null,
+      "start": 1399.306,
+      "end": 1403.7060000000001,
+      "text": "We do all kinds of stuff, teaching all"
+    },
+    {
+      "index": 649,
+      "speaker": null,
+      "start": 1401.406,
+      "end": 1406.906,
+      "text": "kinds of stuff all the time."
+    },
+    {
+      "index": 650,
+      "speaker": null,
+      "start": 1403.706,
+      "end": 1406.906,
+      "text": "And so thank you so much."
+    },
+    {
+      "index": 651,
+      "speaker": null,
+      "start": 1408.921,
+      "end": 1410.941,
+      "text": "[applause]"
+    },
+    {
+      "index": 652,
+      "speaker": null,
+      "start": 1413.806,
+      "end": 1417.306,
+      "text": "We got a couple minutes if we want to do"
+    },
+    {
+      "index": 653,
+      "speaker": null,
+      "start": 1415.106,
+      "end": 1420.306,
+      "text": "some questions. Is that cool?"
+    },
+    {
+      "index": 654,
+      "speaker": null,
+      "start": 1417.306,
+      "end": 1420.306,
+      "text": "Does anybody have any questions?"
+    },
+    {
+      "index": 655,
+      "speaker": null,
+      "start": 1431.306,
+      "end": 1432.906,
+      "text": ">> Mm."
+    },
+    {
+      "index": 656,
+      "speaker": null,
+      "start": 1431.506,
+      "end": 1434.7060000000001,
+      "text": ">> Something that you thought about that"
+    },
+    {
+      "index": 657,
+      "speaker": null,
+      "start": 1432.906,
+      "end": 1436.406,
+      "text": "has helped you so far?"
+    },
+    {
+      "index": 658,
+      "speaker": null,
+      "start": 1434.706,
+      "end": 1438.206,
+      "text": ">> Um"
+    },
+    {
+      "index": 659,
+      "speaker": null,
+      "start": 1436.406,
+      "end": 1440.206,
+      "text": "yes and no. There there's times when it"
+    },
+    {
+      "index": 660,
+      "speaker": null,
+      "start": 1438.206,
+      "end": 1442.406,
+      "text": "helps me."
+    },
+    {
+      "index": 661,
+      "speaker": null,
+      "start": 1440.206,
+      "end": 1443.706,
+      "text": "So the the question being around T3 code"
+    },
+    {
+      "index": 662,
+      "speaker": null,
+      "start": 1442.406,
+      "end": 1445.406,
+      "text": "or any of these things like Hurter or"
+    },
+    {
+      "index": 663,
+      "speaker": null,
+      "start": 1443.706,
+      "end": 1447.206,
+      "text": "any of these things that like report"
+    },
+    {
+      "index": 664,
+      "speaker": null,
+      "start": 1445.406,
+      "end": 1448.806,
+      "text": "like what's it working on? I think it"
+    },
+    {
+      "index": 665,
+      "speaker": null,
+      "start": 1447.206,
+      "end": 1450.906,
+      "text": "has helped in the sense that I'm not"
+    },
+    {
+      "index": 666,
+      "speaker": null,
+      "start": 1448.806,
+      "end": 1452.006,
+      "text": "checking. I'm not going back to check."
+    },
+    {
+      "index": 667,
+      "speaker": null,
+      "start": 1450.906,
+      "end": 1453.606,
+      "text": "How are you doing? How are you doing?"
+    },
+    {
+      "index": 668,
+      "speaker": null,
+      "start": 1452.006,
+      "end": 1455.4060000000002,
+      "text": "How are you doing? Sometimes T3 code"
+    },
+    {
+      "index": 669,
+      "speaker": null,
+      "start": 1453.606,
+      "end": 1456.806,
+      "text": "gets out of sync with that. I I found"
+    },
+    {
+      "index": 670,
+      "speaker": null,
+      "start": 1455.406,
+      "end": 1459.106,
+      "text": "that Hurter maybe did a better job of"
+    },
+    {
+      "index": 671,
+      "speaker": null,
+      "start": 1456.806,
+      "end": 1461.2060000000001,
+      "text": "like reporting what the status was. So I"
+    },
+    {
+      "index": 672,
+      "speaker": null,
+      "start": 1459.106,
+      "end": 1463.106,
+      "text": "do find myself getting back into"
+    },
+    {
+      "index": 673,
+      "speaker": null,
+      "start": 1461.206,
+      "end": 1464.606,
+      "text": "checking a lot."
+    },
+    {
+      "index": 674,
+      "speaker": null,
+      "start": 1463.106,
+      "end": 1467.406,
+      "text": "But having those systems to report"
+    },
+    {
+      "index": 675,
+      "speaker": null,
+      "start": 1464.606,
+      "end": 1468.806,
+      "text": "whatever definitely helps"
+    },
+    {
+      "index": 676,
+      "speaker": null,
+      "start": 1467.406,
+      "end": 1470.907,
+      "text": "because"
+    },
+    {
+      "index": 677,
+      "speaker": null,
+      "start": 1468.806,
+      "end": 1473.007,
+      "text": "yeah, you otherwise you're just context"
+    },
+    {
+      "index": 678,
+      "speaker": null,
+      "start": 1470.907,
+      "end": 1473.807,
+      "text": "switching constantly, which can really"
+    },
+    {
+      "index": 679,
+      "speaker": null,
+      "start": 1473.007,
+      "end": 1476.207,
+      "text": "get in trouble."
+    },
+    {
+      "index": 680,
+      "speaker": null,
+      "start": 1473.807,
+      "end": 1478.307,
+      "text": ">> Yeah, for sure."
+    },
+    {
+      "index": 681,
+      "speaker": null,
+      "start": 1476.207,
+      "end": 1481.307,
+      "text": ">> I want to dovetail into that context"
+    },
+    {
+      "index": 682,
+      "speaker": null,
+      "start": 1478.307,
+      "end": 1483.707,
+      "text": "switching. So you talked about you know"
+    },
+    {
+      "index": 683,
+      "speaker": null,
+      "start": 1481.307,
+      "end": 1486.207,
+      "text": "some of people running multiple agents"
+    },
+    {
+      "index": 684,
+      "speaker": null,
+      "start": 1483.707,
+      "end": 1488.507,
+      "text": "at a time and doing you know multiple"
+    },
+    {
+      "index": 685,
+      "speaker": null,
+      "start": 1486.207,
+      "end": 1489.807,
+      "text": "streams of work. This is like context"
+    },
+    {
+      "index": 686,
+      "speaker": null,
+      "start": 1488.507,
+      "end": 1490.107,
+      "text": "switching on steroids."
+    },
+    {
+      "index": 687,
+      "speaker": null,
+      "start": 1489.807,
+      "end": 1491.707,
+      "text": ">> Yeah."
+    },
+    {
+      "index": 688,
+      "speaker": null,
+      "start": 1490.107,
+      "end": 1493.807,
+      "text": ">> So has anybody"
+    },
+    {
+      "index": 689,
+      "speaker": null,
+      "start": 1491.707,
+      "end": 1495.4070000000002,
+      "text": "actually measured the effectiveness of"
+    },
+    {
+      "index": 690,
+      "speaker": null,
+      "start": 1493.807,
+      "end": 1498.507,
+      "text": "that? Like, yeah, I'm doing five things"
+    },
+    {
+      "index": 691,
+      "speaker": null,
+      "start": 1495.407,
+      "end": 1502.907,
+      "text": "at a time, but am I doing them great, or"
+    },
+    {
+      "index": 692,
+      "speaker": null,
+      "start": 1498.507,
+      "end": 1505.007,
+      "text": "am I just creating a mega slop 5X? Or,"
+    },
+    {
+      "index": 693,
+      "speaker": null,
+      "start": 1502.907,
+      "end": 1507.107,
+      "text": "like, has anybody actually benchmarked"
+    },
+    {
+      "index": 694,
+      "speaker": null,
+      "start": 1505.007,
+      "end": 1508.9070000000002,
+      "text": "the effectiveness of work of, like,"
+    },
+    {
+      "index": 695,
+      "speaker": null,
+      "start": 1507.107,
+      "end": 1511.607,
+      "text": "\"Hey, I'm just working with one agent on"
+    },
+    {
+      "index": 696,
+      "speaker": null,
+      "start": 1508.907,
+      "end": 1513.5069999999998,
+      "text": "this one problem to completion\" versus"
+    },
+    {
+      "index": 697,
+      "speaker": null,
+      "start": 1511.607,
+      "end": 1516.107,
+      "text": "\"I'm working with five agents or 10"
+    },
+    {
+      "index": 698,
+      "speaker": null,
+      "start": 1513.507,
+      "end": 1517.9070000000002,
+      "text": "agents doing 10 things at a time and"
+    },
+    {
+      "index": 699,
+      "speaker": null,
+      "start": 1516.107,
+      "end": 1518.507,
+      "text": "none of them ever end up being any"
+    },
+    {
+      "index": 700,
+      "speaker": null,
+      "start": 1517.907,
+      "end": 1520.2069999999999,
+      "text": "good\"?"
+    },
+    {
+      "index": 701,
+      "speaker": null,
+      "start": 1518.507,
+      "end": 1522.107,
+      "text": ">> Yeah. There was actually I think it was"
+    },
+    {
+      "index": 702,
+      "speaker": null,
+      "start": 1520.207,
+      "end": 1523.4070000000002,
+      "text": "Stanford. Somebody did a report on that"
+    },
+    {
+      "index": 703,
+      "speaker": null,
+      "start": 1522.107,
+      "end": 1525.307,
+      "text": "and it was"
+    },
+    {
+      "index": 704,
+      "speaker": null,
+      "start": 1523.407,
+      "end": 1527.307,
+      "text": "that developers were actually slower"
+    },
+    {
+      "index": 705,
+      "speaker": null,
+      "start": 1525.307,
+      "end": 1529.107,
+      "text": "than they reported when using multiple"
+    },
+    {
+      "index": 706,
+      "speaker": null,
+      "start": 1527.307,
+      "end": 1530.807,
+      "text": "agent, but I I that report was pretty"
+    },
+    {
+      "index": 707,
+      "speaker": null,
+      "start": 1529.107,
+      "end": 1532.807,
+      "text": "heavily criticized for a number of"
+    },
+    {
+      "index": 708,
+      "speaker": null,
+      "start": 1530.807,
+      "end": 1534.707,
+      "text": "reasons. I also don't know, so I don't"
+    },
+    {
+      "index": 709,
+      "speaker": null,
+      "start": 1532.807,
+      "end": 1536.207,
+      "text": "want to like state that as fact, but I"
+    },
+    {
+      "index": 710,
+      "speaker": null,
+      "start": 1534.707,
+      "end": 1537.4070000000002,
+      "text": "mean I think you're not wrong about that"
+    },
+    {
+      "index": 711,
+      "speaker": null,
+      "start": 1536.207,
+      "end": 1539.507,
+      "text": "because"
+    },
+    {
+      "index": 712,
+      "speaker": null,
+      "start": 1537.407,
+      "end": 1541.7069999999999,
+      "text": "I have found personally when I'm working"
+    },
+    {
+      "index": 713,
+      "speaker": null,
+      "start": 1539.507,
+      "end": 1544.007,
+      "text": "on one thing and I'm focused on it and"
+    },
+    {
+      "index": 714,
+      "speaker": null,
+      "start": 1541.707,
+      "end": 1546.6070000000002,
+      "text": "I'm more direct about it, it's better. I"
+    },
+    {
+      "index": 715,
+      "speaker": null,
+      "start": 1544.007,
+      "end": 1548.607,
+      "text": "get it done and I'm not like getting"
+    },
+    {
+      "index": 716,
+      "speaker": null,
+      "start": 1546.607,
+      "end": 1551.507,
+      "text": "sidetracked on any things. I think my"
+    },
+    {
+      "index": 717,
+      "speaker": null,
+      "start": 1548.607,
+      "end": 1553.507,
+      "text": "problem with coding even before AI was"
+    },
+    {
+      "index": 718,
+      "speaker": null,
+      "start": 1551.507,
+      "end": 1555.707,
+      "text": "getting sidetracked down"
+    },
+    {
+      "index": 719,
+      "speaker": null,
+      "start": 1553.507,
+      "end": 1557.807,
+      "text": "different pathways that are not relevant"
+    },
+    {
+      "index": 720,
+      "speaker": null,
+      "start": 1555.707,
+      "end": 1559.707,
+      "text": "to what I'm working on. And the problem"
+    },
+    {
+      "index": 721,
+      "speaker": null,
+      "start": 1557.807,
+      "end": 1562.307,
+      "text": "is is that AI coding has made that worse"
+    },
+    {
+      "index": 722,
+      "speaker": null,
+      "start": 1559.707,
+      "end": 1564.4070000000002,
+      "text": "because now if I have any idea that just"
+    },
+    {
+      "index": 723,
+      "speaker": null,
+      "start": 1562.307,
+      "end": 1566.607,
+      "text": "pops up at any given point, I can go"
+    },
+    {
+      "index": 724,
+      "speaker": null,
+      "start": 1564.407,
+      "end": 1568.907,
+      "text": "prompt and investigate that now I got"
+    },
+    {
+      "index": 725,
+      "speaker": null,
+      "start": 1566.607,
+      "end": 1571.2069999999999,
+      "text": "two more threads open. So I I would I"
+    },
+    {
+      "index": 726,
+      "speaker": null,
+      "start": 1568.907,
+      "end": 1572.607,
+      "text": "would suspect that honestly that"
+    },
+    {
+      "index": 727,
+      "speaker": null,
+      "start": 1571.207,
+      "end": 1575.1070000000002,
+      "text": "that you're you're on to something"
+    },
+    {
+      "index": 728,
+      "speaker": null,
+      "start": 1572.607,
+      "end": 1576.107,
+      "text": "there. Yeah, absolutely."
+    },
+    {
+      "index": 729,
+      "speaker": null,
+      "start": 1575.107,
+      "end": 1577.607,
+      "text": "Cool."
+    },
+    {
+      "index": 730,
+      "speaker": null,
+      "start": 1576.107,
+      "end": 1579.107,
+      "text": "Um"
+    },
+    {
+      "index": 731,
+      "speaker": null,
+      "start": 1577.607,
+      "end": 1580.907,
+      "text": ">> Mention we're going to be live later."
+    },
+    {
+      "index": 732,
+      "speaker": null,
+      "start": 1579.107,
+      "end": 1582.607,
+      "text": ">> Oh yes."
+    },
+    {
+      "index": 733,
+      "speaker": null,
+      "start": 1580.907,
+      "end": 1584.807,
+      "text": "CJ and I are going to be live later in"
+    },
+    {
+      "index": 734,
+      "speaker": null,
+      "start": 1582.607,
+      "end": 1586.307,
+      "text": "the hallway at 12:40. We're going to be"
+    },
+    {
+      "index": 735,
+      "speaker": null,
+      "start": 1584.807,
+      "end": 1587.707,
+      "text": "talking all kinds of stuff. If you want"
+    },
+    {
+      "index": 736,
+      "speaker": null,
+      "start": 1586.307,
+      "end": 1590.207,
+      "text": "to come and ask more questions, we can"
+    },
+    {
+      "index": 737,
+      "speaker": null,
+      "start": 1587.707,
+      "end": 1591.707,
+      "text": "do it live too. I think that's all it"
+    },
+    {
+      "index": 738,
+      "speaker": null,
+      "start": 1590.207,
+      "end": 1593.509,
+      "text": "for my time"
+    },
+    {
+      "index": 739,
+      "speaker": null,
+      "start": 1591.707,
+      "end": 1594.709,
+      "text": "and you can check us out there 12:40"
+    },
+    {
+      "index": 740,
+      "speaker": null,
+      "start": 1593.509,
+      "end": 1597.309,
+      "text": "we'll be there."
+    },
+    {
+      "index": 741,
+      "speaker": null,
+      "start": 1594.709,
+      "end": 1597.309,
+      "text": "Cool, thank you."
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 89.0,
+      "end_iso": "00:01:29",
+      "title": "Introduction"
+    },
+    {
+      "index": 1,
+      "start": 89.0,
+      "start_iso": "00:01:29",
+      "end": 238.0,
+      "end_iso": "00:03:58",
+      "title": "Personal experience with stress and AI coding"
+    },
+    {
+      "index": 2,
+      "start": 238.0,
+      "start_iso": "00:03:58",
+      "end": 371.0,
+      "end_iso": "00:06:11",
+      "title": "Survey results: difficulty stopping"
+    },
+    {
+      "index": 3,
+      "start": 371.0,
+      "start_iso": "00:06:11",
+      "end": 450.0,
+      "end_iso": "00:07:30",
+      "title": "The pull of variable rewards"
+    },
+    {
+      "index": 4,
+      "start": 450.0,
+      "start_iso": "00:07:30",
+      "end": 556.0,
+      "end_iso": "00:09:16",
+      "title": "Pressure to produce more"
+    },
+    {
+      "index": 5,
+      "start": 556.0,
+      "start_iso": "00:09:16",
+      "end": 711.0,
+      "end_iso": "00:11:51",
+      "title": "Parallel agents and decision fatigue"
+    },
+    {
+      "index": 6,
+      "start": 711.0,
+      "start_iso": "00:11:51",
+      "end": 816.0,
+      "end_iso": "00:13:36",
+      "title": "Changing enjoyment of coding"
+    },
+    {
+      "index": 7,
+      "start": 816.0,
+      "start_iso": "00:13:36",
+      "end": 1045.0,
+      "end_iso": "00:17:25",
+      "title": "Coding skills and learning new habits"
+    },
+    {
+      "index": 8,
+      "start": 1045.0,
+      "start_iso": "00:17:25",
+      "end": 1170.0,
+      "end_iso": "00:19:30",
+      "title": "Building better habits"
+    },
+    {
+      "index": 9,
+      "start": 1170.0,
+      "start_iso": "00:19:30",
+      "end": 1281.0,
+      "end_iso": "00:21:21",
+      "title": "Reducing overload and stepping away"
+    },
+    {
+      "index": 10,
+      "start": 1281.0,
+      "start_iso": "00:21:21",
+      "end": 1413.0,
+      "end_iso": "00:23:33",
+      "title": "Phone agents and work boundaries"
+    },
+    {
+      "index": 11,
+      "start": 1413.0,
+      "start_iso": "00:23:33",
+      "end": 1613.0,
+      "end_iso": "00:26:53",
+      "title": "Q&A: status updates and context switching"
+    }
+  ]
+}

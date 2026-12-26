@@ -1,0 +1,5952 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+    "video_id": "jluFLznjXSo",
+    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+    "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran’s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-12-05",
+    "duration_seconds": 1641,
+    "language_code": "es",
+    "language_name": "Spanish",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:41:19+00:00"
+  },
+  "stats": {
+    "segment_count": 802,
+    "chunk_count": 23,
+    "speaker_count": 0,
+    "word_count": 4683,
+    "character_count": 26691,
+    "time_span_seconds": 1626
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1185,
+      "time_start_iso": "00:00:12",
+      "time_end_iso": "00:01:20",
+      "speakers": [],
+      "text": "Voy a hablarles sobre el equipo de datos . Así que Fivetran sirve a los equipos de datos, Fivetran y dbt Labs. Si están en el mundo de los datos, probablemente escucharon a principios de este año que estas dos empresas se fusionaron. Una combinación hecha en el cielo. Ahora podemos mover sus datos y transformarlos . Y lo hacemos para miles de empresas. Llevamos haciéndolo más de 10 años. Este es casi el único trabajo que he tenido. Es el único trabajo que tuve después de ser científico. Así que llevamos tiempo en esto, pero este, como muchos mundos, está en una era de cambios rápidos. Y es una era de cambios rápidos para nosotros como proveedores, pero también es una era de cambios rápidos para los ingenieros que trabajan con datos de cualquier forma y para los equipos de datos en particular. Los agentes de IA son muy buenos escribiendo consultas SQL y creando gráficos. Y muchas de las actividades del equipo de datos son cosas que las IA pueden hacer. Pero hay buenas noticias, y es que los equipos de datos tienen un nuevo trabajo que es conectar esa IA al contexto. Así que su antiguo trabajo era la inteligencia de negocios, pero la inteligencia de negocios ha muerto."
+    },
+    {
+      "index": 1,
+      "text_start": 1186,
+      "text_end": 2384,
+      "time_start_iso": "00:01:18",
+      "time_end_iso": "00:02:39",
+      "speakers": [],
+      "text": "Ahora tenemos artefactos en lugar de tableros. No los llamen tableros, son artefactos. Y esto no es solo un discurso de marketing vacío. Algo realmente ha cambiado. Gran parte del trabajo de tableros que solían hacer los humanos realmente puede y debe ser hecho por IA ahora. Y probablemente deberíamos tener más tableros que duren menos tiempo porque ahora son muy rápidos de crear. Pero esos tableros deben dar respuestas correctas. Y no solo necesitamos crear tableros, sino que queremos conectar agentes de IA autónomos a los datos. Y esos agentes de IA autónomos también tienen preguntas para las cuales necesitan respuestas basadas en datos. Así que debemos preguntarnos, ¿cómo hacemos posible esto? ¿Cómo logramos que su jefe de ventas, cuando entre a su asistente de IA Claude , ChatGPT o Slack, pregunte: dame tus tres mejores ideas para mejorar la conversión del pipeline? A la gente le encanta hacer preguntas muy abiertas a los agentes de IA y, de hecho, ese es un buen patrón. Es una práctica que se quiere fomentar. ¿Cómo nos aseguramos de que realmente dé respuestas de alta calidad a este tipo de preguntas? Bueno, en los últimos seis meses ha empezado a surgir un patrón sobre cómo"
+    },
+    {
+      "index": 2,
+      "text_start": 2385,
+      "text_end": 3562,
+      "time_start_iso": "00:02:37",
+      "time_end_iso": "00:03:49",
+      "speakers": [],
+      "text": "hacer esto bien. Y lo hemos visto en un grupo de diferentes empresas orientadas a la tecnología. Así que aquí hay algunos ejemplos. Ramp, una empresa que muchos probablemente conocen, hacen tarjetas de crédito corporativas y herramientas relacionadas con ello. Ellos han estado a la vanguardia en esta área desde hace un tiempo. Comenzaron a hacer esto el año pasado. Lo que hicieron fue crear un analista de datos agéntico que está conectado a sus datos, los cuales modelan con DBT y almacenan en Snowflake. Crearon un analista de datos agéntico que se conecta a esos datos. Stripe ha hecho algo similar. A la gente le gusta ponerles nombres divertidos a sus analistas. Lo llaman Kai. Y es su agente de inteligencia artificial de conocimiento. ¿Saben?,me acabo de dar cuenta de que Kai es un acrónimo. Hace cinco segundos que caí en la cuenta . Así que, Kai, al igual que Ramp, se conecta a sus datos en la plataforma de datos de Stripe. DoorDash tiene uno que llaman Vera, el cual, de nuevo, se conecta a datos modelados. DoorDash es, de hecho, un gran cliente de FiveTran, FiveTran y DBT . Ellos replican sus datos, los modelan y luego conectan la IA a esos datos modelados."
+    },
+    {
+      "index": 3,
+      "text_start": 3563,
+      "text_end": 4759,
+      "time_start_iso": "00:03:47",
+      "time_end_iso": "00:05:03",
+      "speakers": [],
+      "text": "Y no son solo las empresas emergentes; los laboratorios de IA están haciendo lo mismo. OpenAI y Anthropic, ambos clientes antiguos de FiveTran desde que establecieron su primera pila de datos, han creado internamente agentes de datos que se conectan a sus plataformas de datos. Todos ellos han escrito sobre esto en sus blogs, y les animo a que lo lean como una forma de aprender sobre las mejores prácticas. Lo que todos tienen en común es que están conectando sus IAs a la misma pila de datos que construyeron para servir a la inteligencia empresarial. Así que la misma pila de datos que ha servido a los humanos durante años en estas empresas, la están usando como fuente de verdad para los agentes de IA que tienen preguntas sobre los datos. Se ve más o menos así. La IA, desde este punto de vista, es un nuevo consumidor de la pila de datos. Tienes todos tus sistemas empresariales, replicas los datos en un almacén o lago de datos, y solías conectar tus herramientas de inteligencia empresarial a ese almacén de datos. Todavía lo haces por un poco más de tiempo, y ahora conectas tus agentes de IA a esa misma pila de datos. Y resulta que esto funciona extremadamente bien. Una de las cosas"
+    },
+    {
+      "index": 4,
+      "text_start": 4760,
+      "text_end": 5936,
+      "time_start_iso": "00:05:01",
+      "time_end_iso": "00:06:07",
+      "speakers": [],
+      "text": "curiosas de las IAs es que son muy antropomórficas. Actúan mucho como las personas. Por lo tanto, las mismas cosas que hacen que los datos funcionen bien para las personas, hacen que funcionen bien para las IAs. Tienes que tomar los datos de todos los sistemas empresariales. Quieres ponerlos en una sola base de datos para poder realizar uniones entre sistemas. Quieres modelar esos datos. Quieres modelar esos datos de una manera que sea específica para tu negocio. Y el modelado es fundamentalmente un ejercicio de simplificación. Estás presentando una visión simplificada de lo que probablemente es información muy desordenada y compleja que reside en los sistemas de registro. Así que todas las inversiones que has estado haciendo para organizar tu patrimonio de datos para humanos durante años son exactamente las mismas en las que quieres construir para las IA. Hay algunas cosas nuevas que querrás hacer. Las IA pueden atravesar dominios que, eh , anteriormente eran difíciles para las personas. Eh, el gran tema son los datos no estructurados. Realmente puedes hacer cosas significativas con datos no estructurados usando IA, porque su capacidad para, eh, leer a gran"
+    },
+    {
+      "index": 5,
+      "text_start": 5937,
+      "text_end": 7101,
+      "time_start_iso": "00:06:04",
+      "time_end_iso": "00:07:14",
+      "speakers": [],
+      "text": "velocidad es tan extraordinaria, eh, que pueden ir y leer mil transcripciones de llamadas con clientes que cumplen ciertas características y cosas así. Así que hay, hay algunas cosas nuevas que necesitas hacer, pero hay muchos patrones existentes que funcionan bien y sobre los que deberías construir cuando quieras conectar la IA a los datos. Ahora, lo que no deberías hacer, y lo que ninguna de estas compañías que acabo de mencionar está haciendo, es el enfoque de la red MCP, donde conectas a tu asistente de IA mediante conexiones MCP a todos tus diferentes sistemas de registro. Esto es un poco contraintuitivo. Podrías preguntar: si quiero conectar mi agente de IA a mis datos de Salesforce, ¿no debería conectarlo al conector de Salesforce? Eso parecería, suena como una buena idea. Estoy de acuerdo. Esto no funciona bien. Y la razón por la que no funciona bien, piensa en una persona. Si le dijeras a un analista: quiero que respondas una pregunta sobre lo que sucede en nuestro negocio y quiero que lo hagas simplemente iniciando sesión en todos estos sistemas diferentes y navegando. Podrían hacerlo. Les tomaría como un año y cometerían muchos errores"
+    },
+    {
+      "index": 6,
+      "text_start": 7102,
+      "text_end": 8295,
+      "time_start_iso": "00:07:11",
+      "time_end_iso": "00:08:16",
+      "speakers": [],
+      "text": ". Es un proceso muy propenso a errores. Intentar responder preguntas sobre datos a través de herramientas MCP es algo así . Te encuentras con estos problemas. Los datos están muy desordenados en estos sistemas de origen. Si no tienes un Salesforce desordenado, vete al. Estoy molesto contigo si no tienes un Salesforce desordenado. Nosotros tenemos un Salesforce especialmente desordenado, pero no reclamaría ser el campeón porque ese es un concurso que no tiene campeón. Así que los datos están muy desordenados . Los datos en el almacén de datos han sido limpiados y organizados de acuerdo con las reglas de tu negocio. Es por eso que tenemos almacenes de datos, pero no es así en los sistemas de registro. Además, los lenguajes de consulta son terribles. Si le haces preguntas sobre datos a un agente y ese agente está conectado a estos servidores MCP, tendrá que ejecutar las llamadas consultas, que son el dialecto tonto de SQL de Salesforce. Tendrá que ejecutar consultas JQL, que son tan tontas que ni siquiera son un dialecto de SQL. Si sabes qué es JQL, lo siento. Conozco JQL porque escribí nuestro conector original de Jira hace mucho tiempo. O, ya sabes, si te conectas al servidor"
+    },
+    {
+      "index": 7,
+      "text_start": 8296,
+      "text_end": 9483,
+      "time_start_iso": "00:08:14",
+      "time_end_iso": "00:09:16",
+      "speakers": [],
+      "text": "MCP de Slack, lo único que tienes son los términos de búsqueda que escribes en la barra de Slack. Esa es tu herramienta para buscar en los datos. Imagínate intentar responder a una pregunta sobre datos con esos lenguajes de consulta. ¿Y ni siquiera puedes hacer uniones entre fuentes, verdad? Todos los datos viven en sistemas diferentes. Así que, aunque parezca una buena idea usar MCP para resolver este problema de obtener contexto para tus agentes de IA, en realidad es una idea terrible porque falla en la práctica. Las herramientas MCP siguen siendo útiles. Son útiles para tomar medidas o para recuperar registros individuales que acaban de actualizarse. Los MCP están federados, por lo que no tienen latencia. Así que tienen un papel que desempeñar en este sistema, pero no son la forma en que deberías recopilar contexto sobre el mundo de tu negocio para tus agentes de IA. Deberías construirlo sobre tu pila de datos, como hacen todas las empresas que acabo de mencionar. Y así es como lo hacemos en Fivetran. Llevamos haciéndolo de esta manera un par de años. Así que este es un pequeño diagrama de cómo se ve esto realmente en Fivetran. Tenemos varios clientes diferentes que"
+    },
+    {
+      "index": 8,
+      "text_start": 9484,
+      "text_end": 10678,
+      "time_start_iso": "00:09:14",
+      "time_end_iso": "00:10:21",
+      "speakers": [],
+      "text": "leen los datos. Tenemos Slack. De hecho, tenemos un bot de datos en Slack como muchas de esas empresas que mencioné antes. Tenemos a Claude conectado directamente. Así que puedes hacerle preguntas a Claude. Le hice una pregunta a Claude en el tren de camino hacia aquí. Y todavía está trabajando en ello. Aún no sé la respuesta. Y puedes conectar agentes autónomos a la misma infraestructura. En Fivetran tenemos nuestro agente de soporte autónomo, que responderá algunas de tus preguntas. Si eres usuario de Fivetran y haces el tipo de pregunta correcto en el que el agente puede estar muy seguro de que conoce la respuesta correcta, simplemente seguirá adelante y responderá a tu pregunta. Y la forma en que lo hace es conectándose a esta misma pila de datos . La misma pila de datos que creamos originalmente para servir a BI ahora es compatible con un agente de soporte autónomo y funciona muy bien. Todos se conectan a través de un servidor MCP, ya que el MCP es, en esencia, un protocolo que se usa para conectar cualquier tipo de herramienta externa. No hay nada bueno ni malo en el MCP, aunque acabo de decir que no dependan de servidores MCP en la diapositiva anterior. En realidad, el"
+    },
+    {
+      "index": 9,
+      "text_start": 10679,
+      "text_end": 11855,
+      "time_start_iso": "00:10:20",
+      "time_end_iso": "00:11:35",
+      "speakers": [],
+      "text": "problema no es el MCP. Son las herramientas. Se conectan a nuestro almacén de datos BigQuery, que contiene un modelo DBT gigante que ha evolucionado gradualmente durante los últimos 10 años, el mismo que respalda nuestras herramientas de BI. Hay un par de problemas para los que debes encontrar soluciones para incorporar el dominio no estructurado y darle al agente un mapa de la base de datos. No querrás simplemente conectar el agente a la base de datos y decirle que busque a ver qué encuentra. No obtendrás buenas respuestas. Ya lo hemos intentado . Obtendrás mejores respuestas que hace 6 meses porque están mejorando en eso. Pero, en general, ese no es un buen enfoque. Tienes que darle algún tipo de mapa de la base de datos. La forma en que recomendamos resolver esto es que hay muchos proveedores que te venderán herramientas para darte un catálogo de contexto que poner frente a tu base de datos. Y estoy aquí para decirte que no necesitas ninguna de ellas. Es una base de datos. Los metadatos son un tipo de datos. ¿Sabes dónde podrías poner esos metadatos sobre lo que hay en tu base de datos? También en tu base de datos. Y esta es nuestra modesta propuesta para"
+    },
+    {
+      "index": 10,
+      "text_start": 11856,
+      "text_end": 13055,
+      "time_start_iso": "00:11:33",
+      "time_end_iso": "00:12:43",
+      "speakers": [],
+      "text": "resolverlo. Tiene un sitio web. Es un estándar. Es el estándar más sencillo del mundo. Es como si fuera agents.md, pero para bases de datos. Sugerimos que una excelente manera de resolver este problema, la forma en que lo resolvemos , es creando un esquema especial en tu base de datos llamado \"agents\". Y luego pones en él una tabla llamada \" root\" que literalmente tiene una columna de bloques de texto en markdown que describen el resto de las tablas en el esquema de agentes. Y el resto de las tablas dependerán del usuario. Les voy a mostrar una demostración aquí de cómo se ve esto. Pero la instancia de producción de FiveTran en realidad tiene un montón de metadatos de Looker. Así que las tablas después de la tabla raíz son una representación del modelo de Looker, porque esa es la mejor fuente de metadatos en Fivetran ahora mismo. Um. Y este patrón funciona extremadamente bien porque los agentes y las bases de datos son la combinación perfecta. Tienen exactamente una imagen especular de las fortalezas y debilidades del otro . Um, los agentes son algo locos si estás acostumbrado a un software determinista . Pueden interpretar preguntas abiertas, algo que ningún otro tipo de software"
+    },
+    {
+      "index": 11,
+      "text_start": 13056,
+      "text_end": 14248,
+      "time_start_iso": "00:12:41",
+      "time_end_iso": "00:13:48",
+      "speakers": [],
+      "text": "puede hacer realmente. Um, pueden exhibir algún tipo de comprensión de las ideas. Uh, y pueden explicarte las respuestas en un lenguaje sencillo. Um, esos son atributos asombrosos. Sin embargo, no pueden recordar absolutamente nada. Son como el tipo en Memento que tiene que escribirse notas a sí mismo. No sé si alguna vez vieron esa película. Si no la han visto, es una gran película. Uh, quien tiene que escribirse notas. Esta es más o menos la que hizo famoso a Christopher Nolan. Um, probablemente haya algún fan de Christopher Nolan aquí que diga que esa no fue la que lo hizo famoso. Había otra película antes de esa . Así que, um, los agentes no pueden recordar nada. Uh, y son muy no deterministas. Um, las bases de datos son exactamente lo opuesto. Solo recuerdan cosas. No pueden hacer nada más. Uh, y por eso representan este matrimonio perfecto con los agentes. Puedes guardar ahí los datos de tu negocio y también puedes almacenar en un montón de tablas pequeñas, en un esquema especial, un mapa del resto de la base de datos que sirva de guía para ese agente. Um, y ni siquiera tienes que comprar nada que no tuvieras ya si eres usuario de la pila de datos moderna. Uh, así que"
+    },
+    {
+      "index": 12,
+      "text_start": 14249,
+      "text_end": 15427,
+      "time_start_iso": "00:13:47",
+      "time_end_iso": "00:14:55",
+      "speakers": [],
+      "text": "les voy a mostrar una pequeña demostración de, oh, y una última cosa sobre los datos no estructurados, que les mostré en la diapositiva anterior. Um. Uh, el dominio no estructurado, que es algo nuevo en el mundo de la analítica. Por lo general, no nos preocupábamos por los datos no estructurados si solo construíamos tableros, porque los tableros realmente no pueden hacer nada con datos no estructurados. Pero ahora sí puedes. Los agentes simplemente pueden leerlos. Uh, necesitas una forma de hacer que esos datos no estructurados sean buscables. Uh, y otra cosa que no necesitas comprar es una base de datos vectorial separada , porque todas las plataformas de datos principales ahora ofrecen índices vectoriales integrados y también funcionan muy bien. Y es realmente conveniente tener todo en una sola base de datos, un tema al que volveré una y otra vez. Incluso si hay otros índices vectoriales que son ligeramente mejores, tenerlo todo en un solo sistema donde puedas escribir consultas híbridas es realmente útil, como verán. Así que usen los índices vectoriales de la base de datos. Así que les voy a dar una pequeña demostración de cómo podemos armar esto realmente."
+    },
+    {
+      "index": 13,
+      "text_start": 15428,
+      "text_end": 16619,
+      "time_start_iso": "00:14:52",
+      "time_end_iso": "00:16:02",
+      "speakers": [],
+      "text": "Y necesitamos un, necesitamos un caso de uso. En realidad no voy a mostrarles los datos internos de FiveTran, ya que son muy extensos y tomaría mucho tiempo explicarlos. Primero tendría que integrarlos a la empresa. En su lugar, haré una demostración con algunos datos de la F1. Espero que haya algunos fanáticos de la F1 en la audiencia que puedan hacer preguntas. Ahí vamos. Siempre hay un par. El conjunto de datos de la F1 es muy bueno porque, primero que nada, hay un gran portal de datos públicos que contiene toda la información de la F1. Es muy detallado. Incluso tiene telemetría sobre dónde está cada auto en cada momento. Así que es un conjunto de datos estructurados bastante completo, pero también tiene un dominio no estructurado . Están las reglas de la F1 y el glosario con toda la terminología en el sitio web de la F1, que también vamos a ingerir a la base de datos. Dato curioso, se puede poner texto no estructurado en bases de datos SQL; a menos que estés en 1975 y usando Oracle de 1975, puedes poner bloques gigantes de texto en las bases de datos. Ahora son muy buenas para eso. A veces parece que la gente piensa que cada vez que tienes un archivo o una cadena larga"
+    },
+    {
+      "index": 14,
+      "text_start": 16620,
+      "text_end": 17804,
+      "time_start_iso": "00:16:00",
+      "time_end_iso": "00:17:08",
+      "speakers": [],
+      "text": "de texto, tienes que ponerlo en S3 o algo así. No es así. Las columnas de texto funcionan muy bien. Así que vamos a poner esos datos no estructurados en la misma base de datos. Y también tenemos las transcripciones de las conferencias de prensa. Es un conjunto de datos bien completo, pero es algo de lo que todos saben un poco. Todos saben qué son y qué son las carreras. Um, así que nuestras fuentes están ahí a la izquierda. Tenemos la API de Open F1 que contiene todos los datos estructurados. Tenemos el sitio web de la F1, que tiene todo el dominio no estructurado y todas las transcripciones de las conferencias de prensa posteriores a las carreras. Y luego vamos a usar FiveTran para escribir y ejecutar un par de conectores que repliquen todos estos datos. Así que yo, y por yo me refiero a mi amigo Codex, creamos dos conectores usando el SDK de conectores de FiveTran , que es una forma de escribir la parte de captura de un conector de FiveTran que luego puedes ejecutar en la plataforma de FiveTran. Refleja todas las lecciones que hemos aprendido a lo largo de los años sobre cómo hacer grandes conectores en una buena API de Python. Y les recomiendo que no lo usen. Les"
+    },
+    {
+      "index": 15,
+      "text_start": 17805,
+      "text_end": 19002,
+      "time_start_iso": "00:17:06",
+      "time_end_iso": "00:18:14",
+      "speakers": [],
+      "text": "recomiendo que dejen que su agente de IA lo use con nuestra habilidad de SDK de conectores y les escribirá conectores magníficos para cualquier fuente de datos que deseen. Y eso deposita todos los datos en BigQuery. En esta demostración utilicé BigQuery y un conjunto de tablas de origen, y luego usamos DBT para modelar esos datos. Los datos salen de la API en un formato un poco extraño. Las APIs suelen ser algo extrañas, así que tenemos que normalizar un poco los datos para que sean fáciles de navegar y entender para el agente. Y ahí es donde realizamos nuestra vectorización. Entonces, simplemente usamos un modelo DBT regular en el almacén de datos para vectorizar incrementalmente el dominio no estructurado y así poder buscar en él . Y luego vamos a usar un agente de Gemini , solo porque fue conveniente cuando lo configuré en Google Cloud, pero podrías usar cualquier otra cosa. Podría ser tu propio agente, podría ser Claude, podría ser ChatGPT. Ninguno de estos componentes es realmente propietario. Esto es solo un patrón de cómo ensamblar estas cosas, y el prompt del sistema de ese agente simplemente dice que vaya a agents.root y allí encontrará todo lo demás que necesita saber."
+    },
+    {
+      "index": 16,
+      "text_start": 19003,
+      "text_end": 20199,
+      "time_start_iso": "00:18:12",
+      "time_end_iso": "00:19:36",
+      "speakers": [],
+      "text": "Por lo tanto, a medida que los datos en la base de datos evolucionan, el agente detectará automáticamente esos cambios porque su prompt de sistema es así de largo. Y luego tenemos un conjunto de evaluaciones. Todos los sistemas de agentes necesitan evaluaciones. Son el equivalente a los puntos de referencia de rendimiento. Son simplemente preguntas con respuestas correctas conocidas que utilizas para asegurarte de no romperlo después de haberlo construido. Así que, un rápido recorrido por cómo se ven estas piezas. Este es un pequeño fragmento del conector; llama a las APIs, extrae e interpreta las respuestas y coloca las filas en el destino. Este es un ejemplo de cómo se ve un modelo DBT. Si no eres usuario de DBT, los modelos DBT son básicamente consultas SQL con algunos pequeños pragmas en bloques Jinja que indican cómo convertir esto en un pipeline de datos. Y puedes ver que lo que estamos diciendo aquí básicamente es que quiero vectorizar el texto del glosario de F1. Quiero vectorizarlo en embeddings y luego otra parte del modelo DBT dice que cree un índice vectorial para que pueda buscar en esto. Y luego, las evaluaciones se ven así. Son solo un conjunto de preguntas en un"
+    },
+    {
+      "index": 17,
+      "text_start": 20200,
+      "text_end": 21395,
+      "time_start_iso": "00:19:32",
+      "time_end_iso": "00:20:40",
+      "speakers": [],
+      "text": "código simple de Python que se ejecuta en CI y que tienen respuestas correctas . Lo configuré como con 10 opciones y una de ellas es la correcta. Hay muchas formas en las que la gente hace evaluaciones, pero esto funciona bien para esta demostración. Y luego el agente va a escribir consultas que se ven así. Eh, así que, uh, las consultas, este es un ejemplo divertido de una consulta porque estamos tratando de averiguar: ¿ qué dijo la gente sobre los problemas con los neumáticos en 2025? Y como muchas consultas, es híbrida. Tiene elementos tanto estructurados como no estructurados. Muchas de las preguntas que hacen las personas y los agentes terminan teniendo un predicado que es como una búsqueda no estructurada en busca de contenido sobre un tema. Y eso es lo que ven, eh, más arriba, ahí , en la función de búsqueda vectorial, que es solo la función de BigQuery para hacer una búsqueda vectorial, y todas las principales plataformas de datos tienen esto ahora. Eh, y luego en la parte inferior dice, está bien, quiero transcripciones posteriores a la carrera, y las quiero de 2025. Así que ese es un predicado estructurado. Y ese es un patrón muy común. Y una de las ventajas de poner"
+    },
+    {
+      "index": 18,
+      "text_start": 21396,
+      "text_end": 22585,
+      "time_start_iso": "00:20:39",
+      "time_end_iso": "00:21:44",
+      "speakers": [],
+      "text": "todo en una sola base de datos es que es muy fácil hacer cosas como esta. Esto es lo que parece, eh, como tablas. Los esquemas son bastante grandes, así que esta es una especie de vista ampliada de partes de los esquemas. Pero básicamente, tienes un esquema de origen . Eso es lo que sale de los conectores. Tienes un esquema normalizado. Eso es lo que produce DBT. Ese es el que tiene, eh , la vectorización y los índices en él. Y luego tienes el esquema del agente, que son solo tres tablas en este ejemplo . Eh, son solo tablas, uniones y columnas, que es básicamente solo descripciones de lo que hay en las tablas. Estas son las tablas normalizadas que se describen, eh, descripciones de lo que hay en las columnas, eh, y cómo unir estas cosas. Si le dices al agente esas tres cosas, llegarás muy lejos. Todavía estamos experimentando con cuál es la mejor cantidad de información para darle al agente a fin de que esto funcione bien. Todavía es una especie de pregunta abierta, pero no hace falta mucho. Eh, y creo que pasé unas 5 horas en total construyendo esto. Eh, pasé unas 2 horas construyéndolo sin mirarlo realmente, y luego di la charla una vez, y luego volví y miré el código"
+    },
+    {
+      "index": 19,
+      "text_start": 22586,
+      "text_end": 23768,
+      "time_start_iso": "00:21:41",
+      "time_end_iso": "00:23:41",
+      "speakers": [],
+      "text": ", y dije, vaya, esto necesita un poco de arquitectura. Eh, y pasé otras 3 horas limpiándolo. Eh, así que hagámosle algunas preguntas a nuestro amigo el agente de datos aquí . Eh, ¿dónde está mi cursor? Así es como se ve en Gemini. Esta es solo la interfaz básica de Google Gemini . Como dije, podrías hacer esto con cualquier, ups. Ven aquí. Este es mi pequeño agente analista de F1 . Y por qué Mm desapareció. Las demostraciones cursivas. Oh, no estoy conectado al Wi-Fi. Por eso . Pequeño problema. Um, está bien. Voy a usar mi iPhone como punto de acceso aquí. ¿Hay Wi-Fi de la conferencia aquí? ¿Cuál es? A un lado, a tu derecha. Oh, ¿sabes qué? Uh, oh, está justo ahí. Vale, genial. Creo que mi teléfono podría estar haciendo el trabajo aquí. Sí, sí. Por alguna razón, BigQuery F1 ...perdón, Gemini me ha estado dando mensajes de error hoy, pero está funcionando. Así que digamos ¿quién es el piloto que más ha mejorado este año? Muy bien. Veamos qué tiene. Puedes ver el rastro de pensamiento de esta cosa. Y lo primero que hace, porque eso es lo que le dijimos que hiciera, es ir y mirar esas 30 tablas. Bueno, mira las tres tablas en el esquema del agente, y eso nos informa"
+    },
+    {
+      "index": 20,
+      "text_start": 23769,
+      "text_end": 24969,
+      "time_start_iso": "00:23:40",
+      "time_end_iso": "00:25:25",
+      "speakers": [],
+      "text": "sobre las 30 tablas en el esquema normalizado. Y luego está pensando en cómo interpretar eso. Hace una pequeña consulta de reconocimiento para entender qué hay en la base de datos. Eso es lo que fue, lo cual es algo común que hace . A menudo hará estas pequeñas consultas para investigar y descubrir qué hay allí . Y digamos que quiere que aclaremos la pregunta. Digamos que es posiciones de carrera ganadas. ¿Está bien? Y está pensando de nuevo. Y probablemente escribirá una consulta más complicada esta vez. Y ahí está nuestra consulta más larga. Muchos joins ahí. Esto se parece mucho a las consultas que escriben los analistas humanos. Um, eso es lo que sucede cuando tienes un esquema grande. Uh, veamos. Aquí vamos. Entonces, el piloto que más ha mejorado según esta métrica es Lance Stroll. No soy un experto en F1, así que en realidad no sé mucho sobre F1. Elegí esto porque es un conjunto de datos muy bueno. ¿Sí? ¿Lo es? Pero, pero el que más mejoró, ¿verdad? Eso a menudo significa que es el peor. Es como tu producto de más rápido crecimiento, ¿verdad? Siempre es una recomendación algo cuestionable, ¿ verdad? Uh, y ese pobre tipo ha bajado mucho. Um, y tengo chorrocientos ejemplos más"
+    },
+    {
+      "index": 21,
+      "text_start": 24970,
+      "text_end": 26149,
+      "time_start_iso": "00:25:22",
+      "time_end_iso": "00:26:37",
+      "speakers": [],
+      "text": "de preguntas que hice recientemente. Uh, así que ya sabes, le pregunté cosas como, ¿cuáles son las curvas más difíciles esta temporada? Y va a revisar los datos reales de choques y las transcripciones de las conferencias de prensa para decir cuáles son las curvas más difíciles. Eh, y bueno, le pregunté quién era el piloto de F1 más guapo. Pregunta muy importante. Eh, al principio se negó a responder, lo cual creo que es la seguridad de la IA fuera de control. Eh, y luego realmente tuve que insistir . Eh, y dijo Charles Leclerc, que todos sabemos que es la respuesta correcta. Eh, así que pueden ver que tiene datos estructurados, tiene datos no estructurados. Eh, a fin de cuentas es un patrón muy sencillo. Y a medida que los modelos de IA se han vuelto más inteligentes, eh, este, eh, patrón ha funcionado cada vez mejor. Esta forma de conectar la IA a los datos funciona mejor cuanto más inteligentes son los modelos, porque en realidad los pones a cargo, en lugar de intentar limitarlos con algún asistente de contexto elaborado y demasiado complejo . Y mi conclusión para ustedes es que realmente deberían pensar en esto como una responsabilidad de su equipo de datos."
+    },
+    {
+      "index": 22,
+      "text_start": 26150,
+      "text_end": 26691,
+      "time_start_iso": "00:26:35",
+      "time_end_iso": "00:27:05",
+      "speakers": [],
+      "text": "El equipo de datos debe ser dueño de su contexto. Las mismas habilidades que los hicieron buenos para entregar analíticas los harán buenos para entregar contexto . Y sigan usando componentes estándar para hacer esto. No se dejen atrapar en el jardín vallado de nadie. Los agentes y las bases de datos son realmente todo lo que necesitan. Pueden llegar muy lejos con ese patrón y mantengan sus definiciones en código, porque entonces los agentes pueden escribir el código por ustedes. Y eso es todo. Y se nos acabó el tiempo. Muchas gracias ."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 12.53,
+      "end": 15.963999999999999,
+      "text": "Voy a hablarles sobre el equipo de datos"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 13.934,
+      "end": 17.868,
+      "text": ". Así que Fivetran sirve a los equipos"
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 15.964,
+      "end": 19.507,
+      "text": "de datos, Fivetran y dbt Labs. Si están"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 17.868,
+      "end": 21.186999999999998,
+      "text": "en el mundo de los datos, probablemente"
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 19.507,
+      "end": 23.219,
+      "text": "escucharon a principios de este año que"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 21.187,
+      "end": 25.021,
+      "text": "estas dos empresas se fusionaron."
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 23.219,
+      "end": 26.685000000000002,
+      "text": "Una combinación hecha en el cielo. Ahora"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 25.021,
+      "end": 28.041,
+      "text": "podemos mover sus datos y transformarlos"
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 26.685,
+      "end": 29.654999999999998,
+      "text": "."
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 28.041,
+      "end": 31.822,
+      "text": "Y lo hacemos para miles de empresas."
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 29.655,
+      "end": 33.612,
+      "text": "Llevamos haciéndolo más de 10 años."
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 31.822,
+      "end": 35.05,
+      "text": "Este es casi el único trabajo que he"
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 33.612,
+      "end": 36.56,
+      "text": "tenido. Es el único trabajo que tuve"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 35.05,
+      "end": 38.884,
+      "text": "después de ser científico."
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 36.56,
+      "end": 41.209,
+      "text": "Así que llevamos tiempo en esto, pero"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 38.884,
+      "end": 43.439,
+      "text": "este, como muchos mundos, está en una"
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 41.209,
+      "end": 45.378,
+      "text": "era de cambios rápidos."
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 43.439,
+      "end": 47.47,
+      "text": "Y es una era de cambios rápidos para"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 45.378,
+      "end": 49.511,
+      "text": "nosotros como proveedores, pero también"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 47.47,
+      "end": 51.4,
+      "text": "es una era de cambios rápidos para los"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 49.511,
+      "end": 53.339000000000006,
+      "text": "ingenieros que trabajan con datos de"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 51.4,
+      "end": 55.519999999999996,
+      "text": "cualquier forma y para los equipos de"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 53.339,
+      "end": 57.089999999999996,
+      "text": "datos en particular."
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 55.52,
+      "end": 58.803000000000004,
+      "text": "Los agentes de IA son muy buenos"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 57.09,
+      "end": 60.199000000000005,
+      "text": "escribiendo consultas SQL y creando"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 58.803,
+      "end": 61.72,
+      "text": "gráficos."
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 60.199,
+      "end": 63.164,
+      "text": "Y muchas de las actividades del equipo"
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 61.72,
+      "end": 65.33,
+      "text": "de datos son cosas que las IA pueden"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 63.164,
+      "end": 67.31,
+      "text": "hacer."
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 65.33,
+      "end": 69.39099999999999,
+      "text": "Pero hay buenas noticias, y es que los"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 67.31,
+      "end": 73.169,
+      "text": "equipos de datos tienen un nuevo trabajo"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 69.391,
+      "end": 73.16900000000001,
+      "text": "que es conectar esa IA al contexto."
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 73.72,
+      "end": 76.347,
+      "text": "Así que su antiguo trabajo era la"
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 75.052,
+      "end": 78.19900000000001,
+      "text": "inteligencia de negocios, pero la"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 76.347,
+      "end": 80.12899999999999,
+      "text": "inteligencia de negocios ha muerto."
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 78.199,
+      "end": 81.33,
+      "text": "Ahora tenemos artefactos en lugar de"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 80.129,
+      "end": 84.629,
+      "text": "tableros."
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 81.33,
+      "end": 86.504,
+      "text": "No los llamen tableros, son artefactos."
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 84.629,
+      "end": 88.05000000000001,
+      "text": "Y esto no es solo un discurso de"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 86.504,
+      "end": 91.13000000000001,
+      "text": "marketing vacío."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 88.05,
+      "end": 93.392,
+      "text": "Algo realmente ha cambiado."
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 91.13,
+      "end": 95.829,
+      "text": "Gran parte del trabajo de tableros que"
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 93.392,
+      "end": 98.49,
+      "text": "solían hacer los humanos realmente puede"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 95.829,
+      "end": 100.518,
+      "text": "y debe ser hecho por IA ahora."
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 98.49,
+      "end": 102.54599999999999,
+      "text": "Y probablemente deberíamos tener más"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 100.518,
+      "end": 104.81700000000001,
+      "text": "tableros que duren menos tiempo porque"
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 102.546,
+      "end": 106.97300000000001,
+      "text": "ahora son muy rápidos de crear. Pero"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 104.817,
+      "end": 108.44,
+      "text": "esos tableros deben dar respuestas"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 106.973,
+      "end": 110.113,
+      "text": "correctas."
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 108.44,
+      "end": 111.919,
+      "text": "Y no solo necesitamos crear tableros,"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 110.113,
+      "end": 114.36,
+      "text": "sino que queremos conectar agentes de IA"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 111.919,
+      "end": 114.36,
+      "text": "autónomos"
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 114.79,
+      "end": 118.04400000000001,
+      "text": "a los datos."
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 116.126,
+      "end": 119.58800000000001,
+      "text": "Y esos agentes de IA autónomos también"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 118.044,
+      "end": 122.192,
+      "text": "tienen preguntas para las cuales"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 119.588,
+      "end": 124.142,
+      "text": "necesitan respuestas basadas en datos."
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 122.192,
+      "end": 125.82199999999999,
+      "text": "Así que debemos preguntarnos, ¿cómo"
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 124.142,
+      "end": 128.752,
+      "text": "hacemos posible esto?"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 125.822,
+      "end": 131.68200000000002,
+      "text": "¿Cómo logramos que su jefe de ventas,"
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 128.752,
+      "end": 134.466,
+      "text": "cuando entre a su asistente de IA Claude"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 131.682,
+      "end": 137.03,
+      "text": ", ChatGPT o Slack, pregunte: dame tus"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 134.466,
+      "end": 139.619,
+      "text": "tres mejores ideas para mejorar la"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 137.03,
+      "end": 141.096,
+      "text": "conversión del pipeline?"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 139.619,
+      "end": 142.612,
+      "text": "A la gente le encanta hacer preguntas"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 141.096,
+      "end": 144.143,
+      "text": "muy abiertas a los agentes de IA y, de"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 142.612,
+      "end": 146.882,
+      "text": "hecho, ese es un buen patrón. Es una"
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 144.143,
+      "end": 149.50300000000001,
+      "text": "práctica que se quiere fomentar."
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 146.882,
+      "end": 151.827,
+      "text": "¿Cómo nos aseguramos de que realmente dé"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 149.503,
+      "end": 153.682,
+      "text": "respuestas de alta calidad a este tipo"
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 151.827,
+      "end": 155.539,
+      "text": "de preguntas?"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 153.682,
+      "end": 157.59799999999998,
+      "text": "Bueno, en los últimos seis meses ha"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 155.539,
+      "end": 159.402,
+      "text": "empezado a surgir un patrón sobre cómo"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 157.598,
+      "end": 160.954,
+      "text": "hacer esto bien."
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 159.402,
+      "end": 162.7,
+      "text": "Y lo hemos visto en un grupo de"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 160.954,
+      "end": 164.43200000000002,
+      "text": "diferentes empresas orientadas a la"
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 162.7,
+      "end": 165.422,
+      "text": "tecnología. Así que aquí hay algunos"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 164.432,
+      "end": 166.64399999999998,
+      "text": "ejemplos."
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 165.422,
+      "end": 168.373,
+      "text": "Ramp, una empresa que muchos"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 166.644,
+      "end": 169.934,
+      "text": "probablemente conocen, hacen tarjetas de"
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 168.373,
+      "end": 172.09699999999998,
+      "text": "crédito corporativas y herramientas"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 169.934,
+      "end": 173.881,
+      "text": "relacionadas con ello. Ellos han estado"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 172.097,
+      "end": 175.773,
+      "text": "a la vanguardia en esta área desde hace"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 173.881,
+      "end": 177.242,
+      "text": "un tiempo. Comenzaron a hacer esto el"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 175.773,
+      "end": 180.418,
+      "text": "año pasado."
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 177.242,
+      "end": 183.671,
+      "text": "Lo que hicieron fue crear un analista de"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 180.418,
+      "end": 186.46,
+      "text": "datos agéntico que está conectado a sus"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 183.671,
+      "end": 188.932,
+      "text": "datos, los cuales modelan con DBT y"
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 186.46,
+      "end": 190.631,
+      "text": "almacenan en Snowflake."
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 188.932,
+      "end": 192.58999999999997,
+      "text": "Crearon un analista de datos agéntico"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 190.631,
+      "end": 194.897,
+      "text": "que se conecta a esos datos."
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 192.59,
+      "end": 196.201,
+      "text": "Stripe ha hecho algo similar. A la gente"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 194.897,
+      "end": 198.09199999999998,
+      "text": "le gusta ponerles nombres divertidos a"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 196.201,
+      "end": 199.695,
+      "text": "sus analistas. Lo llaman Kai."
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 198.092,
+      "end": 201.877,
+      "text": "Y es su agente de inteligencia"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 199.695,
+      "end": 203.28199999999998,
+      "text": "artificial de conocimiento. ¿Saben?,me"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 201.877,
+      "end": 204.262,
+      "text": "acabo de dar cuenta de que Kai es un"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 203.282,
+      "end": 206.76100000000002,
+      "text": "acrónimo."
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 204.262,
+      "end": 207.782,
+      "text": "Hace cinco segundos que caí en la cuenta"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 206.761,
+      "end": 210.137,
+      "text": "."
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 207.782,
+      "end": 212.68300000000002,
+      "text": "Así que, Kai, al igual que Ramp, se"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 210.137,
+      "end": 214.682,
+      "text": "conecta a sus datos en la plataforma de"
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 212.683,
+      "end": 216.50199999999998,
+      "text": "datos de Stripe."
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 214.682,
+      "end": 218.135,
+      "text": "DoorDash tiene uno que llaman Vera, el"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 216.502,
+      "end": 220.297,
+      "text": "cual, de nuevo, se conecta a datos"
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 218.135,
+      "end": 222.399,
+      "text": "modelados. DoorDash es, de hecho, un"
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 220.297,
+      "end": 224.749,
+      "text": "gran cliente de FiveTran, FiveTran y DBT"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 222.399,
+      "end": 226.481,
+      "text": ". Ellos replican sus datos, los modelan"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 224.749,
+      "end": 227.802,
+      "text": "y luego conectan la IA a esos datos"
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 226.481,
+      "end": 229.362,
+      "text": "modelados."
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 227.802,
+      "end": 231.042,
+      "text": "Y no son solo las empresas emergentes;"
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 229.362,
+      "end": 232.493,
+      "text": "los laboratorios de IA están haciendo lo"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 231.042,
+      "end": 234.924,
+      "text": "mismo."
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 232.493,
+      "end": 237.078,
+      "text": "OpenAI y Anthropic, ambos clientes"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 234.924,
+      "end": 239.857,
+      "text": "antiguos de FiveTran desde que"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 237.078,
+      "end": 242.705,
+      "text": "establecieron su primera pila de datos,"
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 239.857,
+      "end": 245.276,
+      "text": "han creado internamente agentes de datos"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 242.705,
+      "end": 247.40400000000002,
+      "text": "que se conectan a sus plataformas de"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 245.276,
+      "end": 249.341,
+      "text": "datos."
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 247.404,
+      "end": 251.228,
+      "text": "Todos ellos han escrito sobre esto en"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 249.341,
+      "end": 253.115,
+      "text": "sus blogs, y les animo a que lo lean"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 251.228,
+      "end": 255.53400000000002,
+      "text": "como una forma de aprender sobre las"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 253.115,
+      "end": 257.778,
+      "text": "mejores prácticas."
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 255.534,
+      "end": 260.327,
+      "text": "Lo que todos tienen en común es que"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 257.778,
+      "end": 262.754,
+      "text": "están conectando sus IAs a la misma pila"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 260.327,
+      "end": 265.99399999999997,
+      "text": "de datos que construyeron para servir a"
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 262.754,
+      "end": 267.61,
+      "text": "la inteligencia empresarial."
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 265.994,
+      "end": 269.22700000000003,
+      "text": "Así que la misma pila de datos que ha"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 267.61,
+      "end": 270.802,
+      "text": "servido a los humanos durante años en"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 269.227,
+      "end": 272.46,
+      "text": "estas empresas, la están usando como"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 270.802,
+      "end": 274.72400000000005,
+      "text": "fuente de verdad para los agentes de IA"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 272.46,
+      "end": 277.94399999999996,
+      "text": "que tienen preguntas sobre los datos."
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 274.724,
+      "end": 280.416,
+      "text": "Se ve más o menos así. La IA, desde este"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 277.944,
+      "end": 282.964,
+      "text": "punto de vista, es un nuevo consumidor"
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 280.416,
+      "end": 284.88,
+      "text": "de la pila de datos. Tienes todos tus"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 282.964,
+      "end": 286.951,
+      "text": "sistemas empresariales, replicas los"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 284.88,
+      "end": 288.866,
+      "text": "datos en un almacén o lago de datos, y"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 286.951,
+      "end": 290.93800000000005,
+      "text": "solías conectar tus herramientas de"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 288.866,
+      "end": 292.104,
+      "text": "inteligencia empresarial a ese almacén"
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 290.938,
+      "end": 294.121,
+      "text": "de datos."
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 292.104,
+      "end": 296.24399999999997,
+      "text": "Todavía lo haces por un poco más de"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 294.121,
+      "end": 298.47499999999997,
+      "text": "tiempo, y ahora conectas tus agentes de"
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 296.244,
+      "end": 299.663,
+      "text": "IA a esa misma pila de datos."
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 298.475,
+      "end": 301.72200000000004,
+      "text": "Y resulta que esto funciona"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 299.663,
+      "end": 303.365,
+      "text": "extremadamente bien. Una de las cosas"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 301.722,
+      "end": 304.88399999999996,
+      "text": "curiosas de las IAs es que son muy"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 303.365,
+      "end": 307.794,
+      "text": "antropomórficas."
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 304.884,
+      "end": 309.92400000000004,
+      "text": "Actúan mucho como las personas."
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 307.794,
+      "end": 311.899,
+      "text": "Por lo tanto, las mismas cosas que hacen"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 309.924,
+      "end": 313.97799999999995,
+      "text": "que los datos funcionen bien para las"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 311.899,
+      "end": 315.644,
+      "text": "personas, hacen que funcionen bien para"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 313.978,
+      "end": 317.548,
+      "text": "las IAs."
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 315.644,
+      "end": 319.354,
+      "text": "Tienes que tomar los datos de todos los"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 317.548,
+      "end": 321.023,
+      "text": "sistemas empresariales."
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 319.354,
+      "end": 322.827,
+      "text": "Quieres ponerlos en una sola base de"
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 321.023,
+      "end": 323.764,
+      "text": "datos para poder realizar uniones entre"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 322.827,
+      "end": 325.644,
+      "text": "sistemas."
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 323.764,
+      "end": 327.391,
+      "text": "Quieres modelar esos datos. Quieres"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 325.644,
+      "end": 328.999,
+      "text": "modelar esos datos de una manera que sea"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 327.391,
+      "end": 330.764,
+      "text": "específica para tu negocio. Y el"
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 328.999,
+      "end": 333.324,
+      "text": "modelado es fundamentalmente un"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 330.764,
+      "end": 334.572,
+      "text": "ejercicio de simplificación."
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 333.324,
+      "end": 336.182,
+      "text": "Estás presentando una visión"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 334.572,
+      "end": 337.793,
+      "text": "simplificada de lo que probablemente es"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 336.182,
+      "end": 340.17400000000004,
+      "text": "información muy desordenada y compleja"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 337.793,
+      "end": 341.883,
+      "text": "que reside en los sistemas de registro."
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 340.174,
+      "end": 343.373,
+      "text": "Así que todas las inversiones que has"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 341.883,
+      "end": 345.16999999999996,
+      "text": "estado haciendo para organizar tu"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 343.373,
+      "end": 346.923,
+      "text": "patrimonio de datos para humanos durante"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 345.17,
+      "end": 348.973,
+      "text": "años son exactamente las mismas en las"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 346.923,
+      "end": 351.174,
+      "text": "que quieres construir para las IA. Hay"
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 348.973,
+      "end": 352.969,
+      "text": "algunas cosas nuevas que querrás hacer."
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 351.174,
+      "end": 354.81,
+      "text": "Las IA pueden atravesar dominios que, eh"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 352.969,
+      "end": 356.812,
+      "text": ", anteriormente eran difíciles para las"
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 354.81,
+      "end": 358.972,
+      "text": "personas. Eh, el gran tema son los datos"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 356.812,
+      "end": 360.90700000000004,
+      "text": "no estructurados. Realmente puedes hacer"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 358.972,
+      "end": 362.89799999999997,
+      "text": "cosas significativas con datos no"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 360.907,
+      "end": 364.719,
+      "text": "estructurados usando IA, porque su"
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 362.898,
+      "end": 367.052,
+      "text": "capacidad para, eh, leer a gran"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 364.719,
+      "end": 369.328,
+      "text": "velocidad es tan extraordinaria, eh, que"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 367.052,
+      "end": 371.262,
+      "text": "pueden ir y leer mil transcripciones de"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 369.328,
+      "end": 374.395,
+      "text": "llamadas con clientes que cumplen"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 371.262,
+      "end": 376.213,
+      "text": "ciertas características y cosas así."
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 374.395,
+      "end": 377.93899999999996,
+      "text": "Así que hay, hay algunas cosas nuevas"
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 376.213,
+      "end": 379.85,
+      "text": "que necesitas hacer, pero hay muchos"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 377.939,
+      "end": 381.762,
+      "text": "patrones existentes que funcionan bien y"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 379.85,
+      "end": 384.425,
+      "text": "sobre los que deberías construir cuando"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 381.762,
+      "end": 386.956,
+      "text": "quieras conectar la IA a los datos."
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 384.425,
+      "end": 389.748,
+      "text": "Ahora, lo que no deberías hacer, y lo"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 386.956,
+      "end": 392.02000000000004,
+      "text": "que ninguna de estas compañías que acabo"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 389.748,
+      "end": 394.61699999999996,
+      "text": "de mencionar está haciendo, es el"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 392.02,
+      "end": 397.14799999999997,
+      "text": "enfoque de la red MCP, donde conectas a"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 394.617,
+      "end": 399.68,
+      "text": "tu asistente de IA mediante conexiones"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 397.148,
+      "end": 401.065,
+      "text": "MCP a todos tus diferentes sistemas de"
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 399.68,
+      "end": 403.065,
+      "text": "registro."
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 401.065,
+      "end": 404.947,
+      "text": "Esto es un poco contraintuitivo."
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 403.065,
+      "end": 406.739,
+      "text": "Podrías preguntar: si quiero conectar mi"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 404.947,
+      "end": 408.532,
+      "text": "agente de IA a mis datos de Salesforce,"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 406.739,
+      "end": 410.63,
+      "text": "¿no debería conectarlo al conector de"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 408.532,
+      "end": 412.625,
+      "text": "Salesforce? Eso parecería, suena como"
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 410.63,
+      "end": 414.445,
+      "text": "una buena idea. Estoy de acuerdo."
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 412.625,
+      "end": 416.397,
+      "text": "Esto no funciona bien."
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 414.445,
+      "end": 418.235,
+      "text": "Y la razón por la que no funciona bien,"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 416.397,
+      "end": 419.94599999999997,
+      "text": "piensa en una persona."
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 418.235,
+      "end": 421.486,
+      "text": "Si le dijeras a un analista: quiero que"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 419.946,
+      "end": 423.15500000000003,
+      "text": "respondas una pregunta sobre lo que"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 421.486,
+      "end": 424.952,
+      "text": "sucede en nuestro negocio y quiero que"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 423.155,
+      "end": 426.407,
+      "text": "lo hagas simplemente iniciando sesión en"
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 424.952,
+      "end": 428.835,
+      "text": "todos estos sistemas diferentes y"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 426.407,
+      "end": 431.548,
+      "text": "navegando. Podrían hacerlo. Les tomaría"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 428.835,
+      "end": 434.705,
+      "text": "como un año y cometerían muchos errores"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 431.548,
+      "end": 436.891,
+      "text": ". Es un proceso muy propenso a errores."
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 434.705,
+      "end": 439.131,
+      "text": "Intentar responder preguntas sobre datos"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 436.891,
+      "end": 440.02500000000003,
+      "text": "a través de herramientas MCP es algo así"
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 439.131,
+      "end": 441.63199999999995,
+      "text": "."
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 440.025,
+      "end": 443.13899999999995,
+      "text": "Te encuentras con estos problemas. Los"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 441.632,
+      "end": 444.87,
+      "text": "datos están muy desordenados en estos"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 443.139,
+      "end": 447.815,
+      "text": "sistemas de origen. Si no tienes un"
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 444.87,
+      "end": 449.409,
+      "text": "Salesforce desordenado, vete al."
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 447.815,
+      "end": 451.065,
+      "text": "Estoy molesto contigo si no tienes un"
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 449.409,
+      "end": 452.278,
+      "text": "Salesforce desordenado."
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 451.065,
+      "end": 453.649,
+      "text": "Nosotros tenemos un Salesforce"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 452.278,
+      "end": 455.293,
+      "text": "especialmente desordenado, pero no"
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 453.649,
+      "end": 457.346,
+      "text": "reclamaría ser el campeón porque ese es"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 455.293,
+      "end": 458.516,
+      "text": "un concurso que no tiene campeón."
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 457.346,
+      "end": 460.543,
+      "text": "Así que los datos están muy desordenados"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 458.516,
+      "end": 462.353,
+      "text": ". Los datos en el almacén de datos han"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 460.543,
+      "end": 464.285,
+      "text": "sido limpiados y organizados de acuerdo"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 462.353,
+      "end": 465.958,
+      "text": "con las reglas de tu negocio. Es por eso"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 464.285,
+      "end": 467.625,
+      "text": "que tenemos almacenes de datos, pero no"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 465.958,
+      "end": 468.93,
+      "text": "es así en los sistemas de registro."
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 467.625,
+      "end": 470.275,
+      "text": "Además, los lenguajes de consulta son"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 468.93,
+      "end": 472.529,
+      "text": "terribles."
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 470.275,
+      "end": 474.72499999999997,
+      "text": "Si le haces preguntas sobre datos a un"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 472.529,
+      "end": 476.69,
+      "text": "agente y ese agente está conectado a"
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 474.725,
+      "end": 479.06,
+      "text": "estos servidores MCP, tendrá que"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 476.69,
+      "end": 481.765,
+      "text": "ejecutar las llamadas consultas, que son"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 479.06,
+      "end": 483.62,
+      "text": "el dialecto tonto de SQL de Salesforce."
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 481.765,
+      "end": 485.382,
+      "text": "Tendrá que ejecutar consultas JQL, que"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 483.62,
+      "end": 486.932,
+      "text": "son tan tontas que ni siquiera son un"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 485.382,
+      "end": 488.72700000000003,
+      "text": "dialecto de SQL."
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 486.932,
+      "end": 490.096,
+      "text": "Si sabes qué es JQL, lo siento. Conozco"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 488.727,
+      "end": 492.43699999999995,
+      "text": "JQL porque escribí nuestro conector"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 490.096,
+      "end": 494.357,
+      "text": "original de Jira hace mucho tiempo."
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 492.437,
+      "end": 496.229,
+      "text": "O, ya sabes, si te conectas al servidor"
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 494.357,
+      "end": 498.293,
+      "text": "MCP de Slack, lo único que tienes son"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 496.229,
+      "end": 499.73699999999997,
+      "text": "los términos de búsqueda que escribes en"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 498.293,
+      "end": 501.586,
+      "text": "la barra de Slack."
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 499.737,
+      "end": 503.684,
+      "text": "Esa es tu herramienta para buscar en los"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 501.586,
+      "end": 505.137,
+      "text": "datos. Imagínate intentar responder a"
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 503.684,
+      "end": 506.862,
+      "text": "una pregunta sobre datos con esos"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 505.137,
+      "end": 508.277,
+      "text": "lenguajes de consulta. ¿Y ni siquiera"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 506.862,
+      "end": 509.65000000000003,
+      "text": "puedes hacer uniones entre fuentes,"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 508.277,
+      "end": 511.614,
+      "text": "verdad? Todos los datos viven en"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 509.65,
+      "end": 513.393,
+      "text": "sistemas diferentes. Así que, aunque"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 511.614,
+      "end": 515.028,
+      "text": "parezca una buena idea usar MCP para"
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 513.393,
+      "end": 516.758,
+      "text": "resolver este problema de obtener"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 515.028,
+      "end": 518.539,
+      "text": "contexto para tus agentes de IA, en"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 516.758,
+      "end": 520.6750000000001,
+      "text": "realidad es una idea terrible porque"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 518.539,
+      "end": 522.377,
+      "text": "falla en la práctica. Las herramientas"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 520.675,
+      "end": 524.3309999999999,
+      "text": "MCP siguen siendo útiles."
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 522.377,
+      "end": 526.2339999999999,
+      "text": "Son útiles para tomar medidas o para"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 524.331,
+      "end": 528.217,
+      "text": "recuperar registros individuales que"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 526.234,
+      "end": 529.902,
+      "text": "acaban de actualizarse."
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 528.217,
+      "end": 531.447,
+      "text": "Los MCP están federados, por lo que no"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 529.902,
+      "end": 533.1650000000001,
+      "text": "tienen latencia."
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 531.447,
+      "end": 534.884,
+      "text": "Así que tienen un papel que desempeñar"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 533.165,
+      "end": 536.644,
+      "text": "en este sistema, pero no son la forma en"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 534.884,
+      "end": 538.321,
+      "text": "que deberías recopilar contexto sobre el"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 536.644,
+      "end": 539.217,
+      "text": "mundo de tu negocio para tus agentes de"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 538.321,
+      "end": 540.777,
+      "text": "IA."
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 539.217,
+      "end": 542.417,
+      "text": "Deberías construirlo sobre tu pila de"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 540.777,
+      "end": 544.369,
+      "text": "datos, como hacen todas las empresas que"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 542.417,
+      "end": 545.986,
+      "text": "acabo de mencionar."
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 544.369,
+      "end": 547.456,
+      "text": "Y así es como lo hacemos en Fivetran."
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 545.986,
+      "end": 549.43,
+      "text": "Llevamos haciéndolo de esta manera un"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 547.456,
+      "end": 551.404,
+      "text": "par de años. Así que este es un pequeño"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 549.43,
+      "end": 552.6769999999999,
+      "text": "diagrama de cómo se ve esto realmente en"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 551.404,
+      "end": 554.728,
+      "text": "Fivetran."
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 552.677,
+      "end": 556.417,
+      "text": "Tenemos varios clientes diferentes que"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 554.728,
+      "end": 559.204,
+      "text": "leen los datos."
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 556.417,
+      "end": 560.674,
+      "text": "Tenemos Slack. De hecho, tenemos un bot"
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 559.204,
+      "end": 562.5369999999999,
+      "text": "de datos en Slack como muchas de esas"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 560.674,
+      "end": 564.67,
+      "text": "empresas que mencioné antes. Tenemos a"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 562.537,
+      "end": 566.488,
+      "text": "Claude conectado directamente. Así que"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 564.67,
+      "end": 568.154,
+      "text": "puedes hacerle preguntas a Claude. Le"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 566.488,
+      "end": 570.859,
+      "text": "hice una pregunta a Claude en el tren de"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 568.154,
+      "end": 573.251,
+      "text": "camino hacia aquí. Y todavía está"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 570.859,
+      "end": 574.3520000000001,
+      "text": "trabajando en ello. Aún no sé la"
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 573.251,
+      "end": 577.292,
+      "text": "respuesta."
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 574.352,
+      "end": 579.6709999999999,
+      "text": "Y puedes conectar agentes autónomos a la"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 577.292,
+      "end": 581.767,
+      "text": "misma infraestructura. En Fivetran"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 579.671,
+      "end": 584.355,
+      "text": "tenemos nuestro agente de soporte"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 581.767,
+      "end": 586.7950000000001,
+      "text": "autónomo, que responderá algunas de tus"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 584.355,
+      "end": 588.774,
+      "text": "preguntas. Si eres usuario de Fivetran y"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 586.795,
+      "end": 590.7049999999999,
+      "text": "haces el tipo de pregunta correcto en el"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 588.774,
+      "end": 592.347,
+      "text": "que el agente puede estar muy seguro de"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 590.705,
+      "end": 593.8910000000001,
+      "text": "que conoce la respuesta correcta,"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 592.347,
+      "end": 595.787,
+      "text": "simplemente seguirá adelante y"
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 593.891,
+      "end": 597.079,
+      "text": "responderá a tu pregunta."
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 595.787,
+      "end": 598.8620000000001,
+      "text": "Y la forma en que lo hace es"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 597.079,
+      "end": 600.636,
+      "text": "conectándose a esta misma pila de datos"
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 598.862,
+      "end": 602.2819999999999,
+      "text": ". La misma pila de datos que creamos"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 600.636,
+      "end": 603.762,
+      "text": "originalmente para servir a BI ahora es"
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 602.282,
+      "end": 605.928,
+      "text": "compatible con un agente de soporte"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 603.762,
+      "end": 607.526,
+      "text": "autónomo y funciona muy bien."
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 605.928,
+      "end": 609.171,
+      "text": "Todos se conectan a través de un"
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 607.526,
+      "end": 610.957,
+      "text": "servidor MCP, ya que el MCP es, en"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 609.171,
+      "end": 612.7900000000001,
+      "text": "esencia, un protocolo que se usa para"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 610.957,
+      "end": 615.122,
+      "text": "conectar cualquier tipo de herramienta"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 612.79,
+      "end": 616.699,
+      "text": "externa. No hay nada bueno ni malo en el"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 615.122,
+      "end": 618.2289999999999,
+      "text": "MCP, aunque acabo de decir que no"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 616.699,
+      "end": 620.053,
+      "text": "dependan de servidores MCP en la"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 618.229,
+      "end": 621.6370000000001,
+      "text": "diapositiva anterior. En realidad, el"
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 620.053,
+      "end": 624.118,
+      "text": "problema no es el MCP. Son las"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 621.637,
+      "end": 626.5409999999999,
+      "text": "herramientas. Se conectan a nuestro"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 624.118,
+      "end": 628.254,
+      "text": "almacén de datos BigQuery, que contiene"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 626.541,
+      "end": 630.5,
+      "text": "un modelo DBT gigante que ha"
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 628.254,
+      "end": 632.923,
+      "text": "evolucionado gradualmente durante los"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 630.5,
+      "end": 635.598,
+      "text": "últimos 10 años, el mismo que respalda"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 632.923,
+      "end": 638.258,
+      "text": "nuestras herramientas de BI."
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 635.598,
+      "end": 640.558,
+      "text": "Hay un par de problemas para los que"
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 638.258,
+      "end": 643.4340000000001,
+      "text": "debes encontrar soluciones para"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 640.558,
+      "end": 646.1659999999999,
+      "text": "incorporar el dominio no estructurado y"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 643.434,
+      "end": 647.328,
+      "text": "darle al agente un mapa de la base de"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 646.166,
+      "end": 649.072,
+      "text": "datos."
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 647.328,
+      "end": 651.011,
+      "text": "No querrás simplemente conectar el"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 649.072,
+      "end": 653.035,
+      "text": "agente a la base de datos y decirle que"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 651.011,
+      "end": 654.4839999999999,
+      "text": "busque a ver qué encuentra. No obtendrás"
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 653.035,
+      "end": 655.308,
+      "text": "buenas respuestas. Ya lo hemos intentado"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 654.484,
+      "end": 657.1370000000001,
+      "text": "."
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 655.308,
+      "end": 659.348,
+      "text": "Obtendrás mejores respuestas que hace 6"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 657.137,
+      "end": 661.1479999999999,
+      "text": "meses porque están mejorando en eso."
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 659.348,
+      "end": 662.598,
+      "text": "Pero, en general, ese no es un buen"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 661.148,
+      "end": 664.422,
+      "text": "enfoque."
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 662.598,
+      "end": 666.708,
+      "text": "Tienes que darle algún tipo de mapa de"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 664.422,
+      "end": 668.809,
+      "text": "la base de datos."
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 666.708,
+      "end": 670.967,
+      "text": "La forma en que recomendamos resolver"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 668.809,
+      "end": 673.179,
+      "text": "esto es que hay muchos proveedores que"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 670.967,
+      "end": 675.447,
+      "text": "te venderán herramientas para darte un"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 673.179,
+      "end": 677.588,
+      "text": "catálogo de contexto que poner frente a"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 675.447,
+      "end": 679.104,
+      "text": "tu base de datos."
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 677.588,
+      "end": 681.6089999999999,
+      "text": "Y estoy aquí para decirte que no"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 679.104,
+      "end": 682.918,
+      "text": "necesitas ninguna de ellas. Es una base"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 681.609,
+      "end": 685.818,
+      "text": "de datos."
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 682.918,
+      "end": 686.91,
+      "text": "Los metadatos son un tipo de datos."
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 685.818,
+      "end": 688.1899999999999,
+      "text": "¿Sabes dónde podrías poner esos"
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 686.91,
+      "end": 689.418,
+      "text": "metadatos sobre lo que hay en tu base de"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 688.19,
+      "end": 692.071,
+      "text": "datos?"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 689.418,
+      "end": 693.955,
+      "text": "También en tu base de datos. Y esta es"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 692.071,
+      "end": 695.972,
+      "text": "nuestra modesta propuesta para"
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 693.955,
+      "end": 697.541,
+      "text": "resolverlo. Tiene un sitio web. Es un"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 695.972,
+      "end": 700.024,
+      "text": "estándar. Es el estándar más sencillo"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 697.541,
+      "end": 702.888,
+      "text": "del mundo. Es como si fuera agents.md,"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 700.024,
+      "end": 704.408,
+      "text": "pero para bases de datos. Sugerimos que"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 702.888,
+      "end": 705.9680000000001,
+      "text": "una excelente manera de resolver este"
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 704.408,
+      "end": 707.528,
+      "text": "problema, la forma en que lo resolvemos"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 705.968,
+      "end": 710.098,
+      "text": ", es creando un esquema especial en tu"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 707.528,
+      "end": 711.789,
+      "text": "base de datos llamado \"agents\"."
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 710.098,
+      "end": 713.5229999999999,
+      "text": "Y luego pones en él una tabla llamada \""
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 711.789,
+      "end": 715.045,
+      "text": "root\" que literalmente tiene una columna"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 713.523,
+      "end": 716.6940000000001,
+      "text": "de bloques de texto en markdown que"
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 715.045,
+      "end": 718.3879999999999,
+      "text": "describen el resto de las tablas en el"
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 716.694,
+      "end": 720.161,
+      "text": "esquema de agentes."
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 718.388,
+      "end": 721.428,
+      "text": "Y el resto de las tablas dependerán del"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 720.161,
+      "end": 723.678,
+      "text": "usuario. Les voy a mostrar una"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 721.428,
+      "end": 725.474,
+      "text": "demostración aquí de cómo se ve esto."
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 723.678,
+      "end": 727.52,
+      "text": "Pero la instancia de producción de"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 725.474,
+      "end": 729.378,
+      "text": "FiveTran en realidad tiene un montón de"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 727.52,
+      "end": 731.387,
+      "text": "metadatos de Looker."
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 729.378,
+      "end": 733.3960000000001,
+      "text": "Así que las tablas después de la tabla"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 731.387,
+      "end": 735.405,
+      "text": "raíz son una representación del modelo"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 733.396,
+      "end": 738.029,
+      "text": "de Looker, porque esa es la mejor fuente"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 735.405,
+      "end": 740.0889999999999,
+      "text": "de metadatos en Fivetran ahora mismo."
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 738.029,
+      "end": 742.408,
+      "text": "Um."
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 740.089,
+      "end": 744.7270000000001,
+      "text": "Y este patrón funciona extremadamente"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 742.408,
+      "end": 748.569,
+      "text": "bien porque los agentes y las bases de"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 744.727,
+      "end": 750.722,
+      "text": "datos son la combinación perfecta."
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 748.569,
+      "end": 752.875,
+      "text": "Tienen exactamente una imagen especular"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 750.722,
+      "end": 754.079,
+      "text": "de las fortalezas y debilidades del otro"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 752.875,
+      "end": 755.921,
+      "text": "."
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 754.079,
+      "end": 757.674,
+      "text": "Um, los agentes son algo locos si estás"
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 755.921,
+      "end": 758.5390000000001,
+      "text": "acostumbrado a un software determinista"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 757.674,
+      "end": 760.145,
+      "text": "."
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 758.539,
+      "end": 761.752,
+      "text": "Pueden interpretar preguntas abiertas,"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 760.145,
+      "end": 763.919,
+      "text": "algo que ningún otro tipo de software"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 761.752,
+      "end": 766.3889999999999,
+      "text": "puede hacer realmente."
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 763.919,
+      "end": 769.939,
+      "text": "Um, pueden exhibir algún tipo de"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 766.389,
+      "end": 771.87,
+      "text": "comprensión de las ideas."
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 769.939,
+      "end": 774.168,
+      "text": "Uh, y pueden explicarte las respuestas"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 771.87,
+      "end": 776.314,
+      "text": "en un lenguaje sencillo. Um, esos son"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 774.168,
+      "end": 779.069,
+      "text": "atributos asombrosos. Sin embargo, no"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 776.314,
+      "end": 780.439,
+      "text": "pueden recordar absolutamente nada."
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 779.069,
+      "end": 782.035,
+      "text": "Son como el tipo en Memento que tiene"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 780.439,
+      "end": 783.159,
+      "text": "que escribirse notas a sí mismo. No sé"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 782.035,
+      "end": 784.675,
+      "text": "si alguna vez vieron esa película. Si no"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 783.159,
+      "end": 786.697,
+      "text": "la han visto, es una gran película. Uh,"
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 784.675,
+      "end": 787.799,
+      "text": "quien tiene que escribirse notas. Esta"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 786.697,
+      "end": 789.16,
+      "text": "es más o menos la que hizo famoso a"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 787.799,
+      "end": 790.478,
+      "text": "Christopher Nolan. Um, probablemente"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 789.16,
+      "end": 791.673,
+      "text": "haya algún fan de Christopher Nolan aquí"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 790.478,
+      "end": 793.564,
+      "text": "que diga que esa no fue la que lo hizo"
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 791.673,
+      "end": 795.499,
+      "text": "famoso. Había otra película antes de esa"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 793.564,
+      "end": 797.659,
+      "text": "."
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 795.499,
+      "end": 799.239,
+      "text": "Así que, um, los agentes no pueden"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 797.659,
+      "end": 802.311,
+      "text": "recordar nada."
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 799.239,
+      "end": 803.871,
+      "text": "Uh, y son muy no deterministas."
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 802.311,
+      "end": 805.778,
+      "text": "Um, las bases de datos son exactamente"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 803.871,
+      "end": 807.149,
+      "text": "lo opuesto. Solo recuerdan cosas. No"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 805.778,
+      "end": 808.351,
+      "text": "pueden hacer nada más."
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 807.149,
+      "end": 810.699,
+      "text": "Uh, y por eso representan este"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 808.351,
+      "end": 812.287,
+      "text": "matrimonio perfecto con los agentes."
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 810.699,
+      "end": 814.14,
+      "text": "Puedes guardar ahí los datos de tu"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 812.287,
+      "end": 816.037,
+      "text": "negocio y también puedes almacenar en un"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 814.14,
+      "end": 817.757,
+      "text": "montón de tablas pequeñas, en un esquema"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 816.037,
+      "end": 819.39,
+      "text": "especial, un mapa del resto de la base"
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 817.757,
+      "end": 820.8389999999999,
+      "text": "de datos que sirva de guía para ese"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 819.39,
+      "end": 822.713,
+      "text": "agente."
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 820.839,
+      "end": 824.74,
+      "text": "Um, y ni siquiera tienes que comprar"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 822.713,
+      "end": 827.2429999999999,
+      "text": "nada que no tuvieras ya si eres usuario"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 824.74,
+      "end": 828.636,
+      "text": "de la pila de datos moderna. Uh, así que"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 827.243,
+      "end": 830.4780000000001,
+      "text": "les voy a mostrar una pequeña"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 828.636,
+      "end": 832.1859999999999,
+      "text": "demostración de, oh, y una última cosa"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 830.478,
+      "end": 834.429,
+      "text": "sobre los datos no estructurados, que"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 832.186,
+      "end": 836.669,
+      "text": "les mostré en la diapositiva anterior."
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 834.429,
+      "end": 836.669,
+      "text": "Um."
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 837.649,
+      "end": 841.019,
+      "text": "Uh, el dominio no estructurado, que es"
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 839.13,
+      "end": 842.417,
+      "text": "algo nuevo en el mundo de la analítica."
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 841.019,
+      "end": 843.582,
+      "text": "Por lo general, no nos preocupábamos por"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 842.417,
+      "end": 844.748,
+      "text": "los datos no estructurados si solo"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 843.582,
+      "end": 846.08,
+      "text": "construíamos tableros, porque los"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 844.748,
+      "end": 847.5300000000001,
+      "text": "tableros realmente no pueden hacer nada"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 846.08,
+      "end": 848.4680000000001,
+      "text": "con datos no estructurados. Pero ahora"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 847.53,
+      "end": 849.9889999999999,
+      "text": "sí puedes. Los agentes simplemente"
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 848.468,
+      "end": 851.432,
+      "text": "pueden leerlos."
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 849.989,
+      "end": 852.719,
+      "text": "Uh, necesitas una forma de hacer que"
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 851.432,
+      "end": 854.35,
+      "text": "esos datos no estructurados sean"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 852.719,
+      "end": 856.557,
+      "text": "buscables."
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 854.35,
+      "end": 858.657,
+      "text": "Uh, y otra cosa que no necesitas comprar"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 856.557,
+      "end": 860.811,
+      "text": "es una base de datos vectorial separada"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 858.657,
+      "end": 862.696,
+      "text": ", porque todas las plataformas de datos"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 860.811,
+      "end": 864.5260000000001,
+      "text": "principales ahora ofrecen índices"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 862.696,
+      "end": 867.5500000000001,
+      "text": "vectoriales integrados y también"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 864.526,
+      "end": 867.55,
+      "text": "funcionan muy bien."
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 867.871,
+      "end": 871.686,
+      "text": "Y es realmente conveniente tener todo en"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 869.826,
+      "end": 874.831,
+      "text": "una sola base de datos, un tema al que"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 871.686,
+      "end": 874.831,
+      "text": "volveré una y otra vez."
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 875.281,
+      "end": 878.601,
+      "text": "Incluso si hay otros índices vectoriales"
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 877.046,
+      "end": 880.1560000000001,
+      "text": "que son ligeramente mejores, tenerlo"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 878.601,
+      "end": 881.922,
+      "text": "todo en un solo sistema donde puedas"
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 880.156,
+      "end": 884.5909999999999,
+      "text": "escribir consultas híbridas es realmente"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 881.922,
+      "end": 886.2420000000001,
+      "text": "útil, como verán."
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 884.591,
+      "end": 887.731,
+      "text": "Así que usen los índices vectoriales de"
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 886.242,
+      "end": 889.3829999999999,
+      "text": "la base de datos."
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 887.731,
+      "end": 891.311,
+      "text": "Así que les voy a dar una pequeña"
+    },
+    {
+      "index": 454,
+      "speaker": null,
+      "start": 889.383,
+      "end": 892.7710000000001,
+      "text": "demostración de cómo podemos armar esto"
+    },
+    {
+      "index": 455,
+      "speaker": null,
+      "start": 891.311,
+      "end": 895.6500000000001,
+      "text": "realmente."
+    },
+    {
+      "index": 456,
+      "speaker": null,
+      "start": 892.771,
+      "end": 897.934,
+      "text": "Y necesitamos un, necesitamos un caso de"
+    },
+    {
+      "index": 457,
+      "speaker": null,
+      "start": 895.65,
+      "end": 899.834,
+      "text": "uso. En realidad no voy a mostrarles los"
+    },
+    {
+      "index": 458,
+      "speaker": null,
+      "start": 897.934,
+      "end": 901.636,
+      "text": "datos internos de FiveTran, ya que son"
+    },
+    {
+      "index": 459,
+      "speaker": null,
+      "start": 899.834,
+      "end": 903.1759999999999,
+      "text": "muy extensos y tomaría mucho tiempo"
+    },
+    {
+      "index": 460,
+      "speaker": null,
+      "start": 901.636,
+      "end": 904.711,
+      "text": "explicarlos. Primero tendría que"
+    },
+    {
+      "index": 461,
+      "speaker": null,
+      "start": 903.176,
+      "end": 906.2990000000001,
+      "text": "integrarlos a la empresa."
+    },
+    {
+      "index": 462,
+      "speaker": null,
+      "start": 904.711,
+      "end": 908.461,
+      "text": "En su lugar, haré una demostración con"
+    },
+    {
+      "index": 463,
+      "speaker": null,
+      "start": 906.299,
+      "end": 910.006,
+      "text": "algunos datos de la F1."
+    },
+    {
+      "index": 464,
+      "speaker": null,
+      "start": 908.461,
+      "end": 911.363,
+      "text": "Espero que haya algunos fanáticos de la"
+    },
+    {
+      "index": 465,
+      "speaker": null,
+      "start": 910.006,
+      "end": 912.451,
+      "text": "F1 en la audiencia que puedan hacer"
+    },
+    {
+      "index": 466,
+      "speaker": null,
+      "start": 911.363,
+      "end": 913.571,
+      "text": "preguntas."
+    },
+    {
+      "index": 467,
+      "speaker": null,
+      "start": 912.451,
+      "end": 915.981,
+      "text": "Ahí vamos."
+    },
+    {
+      "index": 468,
+      "speaker": null,
+      "start": 913.571,
+      "end": 917.47,
+      "text": "Siempre hay un par."
+    },
+    {
+      "index": 469,
+      "speaker": null,
+      "start": 915.981,
+      "end": 919.0409999999999,
+      "text": "El conjunto de datos de la F1 es muy"
+    },
+    {
+      "index": 470,
+      "speaker": null,
+      "start": 917.47,
+      "end": 920.45,
+      "text": "bueno porque, primero que nada, hay un"
+    },
+    {
+      "index": 471,
+      "speaker": null,
+      "start": 919.041,
+      "end": 922.5010000000001,
+      "text": "gran portal de datos públicos que"
+    },
+    {
+      "index": 472,
+      "speaker": null,
+      "start": 920.45,
+      "end": 923.8810000000001,
+      "text": "contiene toda la información de la F1."
+    },
+    {
+      "index": 473,
+      "speaker": null,
+      "start": 922.501,
+      "end": 925.441,
+      "text": "Es muy detallado."
+    },
+    {
+      "index": 474,
+      "speaker": null,
+      "start": 923.881,
+      "end": 927.741,
+      "text": "Incluso tiene telemetría sobre dónde"
+    },
+    {
+      "index": 475,
+      "speaker": null,
+      "start": 925.441,
+      "end": 929.236,
+      "text": "está cada auto en cada momento."
+    },
+    {
+      "index": 476,
+      "speaker": null,
+      "start": 927.741,
+      "end": 930.957,
+      "text": "Así que es un conjunto de datos"
+    },
+    {
+      "index": 477,
+      "speaker": null,
+      "start": 929.236,
+      "end": 932.8149999999999,
+      "text": "estructurados bastante completo, pero"
+    },
+    {
+      "index": 478,
+      "speaker": null,
+      "start": 930.957,
+      "end": 933.961,
+      "text": "también tiene un dominio no estructurado"
+    },
+    {
+      "index": 479,
+      "speaker": null,
+      "start": 932.815,
+      "end": 936.426,
+      "text": "."
+    },
+    {
+      "index": 480,
+      "speaker": null,
+      "start": 933.961,
+      "end": 938.952,
+      "text": "Están las reglas de la F1 y el glosario"
+    },
+    {
+      "index": 481,
+      "speaker": null,
+      "start": 936.426,
+      "end": 941.418,
+      "text": "con toda la terminología en el sitio web"
+    },
+    {
+      "index": 482,
+      "speaker": null,
+      "start": 938.952,
+      "end": 944.161,
+      "text": "de la F1, que también vamos a ingerir a"
+    },
+    {
+      "index": 483,
+      "speaker": null,
+      "start": 941.418,
+      "end": 946.29,
+      "text": "la base de datos."
+    },
+    {
+      "index": 484,
+      "speaker": null,
+      "start": 944.161,
+      "end": 948.42,
+      "text": "Dato curioso, se puede poner texto no"
+    },
+    {
+      "index": 485,
+      "speaker": null,
+      "start": 946.29,
+      "end": 950.718,
+      "text": "estructurado en bases de datos SQL; a"
+    },
+    {
+      "index": 486,
+      "speaker": null,
+      "start": 948.42,
+      "end": 952.9029999999999,
+      "text": "menos que estés en 1975 y usando Oracle"
+    },
+    {
+      "index": 487,
+      "speaker": null,
+      "start": 950.718,
+      "end": 955.391,
+      "text": "de 1975, puedes poner bloques gigantes"
+    },
+    {
+      "index": 488,
+      "speaker": null,
+      "start": 952.903,
+      "end": 956.883,
+      "text": "de texto en las bases de datos."
+    },
+    {
+      "index": 489,
+      "speaker": null,
+      "start": 955.391,
+      "end": 958.6949999999999,
+      "text": "Ahora son muy buenas para eso. A veces"
+    },
+    {
+      "index": 490,
+      "speaker": null,
+      "start": 956.883,
+      "end": 960.552,
+      "text": "parece que la gente piensa que cada vez"
+    },
+    {
+      "index": 491,
+      "speaker": null,
+      "start": 958.695,
+      "end": 962.2280000000001,
+      "text": "que tienes un archivo o una cadena larga"
+    },
+    {
+      "index": 492,
+      "speaker": null,
+      "start": 960.552,
+      "end": 964.571,
+      "text": "de texto, tienes que ponerlo en S3 o"
+    },
+    {
+      "index": 493,
+      "speaker": null,
+      "start": 962.228,
+      "end": 966.872,
+      "text": "algo así. No es así. Las columnas de"
+    },
+    {
+      "index": 494,
+      "speaker": null,
+      "start": 964.571,
+      "end": 968.164,
+      "text": "texto funcionan muy bien. Así que vamos"
+    },
+    {
+      "index": 495,
+      "speaker": null,
+      "start": 966.872,
+      "end": 969.601,
+      "text": "a poner esos datos no estructurados en"
+    },
+    {
+      "index": 496,
+      "speaker": null,
+      "start": 968.164,
+      "end": 971.183,
+      "text": "la misma base de datos."
+    },
+    {
+      "index": 497,
+      "speaker": null,
+      "start": 969.601,
+      "end": 973.481,
+      "text": "Y también tenemos las transcripciones de"
+    },
+    {
+      "index": 498,
+      "speaker": null,
+      "start": 971.183,
+      "end": 975.212,
+      "text": "las conferencias de prensa."
+    },
+    {
+      "index": 499,
+      "speaker": null,
+      "start": 973.481,
+      "end": 976.899,
+      "text": "Es un conjunto de datos bien completo,"
+    },
+    {
+      "index": 500,
+      "speaker": null,
+      "start": 975.212,
+      "end": 977.702,
+      "text": "pero es algo de lo que todos saben un"
+    },
+    {
+      "index": 501,
+      "speaker": null,
+      "start": 976.899,
+      "end": 979.141,
+      "text": "poco."
+    },
+    {
+      "index": 502,
+      "speaker": null,
+      "start": 977.702,
+      "end": 980.174,
+      "text": "Todos saben qué son y qué son las"
+    },
+    {
+      "index": 503,
+      "speaker": null,
+      "start": 979.141,
+      "end": 981.683,
+      "text": "carreras."
+    },
+    {
+      "index": 504,
+      "speaker": null,
+      "start": 980.174,
+      "end": 984.3349999999999,
+      "text": "Um, así que nuestras fuentes están ahí a"
+    },
+    {
+      "index": 505,
+      "speaker": null,
+      "start": 981.683,
+      "end": 986.268,
+      "text": "la izquierda. Tenemos la API de Open F1"
+    },
+    {
+      "index": 506,
+      "speaker": null,
+      "start": 984.335,
+      "end": 987.942,
+      "text": "que contiene todos los datos"
+    },
+    {
+      "index": 507,
+      "speaker": null,
+      "start": 986.268,
+      "end": 989.945,
+      "text": "estructurados."
+    },
+    {
+      "index": 508,
+      "speaker": null,
+      "start": 987.942,
+      "end": 991.899,
+      "text": "Tenemos el sitio web de la F1, que tiene"
+    },
+    {
+      "index": 509,
+      "speaker": null,
+      "start": 989.945,
+      "end": 993.854,
+      "text": "todo el dominio no estructurado y todas"
+    },
+    {
+      "index": 510,
+      "speaker": null,
+      "start": 991.899,
+      "end": 996.782,
+      "text": "las transcripciones de las conferencias"
+    },
+    {
+      "index": 511,
+      "speaker": null,
+      "start": 993.854,
+      "end": 998.933,
+      "text": "de prensa posteriores a las carreras."
+    },
+    {
+      "index": 512,
+      "speaker": null,
+      "start": 996.782,
+      "end": 1001.4540000000001,
+      "text": "Y luego vamos a usar FiveTran para"
+    },
+    {
+      "index": 513,
+      "speaker": null,
+      "start": 998.933,
+      "end": 1004.702,
+      "text": "escribir y ejecutar un par de conectores"
+    },
+    {
+      "index": 514,
+      "speaker": null,
+      "start": 1001.454,
+      "end": 1006.679,
+      "text": "que repliquen todos estos datos."
+    },
+    {
+      "index": 515,
+      "speaker": null,
+      "start": 1004.702,
+      "end": 1008.552,
+      "text": "Así que yo, y por yo me refiero a mi"
+    },
+    {
+      "index": 516,
+      "speaker": null,
+      "start": 1006.679,
+      "end": 1010.581,
+      "text": "amigo Codex, creamos dos conectores"
+    },
+    {
+      "index": 517,
+      "speaker": null,
+      "start": 1008.552,
+      "end": 1012.662,
+      "text": "usando el SDK de conectores de FiveTran"
+    },
+    {
+      "index": 518,
+      "speaker": null,
+      "start": 1010.581,
+      "end": 1014.64,
+      "text": ", que es una forma de escribir la parte"
+    },
+    {
+      "index": 519,
+      "speaker": null,
+      "start": 1012.662,
+      "end": 1016.3050000000001,
+      "text": "de captura de un conector de FiveTran"
+    },
+    {
+      "index": 520,
+      "speaker": null,
+      "start": 1014.64,
+      "end": 1018.102,
+      "text": "que luego puedes ejecutar en la"
+    },
+    {
+      "index": 521,
+      "speaker": null,
+      "start": 1016.305,
+      "end": 1019.6099999999999,
+      "text": "plataforma de FiveTran."
+    },
+    {
+      "index": 522,
+      "speaker": null,
+      "start": 1018.102,
+      "end": 1021.199,
+      "text": "Refleja todas las lecciones que hemos"
+    },
+    {
+      "index": 523,
+      "speaker": null,
+      "start": 1019.61,
+      "end": 1022.707,
+      "text": "aprendido a lo largo de los años sobre"
+    },
+    {
+      "index": 524,
+      "speaker": null,
+      "start": 1021.199,
+      "end": 1024.052,
+      "text": "cómo hacer grandes conectores en una"
+    },
+    {
+      "index": 525,
+      "speaker": null,
+      "start": 1022.707,
+      "end": 1026.589,
+      "text": "buena API de Python."
+    },
+    {
+      "index": 526,
+      "speaker": null,
+      "start": 1024.052,
+      "end": 1028.2009999999998,
+      "text": "Y les recomiendo que no lo usen. Les"
+    },
+    {
+      "index": 527,
+      "speaker": null,
+      "start": 1026.589,
+      "end": 1029.735,
+      "text": "recomiendo que dejen que su agente de IA"
+    },
+    {
+      "index": 528,
+      "speaker": null,
+      "start": 1028.201,
+      "end": 1031.267,
+      "text": "lo use con nuestra habilidad de SDK de"
+    },
+    {
+      "index": 529,
+      "speaker": null,
+      "start": 1029.735,
+      "end": 1032.723,
+      "text": "conectores y les escribirá conectores"
+    },
+    {
+      "index": 530,
+      "speaker": null,
+      "start": 1031.267,
+      "end": 1035.5510000000002,
+      "text": "magníficos para cualquier fuente de"
+    },
+    {
+      "index": 531,
+      "speaker": null,
+      "start": 1032.723,
+      "end": 1037.853,
+      "text": "datos que deseen. Y eso deposita todos"
+    },
+    {
+      "index": 532,
+      "speaker": null,
+      "start": 1035.551,
+      "end": 1039.7089999999998,
+      "text": "los datos en BigQuery. En esta"
+    },
+    {
+      "index": 533,
+      "speaker": null,
+      "start": 1037.853,
+      "end": 1041.615,
+      "text": "demostración utilicé BigQuery y un"
+    },
+    {
+      "index": 534,
+      "speaker": null,
+      "start": 1039.709,
+      "end": 1044.131,
+      "text": "conjunto de tablas de origen, y luego"
+    },
+    {
+      "index": 535,
+      "speaker": null,
+      "start": 1041.615,
+      "end": 1046.124,
+      "text": "usamos DBT para modelar esos datos."
+    },
+    {
+      "index": 536,
+      "speaker": null,
+      "start": 1044.131,
+      "end": 1048.538,
+      "text": "Los datos salen de la API en un formato"
+    },
+    {
+      "index": 537,
+      "speaker": null,
+      "start": 1046.124,
+      "end": 1050.607,
+      "text": "un poco extraño. Las APIs suelen ser"
+    },
+    {
+      "index": 538,
+      "speaker": null,
+      "start": 1048.538,
+      "end": 1052.731,
+      "text": "algo extrañas, así que tenemos que"
+    },
+    {
+      "index": 539,
+      "speaker": null,
+      "start": 1050.607,
+      "end": 1055.023,
+      "text": "normalizar un poco los datos para que"
+    },
+    {
+      "index": 540,
+      "speaker": null,
+      "start": 1052.731,
+      "end": 1056.112,
+      "text": "sean fáciles de navegar y entender para"
+    },
+    {
+      "index": 541,
+      "speaker": null,
+      "start": 1055.023,
+      "end": 1057.568,
+      "text": "el agente."
+    },
+    {
+      "index": 542,
+      "speaker": null,
+      "start": 1056.112,
+      "end": 1059.3020000000001,
+      "text": "Y ahí es donde realizamos nuestra"
+    },
+    {
+      "index": 543,
+      "speaker": null,
+      "start": 1057.568,
+      "end": 1061.131,
+      "text": "vectorización."
+    },
+    {
+      "index": 544,
+      "speaker": null,
+      "start": 1059.302,
+      "end": 1063.0549999999998,
+      "text": "Entonces, simplemente usamos un modelo"
+    },
+    {
+      "index": 545,
+      "speaker": null,
+      "start": 1061.131,
+      "end": 1064.884,
+      "text": "DBT regular en el almacén de datos para"
+    },
+    {
+      "index": 546,
+      "speaker": null,
+      "start": 1063.055,
+      "end": 1066.855,
+      "text": "vectorizar incrementalmente el dominio"
+    },
+    {
+      "index": 547,
+      "speaker": null,
+      "start": 1064.884,
+      "end": 1068.702,
+      "text": "no estructurado y así poder buscar en él"
+    },
+    {
+      "index": 548,
+      "speaker": null,
+      "start": 1066.855,
+      "end": 1070.933,
+      "text": "."
+    },
+    {
+      "index": 549,
+      "speaker": null,
+      "start": 1068.702,
+      "end": 1073.164,
+      "text": "Y luego vamos a usar un agente de Gemini"
+    },
+    {
+      "index": 550,
+      "speaker": null,
+      "start": 1070.933,
+      "end": 1075.507,
+      "text": ", solo porque fue conveniente cuando lo"
+    },
+    {
+      "index": 551,
+      "speaker": null,
+      "start": 1073.164,
+      "end": 1077.642,
+      "text": "configuré en Google Cloud, pero podrías"
+    },
+    {
+      "index": 552,
+      "speaker": null,
+      "start": 1075.507,
+      "end": 1079.394,
+      "text": "usar cualquier otra cosa."
+    },
+    {
+      "index": 553,
+      "speaker": null,
+      "start": 1077.642,
+      "end": 1081.414,
+      "text": "Podría ser tu propio agente, podría ser"
+    },
+    {
+      "index": 554,
+      "speaker": null,
+      "start": 1079.394,
+      "end": 1082.746,
+      "text": "Claude, podría ser ChatGPT. Ninguno de"
+    },
+    {
+      "index": 555,
+      "speaker": null,
+      "start": 1081.414,
+      "end": 1083.802,
+      "text": "estos componentes es realmente"
+    },
+    {
+      "index": 556,
+      "speaker": null,
+      "start": 1082.746,
+      "end": 1085.631,
+      "text": "propietario."
+    },
+    {
+      "index": 557,
+      "speaker": null,
+      "start": 1083.802,
+      "end": 1087.3329999999999,
+      "text": "Esto es solo un patrón de cómo ensamblar"
+    },
+    {
+      "index": 558,
+      "speaker": null,
+      "start": 1085.631,
+      "end": 1088.9930000000002,
+      "text": "estas cosas, y el prompt del sistema de"
+    },
+    {
+      "index": 559,
+      "speaker": null,
+      "start": 1087.333,
+      "end": 1090.6950000000002,
+      "text": "ese agente simplemente dice que vaya a"
+    },
+    {
+      "index": 560,
+      "speaker": null,
+      "start": 1088.993,
+      "end": 1092.6119999999999,
+      "text": "agents.root y allí encontrará todo lo"
+    },
+    {
+      "index": 561,
+      "speaker": null,
+      "start": 1090.695,
+      "end": 1094.125,
+      "text": "demás que necesita saber."
+    },
+    {
+      "index": 562,
+      "speaker": null,
+      "start": 1092.612,
+      "end": 1095.6380000000001,
+      "text": "Por lo tanto, a medida que los datos en"
+    },
+    {
+      "index": 563,
+      "speaker": null,
+      "start": 1094.125,
+      "end": 1097.189,
+      "text": "la base de datos evolucionan, el agente"
+    },
+    {
+      "index": 564,
+      "speaker": null,
+      "start": 1095.638,
+      "end": 1098.665,
+      "text": "detectará automáticamente esos cambios"
+    },
+    {
+      "index": 565,
+      "speaker": null,
+      "start": 1097.189,
+      "end": 1099.673,
+      "text": "porque su prompt de sistema es así de"
+    },
+    {
+      "index": 566,
+      "speaker": null,
+      "start": 1098.665,
+      "end": 1101.0529999999999,
+      "text": "largo."
+    },
+    {
+      "index": 567,
+      "speaker": null,
+      "start": 1099.673,
+      "end": 1102.393,
+      "text": "Y luego tenemos un conjunto de"
+    },
+    {
+      "index": 568,
+      "speaker": null,
+      "start": 1101.053,
+      "end": 1103.99,
+      "text": "evaluaciones."
+    },
+    {
+      "index": 569,
+      "speaker": null,
+      "start": 1102.393,
+      "end": 1105.343,
+      "text": "Todos los sistemas de agentes necesitan"
+    },
+    {
+      "index": 570,
+      "speaker": null,
+      "start": 1103.99,
+      "end": 1106.749,
+      "text": "evaluaciones. Son el equivalente a los"
+    },
+    {
+      "index": 571,
+      "speaker": null,
+      "start": 1105.343,
+      "end": 1108.1960000000001,
+      "text": "puntos de referencia de rendimiento. Son"
+    },
+    {
+      "index": 572,
+      "speaker": null,
+      "start": 1106.749,
+      "end": 1109.683,
+      "text": "simplemente preguntas con respuestas"
+    },
+    {
+      "index": 573,
+      "speaker": null,
+      "start": 1108.196,
+      "end": 1111.1689999999999,
+      "text": "correctas conocidas que utilizas para"
+    },
+    {
+      "index": 574,
+      "speaker": null,
+      "start": 1109.683,
+      "end": 1112.783,
+      "text": "asegurarte de no romperlo después de"
+    },
+    {
+      "index": 575,
+      "speaker": null,
+      "start": 1111.169,
+      "end": 1115.1200000000001,
+      "text": "haberlo construido."
+    },
+    {
+      "index": 576,
+      "speaker": null,
+      "start": 1112.783,
+      "end": 1117.983,
+      "text": "Así que, un rápido recorrido por cómo se"
+    },
+    {
+      "index": 577,
+      "speaker": null,
+      "start": 1115.12,
+      "end": 1119.771,
+      "text": "ven estas piezas."
+    },
+    {
+      "index": 578,
+      "speaker": null,
+      "start": 1117.983,
+      "end": 1121.7179999999998,
+      "text": "Este es un pequeño fragmento del"
+    },
+    {
+      "index": 579,
+      "speaker": null,
+      "start": 1119.771,
+      "end": 1123.77,
+      "text": "conector; llama a las APIs, extrae e"
+    },
+    {
+      "index": 580,
+      "speaker": null,
+      "start": 1121.718,
+      "end": 1126.333,
+      "text": "interpreta las respuestas y coloca las"
+    },
+    {
+      "index": 581,
+      "speaker": null,
+      "start": 1123.77,
+      "end": 1129.447,
+      "text": "filas en el destino."
+    },
+    {
+      "index": 582,
+      "speaker": null,
+      "start": 1126.333,
+      "end": 1131.433,
+      "text": "Este es un ejemplo de cómo se ve un"
+    },
+    {
+      "index": 583,
+      "speaker": null,
+      "start": 1129.447,
+      "end": 1133.983,
+      "text": "modelo DBT."
+    },
+    {
+      "index": 584,
+      "speaker": null,
+      "start": 1131.433,
+      "end": 1136.533,
+      "text": "Si no eres usuario de DBT, los modelos"
+    },
+    {
+      "index": 585,
+      "speaker": null,
+      "start": 1133.983,
+      "end": 1138.953,
+      "text": "DBT son básicamente consultas SQL con"
+    },
+    {
+      "index": 586,
+      "speaker": null,
+      "start": 1136.533,
+      "end": 1141.6989999999998,
+      "text": "algunos pequeños pragmas en bloques"
+    },
+    {
+      "index": 587,
+      "speaker": null,
+      "start": 1138.953,
+      "end": 1145.0729999999999,
+      "text": "Jinja que indican cómo convertir esto en"
+    },
+    {
+      "index": 588,
+      "speaker": null,
+      "start": 1141.699,
+      "end": 1145.073,
+      "text": "un pipeline de datos."
+    },
+    {
+      "index": 589,
+      "speaker": null,
+      "start": 1145.243,
+      "end": 1152.656,
+      "text": "Y puedes ver que lo que estamos diciendo"
+    },
+    {
+      "index": 590,
+      "speaker": null,
+      "start": 1149.35,
+      "end": 1158.453,
+      "text": "aquí básicamente es que quiero"
+    },
+    {
+      "index": 591,
+      "speaker": null,
+      "start": 1152.656,
+      "end": 1160.5639999999999,
+      "text": "vectorizar el texto del glosario de F1."
+    },
+    {
+      "index": 592,
+      "speaker": null,
+      "start": 1158.453,
+      "end": 1162.968,
+      "text": "Quiero vectorizarlo en embeddings y"
+    },
+    {
+      "index": 593,
+      "speaker": null,
+      "start": 1160.564,
+      "end": 1165.373,
+      "text": "luego otra parte del modelo DBT dice que"
+    },
+    {
+      "index": 594,
+      "speaker": null,
+      "start": 1162.968,
+      "end": 1167.313,
+      "text": "cree un índice vectorial para que pueda"
+    },
+    {
+      "index": 595,
+      "speaker": null,
+      "start": 1165.373,
+      "end": 1169.353,
+      "text": "buscar en esto."
+    },
+    {
+      "index": 596,
+      "speaker": null,
+      "start": 1167.313,
+      "end": 1172.6860000000001,
+      "text": "Y luego, las evaluaciones se ven así."
+    },
+    {
+      "index": 597,
+      "speaker": null,
+      "start": 1169.353,
+      "end": 1176.019,
+      "text": "Son solo un conjunto de preguntas en un"
+    },
+    {
+      "index": 598,
+      "speaker": null,
+      "start": 1172.686,
+      "end": 1179.269,
+      "text": "código simple de Python que se ejecuta"
+    },
+    {
+      "index": 599,
+      "speaker": null,
+      "start": 1176.019,
+      "end": 1181.26,
+      "text": "en CI y que tienen respuestas correctas"
+    },
+    {
+      "index": 600,
+      "speaker": null,
+      "start": 1179.269,
+      "end": 1183.327,
+      "text": ". Lo configuré como con 10 opciones y"
+    },
+    {
+      "index": 601,
+      "speaker": null,
+      "start": 1181.26,
+      "end": 1184.388,
+      "text": "una de ellas es la correcta. Hay muchas"
+    },
+    {
+      "index": 602,
+      "speaker": null,
+      "start": 1183.327,
+      "end": 1185.647,
+      "text": "formas en las que la gente hace"
+    },
+    {
+      "index": 603,
+      "speaker": null,
+      "start": 1184.388,
+      "end": 1187.273,
+      "text": "evaluaciones, pero esto funciona bien"
+    },
+    {
+      "index": 604,
+      "speaker": null,
+      "start": 1185.647,
+      "end": 1188.685,
+      "text": "para esta demostración."
+    },
+    {
+      "index": 605,
+      "speaker": null,
+      "start": 1187.273,
+      "end": 1190.8829999999998,
+      "text": "Y luego el agente va a escribir"
+    },
+    {
+      "index": 606,
+      "speaker": null,
+      "start": 1188.685,
+      "end": 1192.62,
+      "text": "consultas que se ven así."
+    },
+    {
+      "index": 607,
+      "speaker": null,
+      "start": 1190.883,
+      "end": 1194.188,
+      "text": "Eh, así que, uh, las consultas, este es"
+    },
+    {
+      "index": 608,
+      "speaker": null,
+      "start": 1192.62,
+      "end": 1195.8829999999998,
+      "text": "un ejemplo divertido de una consulta"
+    },
+    {
+      "index": 609,
+      "speaker": null,
+      "start": 1194.188,
+      "end": 1197.536,
+      "text": "porque estamos tratando de averiguar: ¿"
+    },
+    {
+      "index": 610,
+      "speaker": null,
+      "start": 1195.883,
+      "end": 1199.653,
+      "text": "qué dijo la gente sobre los problemas"
+    },
+    {
+      "index": 611,
+      "speaker": null,
+      "start": 1197.536,
+      "end": 1201.6470000000002,
+      "text": "con los neumáticos en 2025?"
+    },
+    {
+      "index": 612,
+      "speaker": null,
+      "start": 1199.653,
+      "end": 1203.1390000000001,
+      "text": "Y como muchas consultas, es híbrida."
+    },
+    {
+      "index": 613,
+      "speaker": null,
+      "start": 1201.647,
+      "end": 1204.875,
+      "text": "Tiene elementos tanto estructurados como"
+    },
+    {
+      "index": 614,
+      "speaker": null,
+      "start": 1203.139,
+      "end": 1207.417,
+      "text": "no estructurados. Muchas de las"
+    },
+    {
+      "index": 615,
+      "speaker": null,
+      "start": 1204.875,
+      "end": 1209.959,
+      "text": "preguntas que hacen las personas y los"
+    },
+    {
+      "index": 616,
+      "speaker": null,
+      "start": 1207.417,
+      "end": 1212.696,
+      "text": "agentes terminan teniendo un predicado"
+    },
+    {
+      "index": 617,
+      "speaker": null,
+      "start": 1209.959,
+      "end": 1216.064,
+      "text": "que es como una búsqueda no estructurada"
+    },
+    {
+      "index": 618,
+      "speaker": null,
+      "start": 1212.696,
+      "end": 1217.9279999999999,
+      "text": "en busca de contenido sobre un tema."
+    },
+    {
+      "index": 619,
+      "speaker": null,
+      "start": 1216.064,
+      "end": 1219.749,
+      "text": "Y eso es lo que ven, eh, más arriba, ahí"
+    },
+    {
+      "index": 620,
+      "speaker": null,
+      "start": 1217.928,
+      "end": 1221.5700000000002,
+      "text": ", en la función de búsqueda vectorial,"
+    },
+    {
+      "index": 621,
+      "speaker": null,
+      "start": 1219.749,
+      "end": 1223.301,
+      "text": "que es solo la función de BigQuery para"
+    },
+    {
+      "index": 622,
+      "speaker": null,
+      "start": 1221.57,
+      "end": 1224.944,
+      "text": "hacer una búsqueda vectorial, y todas"
+    },
+    {
+      "index": 623,
+      "speaker": null,
+      "start": 1223.301,
+      "end": 1227.635,
+      "text": "las principales plataformas de datos"
+    },
+    {
+      "index": 624,
+      "speaker": null,
+      "start": 1224.944,
+      "end": 1229.839,
+      "text": "tienen esto ahora."
+    },
+    {
+      "index": 625,
+      "speaker": null,
+      "start": 1227.635,
+      "end": 1231.818,
+      "text": "Eh, y luego en la parte inferior dice,"
+    },
+    {
+      "index": 626,
+      "speaker": null,
+      "start": 1229.839,
+      "end": 1234.022,
+      "text": "está bien, quiero transcripciones"
+    },
+    {
+      "index": 627,
+      "speaker": null,
+      "start": 1231.818,
+      "end": 1235.9,
+      "text": "posteriores a la carrera, y las quiero"
+    },
+    {
+      "index": 628,
+      "speaker": null,
+      "start": 1234.022,
+      "end": 1237.433,
+      "text": "de 2025. Así que ese es un predicado"
+    },
+    {
+      "index": 629,
+      "speaker": null,
+      "start": 1235.9,
+      "end": 1239.1850000000002,
+      "text": "estructurado. Y ese es un patrón muy"
+    },
+    {
+      "index": 630,
+      "speaker": null,
+      "start": 1237.433,
+      "end": 1240.653,
+      "text": "común. Y una de las ventajas de poner"
+    },
+    {
+      "index": 631,
+      "speaker": null,
+      "start": 1239.185,
+      "end": 1243.086,
+      "text": "todo en una sola base de datos es que es"
+    },
+    {
+      "index": 632,
+      "speaker": null,
+      "start": 1240.653,
+      "end": 1245.075,
+      "text": "muy fácil hacer cosas como esta."
+    },
+    {
+      "index": 633,
+      "speaker": null,
+      "start": 1243.086,
+      "end": 1246.615,
+      "text": "Esto es lo que parece, eh, como tablas."
+    },
+    {
+      "index": 634,
+      "speaker": null,
+      "start": 1245.075,
+      "end": 1247.886,
+      "text": "Los esquemas son bastante grandes, así"
+    },
+    {
+      "index": 635,
+      "speaker": null,
+      "start": 1246.615,
+      "end": 1249.83,
+      "text": "que esta es una especie de vista"
+    },
+    {
+      "index": 636,
+      "speaker": null,
+      "start": 1247.886,
+      "end": 1251.435,
+      "text": "ampliada de partes de los esquemas. Pero"
+    },
+    {
+      "index": 637,
+      "speaker": null,
+      "start": 1249.83,
+      "end": 1253.133,
+      "text": "básicamente, tienes un esquema de origen"
+    },
+    {
+      "index": 638,
+      "speaker": null,
+      "start": 1251.435,
+      "end": 1254.898,
+      "text": ". Eso es lo que sale de los conectores."
+    },
+    {
+      "index": 639,
+      "speaker": null,
+      "start": 1253.133,
+      "end": 1257.3400000000001,
+      "text": "Tienes un esquema normalizado. Eso es lo"
+    },
+    {
+      "index": 640,
+      "speaker": null,
+      "start": 1254.898,
+      "end": 1260.985,
+      "text": "que produce DBT. Ese es el que tiene, eh"
+    },
+    {
+      "index": 641,
+      "speaker": null,
+      "start": 1257.34,
+      "end": 1262.543,
+      "text": ", la vectorización y los índices en él."
+    },
+    {
+      "index": 642,
+      "speaker": null,
+      "start": 1260.985,
+      "end": 1264.183,
+      "text": "Y luego tienes el esquema del agente,"
+    },
+    {
+      "index": 643,
+      "speaker": null,
+      "start": 1262.543,
+      "end": 1265.943,
+      "text": "que son solo tres tablas en este ejemplo"
+    },
+    {
+      "index": 644,
+      "speaker": null,
+      "start": 1264.183,
+      "end": 1267.33,
+      "text": ". Eh, son solo tablas, uniones y"
+    },
+    {
+      "index": 645,
+      "speaker": null,
+      "start": 1265.943,
+      "end": 1268.7169999999999,
+      "text": "columnas, que es básicamente solo"
+    },
+    {
+      "index": 646,
+      "speaker": null,
+      "start": 1267.33,
+      "end": 1269.7649999999999,
+      "text": "descripciones de lo que hay en las"
+    },
+    {
+      "index": 647,
+      "speaker": null,
+      "start": 1268.717,
+      "end": 1272.124,
+      "text": "tablas."
+    },
+    {
+      "index": 648,
+      "speaker": null,
+      "start": 1269.765,
+      "end": 1274.3680000000002,
+      "text": "Estas son las tablas normalizadas que se"
+    },
+    {
+      "index": 649,
+      "speaker": null,
+      "start": 1272.124,
+      "end": 1276.554,
+      "text": "describen, eh, descripciones de lo que"
+    },
+    {
+      "index": 650,
+      "speaker": null,
+      "start": 1274.368,
+      "end": 1278.8339999999998,
+      "text": "hay en las columnas, eh, y cómo unir"
+    },
+    {
+      "index": 651,
+      "speaker": null,
+      "start": 1276.554,
+      "end": 1281.212,
+      "text": "estas cosas. Si le dices al agente esas"
+    },
+    {
+      "index": 652,
+      "speaker": null,
+      "start": 1278.834,
+      "end": 1283.02,
+      "text": "tres cosas, llegarás muy lejos. Todavía"
+    },
+    {
+      "index": 653,
+      "speaker": null,
+      "start": 1281.212,
+      "end": 1284.967,
+      "text": "estamos experimentando con cuál es la"
+    },
+    {
+      "index": 654,
+      "speaker": null,
+      "start": 1283.02,
+      "end": 1286.683,
+      "text": "mejor cantidad de información para darle"
+    },
+    {
+      "index": 655,
+      "speaker": null,
+      "start": 1284.967,
+      "end": 1288.3890000000001,
+      "text": "al agente a fin de que esto funcione"
+    },
+    {
+      "index": 656,
+      "speaker": null,
+      "start": 1286.683,
+      "end": 1290.885,
+      "text": "bien. Todavía es una especie de pregunta"
+    },
+    {
+      "index": 657,
+      "speaker": null,
+      "start": 1288.389,
+      "end": 1292.85,
+      "text": "abierta, pero no hace falta mucho."
+    },
+    {
+      "index": 658,
+      "speaker": null,
+      "start": 1290.885,
+      "end": 1295.5049999999999,
+      "text": "Eh, y creo que pasé unas 5 horas en"
+    },
+    {
+      "index": 659,
+      "speaker": null,
+      "start": 1292.85,
+      "end": 1297.715,
+      "text": "total construyendo esto."
+    },
+    {
+      "index": 660,
+      "speaker": null,
+      "start": 1295.505,
+      "end": 1299.7700000000002,
+      "text": "Eh, pasé unas 2 horas construyéndolo sin"
+    },
+    {
+      "index": 661,
+      "speaker": null,
+      "start": 1297.715,
+      "end": 1301.9289999999999,
+      "text": "mirarlo realmente, y luego di la charla"
+    },
+    {
+      "index": 662,
+      "speaker": null,
+      "start": 1299.77,
+      "end": 1304.036,
+      "text": "una vez, y luego volví y miré el código"
+    },
+    {
+      "index": 663,
+      "speaker": null,
+      "start": 1301.929,
+      "end": 1305.6850000000002,
+      "text": ", y dije, vaya, esto necesita un poco de"
+    },
+    {
+      "index": 664,
+      "speaker": null,
+      "start": 1304.036,
+      "end": 1308.685,
+      "text": "arquitectura."
+    },
+    {
+      "index": 665,
+      "speaker": null,
+      "start": 1305.685,
+      "end": 1311.741,
+      "text": "Eh, y pasé otras 3 horas limpiándolo."
+    },
+    {
+      "index": 666,
+      "speaker": null,
+      "start": 1308.685,
+      "end": 1314.652,
+      "text": "Eh, así que hagámosle algunas preguntas"
+    },
+    {
+      "index": 667,
+      "speaker": null,
+      "start": 1311.741,
+      "end": 1316.1589999999999,
+      "text": "a nuestro amigo el agente de datos aquí"
+    },
+    {
+      "index": 668,
+      "speaker": null,
+      "start": 1314.652,
+      "end": 1320.351,
+      "text": "."
+    },
+    {
+      "index": 669,
+      "speaker": null,
+      "start": 1316.159,
+      "end": 1320.351,
+      "text": "Eh, ¿dónde está mi cursor?"
+    },
+    {
+      "index": 670,
+      "speaker": null,
+      "start": 1321.396,
+      "end": 1327.493,
+      "text": "Así es como se ve en Gemini. Esta es"
+    },
+    {
+      "index": 671,
+      "speaker": null,
+      "start": 1323.754,
+      "end": 1330.877,
+      "text": "solo la interfaz básica de Google Gemini"
+    },
+    {
+      "index": 672,
+      "speaker": null,
+      "start": 1327.493,
+      "end": 1333.0349999999999,
+      "text": ". Como dije, podrías hacer esto con"
+    },
+    {
+      "index": 673,
+      "speaker": null,
+      "start": 1330.877,
+      "end": 1334.905,
+      "text": "cualquier, ups."
+    },
+    {
+      "index": 674,
+      "speaker": null,
+      "start": 1333.035,
+      "end": 1337.0520000000001,
+      "text": "Ven aquí."
+    },
+    {
+      "index": 675,
+      "speaker": null,
+      "start": 1334.905,
+      "end": 1338.215,
+      "text": "Este es mi pequeño agente analista de F1"
+    },
+    {
+      "index": 676,
+      "speaker": null,
+      "start": 1337.052,
+      "end": 1340.695,
+      "text": "."
+    },
+    {
+      "index": 677,
+      "speaker": null,
+      "start": 1338.215,
+      "end": 1340.695,
+      "text": "Y"
+    },
+    {
+      "index": 678,
+      "speaker": null,
+      "start": 1341.485,
+      "end": 1343.925,
+      "text": "por qué"
+    },
+    {
+      "index": 679,
+      "speaker": null,
+      "start": 1345.535,
+      "end": 1350.595,
+      "text": "Mm"
+    },
+    {
+      "index": 680,
+      "speaker": null,
+      "start": 1347.715,
+      "end": 1350.595,
+      "text": "desapareció."
+    },
+    {
+      "index": 681,
+      "speaker": null,
+      "start": 1351.006,
+      "end": 1354.2060000000001,
+      "text": "Las demostraciones cursivas."
+    },
+    {
+      "index": 682,
+      "speaker": null,
+      "start": 1354.296,
+      "end": 1357.056,
+      "text": "Oh, no estoy conectado al Wi-Fi. Por eso"
+    },
+    {
+      "index": 683,
+      "speaker": null,
+      "start": 1356.081,
+      "end": 1359.0359999999998,
+      "text": "."
+    },
+    {
+      "index": 684,
+      "speaker": null,
+      "start": 1357.056,
+      "end": 1361.2060000000001,
+      "text": "Pequeño problema."
+    },
+    {
+      "index": 685,
+      "speaker": null,
+      "start": 1359.036,
+      "end": 1362.518,
+      "text": "Um, está bien."
+    },
+    {
+      "index": 686,
+      "speaker": null,
+      "start": 1361.206,
+      "end": 1365.0059999999999,
+      "text": "Voy a usar mi iPhone como punto de"
+    },
+    {
+      "index": 687,
+      "speaker": null,
+      "start": 1362.518,
+      "end": 1365.006,
+      "text": "acceso aquí."
+    },
+    {
+      "index": 688,
+      "speaker": null,
+      "start": 1371.456,
+      "end": 1376.3059999999998,
+      "text": "¿Hay Wi-Fi de la conferencia aquí?"
+    },
+    {
+      "index": 689,
+      "speaker": null,
+      "start": 1374.146,
+      "end": 1379.5059999999999,
+      "text": "¿Cuál es?"
+    },
+    {
+      "index": 690,
+      "speaker": null,
+      "start": 1376.306,
+      "end": 1379.506,
+      "text": "A un lado, a tu derecha."
+    },
+    {
+      "index": 691,
+      "speaker": null,
+      "start": 1380.766,
+      "end": 1384.026,
+      "text": "Oh, ¿sabes qué?"
+    },
+    {
+      "index": 692,
+      "speaker": null,
+      "start": 1381.851,
+      "end": 1385.5120000000002,
+      "text": "Uh, oh, está justo ahí. Vale, genial."
+    },
+    {
+      "index": 693,
+      "speaker": null,
+      "start": 1384.026,
+      "end": 1387.306,
+      "text": "Creo que mi teléfono podría estar"
+    },
+    {
+      "index": 694,
+      "speaker": null,
+      "start": 1385.512,
+      "end": 1389.8819999999998,
+      "text": "haciendo el trabajo aquí."
+    },
+    {
+      "index": 695,
+      "speaker": null,
+      "start": 1387.306,
+      "end": 1391.815,
+      "text": "Sí, sí. Por alguna razón, BigQuery F1"
+    },
+    {
+      "index": 696,
+      "speaker": null,
+      "start": 1389.882,
+      "end": 1393.545,
+      "text": "...perdón, Gemini me ha estado dando"
+    },
+    {
+      "index": 697,
+      "speaker": null,
+      "start": 1391.815,
+      "end": 1394.6760000000002,
+      "text": "mensajes de error hoy, pero está"
+    },
+    {
+      "index": 698,
+      "speaker": null,
+      "start": 1393.545,
+      "end": 1398.636,
+      "text": "funcionando."
+    },
+    {
+      "index": 699,
+      "speaker": null,
+      "start": 1394.676,
+      "end": 1398.636,
+      "text": "Así que digamos"
+    },
+    {
+      "index": 700,
+      "speaker": null,
+      "start": 1398.746,
+      "end": 1405.1360000000002,
+      "text": "¿quién es el piloto que más ha mejorado"
+    },
+    {
+      "index": 701,
+      "speaker": null,
+      "start": 1402.899,
+      "end": 1406.956,
+      "text": "este año?"
+    },
+    {
+      "index": 702,
+      "speaker": null,
+      "start": 1405.136,
+      "end": 1408.8329999999999,
+      "text": "Muy bien."
+    },
+    {
+      "index": 703,
+      "speaker": null,
+      "start": 1406.956,
+      "end": 1411.4859999999999,
+      "text": "Veamos qué tiene. Puedes ver el rastro"
+    },
+    {
+      "index": 704,
+      "speaker": null,
+      "start": 1408.833,
+      "end": 1412.987,
+      "text": "de pensamiento de esta cosa."
+    },
+    {
+      "index": 705,
+      "speaker": null,
+      "start": 1411.486,
+      "end": 1414.3370000000002,
+      "text": "Y lo primero que hace, porque eso es lo"
+    },
+    {
+      "index": 706,
+      "speaker": null,
+      "start": 1412.987,
+      "end": 1416.587,
+      "text": "que le dijimos que hiciera, es ir y"
+    },
+    {
+      "index": 707,
+      "speaker": null,
+      "start": 1414.337,
+      "end": 1418.24,
+      "text": "mirar esas 30 tablas."
+    },
+    {
+      "index": 708,
+      "speaker": null,
+      "start": 1416.587,
+      "end": 1420.088,
+      "text": "Bueno, mira las tres tablas en el"
+    },
+    {
+      "index": 709,
+      "speaker": null,
+      "start": 1418.24,
+      "end": 1421.741,
+      "text": "esquema del agente, y eso nos informa"
+    },
+    {
+      "index": 710,
+      "speaker": null,
+      "start": 1420.088,
+      "end": 1424.327,
+      "text": "sobre las 30 tablas en el esquema"
+    },
+    {
+      "index": 711,
+      "speaker": null,
+      "start": 1421.741,
+      "end": 1426.757,
+      "text": "normalizado. Y luego está pensando en"
+    },
+    {
+      "index": 712,
+      "speaker": null,
+      "start": 1424.327,
+      "end": 1428.174,
+      "text": "cómo interpretar eso. Hace una pequeña"
+    },
+    {
+      "index": 713,
+      "speaker": null,
+      "start": 1426.757,
+      "end": 1429.944,
+      "text": "consulta de reconocimiento para entender"
+    },
+    {
+      "index": 714,
+      "speaker": null,
+      "start": 1428.174,
+      "end": 1432.297,
+      "text": "qué hay en la base de datos. Eso es lo"
+    },
+    {
+      "index": 715,
+      "speaker": null,
+      "start": 1429.944,
+      "end": 1434.3619999999999,
+      "text": "que fue, lo cual es algo común que hace"
+    },
+    {
+      "index": 716,
+      "speaker": null,
+      "start": 1432.297,
+      "end": 1436.182,
+      "text": ". A menudo hará estas pequeñas consultas"
+    },
+    {
+      "index": 717,
+      "speaker": null,
+      "start": 1434.362,
+      "end": 1437.546,
+      "text": "para investigar y descubrir qué hay allí"
+    },
+    {
+      "index": 718,
+      "speaker": null,
+      "start": 1436.182,
+      "end": 1440.23,
+      "text": "."
+    },
+    {
+      "index": 719,
+      "speaker": null,
+      "start": 1437.546,
+      "end": 1441.521,
+      "text": "Y digamos que quiere que aclaremos la"
+    },
+    {
+      "index": 720,
+      "speaker": null,
+      "start": 1440.23,
+      "end": 1442.803,
+      "text": "pregunta."
+    },
+    {
+      "index": 721,
+      "speaker": null,
+      "start": 1441.521,
+      "end": 1445.74,
+      "text": "Digamos que es posiciones de carrera"
+    },
+    {
+      "index": 722,
+      "speaker": null,
+      "start": 1442.803,
+      "end": 1445.74,
+      "text": "ganadas. ¿Está bien?"
+    },
+    {
+      "index": 723,
+      "speaker": null,
+      "start": 1449.378,
+      "end": 1453.5839999999998,
+      "text": "Y está pensando de nuevo."
+    },
+    {
+      "index": 724,
+      "speaker": null,
+      "start": 1451.566,
+      "end": 1456.846,
+      "text": "Y probablemente escribirá una consulta"
+    },
+    {
+      "index": 725,
+      "speaker": null,
+      "start": 1453.584,
+      "end": 1456.846,
+      "text": "más complicada esta vez."
+    },
+    {
+      "index": 726,
+      "speaker": null,
+      "start": 1461.876,
+      "end": 1468.167,
+      "text": "Y ahí está nuestra consulta más larga."
+    },
+    {
+      "index": 727,
+      "speaker": null,
+      "start": 1465.826,
+      "end": 1469.394,
+      "text": "Muchos joins ahí. Esto se parece mucho a"
+    },
+    {
+      "index": 728,
+      "speaker": null,
+      "start": 1468.167,
+      "end": 1470.6789999999999,
+      "text": "las consultas que escriben los analistas"
+    },
+    {
+      "index": 729,
+      "speaker": null,
+      "start": 1469.394,
+      "end": 1472.017,
+      "text": "humanos."
+    },
+    {
+      "index": 730,
+      "speaker": null,
+      "start": 1470.679,
+      "end": 1476.6870000000001,
+      "text": "Um, eso es lo que sucede cuando tienes"
+    },
+    {
+      "index": 731,
+      "speaker": null,
+      "start": 1472.017,
+      "end": 1476.6870000000001,
+      "text": "un esquema grande. Uh, veamos."
+    },
+    {
+      "index": 732,
+      "speaker": null,
+      "start": 1483.567,
+      "end": 1488.542,
+      "text": "Aquí vamos."
+    },
+    {
+      "index": 733,
+      "speaker": null,
+      "start": 1485.877,
+      "end": 1492.037,
+      "text": "Entonces, el piloto que más ha mejorado"
+    },
+    {
+      "index": 734,
+      "speaker": null,
+      "start": 1488.542,
+      "end": 1492.0369999999998,
+      "text": "según esta métrica es"
+    },
+    {
+      "index": 735,
+      "speaker": null,
+      "start": 1492.277,
+      "end": 1496.192,
+      "text": "Lance Stroll."
+    },
+    {
+      "index": 736,
+      "speaker": null,
+      "start": 1494.517,
+      "end": 1498.137,
+      "text": "No soy un experto en F1, así que en"
+    },
+    {
+      "index": 737,
+      "speaker": null,
+      "start": 1496.192,
+      "end": 1499.421,
+      "text": "realidad no sé mucho sobre F1."
+    },
+    {
+      "index": 738,
+      "speaker": null,
+      "start": 1498.137,
+      "end": 1501.887,
+      "text": "Elegí esto porque es un conjunto de"
+    },
+    {
+      "index": 739,
+      "speaker": null,
+      "start": 1499.421,
+      "end": 1503.837,
+      "text": "datos muy bueno."
+    },
+    {
+      "index": 740,
+      "speaker": null,
+      "start": 1501.887,
+      "end": 1506.277,
+      "text": "¿Sí?"
+    },
+    {
+      "index": 741,
+      "speaker": null,
+      "start": 1503.837,
+      "end": 1506.277,
+      "text": "¿Lo es?"
+    },
+    {
+      "index": 742,
+      "speaker": null,
+      "start": 1507.336,
+      "end": 1510.763,
+      "text": "Pero, pero el que más mejoró, ¿verdad?"
+    },
+    {
+      "index": 743,
+      "speaker": null,
+      "start": 1509.036,
+      "end": 1512.0910000000001,
+      "text": "Eso a menudo significa que es el peor."
+    },
+    {
+      "index": 744,
+      "speaker": null,
+      "start": 1510.763,
+      "end": 1513.86,
+      "text": "Es como tu producto de más rápido"
+    },
+    {
+      "index": 745,
+      "speaker": null,
+      "start": 1512.091,
+      "end": 1515.915,
+      "text": "crecimiento, ¿verdad? Siempre es una"
+    },
+    {
+      "index": 746,
+      "speaker": null,
+      "start": 1513.86,
+      "end": 1517.117,
+      "text": "recomendación algo cuestionable, ¿"
+    },
+    {
+      "index": 747,
+      "speaker": null,
+      "start": 1515.915,
+      "end": 1520.9669999999999,
+      "text": "verdad?"
+    },
+    {
+      "index": 748,
+      "speaker": null,
+      "start": 1517.117,
+      "end": 1522.798,
+      "text": "Uh, y ese pobre tipo ha bajado mucho."
+    },
+    {
+      "index": 749,
+      "speaker": null,
+      "start": 1520.967,
+      "end": 1525.3870000000002,
+      "text": "Um, y tengo chorrocientos ejemplos más"
+    },
+    {
+      "index": 750,
+      "speaker": null,
+      "start": 1522.798,
+      "end": 1527.987,
+      "text": "de preguntas que hice recientemente."
+    },
+    {
+      "index": 751,
+      "speaker": null,
+      "start": 1525.387,
+      "end": 1530.2169999999999,
+      "text": "Uh, así que ya sabes, le pregunté cosas"
+    },
+    {
+      "index": 752,
+      "speaker": null,
+      "start": 1527.987,
+      "end": 1532.844,
+      "text": "como, ¿cuáles son las curvas más"
+    },
+    {
+      "index": 753,
+      "speaker": null,
+      "start": 1530.217,
+      "end": 1534.832,
+      "text": "difíciles esta temporada? Y va a revisar"
+    },
+    {
+      "index": 754,
+      "speaker": null,
+      "start": 1532.844,
+      "end": 1537.113,
+      "text": "los datos reales de choques y las"
+    },
+    {
+      "index": 755,
+      "speaker": null,
+      "start": 1534.832,
+      "end": 1539.5110000000002,
+      "text": "transcripciones de las conferencias de"
+    },
+    {
+      "index": 756,
+      "speaker": null,
+      "start": 1537.113,
+      "end": 1541.3970000000002,
+      "text": "prensa para decir cuáles son las curvas"
+    },
+    {
+      "index": 757,
+      "speaker": null,
+      "start": 1539.511,
+      "end": 1544.347,
+      "text": "más difíciles."
+    },
+    {
+      "index": 758,
+      "speaker": null,
+      "start": 1541.397,
+      "end": 1547.215,
+      "text": "Eh, y bueno, le pregunté quién era el"
+    },
+    {
+      "index": 759,
+      "speaker": null,
+      "start": 1544.347,
+      "end": 1549.616,
+      "text": "piloto de F1 más guapo. Pregunta muy"
+    },
+    {
+      "index": 760,
+      "speaker": null,
+      "start": 1547.215,
+      "end": 1551.301,
+      "text": "importante. Eh, al principio se negó a"
+    },
+    {
+      "index": 761,
+      "speaker": null,
+      "start": 1549.616,
+      "end": 1553.7069999999999,
+      "text": "responder, lo cual creo que es la"
+    },
+    {
+      "index": 762,
+      "speaker": null,
+      "start": 1551.301,
+      "end": 1556.437,
+      "text": "seguridad de la IA fuera de control."
+    },
+    {
+      "index": 763,
+      "speaker": null,
+      "start": 1553.707,
+      "end": 1557.6270000000002,
+      "text": "Eh, y luego realmente tuve que insistir"
+    },
+    {
+      "index": 764,
+      "speaker": null,
+      "start": 1556.437,
+      "end": 1559.2279999999998,
+      "text": "."
+    },
+    {
+      "index": 765,
+      "speaker": null,
+      "start": 1557.627,
+      "end": 1561.7069999999999,
+      "text": "Eh, y dijo Charles Leclerc, que todos"
+    },
+    {
+      "index": 766,
+      "speaker": null,
+      "start": 1559.228,
+      "end": 1563.23,
+      "text": "sabemos que es la respuesta correcta."
+    },
+    {
+      "index": 767,
+      "speaker": null,
+      "start": 1561.707,
+      "end": 1564.373,
+      "text": "Eh, así que pueden ver que tiene datos"
+    },
+    {
+      "index": 768,
+      "speaker": null,
+      "start": 1563.23,
+      "end": 1566.207,
+      "text": "estructurados, tiene datos no"
+    },
+    {
+      "index": 769,
+      "speaker": null,
+      "start": 1564.373,
+      "end": 1568.212,
+      "text": "estructurados. Eh, a fin de cuentas es"
+    },
+    {
+      "index": 770,
+      "speaker": null,
+      "start": 1566.207,
+      "end": 1570.249,
+      "text": "un patrón muy sencillo. Y a medida que"
+    },
+    {
+      "index": 771,
+      "speaker": null,
+      "start": 1568.212,
+      "end": 1572.395,
+      "text": "los modelos de IA se han vuelto más"
+    },
+    {
+      "index": 772,
+      "speaker": null,
+      "start": 1570.249,
+      "end": 1574.617,
+      "text": "inteligentes, eh, este, eh, patrón ha"
+    },
+    {
+      "index": 773,
+      "speaker": null,
+      "start": 1572.395,
+      "end": 1577.246,
+      "text": "funcionado cada vez mejor."
+    },
+    {
+      "index": 774,
+      "speaker": null,
+      "start": 1574.617,
+      "end": 1579.812,
+      "text": "Esta forma de conectar la IA a los datos"
+    },
+    {
+      "index": 775,
+      "speaker": null,
+      "start": 1577.246,
+      "end": 1582.3770000000002,
+      "text": "funciona mejor cuanto más inteligentes"
+    },
+    {
+      "index": 776,
+      "speaker": null,
+      "start": 1579.812,
+      "end": 1584.686,
+      "text": "son los modelos, porque en realidad los"
+    },
+    {
+      "index": 777,
+      "speaker": null,
+      "start": 1582.377,
+      "end": 1586.931,
+      "text": "pones a cargo, en lugar de intentar"
+    },
+    {
+      "index": 778,
+      "speaker": null,
+      "start": 1584.686,
+      "end": 1589.432,
+      "text": "limitarlos con algún asistente de"
+    },
+    {
+      "index": 779,
+      "speaker": null,
+      "start": 1586.931,
+      "end": 1590.458,
+      "text": "contexto elaborado y demasiado complejo"
+    },
+    {
+      "index": 780,
+      "speaker": null,
+      "start": 1589.432,
+      "end": 1591.826,
+      "text": "."
+    },
+    {
+      "index": 781,
+      "speaker": null,
+      "start": 1590.458,
+      "end": 1593.305,
+      "text": "Y mi conclusión para ustedes es que"
+    },
+    {
+      "index": 782,
+      "speaker": null,
+      "start": 1591.826,
+      "end": 1594.636,
+      "text": "realmente deberían pensar en esto como"
+    },
+    {
+      "index": 783,
+      "speaker": null,
+      "start": 1593.305,
+      "end": 1595.558,
+      "text": "una responsabilidad de su equipo de"
+    },
+    {
+      "index": 784,
+      "speaker": null,
+      "start": 1594.636,
+      "end": 1597.062,
+      "text": "datos."
+    },
+    {
+      "index": 785,
+      "speaker": null,
+      "start": 1595.558,
+      "end": 1599.07,
+      "text": "El equipo de datos debe ser dueño de su"
+    },
+    {
+      "index": 786,
+      "speaker": null,
+      "start": 1597.062,
+      "end": 1601.2069999999999,
+      "text": "contexto. Las mismas habilidades que los"
+    },
+    {
+      "index": 787,
+      "speaker": null,
+      "start": 1599.07,
+      "end": 1603.242,
+      "text": "hicieron buenos para entregar analíticas"
+    },
+    {
+      "index": 788,
+      "speaker": null,
+      "start": 1601.207,
+      "end": 1604.094,
+      "text": "los harán buenos para entregar contexto"
+    },
+    {
+      "index": 789,
+      "speaker": null,
+      "start": 1603.242,
+      "end": 1606.118,
+      "text": "."
+    },
+    {
+      "index": 790,
+      "speaker": null,
+      "start": 1604.094,
+      "end": 1607.867,
+      "text": "Y sigan usando componentes estándar para"
+    },
+    {
+      "index": 791,
+      "speaker": null,
+      "start": 1606.118,
+      "end": 1610.058,
+      "text": "hacer esto. No se dejen atrapar en el"
+    },
+    {
+      "index": 792,
+      "speaker": null,
+      "start": 1607.867,
+      "end": 1611.959,
+      "text": "jardín vallado de nadie. Los agentes y"
+    },
+    {
+      "index": 793,
+      "speaker": null,
+      "start": 1610.058,
+      "end": 1614.079,
+      "text": "las bases de datos son realmente todo lo"
+    },
+    {
+      "index": 794,
+      "speaker": null,
+      "start": 1611.959,
+      "end": 1615.506,
+      "text": "que necesitan. Pueden llegar muy lejos"
+    },
+    {
+      "index": 795,
+      "speaker": null,
+      "start": 1614.079,
+      "end": 1617.334,
+      "text": "con ese patrón y mantengan sus"
+    },
+    {
+      "index": 796,
+      "speaker": null,
+      "start": 1615.506,
+      "end": 1619.073,
+      "text": "definiciones en código, porque entonces"
+    },
+    {
+      "index": 797,
+      "speaker": null,
+      "start": 1617.334,
+      "end": 1620.789,
+      "text": "los agentes pueden escribir el código"
+    },
+    {
+      "index": 798,
+      "speaker": null,
+      "start": 1619.073,
+      "end": 1622.201,
+      "text": "por ustedes."
+    },
+    {
+      "index": 799,
+      "speaker": null,
+      "start": 1620.789,
+      "end": 1623.565,
+      "text": "Y eso es todo."
+    },
+    {
+      "index": 800,
+      "speaker": null,
+      "start": 1622.201,
+      "end": 1625.616,
+      "text": "Y se nos acabó el tiempo. Muchas gracias"
+    },
+    {
+      "index": 801,
+      "speaker": null,
+      "start": 1623.565,
+      "end": 1625.616,
+      "text": "."
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 73.0,
+      "end_iso": "00:01:13",
+      "title": "Introduction"
+    },
+    {
+      "index": 1,
+      "start": 73.0,
+      "start_iso": "00:01:13",
+      "end": 150.0,
+      "end_iso": "00:02:30",
+      "title": "From dashboards to data grounded agents"
+    },
+    {
+      "index": 2,
+      "start": 150.0,
+      "start_iso": "00:02:30",
+      "end": 272.0,
+      "end_iso": "00:04:32",
+      "title": "Patterns from Ramp, Stripe and DoorDash"
+    },
+    {
+      "index": 3,
+      "start": 272.0,
+      "start_iso": "00:04:32",
+      "end": 380.0,
+      "end_iso": "00:06:20",
+      "title": "Reusing the modern data stack"
+    },
+    {
+      "index": 4,
+      "start": 380.0,
+      "start_iso": "00:06:20",
+      "end": 544.0,
+      "end_iso": "00:09:04",
+      "title": "Why the MCP web fails for analytics"
+    },
+    {
+      "index": 5,
+      "start": 544.0,
+      "start_iso": "00:09:04",
+      "end": 638.0,
+      "end_iso": "00:10:38",
+      "title": "Fivetran’s internal agent architecture"
+    },
+    {
+      "index": 6,
+      "start": 638.0,
+      "start_iso": "00:10:38",
+      "end": 829.0,
+      "end_iso": "00:13:49",
+      "title": "Giving agents a map of the database"
+    },
+    {
+      "index": 7,
+      "start": 829.0,
+      "start_iso": "00:13:49",
+      "end": 887.0,
+      "end_iso": "00:14:47",
+      "title": "Unstructured data and vector indexes"
+    },
+    {
+      "index": 8,
+      "start": 887.0,
+      "start_iso": "00:14:47",
+      "end": 1113.0,
+      "end_iso": "00:18:33",
+      "title": "Building an F1 analyst with BigQuery and dbt"
+    },
+    {
+      "index": 9,
+      "start": 1113.0,
+      "start_iso": "00:18:33",
+      "end": 1310.0,
+      "end_iso": "00:21:50",
+      "title": "Connectors, embeddings, evaluations and hybrid queries"
+    },
+    {
+      "index": 10,
+      "start": 1310.0,
+      "start_iso": "00:21:50",
+      "end": 1584.0,
+      "end_iso": "00:26:24",
+      "title": "Live demo: asking the F1 data agent"
+    },
+    {
+      "index": 11,
+      "start": 1584.0,
+      "start_iso": "00:26:24",
+      "end": 1641.0,
+      "end_iso": "00:27:21",
+      "title": "Why the data team should own context"
+    }
+  ]
+}

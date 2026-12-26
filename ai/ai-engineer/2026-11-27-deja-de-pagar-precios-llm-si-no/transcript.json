@@ -1,0 +1,3409 @@
+{
+  "schema_version": "1.0",
+  "kind": "meeting-transcript",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
+    "video_id": "K5_ST-kMrvY",
+    "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+    "description": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero invalid outputs, consistent citation checks, and security-classifier recall rising from 31.5% to 90.2%. He closes with a simple rule for when to use a decision model.\n\nSpeaker info:\n- https://www.glean.com\n\nTimestamps:\n0:00 - Most AI steps are bounded decisions\n0:57 - LLMs, open models, fine-tuning or Jev\n2:27 - How Glean evaluates changes\n3:12 - Query classification\n3:57 - Expert routing at 8x lower latency\n5:27 - Ranking follow-up suggestions\n7:46 - Zero invalid outputs\n8:31 - Self-tuning thresholds\n10:01 - Consistent LLM-as-judge for citations\n12:16 - Security recall from 31.5% to 90.2%\n14:31 - When to use a decision model",
+    "channel": "AI Engineer",
+    "uploader": "AI Engineer",
+    "uploader_id": "@aiDotEngineer",
+    "upload_date": "2026-11-27",
+    "duration_seconds": 964,
+    "language_code": "en",
+    "language_name": "English",
+    "subtitle_kind": "auto",
+    "subtitle_format": "json3",
+    "has_speaker_labels": false,
+    "fetched_at": "2026-12-26T21:47:21+00:00"
+  },
+  "stats": {
+    "segment_count": 454,
+    "chunk_count": 12,
+    "speaker_count": 0,
+    "word_count": 2615,
+    "character_count": 14160,
+    "time_span_seconds": 948
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "text_start": 0,
+      "text_end": 1189,
+      "time_start_iso": "00:00:01",
+      "time_end_iso": "00:01:43",
+      "speakers": [],
+      "text": "[music] Hi everyone. My name is Chinmay and I am a software engineer at Clean. I work on the product engineering side of Clean Assistant. Today I'm going to give a talk on how Clean uses Jev. The title of the talk is Beyond Generation. Fast and structured AI decisions with Jev at Clean. If you look at it, most AI product steps are bounded decisions and not generation problems. So to give a couple of examples, user query intent classification, a ranker picking a suggestion out of n options, checking whether a citation is valid or not, routing to the correct model or expert, so on so forth. Till now we have been paying the full LLM cost and latency to get an answer to all these bounded problems. Jev at Clean fills the gap between general LLMs and fine-tuned classifiers. Classification itself isn't a new problem. Like people have been trying to solve it since forever. We can have multiple ways to solve it. Some of the things that we have tried out include using a general purpose LLM, using an open model, something like LLaMA, fine-tuning that open model, or using Jev. Now all these approaches and all these different ways have their pros and cons. With a general purpose LLM,"
+    },
+    {
+      "index": 1,
+      "text_start": 1190,
+      "text_end": 2379,
+      "time_start_iso": "00:01:41",
+      "time_end_iso": "00:03:01",
+      "speakers": [],
+      "text": "we incur a lot of cost and latency, while with something like Jev, we get no generated text output. Another advantage that we have been seeing with Jev is that as the taxonomy of the decision space changes, we don't have to fine-tune these models again and again. We can just change our prompt a bit and boom, it works out of the box. Now I'll walk you through how we have integrated Gen or these classification uh how we have used Jev at Glean to solve these classification problem statements. I'll go into some of these problems in great detail. Before we go into these individual problems, I wanted to touch upon how we evaluate these changes. Like we have a huge customer base having millions of users, so we don't want any of the change that we make to regress our product. We have a multi-phase approach, a rollout approach to any change that we are making. This includes having a golden eval set for almost every possible thing. Like any place where we have generative AI, any place where we have any form of intelligence involved, we have a golden eval set for that space. We soak all of these changes for a significant amount of time for our internal use case. Like we have around"
+    },
+    {
+      "index": 2,
+      "text_start": 2380,
+      "text_end": 3576,
+      "time_start_iso": "00:02:59",
+      "time_end_iso": "00:04:22",
+      "speakers": [],
+      "text": "1500 people at Glean right now. We soak all of these changes within our Glean instance for like couple of weeks. We get active feedback. We have a very active feedback loop from our internal users. We work upon that and then we go for an AB testing with our customers. The first problem that we tried out with a decision decision model was query classification. Query classification is when we want to know the nature of user queries. This helps us realize what kind of what kind of jobs are people using Glean for? What kind of Say for example, if people are using more for sales like queries, we focus more on that. If we people are using more for engineering type use cases, we focus more on that. We tried out three different approaches over here and this is data from our test bed. We used an open source Llama model. Then we tried out Jev and then we fine-tuned the Llama model on our own compute resources. Jev is the best no training option in our opinion. It nearly doubles the output quality of a base Llama model and is 90 is able to perform at a 90% quality in comparison to a fine tuned model a fine tuned Llama. With Jev, we don't have to go through the very tedious process of data"
+    },
+    {
+      "index": 3,
+      "text_start": 3577,
+      "text_end": 4768,
+      "time_start_iso": "00:04:20",
+      "time_end_iso": "00:05:36",
+      "speakers": [],
+      "text": "collection, data cleaning, incurring the cost for compute like training the model, fine tuning the model again and again as the taxonomy changes; and at the same time, we don't have to worry about hosting the model or incurring the inference cost. The next problem we went to is expert routing. This is a pretty common problem statement in the industry right now like hey when the user query comes in what expert do we route it to like how do we ensure that the user user the response to the user is of the best possible quality. Glean receives the way we have been solving this is Glean receives the user query and then decides what's the best expert to answer the query. Till now we have been using a general purpose LLM to route to the correct expert. We set up a test bed for Jev we set up a test bed with N experts and in our experiments found a significantly high precision when using Jev and that too at an almost 8x reduction in latency. We had to change our implementation or our infrastructure significantly to integrate Jev into this specific stage of our product but the reduction in latency justifies that inherent complexity in the system. We at Glean have been trying to build"
+    },
+    {
+      "index": 4,
+      "text_start": 4769,
+      "text_end": 5941,
+      "time_start_iso": "00:05:34",
+      "time_end_iso": "00:06:50",
+      "speakers": [],
+      "text": "systems in the most in the simplest possible manners. This is one of the rare pieces where we believe complexity is worth it. Next I'll walk you through the ranker problem statement that I talked about. When we receive a user query we also want to generate the best follow up suggestions for the user like this helps us in getting discoverability for our product. This helps us in ensuring that the user has the best possible experience. We also want to recommend or say preempt what the next user query might be. Again, a pretty common problem statement that the entire industry has been trying to solve for. Internally, we call this system Q like Q as in the literal Q. The way this works, we have like 10 or 15 different sources or 10 or 15 different ways, uh 10 or different 15 different sources that are generating suggestions independently of each other. Once those suggestion these suggestions are generated by natural language LLMs and it's like a proper natural language query. Once these suggestions are in, we have a ranking step. So the ranker takes in all these suggestions, takes in the the first user query, takes in the output that Clean gave, and then all"
+    },
+    {
+      "index": 5,
+      "text_start": 5942,
+      "text_end": 7133,
+      "time_start_iso": "00:06:47",
+      "time_end_iso": "00:08:06",
+      "speakers": [],
+      "text": "these suggestions in that context. The ranker is then asked to decide like, hey, you have these suggestions, what do you think is the best one? A pretty interesting bottleneck that we had over here is we want the response to be snappy. I cannot we cannot have a state where we give the textual response to the user and then wait 5 seconds for generating the follow-up suggestion. We have to be snappy. That's why we have time limits on these suggestions. So right now this step had a time limit of 1 1.5 to 2 seconds. Jeff, no doubt gave us a better quality than better quality and far better latency than what we had with a general purpose LLM, but two things stood out over there. First, we were able to give a suggestion within our time bounds in 99.2% cases. With the general purpose LLM, this was almost 90%. So this ensures that we have user engagement and far more user queries now. The second thing is at Clean, whenever we use these LLMs, we have guard rails. Guard rails in the sense that here LLM might not be good at generating a response or LLM might be making some specific kind of mistakes. So we have checks and balances for all those possible mistakes that we see. We keep a"
+    },
+    {
+      "index": 6,
+      "text_start": 7134,
+      "text_end": 8296,
+      "time_start_iso": "00:08:03",
+      "time_end_iso": "00:09:18",
+      "speakers": [],
+      "text": "log of like we keep a log of all these checks that are incurred at any point of time. With a general purpose LLM, we were able to generate a valid suggestion in almost 90% of the use 90% of the cases. We still had some places where LLM was either generating a generating a response in a different language. The output did not meet certain other criteria that we had that we had written programmatically. With Jev, we found zero cases to be there when the output was invalid. Now a natural question is like, hey, but you would have used a different prompt. Yes, the prompt was somewhat different, but we tried to mimic the prompt in the two cases to the largest extent possible so that we don't have a divergence. Like again, we at Glean want to keep the system as simple as possible. Another benefit we see with using a decision model is how we can control the thresholds because in this ranker problem statement, we are getting specific probabilities of each output. We are not restricted to a binary yes or no response. We get like, hey, these were the five options and these are the probabilities of these five options. With this, we are able to fine-tune the"
+    },
+    {
+      "index": 7,
+      "text_start": 8297,
+      "text_end": 9486,
+      "time_start_iso": "00:09:15",
+      "time_end_iso": "00:10:40",
+      "speakers": [],
+      "text": "thresholds based on the deployment. We have put in self-learning systems which based on the user based on the customer deployment and the nature of usage that the specific customer has fine-tunes the thresholds by itself. This ensures that the experience in each and every customer out there is the best possible based on how they use Glean, not a general purpose solution that fits all. Okay, this is an interesting one. Now moving on from how we have been making the lives or the experience of our end users better, we also tried using Jev and some of the some some other parts of our development pipeline. One of them was how we use LLM as judges. Like all of us have been using LLM as judges for quite some time now. There's an input, there's an output, and we use an LLM to judge how the quality of the output is. Now naturally, whenever we use LLM as a judge, we repeat the experiment multiple times because to account for the variability in the response. At Glean, we used Jeff for a very specific part of our evaluation pipeline. Glean responses are like any other AI product out there has like citations. This is how people trust that Glean Glean's answer was correct and it it is"
+    },
+    {
+      "index": 8,
+      "text_start": 9487,
+      "text_end": 10651,
+      "time_start_iso": "00:10:38",
+      "time_end_iso": "00:11:58",
+      "speakers": [],
+      "text": "grounded in the correct document. Now these site we hold these citations to a very high bar and we have a specific part in our evaluation pipeline where we check whether the cited document really supports the claim made in the answer or not. This again seems to be a pretty simple yes or no question like hey whether the claim is supported or not. With Jeff, no doubt we had a far better latency and cost like visible in the slide over here. The interesting thing we noticed over here is how consistent and reproducible Jeff results were in comparison to something like say Luna. In the 28 or 30 use cases that we had, like only one run had like a difference in response. Apart from that, everything was consistent. What this ensure this this ensures two things for us as engineers or us as developers at Glean. We are not only improving the quality of our product or we are not only improving Glean in a linear fashion anymore. Any improvement of this extent in the development pipeline leads to an exponential increase in how we can improve the product. So if I'm if I as a developer am able to ship things like 5x faster, like this is a significant reduction in"
+    },
+    {
+      "index": 9,
+      "text_start": 10652,
+      "text_end": 11836,
+      "time_start_iso": "00:11:55",
+      "time_end_iso": "00:13:20",
+      "speakers": [],
+      "text": "latency. Like if I run this experiment across thousands and thousands of entries, this is a lot of time. And again, I don't have to run the same input-output pair multiple times because the result from Jeff are quite consistent. So if I'm able to increase my own productivity by like 5x or 6x, I can ship 6x times the features to our customers and this happens across like 500 engineers or 300 engineers at Clean. So the impact of a a good decision model is no longer linear, it is exponential on how we can improve the product. Okay. Now moving on from product and LLM as judges, there's a pretty import this this this is a pretty important part of how we use our customer data. Like security is something that all our customers expect from us. So for example, we have checks and balances on all the inputs and outputs coming from a tool, all the inputs and outputs from an LLM. Till now we at Glean have like a multi phase approach. There is like there are two phases to this. The first one is like recall heavy phase and the second one is the final heavy loaded LLM. All these calls are made in parallel to like the actual tool input output calls. Till now we used to host a virtue"
+    },
+    {
+      "index": 10,
+      "text_start": 11837,
+      "text_end": 13036,
+      "time_start_iso": "00:13:18",
+      "time_end_iso": "00:14:35",
+      "speakers": [],
+      "text": "classifier using T4 GPUs across all our customers. So Glean is a single tenant solution like we don't use or share resources across customers. Every customer gets gets its own deployment, gets its own instance and gets all the resources. So assuming we have thousand customers out there, we had to maintain like virtue classifiers across all these thousand customers, which becomes a pretty difficult problem statement in itself which takes up a lot of time from Glean engineers. So looking at the results over here, the overall recall of the first phase where we used to have a virtue classifier, we replaced that with Jev, went from 31.5% to 90.2%. At the same time, we are seeing a significant reduction in cost. Now this cost is only the resource cost mentioned over here, but we are also saving cost on the engineering resources over here. We don't have to invest like two or three engineers who are full-time maintaining those virtue classifiers or T4 GPUs across customers. The the improvement or the savings that we have are far more than 50%. This slide concludes all the results I have talked about till now. Jev at Glean has been able to influence the product experience of the users, has"
+    },
+    {
+      "index": 11,
+      "text_start": 13037,
+      "text_end": 14160,
+      "time_start_iso": "00:14:34",
+      "time_end_iso": "00:15:47",
+      "speakers": [],
+      "text": "been able to uh impact how we as developers have been working at Glean and most importantly it also has a very good positive impact on the security that we provide to our customers. A simple rule that we have been using is can the out in conclusion a simple rule that we have been using at Glean is can the output be listed in advance? If no then it's a free form generate generative text problem statement. Go back to something that can generate free form text. If yes then use Jev. Are labels stable and volume high? If this is the case where the labels are stable which is rarely the case anymore uh we can also fine tune a model but if the labels change which in my opinion is quite frequent these days then again use something like Jev. Obviously if you need dynamic text we can like feel free to try out more hybrid approaches like Jev along with free form text LLMs. This ends my presentation. So thank you everyone for listening. I have added a blog like a link to the blog post where we have posted the exact same results in great detail. Feel free to catch me on the outside if you have more questions. Thank you."
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "speaker": null,
+      "start": 1.309,
+      "end": 3.3289999999999997,
+      "text": "[music]"
+    },
+    {
+      "index": 1,
+      "speaker": null,
+      "start": 12.699,
+      "end": 16.399,
+      "text": "Hi everyone."
+    },
+    {
+      "index": 2,
+      "speaker": null,
+      "start": 14.3,
+      "end": 18.5,
+      "text": "My name is Chinmay and I am a software"
+    },
+    {
+      "index": 3,
+      "speaker": null,
+      "start": 16.399,
+      "end": 20.6,
+      "text": "engineer at Clean."
+    },
+    {
+      "index": 4,
+      "speaker": null,
+      "start": 18.5,
+      "end": 23.0,
+      "text": "I work on the product engineering side"
+    },
+    {
+      "index": 5,
+      "speaker": null,
+      "start": 20.6,
+      "end": 26.0,
+      "text": "of Clean Assistant."
+    },
+    {
+      "index": 6,
+      "speaker": null,
+      "start": 23.0,
+      "end": 27.899,
+      "text": "Today I'm going to give a talk on how"
+    },
+    {
+      "index": 7,
+      "speaker": null,
+      "start": 26.0,
+      "end": 29.6,
+      "text": "Clean uses Jev."
+    },
+    {
+      "index": 8,
+      "speaker": null,
+      "start": 27.899,
+      "end": 30.799,
+      "text": "The title of the talk is Beyond"
+    },
+    {
+      "index": 9,
+      "speaker": null,
+      "start": 29.6,
+      "end": 32.5,
+      "text": "Generation."
+    },
+    {
+      "index": 10,
+      "speaker": null,
+      "start": 30.799,
+      "end": 35.099,
+      "text": "Fast and structured AI decisions with"
+    },
+    {
+      "index": 11,
+      "speaker": null,
+      "start": 32.5,
+      "end": 36.4,
+      "text": "Jev at Clean."
+    },
+    {
+      "index": 12,
+      "speaker": null,
+      "start": 35.099,
+      "end": 38.9,
+      "text": "If you look at it,"
+    },
+    {
+      "index": 13,
+      "speaker": null,
+      "start": 36.4,
+      "end": 41.099,
+      "text": "most AI product steps"
+    },
+    {
+      "index": 14,
+      "speaker": null,
+      "start": 38.9,
+      "end": 42.5,
+      "text": "are bounded decisions and not generation"
+    },
+    {
+      "index": 15,
+      "speaker": null,
+      "start": 41.099,
+      "end": 44.9,
+      "text": "problems."
+    },
+    {
+      "index": 16,
+      "speaker": null,
+      "start": 42.5,
+      "end": 47.599000000000004,
+      "text": "So to give a couple of examples,"
+    },
+    {
+      "index": 17,
+      "speaker": null,
+      "start": 44.9,
+      "end": 49.199999999999996,
+      "text": "user query intent classification,"
+    },
+    {
+      "index": 18,
+      "speaker": null,
+      "start": 47.599,
+      "end": 50.599,
+      "text": "a ranker picking a suggestion out of n"
+    },
+    {
+      "index": 19,
+      "speaker": null,
+      "start": 49.2,
+      "end": 52.099000000000004,
+      "text": "options,"
+    },
+    {
+      "index": 20,
+      "speaker": null,
+      "start": 50.599,
+      "end": 54.599,
+      "text": "checking whether a citation is valid or"
+    },
+    {
+      "index": 21,
+      "speaker": null,
+      "start": 52.099,
+      "end": 57.4,
+      "text": "not, routing to the correct model or"
+    },
+    {
+      "index": 22,
+      "speaker": null,
+      "start": 54.599,
+      "end": 58.9,
+      "text": "expert, so on so forth."
+    },
+    {
+      "index": 23,
+      "speaker": null,
+      "start": 57.4,
+      "end": 61.4,
+      "text": "Till now we"
+    },
+    {
+      "index": 24,
+      "speaker": null,
+      "start": 58.9,
+      "end": 63.9,
+      "text": "have been paying the full LLM cost and"
+    },
+    {
+      "index": 25,
+      "speaker": null,
+      "start": 61.4,
+      "end": 67.198,
+      "text": "latency to get an answer to all these"
+    },
+    {
+      "index": 26,
+      "speaker": null,
+      "start": 63.9,
+      "end": 67.198,
+      "text": "bounded problems."
+    },
+    {
+      "index": 27,
+      "speaker": null,
+      "start": 67.8,
+      "end": 74.0,
+      "text": "Jev at Clean fills the gap between"
+    },
+    {
+      "index": 28,
+      "speaker": null,
+      "start": 70.3,
+      "end": 75.39999999999999,
+      "text": "general LLMs and fine-tuned classifiers."
+    },
+    {
+      "index": 29,
+      "speaker": null,
+      "start": 74.0,
+      "end": 77.099,
+      "text": "Classification itself isn't a new"
+    },
+    {
+      "index": 30,
+      "speaker": null,
+      "start": 75.4,
+      "end": 79.599,
+      "text": "problem. Like people have been trying to"
+    },
+    {
+      "index": 31,
+      "speaker": null,
+      "start": 77.099,
+      "end": 81.3,
+      "text": "solve it since forever."
+    },
+    {
+      "index": 32,
+      "speaker": null,
+      "start": 79.599,
+      "end": 82.699,
+      "text": "We can have multiple ways to solve it."
+    },
+    {
+      "index": 33,
+      "speaker": null,
+      "start": 81.3,
+      "end": 83.599,
+      "text": "Some of the things that we have tried"
+    },
+    {
+      "index": 34,
+      "speaker": null,
+      "start": 82.699,
+      "end": 86.89999999999999,
+      "text": "out"
+    },
+    {
+      "index": 35,
+      "speaker": null,
+      "start": 83.599,
+      "end": 88.8,
+      "text": "include using a general purpose LLM,"
+    },
+    {
+      "index": 36,
+      "speaker": null,
+      "start": 86.9,
+      "end": 89.69900000000001,
+      "text": "using an open model, something like"
+    },
+    {
+      "index": 37,
+      "speaker": null,
+      "start": 88.8,
+      "end": 91.699,
+      "text": "LLaMA,"
+    },
+    {
+      "index": 38,
+      "speaker": null,
+      "start": 89.699,
+      "end": 94.39999999999999,
+      "text": "fine-tuning that open model,"
+    },
+    {
+      "index": 39,
+      "speaker": null,
+      "start": 91.699,
+      "end": 96.699,
+      "text": "or using Jev."
+    },
+    {
+      "index": 40,
+      "speaker": null,
+      "start": 94.4,
+      "end": 99.30000000000001,
+      "text": "Now all these approaches and all these"
+    },
+    {
+      "index": 41,
+      "speaker": null,
+      "start": 96.699,
+      "end": 101.8,
+      "text": "different ways have their pros and cons."
+    },
+    {
+      "index": 42,
+      "speaker": null,
+      "start": 99.3,
+      "end": 103.89999999999999,
+      "text": "With a general purpose LLM,"
+    },
+    {
+      "index": 43,
+      "speaker": null,
+      "start": 101.8,
+      "end": 105.699,
+      "text": "we incur a lot of cost and latency,"
+    },
+    {
+      "index": 44,
+      "speaker": null,
+      "start": 103.9,
+      "end": 108.599,
+      "text": "while with something like Jev, we get no"
+    },
+    {
+      "index": 45,
+      "speaker": null,
+      "start": 105.699,
+      "end": 109.8,
+      "text": "generated text output."
+    },
+    {
+      "index": 46,
+      "speaker": null,
+      "start": 108.599,
+      "end": 112.699,
+      "text": "Another advantage that we have been"
+    },
+    {
+      "index": 47,
+      "speaker": null,
+      "start": 109.8,
+      "end": 114.8,
+      "text": "seeing with Jev is that as the taxonomy"
+    },
+    {
+      "index": 48,
+      "speaker": null,
+      "start": 112.699,
+      "end": 116.39999999999999,
+      "text": "of the decision space changes, we don't"
+    },
+    {
+      "index": 49,
+      "speaker": null,
+      "start": 114.8,
+      "end": 119.0,
+      "text": "have to fine-tune these models again and"
+    },
+    {
+      "index": 50,
+      "speaker": null,
+      "start": 116.4,
+      "end": 122.992,
+      "text": "again. We can just change our prompt a"
+    },
+    {
+      "index": 51,
+      "speaker": null,
+      "start": 119.0,
+      "end": 122.992,
+      "text": "bit and boom, it works out of the box."
+    },
+    {
+      "index": 52,
+      "speaker": null,
+      "start": 125.892,
+      "end": 131.892,
+      "text": "Now I'll walk you through how we have"
+    },
+    {
+      "index": 53,
+      "speaker": null,
+      "start": 128.192,
+      "end": 133.99200000000002,
+      "text": "integrated Gen or these classification"
+    },
+    {
+      "index": 54,
+      "speaker": null,
+      "start": 131.892,
+      "end": 135.192,
+      "text": "uh how we have used Jev at Glean to"
+    },
+    {
+      "index": 55,
+      "speaker": null,
+      "start": 133.992,
+      "end": 136.69199999999998,
+      "text": "solve these classification problem"
+    },
+    {
+      "index": 56,
+      "speaker": null,
+      "start": 135.192,
+      "end": 138.292,
+      "text": "statements."
+    },
+    {
+      "index": 57,
+      "speaker": null,
+      "start": 136.692,
+      "end": 140.892,
+      "text": "I'll go into some of these problems in"
+    },
+    {
+      "index": 58,
+      "speaker": null,
+      "start": 138.292,
+      "end": 140.892,
+      "text": "great detail."
+    },
+    {
+      "index": 59,
+      "speaker": null,
+      "start": 141.892,
+      "end": 146.692,
+      "text": "Before we go into these individual"
+    },
+    {
+      "index": 60,
+      "speaker": null,
+      "start": 144.092,
+      "end": 148.792,
+      "text": "problems, I wanted to touch upon how we"
+    },
+    {
+      "index": 61,
+      "speaker": null,
+      "start": 146.692,
+      "end": 150.49200000000002,
+      "text": "evaluate these changes. Like we have a"
+    },
+    {
+      "index": 62,
+      "speaker": null,
+      "start": 148.792,
+      "end": 152.392,
+      "text": "huge customer base having millions of"
+    },
+    {
+      "index": 63,
+      "speaker": null,
+      "start": 150.492,
+      "end": 153.792,
+      "text": "users, so we don't want any of the"
+    },
+    {
+      "index": 64,
+      "speaker": null,
+      "start": 152.392,
+      "end": 155.09199999999998,
+      "text": "change that we make to regress our"
+    },
+    {
+      "index": 65,
+      "speaker": null,
+      "start": 153.792,
+      "end": 157.292,
+      "text": "product."
+    },
+    {
+      "index": 66,
+      "speaker": null,
+      "start": 155.092,
+      "end": 159.292,
+      "text": "We have a multi-phase approach, a"
+    },
+    {
+      "index": 67,
+      "speaker": null,
+      "start": 157.292,
+      "end": 161.292,
+      "text": "rollout approach to any change that we"
+    },
+    {
+      "index": 68,
+      "speaker": null,
+      "start": 159.292,
+      "end": 163.692,
+      "text": "are making."
+    },
+    {
+      "index": 69,
+      "speaker": null,
+      "start": 161.292,
+      "end": 165.992,
+      "text": "This includes having a golden eval set"
+    },
+    {
+      "index": 70,
+      "speaker": null,
+      "start": 163.692,
+      "end": 167.692,
+      "text": "for almost every possible thing. Like"
+    },
+    {
+      "index": 71,
+      "speaker": null,
+      "start": 165.992,
+      "end": 169.292,
+      "text": "any place where we have generative AI,"
+    },
+    {
+      "index": 72,
+      "speaker": null,
+      "start": 167.692,
+      "end": 171.292,
+      "text": "any place where we have"
+    },
+    {
+      "index": 73,
+      "speaker": null,
+      "start": 169.292,
+      "end": 174.692,
+      "text": "any form of intelligence involved, we"
+    },
+    {
+      "index": 74,
+      "speaker": null,
+      "start": 171.292,
+      "end": 176.192,
+      "text": "have a golden eval set for that space."
+    },
+    {
+      "index": 75,
+      "speaker": null,
+      "start": 174.692,
+      "end": 177.892,
+      "text": "We soak all of these changes for a"
+    },
+    {
+      "index": 76,
+      "speaker": null,
+      "start": 176.192,
+      "end": 179.49200000000002,
+      "text": "significant amount of time for our"
+    },
+    {
+      "index": 77,
+      "speaker": null,
+      "start": 177.892,
+      "end": 181.692,
+      "text": "internal use case. Like we have around"
+    },
+    {
+      "index": 78,
+      "speaker": null,
+      "start": 179.492,
+      "end": 183.69199999999998,
+      "text": "1500 people at Glean right now."
+    },
+    {
+      "index": 79,
+      "speaker": null,
+      "start": 181.692,
+      "end": 185.192,
+      "text": "We soak all of these changes within our"
+    },
+    {
+      "index": 80,
+      "speaker": null,
+      "start": 183.692,
+      "end": 186.792,
+      "text": "Glean"
+    },
+    {
+      "index": 81,
+      "speaker": null,
+      "start": 185.192,
+      "end": 188.792,
+      "text": "instance for like couple of weeks. We"
+    },
+    {
+      "index": 82,
+      "speaker": null,
+      "start": 186.792,
+      "end": 190.292,
+      "text": "get active feedback. We have a very"
+    },
+    {
+      "index": 83,
+      "speaker": null,
+      "start": 188.792,
+      "end": 192.892,
+      "text": "active feedback loop from our internal"
+    },
+    {
+      "index": 84,
+      "speaker": null,
+      "start": 190.292,
+      "end": 195.492,
+      "text": "users. We work upon that and then we go"
+    },
+    {
+      "index": 85,
+      "speaker": null,
+      "start": 192.892,
+      "end": 198.292,
+      "text": "for an AB testing"
+    },
+    {
+      "index": 86,
+      "speaker": null,
+      "start": 195.492,
+      "end": 198.292,
+      "text": "with our customers."
+    },
+    {
+      "index": 87,
+      "speaker": null,
+      "start": 198.992,
+      "end": 203.492,
+      "text": "The first problem that we tried out with"
+    },
+    {
+      "index": 88,
+      "speaker": null,
+      "start": 200.692,
+      "end": 205.49200000000002,
+      "text": "a decision decision model was query"
+    },
+    {
+      "index": 89,
+      "speaker": null,
+      "start": 203.492,
+      "end": 207.09199999999998,
+      "text": "classification."
+    },
+    {
+      "index": 90,
+      "speaker": null,
+      "start": 205.492,
+      "end": 208.892,
+      "text": "Query classification is when we want to"
+    },
+    {
+      "index": 91,
+      "speaker": null,
+      "start": 207.092,
+      "end": 210.192,
+      "text": "know the nature of user queries. This"
+    },
+    {
+      "index": 92,
+      "speaker": null,
+      "start": 208.892,
+      "end": 212.59199999999998,
+      "text": "helps us"
+    },
+    {
+      "index": 93,
+      "speaker": null,
+      "start": 210.192,
+      "end": 214.292,
+      "text": "realize what kind of"
+    },
+    {
+      "index": 94,
+      "speaker": null,
+      "start": 212.592,
+      "end": 216.192,
+      "text": "what kind of"
+    },
+    {
+      "index": 95,
+      "speaker": null,
+      "start": 214.292,
+      "end": 217.892,
+      "text": "jobs are people using Glean for? What"
+    },
+    {
+      "index": 96,
+      "speaker": null,
+      "start": 216.192,
+      "end": 219.792,
+      "text": "kind of Say for example, if people are"
+    },
+    {
+      "index": 97,
+      "speaker": null,
+      "start": 217.892,
+      "end": 221.09199999999998,
+      "text": "using more for sales like queries, we"
+    },
+    {
+      "index": 98,
+      "speaker": null,
+      "start": 219.792,
+      "end": 222.892,
+      "text": "focus more on that. If we people are"
+    },
+    {
+      "index": 99,
+      "speaker": null,
+      "start": 221.092,
+      "end": 225.192,
+      "text": "using more for engineering type use"
+    },
+    {
+      "index": 100,
+      "speaker": null,
+      "start": 222.892,
+      "end": 226.292,
+      "text": "cases, we focus more on that."
+    },
+    {
+      "index": 101,
+      "speaker": null,
+      "start": 225.192,
+      "end": 228.792,
+      "text": "We tried out three different approaches"
+    },
+    {
+      "index": 102,
+      "speaker": null,
+      "start": 226.292,
+      "end": 231.092,
+      "text": "over here and this is"
+    },
+    {
+      "index": 103,
+      "speaker": null,
+      "start": 228.792,
+      "end": 233.792,
+      "text": "data from our test bed."
+    },
+    {
+      "index": 104,
+      "speaker": null,
+      "start": 231.092,
+      "end": 235.292,
+      "text": "We used an open source Llama model."
+    },
+    {
+      "index": 105,
+      "speaker": null,
+      "start": 233.792,
+      "end": 237.392,
+      "text": "Then we tried out Jev and then we"
+    },
+    {
+      "index": 106,
+      "speaker": null,
+      "start": 235.292,
+      "end": 240.992,
+      "text": "fine-tuned the Llama model"
+    },
+    {
+      "index": 107,
+      "speaker": null,
+      "start": 237.392,
+      "end": 243.29399999999998,
+      "text": "on our own compute resources."
+    },
+    {
+      "index": 108,
+      "speaker": null,
+      "start": 240.992,
+      "end": 244.594,
+      "text": "Jev is the best no training option in"
+    },
+    {
+      "index": 109,
+      "speaker": null,
+      "start": 243.294,
+      "end": 246.494,
+      "text": "our opinion."
+    },
+    {
+      "index": 110,
+      "speaker": null,
+      "start": 244.594,
+      "end": 249.194,
+      "text": "It nearly doubles the output quality of"
+    },
+    {
+      "index": 111,
+      "speaker": null,
+      "start": 246.494,
+      "end": 251.094,
+      "text": "a base Llama model and is 90 is able to"
+    },
+    {
+      "index": 112,
+      "speaker": null,
+      "start": 249.194,
+      "end": 252.79399999999998,
+      "text": "perform at a 90%"
+    },
+    {
+      "index": 113,
+      "speaker": null,
+      "start": 251.094,
+      "end": 255.894,
+      "text": "quality in comparison to a fine tuned"
+    },
+    {
+      "index": 114,
+      "speaker": null,
+      "start": 252.794,
+      "end": 257.394,
+      "text": "model a fine tuned Llama."
+    },
+    {
+      "index": 115,
+      "speaker": null,
+      "start": 255.894,
+      "end": 260.394,
+      "text": "With Jev, we don't have to go through"
+    },
+    {
+      "index": 116,
+      "speaker": null,
+      "start": 257.394,
+      "end": 262.494,
+      "text": "the very tedious process of data"
+    },
+    {
+      "index": 117,
+      "speaker": null,
+      "start": 260.394,
+      "end": 264.494,
+      "text": "collection, data cleaning,"
+    },
+    {
+      "index": 118,
+      "speaker": null,
+      "start": 262.494,
+      "end": 265.994,
+      "text": "incurring the cost for compute like"
+    },
+    {
+      "index": 119,
+      "speaker": null,
+      "start": 264.494,
+      "end": 267.494,
+      "text": "training the model,"
+    },
+    {
+      "index": 120,
+      "speaker": null,
+      "start": 265.994,
+      "end": 269.694,
+      "text": "fine tuning the model again and again as"
+    },
+    {
+      "index": 121,
+      "speaker": null,
+      "start": 267.494,
+      "end": 271.09400000000005,
+      "text": "the taxonomy changes;"
+    },
+    {
+      "index": 122,
+      "speaker": null,
+      "start": 269.694,
+      "end": 273.494,
+      "text": "and at the same time, we don't have to"
+    },
+    {
+      "index": 123,
+      "speaker": null,
+      "start": 271.094,
+      "end": 276.99399999999997,
+      "text": "worry about hosting the model or"
+    },
+    {
+      "index": 124,
+      "speaker": null,
+      "start": 273.494,
+      "end": 276.994,
+      "text": "incurring the inference cost."
+    },
+    {
+      "index": 125,
+      "speaker": null,
+      "start": 278.194,
+      "end": 282.094,
+      "text": "The next problem we went to is expert"
+    },
+    {
+      "index": 126,
+      "speaker": null,
+      "start": 280.294,
+      "end": 283.894,
+      "text": "routing. This is a pretty common problem"
+    },
+    {
+      "index": 127,
+      "speaker": null,
+      "start": 282.094,
+      "end": 286.094,
+      "text": "statement in the industry right now like"
+    },
+    {
+      "index": 128,
+      "speaker": null,
+      "start": 283.894,
+      "end": 287.994,
+      "text": "hey when the user query comes in what"
+    },
+    {
+      "index": 129,
+      "speaker": null,
+      "start": 286.094,
+      "end": 290.094,
+      "text": "expert do we route it to like how do we"
+    },
+    {
+      "index": 130,
+      "speaker": null,
+      "start": 287.994,
+      "end": 291.894,
+      "text": "ensure that the user"
+    },
+    {
+      "index": 131,
+      "speaker": null,
+      "start": 290.094,
+      "end": 293.894,
+      "text": "user the response to the user is of the"
+    },
+    {
+      "index": 132,
+      "speaker": null,
+      "start": 291.894,
+      "end": 295.394,
+      "text": "best possible quality."
+    },
+    {
+      "index": 133,
+      "speaker": null,
+      "start": 293.894,
+      "end": 297.394,
+      "text": "Glean receives the way we have been"
+    },
+    {
+      "index": 134,
+      "speaker": null,
+      "start": 295.394,
+      "end": 298.394,
+      "text": "solving this is Glean receives the user"
+    },
+    {
+      "index": 135,
+      "speaker": null,
+      "start": 297.394,
+      "end": 299.794,
+      "text": "query"
+    },
+    {
+      "index": 136,
+      "speaker": null,
+      "start": 298.394,
+      "end": 301.094,
+      "text": "and then decides what's the best expert"
+    },
+    {
+      "index": 137,
+      "speaker": null,
+      "start": 299.794,
+      "end": 302.49399999999997,
+      "text": "to answer the query."
+    },
+    {
+      "index": 138,
+      "speaker": null,
+      "start": 301.094,
+      "end": 304.094,
+      "text": "Till now we have been using a general"
+    },
+    {
+      "index": 139,
+      "speaker": null,
+      "start": 302.494,
+      "end": 305.394,
+      "text": "purpose LLM to route to the correct"
+    },
+    {
+      "index": 140,
+      "speaker": null,
+      "start": 304.094,
+      "end": 307.794,
+      "text": "expert."
+    },
+    {
+      "index": 141,
+      "speaker": null,
+      "start": 305.394,
+      "end": 309.794,
+      "text": "We set up a test bed for Jev we set up a"
+    },
+    {
+      "index": 142,
+      "speaker": null,
+      "start": 307.794,
+      "end": 311.094,
+      "text": "test bed with N experts"
+    },
+    {
+      "index": 143,
+      "speaker": null,
+      "start": 309.794,
+      "end": 312.894,
+      "text": "and in our experiments found a"
+    },
+    {
+      "index": 144,
+      "speaker": null,
+      "start": 311.094,
+      "end": 315.294,
+      "text": "significantly high precision when using"
+    },
+    {
+      "index": 145,
+      "speaker": null,
+      "start": 312.894,
+      "end": 318.194,
+      "text": "Jev and that too at an almost 8x"
+    },
+    {
+      "index": 146,
+      "speaker": null,
+      "start": 315.294,
+      "end": 320.894,
+      "text": "reduction in latency."
+    },
+    {
+      "index": 147,
+      "speaker": null,
+      "start": 318.194,
+      "end": 322.994,
+      "text": "We had to change our implementation or"
+    },
+    {
+      "index": 148,
+      "speaker": null,
+      "start": 320.894,
+      "end": 324.894,
+      "text": "our infrastructure significantly to"
+    },
+    {
+      "index": 149,
+      "speaker": null,
+      "start": 322.994,
+      "end": 325.79400000000004,
+      "text": "integrate Jev into this specific stage"
+    },
+    {
+      "index": 150,
+      "speaker": null,
+      "start": 324.894,
+      "end": 326.894,
+      "text": "of our"
+    },
+    {
+      "index": 151,
+      "speaker": null,
+      "start": 325.794,
+      "end": 330.294,
+      "text": "product"
+    },
+    {
+      "index": 152,
+      "speaker": null,
+      "start": 326.894,
+      "end": 332.694,
+      "text": "but the reduction in latency justifies"
+    },
+    {
+      "index": 153,
+      "speaker": null,
+      "start": 330.294,
+      "end": 334.794,
+      "text": "that inherent complexity in the system."
+    },
+    {
+      "index": 154,
+      "speaker": null,
+      "start": 332.694,
+      "end": 336.394,
+      "text": "We at Glean have been trying to build"
+    },
+    {
+      "index": 155,
+      "speaker": null,
+      "start": 334.794,
+      "end": 337.99399999999997,
+      "text": "systems in the most in the simplest"
+    },
+    {
+      "index": 156,
+      "speaker": null,
+      "start": 336.394,
+      "end": 340.194,
+      "text": "possible manners. This is one of the"
+    },
+    {
+      "index": 157,
+      "speaker": null,
+      "start": 337.994,
+      "end": 342.59400000000005,
+      "text": "rare pieces where we believe complexity"
+    },
+    {
+      "index": 158,
+      "speaker": null,
+      "start": 340.194,
+      "end": 342.594,
+      "text": "is worth it."
+    },
+    {
+      "index": 159,
+      "speaker": null,
+      "start": 343.594,
+      "end": 349.394,
+      "text": "Next I'll walk you through the ranker"
+    },
+    {
+      "index": 160,
+      "speaker": null,
+      "start": 345.994,
+      "end": 349.394,
+      "text": "problem statement that I talked about."
+    },
+    {
+      "index": 161,
+      "speaker": null,
+      "start": 349.694,
+      "end": 353.494,
+      "text": "When we receive a user query"
+    },
+    {
+      "index": 162,
+      "speaker": null,
+      "start": 351.794,
+      "end": 355.394,
+      "text": "we also want to generate the best follow"
+    },
+    {
+      "index": 163,
+      "speaker": null,
+      "start": 353.494,
+      "end": 357.29400000000004,
+      "text": "up suggestions for the user like this"
+    },
+    {
+      "index": 164,
+      "speaker": null,
+      "start": 355.394,
+      "end": 358.594,
+      "text": "helps us in getting discoverability for"
+    },
+    {
+      "index": 165,
+      "speaker": null,
+      "start": 357.294,
+      "end": 359.69399999999996,
+      "text": "our product. This helps us in ensuring"
+    },
+    {
+      "index": 166,
+      "speaker": null,
+      "start": 358.594,
+      "end": 362.594,
+      "text": "that the user has the best possible"
+    },
+    {
+      "index": 167,
+      "speaker": null,
+      "start": 359.694,
+      "end": 364.694,
+      "text": "experience. We also want to"
+    },
+    {
+      "index": 168,
+      "speaker": null,
+      "start": 362.594,
+      "end": 366.495,
+      "text": "recommend or say preempt what the next"
+    },
+    {
+      "index": 169,
+      "speaker": null,
+      "start": 364.694,
+      "end": 368.095,
+      "text": "user query might be."
+    },
+    {
+      "index": 170,
+      "speaker": null,
+      "start": 366.495,
+      "end": 369.395,
+      "text": "Again, a pretty common problem statement"
+    },
+    {
+      "index": 171,
+      "speaker": null,
+      "start": 368.095,
+      "end": 370.995,
+      "text": "that the entire industry has been trying"
+    },
+    {
+      "index": 172,
+      "speaker": null,
+      "start": 369.395,
+      "end": 372.895,
+      "text": "to solve for."
+    },
+    {
+      "index": 173,
+      "speaker": null,
+      "start": 370.995,
+      "end": 374.395,
+      "text": "Internally, we call this"
+    },
+    {
+      "index": 174,
+      "speaker": null,
+      "start": 372.895,
+      "end": 375.195,
+      "text": "system Q"
+    },
+    {
+      "index": 175,
+      "speaker": null,
+      "start": 374.395,
+      "end": 377.59499999999997,
+      "text": "like"
+    },
+    {
+      "index": 176,
+      "speaker": null,
+      "start": 375.195,
+      "end": 380.695,
+      "text": "Q as in the literal Q."
+    },
+    {
+      "index": 177,
+      "speaker": null,
+      "start": 377.595,
+      "end": 382.595,
+      "text": "The way this works, we have like 10 or"
+    },
+    {
+      "index": 178,
+      "speaker": null,
+      "start": 380.695,
+      "end": 383.895,
+      "text": "15 different sources or 10 or 15"
+    },
+    {
+      "index": 179,
+      "speaker": null,
+      "start": 382.595,
+      "end": 385.595,
+      "text": "different ways,"
+    },
+    {
+      "index": 180,
+      "speaker": null,
+      "start": 383.895,
+      "end": 386.695,
+      "text": "uh 10 or different 15 different sources"
+    },
+    {
+      "index": 181,
+      "speaker": null,
+      "start": 385.595,
+      "end": 389.095,
+      "text": "that are generating suggestions"
+    },
+    {
+      "index": 182,
+      "speaker": null,
+      "start": 386.695,
+      "end": 390.59499999999997,
+      "text": "independently of each other."
+    },
+    {
+      "index": 183,
+      "speaker": null,
+      "start": 389.095,
+      "end": 393.69500000000005,
+      "text": "Once those suggestion these suggestions"
+    },
+    {
+      "index": 184,
+      "speaker": null,
+      "start": 390.595,
+      "end": 395.795,
+      "text": "are generated by natural language LLMs"
+    },
+    {
+      "index": 185,
+      "speaker": null,
+      "start": 393.695,
+      "end": 397.09499999999997,
+      "text": "and it's like a proper natural language"
+    },
+    {
+      "index": 186,
+      "speaker": null,
+      "start": 395.795,
+      "end": 398.995,
+      "text": "query."
+    },
+    {
+      "index": 187,
+      "speaker": null,
+      "start": 397.095,
+      "end": 400.995,
+      "text": "Once these suggestions are in, we have a"
+    },
+    {
+      "index": 188,
+      "speaker": null,
+      "start": 398.995,
+      "end": 402.995,
+      "text": "ranking step. So the ranker takes in all"
+    },
+    {
+      "index": 189,
+      "speaker": null,
+      "start": 400.995,
+      "end": 404.795,
+      "text": "these suggestions, takes in the"
+    },
+    {
+      "index": 190,
+      "speaker": null,
+      "start": 402.995,
+      "end": 407.695,
+      "text": "the first user query, takes in the"
+    },
+    {
+      "index": 191,
+      "speaker": null,
+      "start": 404.795,
+      "end": 410.095,
+      "text": "output that Clean gave, and then all"
+    },
+    {
+      "index": 192,
+      "speaker": null,
+      "start": 407.695,
+      "end": 411.395,
+      "text": "these suggestions in that context."
+    },
+    {
+      "index": 193,
+      "speaker": null,
+      "start": 410.095,
+      "end": 412.89500000000004,
+      "text": "The ranker is then asked to decide like,"
+    },
+    {
+      "index": 194,
+      "speaker": null,
+      "start": 411.395,
+      "end": 414.995,
+      "text": "hey, you have these suggestions, what do"
+    },
+    {
+      "index": 195,
+      "speaker": null,
+      "start": 412.895,
+      "end": 416.59499999999997,
+      "text": "you think is the best one?"
+    },
+    {
+      "index": 196,
+      "speaker": null,
+      "start": 414.995,
+      "end": 418.595,
+      "text": "A pretty interesting bottleneck that we"
+    },
+    {
+      "index": 197,
+      "speaker": null,
+      "start": 416.595,
+      "end": 419.995,
+      "text": "had over here is we want the response to"
+    },
+    {
+      "index": 198,
+      "speaker": null,
+      "start": 418.595,
+      "end": 422.295,
+      "text": "be snappy."
+    },
+    {
+      "index": 199,
+      "speaker": null,
+      "start": 419.995,
+      "end": 424.695,
+      "text": "I cannot we cannot have a state where"
+    },
+    {
+      "index": 200,
+      "speaker": null,
+      "start": 422.295,
+      "end": 427.195,
+      "text": "we give the textual response to the user"
+    },
+    {
+      "index": 201,
+      "speaker": null,
+      "start": 424.695,
+      "end": 428.695,
+      "text": "and then wait 5 seconds for generating"
+    },
+    {
+      "index": 202,
+      "speaker": null,
+      "start": 427.195,
+      "end": 431.195,
+      "text": "the follow-up suggestion."
+    },
+    {
+      "index": 203,
+      "speaker": null,
+      "start": 428.695,
+      "end": 432.995,
+      "text": "We have to be snappy. That's why we have"
+    },
+    {
+      "index": 204,
+      "speaker": null,
+      "start": 431.195,
+      "end": 434.695,
+      "text": "time limits on these suggestions. So"
+    },
+    {
+      "index": 205,
+      "speaker": null,
+      "start": 432.995,
+      "end": 437.595,
+      "text": "right now this step had a time limit of"
+    },
+    {
+      "index": 206,
+      "speaker": null,
+      "start": 434.695,
+      "end": 439.295,
+      "text": "1 1.5 to 2 seconds."
+    },
+    {
+      "index": 207,
+      "speaker": null,
+      "start": 437.595,
+      "end": 440.89500000000004,
+      "text": "Jeff, no doubt gave us a better quality"
+    },
+    {
+      "index": 208,
+      "speaker": null,
+      "start": 439.295,
+      "end": 442.195,
+      "text": "than better quality and far better"
+    },
+    {
+      "index": 209,
+      "speaker": null,
+      "start": 440.895,
+      "end": 444.29499999999996,
+      "text": "latency than"
+    },
+    {
+      "index": 210,
+      "speaker": null,
+      "start": 442.195,
+      "end": 445.295,
+      "text": "what we had with a general purpose LLM,"
+    },
+    {
+      "index": 211,
+      "speaker": null,
+      "start": 444.295,
+      "end": 446.995,
+      "text": "but"
+    },
+    {
+      "index": 212,
+      "speaker": null,
+      "start": 445.295,
+      "end": 448.595,
+      "text": "two things stood out over there."
+    },
+    {
+      "index": 213,
+      "speaker": null,
+      "start": 446.995,
+      "end": 450.495,
+      "text": "First, we"
+    },
+    {
+      "index": 214,
+      "speaker": null,
+      "start": 448.595,
+      "end": 452.19500000000005,
+      "text": "were able to give a suggestion within"
+    },
+    {
+      "index": 215,
+      "speaker": null,
+      "start": 450.495,
+      "end": 455.495,
+      "text": "our time bounds"
+    },
+    {
+      "index": 216,
+      "speaker": null,
+      "start": 452.195,
+      "end": 457.695,
+      "text": "in 99.2% cases."
+    },
+    {
+      "index": 217,
+      "speaker": null,
+      "start": 455.495,
+      "end": 459.295,
+      "text": "With the general purpose LLM, this was"
+    },
+    {
+      "index": 218,
+      "speaker": null,
+      "start": 457.695,
+      "end": 461.995,
+      "text": "almost 90%."
+    },
+    {
+      "index": 219,
+      "speaker": null,
+      "start": 459.295,
+      "end": 464.695,
+      "text": "So this ensures that we"
+    },
+    {
+      "index": 220,
+      "speaker": null,
+      "start": 461.995,
+      "end": 466.395,
+      "text": "have user engagement and far more"
+    },
+    {
+      "index": 221,
+      "speaker": null,
+      "start": 464.695,
+      "end": 468.195,
+      "text": "user queries now."
+    },
+    {
+      "index": 222,
+      "speaker": null,
+      "start": 466.395,
+      "end": 470.59499999999997,
+      "text": "The second thing is"
+    },
+    {
+      "index": 223,
+      "speaker": null,
+      "start": 468.195,
+      "end": 471.995,
+      "text": "at Clean, whenever we use these LLMs, we"
+    },
+    {
+      "index": 224,
+      "speaker": null,
+      "start": 470.595,
+      "end": 473.495,
+      "text": "have guard rails. Guard rails in the"
+    },
+    {
+      "index": 225,
+      "speaker": null,
+      "start": 471.995,
+      "end": 475.195,
+      "text": "sense that"
+    },
+    {
+      "index": 226,
+      "speaker": null,
+      "start": 473.495,
+      "end": 476.995,
+      "text": "here LLM might not be good at generating"
+    },
+    {
+      "index": 227,
+      "speaker": null,
+      "start": 475.195,
+      "end": 479.695,
+      "text": "a response or LLM might be making some"
+    },
+    {
+      "index": 228,
+      "speaker": null,
+      "start": 476.995,
+      "end": 481.295,
+      "text": "specific kind of mistakes. So we have"
+    },
+    {
+      "index": 229,
+      "speaker": null,
+      "start": 479.695,
+      "end": 483.295,
+      "text": "checks and balances for all those"
+    },
+    {
+      "index": 230,
+      "speaker": null,
+      "start": 481.295,
+      "end": 486.295,
+      "text": "possible mistakes that we see. We keep a"
+    },
+    {
+      "index": 231,
+      "speaker": null,
+      "start": 483.295,
+      "end": 488.297,
+      "text": "log of like we keep a log of all these"
+    },
+    {
+      "index": 232,
+      "speaker": null,
+      "start": 486.295,
+      "end": 489.797,
+      "text": "checks that are incurred at any point of"
+    },
+    {
+      "index": 233,
+      "speaker": null,
+      "start": 488.297,
+      "end": 492.59700000000004,
+      "text": "time."
+    },
+    {
+      "index": 234,
+      "speaker": null,
+      "start": 489.797,
+      "end": 494.89700000000005,
+      "text": "With a general purpose LLM, we"
+    },
+    {
+      "index": 235,
+      "speaker": null,
+      "start": 492.597,
+      "end": 497.197,
+      "text": "were able to generate a valid suggestion"
+    },
+    {
+      "index": 236,
+      "speaker": null,
+      "start": 494.897,
+      "end": 499.397,
+      "text": "in almost 90% of the use 90% of the"
+    },
+    {
+      "index": 237,
+      "speaker": null,
+      "start": 497.197,
+      "end": 501.297,
+      "text": "cases. We still had some places where"
+    },
+    {
+      "index": 238,
+      "speaker": null,
+      "start": 499.397,
+      "end": 503.897,
+      "text": "LLM was either generating a generating a"
+    },
+    {
+      "index": 239,
+      "speaker": null,
+      "start": 501.297,
+      "end": 505.497,
+      "text": "response in a different language."
+    },
+    {
+      "index": 240,
+      "speaker": null,
+      "start": 503.897,
+      "end": 507.897,
+      "text": "The output"
+    },
+    {
+      "index": 241,
+      "speaker": null,
+      "start": 505.497,
+      "end": 509.397,
+      "text": "did not meet certain other criteria that"
+    },
+    {
+      "index": 242,
+      "speaker": null,
+      "start": 507.897,
+      "end": 511.397,
+      "text": "we had"
+    },
+    {
+      "index": 243,
+      "speaker": null,
+      "start": 509.397,
+      "end": 513.197,
+      "text": "that we had written programmatically."
+    },
+    {
+      "index": 244,
+      "speaker": null,
+      "start": 511.397,
+      "end": 515.597,
+      "text": "With Jev, we found"
+    },
+    {
+      "index": 245,
+      "speaker": null,
+      "start": 513.197,
+      "end": 517.197,
+      "text": "zero cases to be there when the output"
+    },
+    {
+      "index": 246,
+      "speaker": null,
+      "start": 515.597,
+      "end": 519.097,
+      "text": "was invalid."
+    },
+    {
+      "index": 247,
+      "speaker": null,
+      "start": 517.197,
+      "end": 520.396,
+      "text": "Now a natural question is like, hey, but"
+    },
+    {
+      "index": 248,
+      "speaker": null,
+      "start": 519.097,
+      "end": 522.797,
+      "text": "you would have used a different prompt."
+    },
+    {
+      "index": 249,
+      "speaker": null,
+      "start": 520.396,
+      "end": 523.997,
+      "text": "Yes, the prompt was somewhat different,"
+    },
+    {
+      "index": 250,
+      "speaker": null,
+      "start": 522.797,
+      "end": 525.697,
+      "text": "but we tried to mimic the prompt in the"
+    },
+    {
+      "index": 251,
+      "speaker": null,
+      "start": 523.997,
+      "end": 527.197,
+      "text": "two cases to the largest extent possible"
+    },
+    {
+      "index": 252,
+      "speaker": null,
+      "start": 525.697,
+      "end": 528.897,
+      "text": "so that we don't have a divergence. Like"
+    },
+    {
+      "index": 253,
+      "speaker": null,
+      "start": 527.197,
+      "end": 532.297,
+      "text": "again, we at Glean want to keep the"
+    },
+    {
+      "index": 254,
+      "speaker": null,
+      "start": 528.897,
+      "end": 532.297,
+      "text": "system as simple as possible."
+    },
+    {
+      "index": 255,
+      "speaker": null,
+      "start": 533.997,
+      "end": 538.7969999999999,
+      "text": "Another benefit we see with using a"
+    },
+    {
+      "index": 256,
+      "speaker": null,
+      "start": 535.997,
+      "end": 539.997,
+      "text": "decision model is how we can control the"
+    },
+    {
+      "index": 257,
+      "speaker": null,
+      "start": 538.797,
+      "end": 541.697,
+      "text": "thresholds"
+    },
+    {
+      "index": 258,
+      "speaker": null,
+      "start": 539.997,
+      "end": 543.597,
+      "text": "because in this ranker problem"
+    },
+    {
+      "index": 259,
+      "speaker": null,
+      "start": 541.697,
+      "end": 546.497,
+      "text": "statement, we are getting specific"
+    },
+    {
+      "index": 260,
+      "speaker": null,
+      "start": 543.597,
+      "end": 547.8969999999999,
+      "text": "probabilities of each output. We are not"
+    },
+    {
+      "index": 261,
+      "speaker": null,
+      "start": 546.497,
+      "end": 549.697,
+      "text": "restricted to a binary yes or no"
+    },
+    {
+      "index": 262,
+      "speaker": null,
+      "start": 547.897,
+      "end": 551.397,
+      "text": "response. We get like, hey, these were"
+    },
+    {
+      "index": 263,
+      "speaker": null,
+      "start": 549.697,
+      "end": 553.597,
+      "text": "the five options and these are the"
+    },
+    {
+      "index": 264,
+      "speaker": null,
+      "start": 551.397,
+      "end": 555.397,
+      "text": "probabilities of these five options."
+    },
+    {
+      "index": 265,
+      "speaker": null,
+      "start": 553.597,
+      "end": 558.197,
+      "text": "With this, we are able to fine-tune the"
+    },
+    {
+      "index": 266,
+      "speaker": null,
+      "start": 555.397,
+      "end": 560.4970000000001,
+      "text": "thresholds based on the deployment. We"
+    },
+    {
+      "index": 267,
+      "speaker": null,
+      "start": 558.197,
+      "end": 562.597,
+      "text": "have put in self-learning systems"
+    },
+    {
+      "index": 268,
+      "speaker": null,
+      "start": 560.497,
+      "end": 564.2969999999999,
+      "text": "which based on the user based on the"
+    },
+    {
+      "index": 269,
+      "speaker": null,
+      "start": 562.597,
+      "end": 567.097,
+      "text": "customer deployment"
+    },
+    {
+      "index": 270,
+      "speaker": null,
+      "start": 564.297,
+      "end": 568.797,
+      "text": "and the nature of usage that the"
+    },
+    {
+      "index": 271,
+      "speaker": null,
+      "start": 567.097,
+      "end": 570.597,
+      "text": "specific customer has"
+    },
+    {
+      "index": 272,
+      "speaker": null,
+      "start": 568.797,
+      "end": 573.097,
+      "text": "fine-tunes the thresholds by itself."
+    },
+    {
+      "index": 273,
+      "speaker": null,
+      "start": 570.597,
+      "end": 574.8969999999999,
+      "text": "This ensures that the"
+    },
+    {
+      "index": 274,
+      "speaker": null,
+      "start": 573.097,
+      "end": 575.997,
+      "text": "experience in each and every customer"
+    },
+    {
+      "index": 275,
+      "speaker": null,
+      "start": 574.897,
+      "end": 577.9970000000001,
+      "text": "out there"
+    },
+    {
+      "index": 276,
+      "speaker": null,
+      "start": 575.997,
+      "end": 580.2969999999999,
+      "text": "is the best possible based on how they"
+    },
+    {
+      "index": 277,
+      "speaker": null,
+      "start": 577.997,
+      "end": 581.597,
+      "text": "use Glean, not a general purpose"
+    },
+    {
+      "index": 278,
+      "speaker": null,
+      "start": 580.297,
+      "end": 583.9970000000001,
+      "text": "solution that"
+    },
+    {
+      "index": 279,
+      "speaker": null,
+      "start": 581.597,
+      "end": 583.997,
+      "text": "fits all."
+    },
+    {
+      "index": 280,
+      "speaker": null,
+      "start": 587.297,
+      "end": 592.097,
+      "text": "Okay, this is an interesting one."
+    },
+    {
+      "index": 281,
+      "speaker": null,
+      "start": 589.597,
+      "end": 594.097,
+      "text": "Now moving on from how we have been"
+    },
+    {
+      "index": 282,
+      "speaker": null,
+      "start": 592.097,
+      "end": 596.297,
+      "text": "making the lives or the experience of"
+    },
+    {
+      "index": 283,
+      "speaker": null,
+      "start": 594.097,
+      "end": 599.097,
+      "text": "our end users better,"
+    },
+    {
+      "index": 284,
+      "speaker": null,
+      "start": 596.297,
+      "end": 601.297,
+      "text": "we also tried using Jev and some of the"
+    },
+    {
+      "index": 285,
+      "speaker": null,
+      "start": 599.097,
+      "end": 604.497,
+      "text": "some some other parts of our development"
+    },
+    {
+      "index": 286,
+      "speaker": null,
+      "start": 601.297,
+      "end": 606.4970000000001,
+      "text": "pipeline. One of them was"
+    },
+    {
+      "index": 287,
+      "speaker": null,
+      "start": 604.497,
+      "end": 607.997,
+      "text": "how we use LLM as judges."
+    },
+    {
+      "index": 288,
+      "speaker": null,
+      "start": 606.497,
+      "end": 609.497,
+      "text": "Like"
+    },
+    {
+      "index": 289,
+      "speaker": null,
+      "start": 607.997,
+      "end": 610.8979999999999,
+      "text": "all of us have been using LLM as judges"
+    },
+    {
+      "index": 290,
+      "speaker": null,
+      "start": 609.497,
+      "end": 612.9979999999999,
+      "text": "for quite some time now. There's an"
+    },
+    {
+      "index": 291,
+      "speaker": null,
+      "start": 610.898,
+      "end": 614.498,
+      "text": "input, there's an output,"
+    },
+    {
+      "index": 292,
+      "speaker": null,
+      "start": 612.998,
+      "end": 616.898,
+      "text": "and we use an LLM to judge how the"
+    },
+    {
+      "index": 293,
+      "speaker": null,
+      "start": 614.498,
+      "end": 618.998,
+      "text": "quality of the output is. Now naturally,"
+    },
+    {
+      "index": 294,
+      "speaker": null,
+      "start": 616.898,
+      "end": 620.698,
+      "text": "whenever we use LLM as a judge, we"
+    },
+    {
+      "index": 295,
+      "speaker": null,
+      "start": 618.998,
+      "end": 622.298,
+      "text": "repeat the experiment multiple times"
+    },
+    {
+      "index": 296,
+      "speaker": null,
+      "start": 620.698,
+      "end": 624.4979999999999,
+      "text": "because to account for the variability"
+    },
+    {
+      "index": 297,
+      "speaker": null,
+      "start": 622.298,
+      "end": 626.398,
+      "text": "in the response."
+    },
+    {
+      "index": 298,
+      "speaker": null,
+      "start": 624.498,
+      "end": 627.798,
+      "text": "At Glean, we used Jeff for a very"
+    },
+    {
+      "index": 299,
+      "speaker": null,
+      "start": 626.398,
+      "end": 629.398,
+      "text": "specific part of our evaluation"
+    },
+    {
+      "index": 300,
+      "speaker": null,
+      "start": 627.798,
+      "end": 631.698,
+      "text": "pipeline."
+    },
+    {
+      "index": 301,
+      "speaker": null,
+      "start": 629.398,
+      "end": 633.698,
+      "text": "Glean responses are like any other AI"
+    },
+    {
+      "index": 302,
+      "speaker": null,
+      "start": 631.698,
+      "end": 636.298,
+      "text": "product out there has like citations."
+    },
+    {
+      "index": 303,
+      "speaker": null,
+      "start": 633.698,
+      "end": 638.298,
+      "text": "This is how people trust that Glean"
+    },
+    {
+      "index": 304,
+      "speaker": null,
+      "start": 636.298,
+      "end": 640.898,
+      "text": "Glean's answer was correct and it it is"
+    },
+    {
+      "index": 305,
+      "speaker": null,
+      "start": 638.298,
+      "end": 643.298,
+      "text": "grounded in the correct document."
+    },
+    {
+      "index": 306,
+      "speaker": null,
+      "start": 640.898,
+      "end": 644.898,
+      "text": "Now these site we hold these citations"
+    },
+    {
+      "index": 307,
+      "speaker": null,
+      "start": 643.298,
+      "end": 646.898,
+      "text": "to a very high bar"
+    },
+    {
+      "index": 308,
+      "speaker": null,
+      "start": 644.898,
+      "end": 649.5980000000001,
+      "text": "and we have a specific part in our"
+    },
+    {
+      "index": 309,
+      "speaker": null,
+      "start": 646.898,
+      "end": 651.5980000000001,
+      "text": "evaluation pipeline where we check"
+    },
+    {
+      "index": 310,
+      "speaker": null,
+      "start": 649.598,
+      "end": 653.798,
+      "text": "whether the cited document really"
+    },
+    {
+      "index": 311,
+      "speaker": null,
+      "start": 651.598,
+      "end": 655.298,
+      "text": "supports the claim made in the answer or"
+    },
+    {
+      "index": 312,
+      "speaker": null,
+      "start": 653.798,
+      "end": 656.998,
+      "text": "not."
+    },
+    {
+      "index": 313,
+      "speaker": null,
+      "start": 655.298,
+      "end": 658.998,
+      "text": "This again seems to be a pretty simple"
+    },
+    {
+      "index": 314,
+      "speaker": null,
+      "start": 656.998,
+      "end": 660.298,
+      "text": "yes or no question like hey whether the"
+    },
+    {
+      "index": 315,
+      "speaker": null,
+      "start": 658.998,
+      "end": 661.998,
+      "text": "claim is"
+    },
+    {
+      "index": 316,
+      "speaker": null,
+      "start": 660.298,
+      "end": 664.198,
+      "text": "supported or not."
+    },
+    {
+      "index": 317,
+      "speaker": null,
+      "start": 661.998,
+      "end": 666.1980000000001,
+      "text": "With Jeff, no doubt we had a far better"
+    },
+    {
+      "index": 318,
+      "speaker": null,
+      "start": 664.198,
+      "end": 668.298,
+      "text": "latency and cost like"
+    },
+    {
+      "index": 319,
+      "speaker": null,
+      "start": 666.198,
+      "end": 670.098,
+      "text": "visible in the slide"
+    },
+    {
+      "index": 320,
+      "speaker": null,
+      "start": 668.298,
+      "end": 671.298,
+      "text": "over here."
+    },
+    {
+      "index": 321,
+      "speaker": null,
+      "start": 670.098,
+      "end": 674.4979999999999,
+      "text": "The interesting thing we noticed over"
+    },
+    {
+      "index": 322,
+      "speaker": null,
+      "start": 671.298,
+      "end": 675.998,
+      "text": "here is how consistent and reproducible"
+    },
+    {
+      "index": 323,
+      "speaker": null,
+      "start": 674.498,
+      "end": 678.0980000000001,
+      "text": "Jeff results were in comparison to"
+    },
+    {
+      "index": 324,
+      "speaker": null,
+      "start": 675.998,
+      "end": 680.6980000000001,
+      "text": "something like say Luna."
+    },
+    {
+      "index": 325,
+      "speaker": null,
+      "start": 678.098,
+      "end": 682.298,
+      "text": "In the 28 or 30 use cases that we had,"
+    },
+    {
+      "index": 326,
+      "speaker": null,
+      "start": 680.698,
+      "end": 685.798,
+      "text": "like only one"
+    },
+    {
+      "index": 327,
+      "speaker": null,
+      "start": 682.298,
+      "end": 687.098,
+      "text": "run had like a difference in response."
+    },
+    {
+      "index": 328,
+      "speaker": null,
+      "start": 685.798,
+      "end": 689.298,
+      "text": "Apart from that, everything was"
+    },
+    {
+      "index": 329,
+      "speaker": null,
+      "start": 687.098,
+      "end": 691.8979999999999,
+      "text": "consistent. What this ensure this this"
+    },
+    {
+      "index": 330,
+      "speaker": null,
+      "start": 689.298,
+      "end": 694.198,
+      "text": "ensures two things for us as engineers"
+    },
+    {
+      "index": 331,
+      "speaker": null,
+      "start": 691.898,
+      "end": 696.0980000000001,
+      "text": "or us as developers at Glean."
+    },
+    {
+      "index": 332,
+      "speaker": null,
+      "start": 694.198,
+      "end": 697.698,
+      "text": "We are not only improving the"
+    },
+    {
+      "index": 333,
+      "speaker": null,
+      "start": 696.098,
+      "end": 699.4979999999999,
+      "text": "quality of our product or we are not"
+    },
+    {
+      "index": 334,
+      "speaker": null,
+      "start": 697.698,
+      "end": 700.698,
+      "text": "only improving Glean in a linear fashion"
+    },
+    {
+      "index": 335,
+      "speaker": null,
+      "start": 699.498,
+      "end": 703.5980000000001,
+      "text": "anymore."
+    },
+    {
+      "index": 336,
+      "speaker": null,
+      "start": 700.698,
+      "end": 705.298,
+      "text": "Any improvement of this extent in the"
+    },
+    {
+      "index": 337,
+      "speaker": null,
+      "start": 703.598,
+      "end": 708.098,
+      "text": "development pipeline leads to an"
+    },
+    {
+      "index": 338,
+      "speaker": null,
+      "start": 705.298,
+      "end": 710.298,
+      "text": "exponential increase in how we can"
+    },
+    {
+      "index": 339,
+      "speaker": null,
+      "start": 708.098,
+      "end": 712.4979999999999,
+      "text": "improve the product. So if I'm if I as a"
+    },
+    {
+      "index": 340,
+      "speaker": null,
+      "start": 710.298,
+      "end": 714.398,
+      "text": "developer am able to ship things like 5x"
+    },
+    {
+      "index": 341,
+      "speaker": null,
+      "start": 712.498,
+      "end": 715.798,
+      "text": "faster, like this is a significant"
+    },
+    {
+      "index": 342,
+      "speaker": null,
+      "start": 714.398,
+      "end": 718.0980000000001,
+      "text": "reduction in"
+    },
+    {
+      "index": 343,
+      "speaker": null,
+      "start": 715.798,
+      "end": 719.198,
+      "text": "latency. Like if I run this experiment"
+    },
+    {
+      "index": 344,
+      "speaker": null,
+      "start": 718.098,
+      "end": 721.3979999999999,
+      "text": "across thousands and thousands of"
+    },
+    {
+      "index": 345,
+      "speaker": null,
+      "start": 719.198,
+      "end": 723.898,
+      "text": "entries, this is a lot of time."
+    },
+    {
+      "index": 346,
+      "speaker": null,
+      "start": 721.398,
+      "end": 725.5980000000001,
+      "text": "And again, I don't have to run the same"
+    },
+    {
+      "index": 347,
+      "speaker": null,
+      "start": 723.898,
+      "end": 726.798,
+      "text": "input-output pair multiple times because"
+    },
+    {
+      "index": 348,
+      "speaker": null,
+      "start": 725.598,
+      "end": 728.098,
+      "text": "the result from Jeff are quite"
+    },
+    {
+      "index": 349,
+      "speaker": null,
+      "start": 726.798,
+      "end": 730.398,
+      "text": "consistent."
+    },
+    {
+      "index": 350,
+      "speaker": null,
+      "start": 728.098,
+      "end": 732.9989999999999,
+      "text": "So if I'm able to increase my own"
+    },
+    {
+      "index": 351,
+      "speaker": null,
+      "start": 730.398,
+      "end": 735.599,
+      "text": "productivity by like 5x or 6x, I can"
+    },
+    {
+      "index": 352,
+      "speaker": null,
+      "start": 732.999,
+      "end": 737.599,
+      "text": "ship 6x times the features to our"
+    },
+    {
+      "index": 353,
+      "speaker": null,
+      "start": 735.599,
+      "end": 740.6990000000001,
+      "text": "customers and this happens across like"
+    },
+    {
+      "index": 354,
+      "speaker": null,
+      "start": 737.599,
+      "end": 741.899,
+      "text": "500 engineers or 300 engineers at Clean."
+    },
+    {
+      "index": 355,
+      "speaker": null,
+      "start": 740.699,
+      "end": 743.199,
+      "text": "So the"
+    },
+    {
+      "index": 356,
+      "speaker": null,
+      "start": 741.899,
+      "end": 745.199,
+      "text": "impact of"
+    },
+    {
+      "index": 357,
+      "speaker": null,
+      "start": 743.199,
+      "end": 747.0989999999999,
+      "text": "a a good decision model is no longer"
+    },
+    {
+      "index": 358,
+      "speaker": null,
+      "start": 745.199,
+      "end": 748.9989999999999,
+      "text": "linear, it is"
+    },
+    {
+      "index": 359,
+      "speaker": null,
+      "start": 747.099,
+      "end": 751.2990000000001,
+      "text": "exponential on how we can improve the"
+    },
+    {
+      "index": 360,
+      "speaker": null,
+      "start": 748.999,
+      "end": 753.1990000000001,
+      "text": "product."
+    },
+    {
+      "index": 361,
+      "speaker": null,
+      "start": 751.299,
+      "end": 755.899,
+      "text": "Okay."
+    },
+    {
+      "index": 362,
+      "speaker": null,
+      "start": 753.199,
+      "end": 757.4989999999999,
+      "text": "Now moving on from product and"
+    },
+    {
+      "index": 363,
+      "speaker": null,
+      "start": 755.899,
+      "end": 759.099,
+      "text": "LLM as judges,"
+    },
+    {
+      "index": 364,
+      "speaker": null,
+      "start": 757.499,
+      "end": 760.499,
+      "text": "there's a pretty"
+    },
+    {
+      "index": 365,
+      "speaker": null,
+      "start": 759.099,
+      "end": 762.099,
+      "text": "import this this this is a pretty"
+    },
+    {
+      "index": 366,
+      "speaker": null,
+      "start": 760.499,
+      "end": 763.599,
+      "text": "important part of"
+    },
+    {
+      "index": 367,
+      "speaker": null,
+      "start": 762.099,
+      "end": 765.999,
+      "text": "how we"
+    },
+    {
+      "index": 368,
+      "speaker": null,
+      "start": 763.599,
+      "end": 768.099,
+      "text": "use our customer data. Like security is"
+    },
+    {
+      "index": 369,
+      "speaker": null,
+      "start": 765.999,
+      "end": 771.599,
+      "text": "something that all our customers expect"
+    },
+    {
+      "index": 370,
+      "speaker": null,
+      "start": 768.099,
+      "end": 773.499,
+      "text": "from us. So for example, we have checks"
+    },
+    {
+      "index": 371,
+      "speaker": null,
+      "start": 771.599,
+      "end": 775.399,
+      "text": "and balances on all the inputs and"
+    },
+    {
+      "index": 372,
+      "speaker": null,
+      "start": 773.499,
+      "end": 778.799,
+      "text": "outputs coming from a tool, all the"
+    },
+    {
+      "index": 373,
+      "speaker": null,
+      "start": 775.399,
+      "end": 781.799,
+      "text": "inputs and outputs from an LLM."
+    },
+    {
+      "index": 374,
+      "speaker": null,
+      "start": 778.799,
+      "end": 783.799,
+      "text": "Till now we at Glean have like a multi"
+    },
+    {
+      "index": 375,
+      "speaker": null,
+      "start": 781.799,
+      "end": 785.999,
+      "text": "phase approach. There is like there are"
+    },
+    {
+      "index": 376,
+      "speaker": null,
+      "start": 783.799,
+      "end": 787.499,
+      "text": "two phases to this. The first one is"
+    },
+    {
+      "index": 377,
+      "speaker": null,
+      "start": 785.999,
+      "end": 790.099,
+      "text": "like recall heavy phase and the second"
+    },
+    {
+      "index": 378,
+      "speaker": null,
+      "start": 787.499,
+      "end": 792.599,
+      "text": "one is the final heavy loaded LLM. All"
+    },
+    {
+      "index": 379,
+      "speaker": null,
+      "start": 790.099,
+      "end": 796.399,
+      "text": "these calls are made in parallel to like"
+    },
+    {
+      "index": 380,
+      "speaker": null,
+      "start": 792.599,
+      "end": 796.399,
+      "text": "the actual tool input output calls."
+    },
+    {
+      "index": 381,
+      "speaker": null,
+      "start": 796.499,
+      "end": 800.999,
+      "text": "Till now we used to host a virtue"
+    },
+    {
+      "index": 382,
+      "speaker": null,
+      "start": 798.599,
+      "end": 802.999,
+      "text": "classifier using T4 GPUs across all our"
+    },
+    {
+      "index": 383,
+      "speaker": null,
+      "start": 800.999,
+      "end": 805.299,
+      "text": "customers. So Glean is a single tenant"
+    },
+    {
+      "index": 384,
+      "speaker": null,
+      "start": 802.999,
+      "end": 806.999,
+      "text": "solution like we don't use or share"
+    },
+    {
+      "index": 385,
+      "speaker": null,
+      "start": 805.299,
+      "end": 809.399,
+      "text": "resources across customers. Every"
+    },
+    {
+      "index": 386,
+      "speaker": null,
+      "start": 806.999,
+      "end": 811.499,
+      "text": "customer gets gets its own deployment,"
+    },
+    {
+      "index": 387,
+      "speaker": null,
+      "start": 809.399,
+      "end": 813.599,
+      "text": "gets its own instance and gets all the"
+    },
+    {
+      "index": 388,
+      "speaker": null,
+      "start": 811.499,
+      "end": 815.6990000000001,
+      "text": "resources. So"
+    },
+    {
+      "index": 389,
+      "speaker": null,
+      "start": 813.599,
+      "end": 817.899,
+      "text": "assuming we have thousand customers out"
+    },
+    {
+      "index": 390,
+      "speaker": null,
+      "start": 815.699,
+      "end": 819.5989999999999,
+      "text": "there, we had to maintain like virtue"
+    },
+    {
+      "index": 391,
+      "speaker": null,
+      "start": 817.899,
+      "end": 821.699,
+      "text": "classifiers across all these thousand"
+    },
+    {
+      "index": 392,
+      "speaker": null,
+      "start": 819.599,
+      "end": 823.1990000000001,
+      "text": "customers, which becomes a pretty"
+    },
+    {
+      "index": 393,
+      "speaker": null,
+      "start": 821.699,
+      "end": 824.699,
+      "text": "difficult problem statement in itself"
+    },
+    {
+      "index": 394,
+      "speaker": null,
+      "start": 823.199,
+      "end": 826.799,
+      "text": "which takes up a lot of time from Glean"
+    },
+    {
+      "index": 395,
+      "speaker": null,
+      "start": 824.699,
+      "end": 829.199,
+      "text": "engineers."
+    },
+    {
+      "index": 396,
+      "speaker": null,
+      "start": 826.799,
+      "end": 831.299,
+      "text": "So looking at the results over here, the"
+    },
+    {
+      "index": 397,
+      "speaker": null,
+      "start": 829.199,
+      "end": 833.299,
+      "text": "overall recall of the first phase where"
+    },
+    {
+      "index": 398,
+      "speaker": null,
+      "start": 831.299,
+      "end": 836.0989999999999,
+      "text": "we used to have a virtue classifier, we"
+    },
+    {
+      "index": 399,
+      "speaker": null,
+      "start": 833.299,
+      "end": 838.499,
+      "text": "replaced that with Jev, went from 31.5%"
+    },
+    {
+      "index": 400,
+      "speaker": null,
+      "start": 836.099,
+      "end": 839.899,
+      "text": "to 90.2%."
+    },
+    {
+      "index": 401,
+      "speaker": null,
+      "start": 838.499,
+      "end": 841.899,
+      "text": "At the same time, we are seeing a"
+    },
+    {
+      "index": 402,
+      "speaker": null,
+      "start": 839.899,
+      "end": 844.699,
+      "text": "significant reduction in cost. Now this"
+    },
+    {
+      "index": 403,
+      "speaker": null,
+      "start": 841.899,
+      "end": 845.699,
+      "text": "cost is only the resource cost mentioned"
+    },
+    {
+      "index": 404,
+      "speaker": null,
+      "start": 844.699,
+      "end": 847.699,
+      "text": "over here,"
+    },
+    {
+      "index": 405,
+      "speaker": null,
+      "start": 845.699,
+      "end": 849.699,
+      "text": "but we are also saving cost on the"
+    },
+    {
+      "index": 406,
+      "speaker": null,
+      "start": 847.699,
+      "end": 851.399,
+      "text": "engineering resources over here. We"
+    },
+    {
+      "index": 407,
+      "speaker": null,
+      "start": 849.699,
+      "end": 852.9989999999999,
+      "text": "don't have to invest like two or three"
+    },
+    {
+      "index": 408,
+      "speaker": null,
+      "start": 851.399,
+      "end": 855.101,
+      "text": "engineers who are full-time maintaining"
+    },
+    {
+      "index": 409,
+      "speaker": null,
+      "start": 852.999,
+      "end": 856.9010000000001,
+      "text": "those virtue classifiers or T4 GPUs"
+    },
+    {
+      "index": 410,
+      "speaker": null,
+      "start": 855.101,
+      "end": 857.601,
+      "text": "across customers."
+    },
+    {
+      "index": 411,
+      "speaker": null,
+      "start": 856.901,
+      "end": 859.601,
+      "text": "The"
+    },
+    {
+      "index": 412,
+      "speaker": null,
+      "start": 857.601,
+      "end": 860.901,
+      "text": "the improvement or the savings that we"
+    },
+    {
+      "index": 413,
+      "speaker": null,
+      "start": 859.601,
+      "end": 864.101,
+      "text": "have"
+    },
+    {
+      "index": 414,
+      "speaker": null,
+      "start": 860.901,
+      "end": 864.101,
+      "text": "are far more than 50%."
+    },
+    {
+      "index": 415,
+      "speaker": null,
+      "start": 865.501,
+      "end": 869.8009999999999,
+      "text": "This slide concludes all the results I"
+    },
+    {
+      "index": 416,
+      "speaker": null,
+      "start": 867.701,
+      "end": 871.9010000000001,
+      "text": "have talked about till now."
+    },
+    {
+      "index": 417,
+      "speaker": null,
+      "start": 869.801,
+      "end": 874.0010000000001,
+      "text": "Jev at Glean has been able to influence"
+    },
+    {
+      "index": 418,
+      "speaker": null,
+      "start": 871.901,
+      "end": 875.7009999999999,
+      "text": "the product experience of the users, has"
+    },
+    {
+      "index": 419,
+      "speaker": null,
+      "start": 874.001,
+      "end": 877.601,
+      "text": "been able to"
+    },
+    {
+      "index": 420,
+      "speaker": null,
+      "start": 875.701,
+      "end": 878.701,
+      "text": "uh impact how we as developers have been"
+    },
+    {
+      "index": 421,
+      "speaker": null,
+      "start": 877.601,
+      "end": 880.901,
+      "text": "working"
+    },
+    {
+      "index": 422,
+      "speaker": null,
+      "start": 878.701,
+      "end": 882.601,
+      "text": "at Glean and most importantly it also"
+    },
+    {
+      "index": 423,
+      "speaker": null,
+      "start": 880.901,
+      "end": 883.8009999999999,
+      "text": "has a very good positive impact on the"
+    },
+    {
+      "index": 424,
+      "speaker": null,
+      "start": 882.601,
+      "end": 886.001,
+      "text": "security that we provide to our"
+    },
+    {
+      "index": 425,
+      "speaker": null,
+      "start": 883.801,
+      "end": 888.101,
+      "text": "customers."
+    },
+    {
+      "index": 426,
+      "speaker": null,
+      "start": 886.001,
+      "end": 889.3009999999999,
+      "text": "A simple rule that we have been using is"
+    },
+    {
+      "index": 427,
+      "speaker": null,
+      "start": 888.101,
+      "end": 890.601,
+      "text": "can the out"
+    },
+    {
+      "index": 428,
+      "speaker": null,
+      "start": 889.301,
+      "end": 892.0010000000001,
+      "text": "in conclusion a simple rule that we have"
+    },
+    {
+      "index": 429,
+      "speaker": null,
+      "start": 890.601,
+      "end": 894.101,
+      "text": "been using at Glean"
+    },
+    {
+      "index": 430,
+      "speaker": null,
+      "start": 892.001,
+      "end": 895.701,
+      "text": "is can the output be listed in advance?"
+    },
+    {
+      "index": 431,
+      "speaker": null,
+      "start": 894.101,
+      "end": 897.701,
+      "text": "If no then it's a free form generate"
+    },
+    {
+      "index": 432,
+      "speaker": null,
+      "start": 895.701,
+      "end": 899.4010000000001,
+      "text": "generative text problem statement."
+    },
+    {
+      "index": 433,
+      "speaker": null,
+      "start": 897.701,
+      "end": 902.601,
+      "text": "Go back to something that can generate"
+    },
+    {
+      "index": 434,
+      "speaker": null,
+      "start": 899.401,
+      "end": 904.901,
+      "text": "free form text. If yes then use Jev."
+    },
+    {
+      "index": 435,
+      "speaker": null,
+      "start": 902.601,
+      "end": 906.901,
+      "text": "Are labels stable and volume high?"
+    },
+    {
+      "index": 436,
+      "speaker": null,
+      "start": 904.901,
+      "end": 909.8009999999999,
+      "text": "If this is the case where the labels are"
+    },
+    {
+      "index": 437,
+      "speaker": null,
+      "start": 906.901,
+      "end": 910.7009999999999,
+      "text": "stable which is rarely the case anymore"
+    },
+    {
+      "index": 438,
+      "speaker": null,
+      "start": 909.801,
+      "end": 912.201,
+      "text": "uh"
+    },
+    {
+      "index": 439,
+      "speaker": null,
+      "start": 910.701,
+      "end": 914.301,
+      "text": "we can also fine tune a model but if the"
+    },
+    {
+      "index": 440,
+      "speaker": null,
+      "start": 912.201,
+      "end": 916.9010000000001,
+      "text": "labels change which in my opinion is"
+    },
+    {
+      "index": 441,
+      "speaker": null,
+      "start": 914.301,
+      "end": 919.101,
+      "text": "quite frequent these days then again use"
+    },
+    {
+      "index": 442,
+      "speaker": null,
+      "start": 916.901,
+      "end": 921.901,
+      "text": "something like Jev."
+    },
+    {
+      "index": 443,
+      "speaker": null,
+      "start": 919.101,
+      "end": 924.201,
+      "text": "Obviously if you need dynamic text we"
+    },
+    {
+      "index": 444,
+      "speaker": null,
+      "start": 921.901,
+      "end": 927.101,
+      "text": "can like feel free to try out more"
+    },
+    {
+      "index": 445,
+      "speaker": null,
+      "start": 924.201,
+      "end": 930.9010000000001,
+      "text": "hybrid approaches like Jev along with"
+    },
+    {
+      "index": 446,
+      "speaker": null,
+      "start": 927.101,
+      "end": 930.901,
+      "text": "free form text LLMs."
+    },
+    {
+      "index": 447,
+      "speaker": null,
+      "start": 931.201,
+      "end": 935.101,
+      "text": "This ends my presentation. So thank you"
+    },
+    {
+      "index": 448,
+      "speaker": null,
+      "start": 933.301,
+      "end": 937.801,
+      "text": "everyone for listening."
+    },
+    {
+      "index": 449,
+      "speaker": null,
+      "start": 935.101,
+      "end": 939.901,
+      "text": "I have added a blog like a link to the"
+    },
+    {
+      "index": 450,
+      "speaker": null,
+      "start": 937.801,
+      "end": 943.0010000000001,
+      "text": "blog post where we have posted the exact"
+    },
+    {
+      "index": 451,
+      "speaker": null,
+      "start": 939.901,
+      "end": 944.601,
+      "text": "same results in great detail."
+    },
+    {
+      "index": 452,
+      "speaker": null,
+      "start": 943.001,
+      "end": 947.901,
+      "text": "Feel free to catch me on the outside if"
+    },
+    {
+      "index": 453,
+      "speaker": null,
+      "start": 944.601,
+      "end": 947.901,
+      "text": "you have more questions. Thank you."
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "start_iso": "00:00:00",
+      "end": 57.0,
+      "end_iso": "00:00:57",
+      "title": "Most AI steps are bounded decisions"
+    },
+    {
+      "index": 1,
+      "start": 57.0,
+      "start_iso": "00:00:57",
+      "end": 147.0,
+      "end_iso": "00:02:27",
+      "title": "LLMs, open models, fine-tuning or Jev"
+    },
+    {
+      "index": 2,
+      "start": 147.0,
+      "start_iso": "00:02:27",
+      "end": 192.0,
+      "end_iso": "00:03:12",
+      "title": "How Glean evaluates changes"
+    },
+    {
+      "index": 3,
+      "start": 192.0,
+      "start_iso": "00:03:12",
+      "end": 237.0,
+      "end_iso": "00:03:57",
+      "title": "Query classification"
+    },
+    {
+      "index": 4,
+      "start": 237.0,
+      "start_iso": "00:03:57",
+      "end": 327.0,
+      "end_iso": "00:05:27",
+      "title": "Expert routing at 8x lower latency"
+    },
+    {
+      "index": 5,
+      "start": 327.0,
+      "start_iso": "00:05:27",
+      "end": 466.0,
+      "end_iso": "00:07:46",
+      "title": "Ranking follow-up suggestions"
+    },
+    {
+      "index": 6,
+      "start": 466.0,
+      "start_iso": "00:07:46",
+      "end": 511.0,
+      "end_iso": "00:08:31",
+      "title": "Zero invalid outputs"
+    },
+    {
+      "index": 7,
+      "start": 511.0,
+      "start_iso": "00:08:31",
+      "end": 601.0,
+      "end_iso": "00:10:01",
+      "title": "Self-tuning thresholds"
+    },
+    {
+      "index": 8,
+      "start": 601.0,
+      "start_iso": "00:10:01",
+      "end": 736.0,
+      "end_iso": "00:12:16",
+      "title": "Consistent LLM-as-judge for citations"
+    },
+    {
+      "index": 9,
+      "start": 736.0,
+      "start_iso": "00:12:16",
+      "end": 871.0,
+      "end_iso": "00:14:31",
+      "title": "Security recall from 31.5% to 90.2"
+    },
+    {
+      "index": 10,
+      "start": 871.0,
+      "start_iso": "00:14:31",
+      "end": 964.0,
+      "end_iso": "00:16:04",
+      "title": "When to use a decision model"
+    }
+  ]
+}
