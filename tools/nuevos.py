@@ -27,15 +27,16 @@ from __future__ import annotations
 
 import argparse
 import json
-import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from http.client import HTTPException
 from pathlib import Path
 
 import aie_talks
+import myinvestor_webinars
 
 ROOT = Path(__file__).resolve().parents[1]
 VIDEOS = "videos"  # contenedor de las fuentes de vídeo dentro de finance/
@@ -83,37 +84,42 @@ def last_date(done: dict[str, dict], carpeta: str) -> date | None:
     return max(dates) if dates else None
 
 
-def pending_webinars() -> dict[str, dict]:
+def pending_webinars(done: dict[str, dict] | None = None) -> dict[str, dict]:
     """Webinars del catálogo que aún no están ingeridos, con id, título y post."""
-    result = subprocess.run(
-        [sys.executable, str(ROOT / "tools" / "myinvestor_webinars.py"), "pendientes"],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if result.returncode != 0:
-        detail = result.stderr.strip().splitlines() or [f"código {result.returncode}"]
-        raise RuntimeError(f"catálogo de webinars: {detail[-1]}")
-    out = {}
-    for line in result.stdout.splitlines():
-        parts = line.split("\t")
-        if len(parts) >= 2:
-            out[parts[0]] = {"titulo": parts[1], "post": parts[2] if len(parts) > 2 else ""}
-    return out
+    return myinvestor_webinars.pending_catalog(done)
 
 
-def pending_aie() -> list[dict]:
+def pending_aie(done: dict[str, dict] | None = None) -> list[dict]:
     """Charlas de AI Engineer sin ingerir, la más reciente primero. Sin red, lista vacía."""
     try:
         items, _ = aie_talks.collect()
     except Exception as error:  # una fuente caída no puede tumbar el resto del informe
         print(f"aviso: no pude leer AI Engineer: {error}", file=sys.stderr)
         return []
-    done = aie_talks.ingested()
+    if done is None:
+        done = aie_talks.ingested()
     pending = [item for item in items if item["id"] not in done]
-    pending = aie_talks.with_dates(pending)
+    pending = aie_talks.with_dates(pending, done=done)
     pending.sort(key=lambda item: item.get("fecha") or "0000-00-00", reverse=True)
     return pending
+
+
+def _fetch_channel(done: dict[str, dict], cutoff: date) -> list[dict]:
+    return [
+        item
+        for item in feed(CANAL["id"])
+        if item["id"] not in done and item["fecha"] >= cutoff
+    ]
+
+
+def _fetch_webinars(done: dict[str, dict], cutoff: date) -> tuple[list[dict], int]:
+    catalog = pending_webinars(done)
+    webinars_new = [
+        {**item, "post": catalog[item["id"]]["post"]}
+        for item in feed(WEBINARS["id"])
+        if item["id"] in catalog and item["fecha"] >= cutoff
+    ]
+    return webinars_new, len(catalog)
 
 
 def main() -> int:
@@ -127,33 +133,31 @@ def main() -> int:
     done = ingested()
     channel_cut = last_date(done, CANAL["carpeta"])
     webinar_cut = last_date(done, WEBINARS["carpeta"])
+    channel_cut_effective = channel_cut or date.today() - window
+    webinar_cut_effective = webinar_cut or date.today() - window
 
     failures = {}
     channel_new = []
-    try:
-        channel_new = [
-            item
-            for item in feed(CANAL["id"])
-            if item["id"] not in done and item["fecha"] >= (channel_cut or date.today() - window)
-        ]
-    except (OSError, HTTPException, ValueError, ET.ParseError) as error:
-        failures[CANAL["nombre"]] = str(error)
-
     webinars_new = []
     backlog_webinars = None
-    try:
-        catalog = pending_webinars()
-        backlog_webinars = len(catalog)
-        webinar_cut_effective = webinar_cut or date.today() - window
-        webinars_new = [
-            {**item, "post": catalog[item["id"]]["post"]}
-            for item in feed(WEBINARS["id"])
-            if item["id"] in catalog and item["fecha"] >= webinar_cut_effective
-        ]
-    except (OSError, HTTPException, RuntimeError, ValueError, ET.ParseError) as error:
-        failures[WEBINARS["nombre"]] = str(error)
+    aie = []
 
-    aie = pending_aie()
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        fut_channel = executor.submit(_fetch_channel, done, channel_cut_effective)
+        fut_webinars = executor.submit(_fetch_webinars, done, webinar_cut_effective)
+        fut_aie = executor.submit(pending_aie, done)
+
+        try:
+            channel_new = fut_channel.result()
+        except (OSError, HTTPException, ValueError, ET.ParseError) as error:
+            failures[CANAL["nombre"]] = str(error)
+
+        try:
+            webinars_new, backlog_webinars = fut_webinars.result()
+        except (OSError, HTTPException, RuntimeError, ValueError, ET.ParseError) as error:
+            failures[WEBINARS["nombre"]] = str(error)
+
+        aie = fut_aie.result()
 
     if args.json:
         print(

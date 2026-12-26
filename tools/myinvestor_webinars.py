@@ -15,19 +15,22 @@ solo en el HTML del listado.
 from __future__ import annotations
 
 import html
-import json
 import re
 import sys
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
+
+import aie_talks
 
 BASE = "https://blog.myinvestor.es/escuelamyinvestor/webinars/"
 ROOT = Path(__file__).resolve().parents[1]
 WEBINARS = ROOT / "finance" / "videos" / "myinvestor-webinars"
+WEBINARS_REL = WEBINARS.relative_to(ROOT).as_posix()
 CATALOGO = WEBINARS / "catalogo.md"
-NO_RECORRER = {".git", ".venv", "node_modules", "ytpipe", ".agents", "__pycache__", ".pytest_cache"}
+BATCH_SIZE = 6
 
 ARTICLE = re.compile(r"<article\b.*?</article>", re.S)
 EMBED = re.compile(r'data-plyr-embed-id="([^"]+)"')
@@ -81,52 +84,71 @@ def parse_page(page: str, url: str) -> list[dict]:
     return items
 
 
+def _fetch_page(number: int) -> list[dict]:
+    url = BASE if number == 1 else f"{BASE}page/{number}/"
+    return parse_page(fetch(url), url)
+
+
 def collect(max_pages: int = 60) -> list[dict]:
-    """Recorre el listado paginado hasta la primera página sin webinars."""
+    """Recorre el listado paginado en lotes paralelos hasta la primera página sin webinars."""
     found: list[dict] = []
     seen: set[str] = set()
-    for number in range(1, max_pages + 1):
-        url = BASE if number == 1 else f"{BASE}page/{number}/"
-        items = parse_page(fetch(url), url)
-        if not items:
-            break
-        for item in items:
-            if item["video_id"] in seen:
-                continue
-            seen.add(item["video_id"])
-            found.append(item)
+    with ThreadPoolExecutor(max_workers=BATCH_SIZE) as executor:
+        for start in range(1, max_pages + 1, BATCH_SIZE):
+            batch = range(start, min(start + BATCH_SIZE, max_pages + 1))
+            pages = list(executor.map(_fetch_page, batch))
+            empty_found = False
+            for items in pages:
+                if not items:
+                    empty_found = True
+                    break
+                for item in items:
+                    if item["video_id"] in seen:
+                        continue
+                    seen.add(item["video_id"])
+                    found.append(item)
+            if empty_found:
+                break
     return found
 
 
-def ingested_ids() -> set[str]:
+def ingested_ids(done: dict[str, dict] | None = None) -> set[str]:
     """Lee los `source.video_id` de todos los transcript.json del repositorio."""
-    ids = set()
-    for path in ROOT.rglob("transcript.json"):
-        if set(path.relative_to(ROOT).parts) & NO_RECORRER:
-            continue
-        try:
-            ids.add(json.loads(path.read_text(encoding="utf-8"))["source"]["video_id"])
-        except (KeyError, ValueError):
-            continue
-    return ids
+    data = aie_talks.ingested() if done is None else done
+    return set(data.keys())
 
 
-def folder_for(video_id: str) -> str:
+def folder_for(video_id: str, done: dict[str, dict] | None = None) -> str:
     """Devuelve la ruta relativa de la carpeta del webinar, si existe."""
-    for path in WEBINARS.glob("*/transcript.json"):
-        try:
-            if json.loads(path.read_text(encoding="utf-8"))["source"]["video_id"] == video_id:
-                return str(path.parent.relative_to(ROOT))
-        except (KeyError, ValueError):
-            continue
+    data = aie_talks.ingested() if done is None else done
+    entry = data.get(video_id)
+    if not entry:
+        return ""
+    carpeta = entry.get("carpeta", "")
+    if Path(carpeta).parent.as_posix() == WEBINARS_REL:
+        return carpeta
     return ""
 
 
-def write_catalogo(items: list[dict]) -> Path:
+def pending_catalog(done: dict[str, dict] | None = None) -> dict[str, dict]:
+    """Webinars del catálogo que aún no están ingeridos: video_id -> {titulo, post}."""
+    items = collect()
+    if not items:
+        raise RuntimeError("catálogo de webinars: no webinar found: the listing page changed its HTML")
+    done_ids = ingested_ids(done)
+    return {
+        item["video_id"]: {"titulo": item["title"], "post": item["post_url"]}
+        for item in items
+        if item["video_id"] not in done_ids
+    }
+
+
+def write_catalogo(items: list[dict], done: dict[str, dict] | None = None) -> Path:
     """Reescribe el catálogo markdown con el estado de cada webinar."""
+    data = aie_talks.ingested() if done is None else done
     rows = []
     for item in items:
-        folder = folder_for(item["video_id"])
+        folder = folder_for(item["video_id"], done=data)
         estado = "ingerido" if folder else "pendiente"
         rows.append((item, folder, estado))
 
